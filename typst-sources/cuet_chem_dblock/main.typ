@@ -40,7 +40,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit IV (d- and f-Block Elements) contributes 4 to 6 questions focusing on anomalous configurations, redox half-reactions, magnetic moments, and lanthanoid contraction consequences.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit IV (d- and f-Block Elements) contributes 4 to 6 questions focusing on anomalous configurations, redox half-reactions, magnetic moments, and lanthanoid contraction consequences.
 ]
 
 = Module 1: Position, Configurations & Transition Metal Definition
@@ -95,8 +95,14 @@ The d-block occupies groups 3 to 12 in periods 4, 5, 6, and 7 of the periodic ta
   - *Third Ionisation Enthalpy ($I E_3$):* Extremely high for Manganese ($"Mn"^(2+) [3d^5] arrow.r "Mn"^(3+) [3d^4]$) and Zinc ($"Zn"^(2+) [3d^(10)] arrow.r "Zn"^(3+) [3d^9]$), explaining why $"Mn"^(2+)$ and $"Zn"^(2+)$ form exceptionally stable ionic complexes.
 
 #figure(
-  image("assets/chem_lanthanoid_transition_trends.png", width: 82%),
+  placement: auto,
+  image("assets/chem_lanthanoid_transition_trends.pdf", width: 100%),
   caption: [Quantitative periodic radii curves across 3d, 4d, and 5d series, illustrating the 4f shielding failure mechanism, overlap of chemical twin pairs ("Zr" approx "Hf", "Nb" approx "Ta"), and basicity gradation of lanthanoid hydroxides.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_lanthanoid_transition_trends_2.pdf", width: 100%),
+  caption: [Quantitative periodic radii curves across 3d, 4d, and 5d series, illustrating the 4f shielding failure mechanism, overlap of chemical twin pairs ("Zr" approx "Hf", "Nb" approx "Ta"), and basicity gradation of lanthanoid hydroxides (continued).],
 )
 
 = Quantitative Analysis: Lanthanoid Contraction Mechanics
@@ -154,7 +160,7 @@ $ M(s) arrow.r^(Delta_a H^circle.small) M(g) arrow.r^(I E_1 + I E_2) M^(2+)(g) a
   [$"Zn"^(2+) / "Zn"$], [$-0.76 "V"$], [More negative due to removal of electrons from stable $d^(10)$ structure releasing large hydration energy.],
 )
 
-#info-box(title: "The $M^(3+) / M^(2+)$ Redox Couple Analysis")[
+#info-box(title: [The M³⁺/M²⁺ Redox Couple Analysis])[
   - *$"Mn"^(3+) / "Mn"^(2+)$ Couple ($E^circle.small = +1.57 "V"$):* Highly positive. $"Mn"^(3+) (3d^4)$ is a ferocious oxidising agent because reduction gains an electron to attain the half-filled, extra-stable $3d^5$ configuration of $"Mn"^(2+)$.
   - *$"Co"^(3+) / "Co"^(2+)$ Couple ($E^circle.small = +1.97 "V"$):* Powerful oxidiser in aqueous solution capable of oxidising water to oxygen gas. In the presence of strong-field nitrogen ligands (e.g. $N H_3$), $"Co"^(3+)$ forms octahedral complexes with diamagnetic $t_(2g)^6$ configuration, becoming exceptionally stable.
   - *$"Fe"^(3+) / "Fe"^(2+)$ Couple ($E^circle.small = +0.77 "V"$):* Positive, but much lower than Mn; $"Fe"^(3+) (3d^5)$ is relatively stable against reduction.
@@ -171,7 +177,7 @@ Paramagnetism arises from the presence of unpaired electrons, which possess an i
 
 #table(
   columns: (1fr, 1.2fr, 1fr, 1.4fr),
-  table.header[*Ion*][*Outer Configuration*][*Unpaired ($n$)*][*Calculated $\mu_s$ (BM)*],
+  table.header[*Ion*][*Outer Configuration*][*Unpaired ($n$)*][*Calculated $mu_s$ (BM)*],
   [$"Sc"^(3+), "Ti"^(4+)$], [$3d^0$], [0], [0.00 BM (Diamagnetic)],
   [$"Ti"^(3+), "V"^(4+)$], [$3d^1$], [1], [$sqrt(1(3)) = 1.73 "BM"$],
   [$"V"^(3+)$], [$3d^2$], [2], [$sqrt(2(4)) = 2.83 "BM"$],
@@ -213,8 +219,14 @@ As oxidation state increases, covalent character increases due to high cation po
 $ "MnO (Basic)" arrow.r "Mn"_3 "O"_4 " (Basic)" arrow.r "Mn"_2 "O"_3 " (Weakly Basic)" arrow.r "MnO"_2 " (Amphoteric)" arrow.r "Mn"_2 "O"_7 " (Acidic)" $
 
 #figure(
-  image("assets/chem_oxidisers_board.png", width: 82%),
+  placement: auto,
+  image("assets/chem_oxidisers_board.pdf", width: 100%),
   caption: [Side-by-side industrial synthesis, molecular geometries, pH-switch dynamic equilibria, and medium-dependent redox stoichiometry of Potassium Dichromate vs Potassium Permanganate.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_oxidisers_board_2.pdf", width: 100%),
+  caption: [Side-by-side industrial synthesis, molecular geometries, pH-switch dynamic equilibria, and medium-dependent redox stoichiometry of Potassium Dichromate vs Potassium Permanganate (continued).],
 )
 
 = Technical Profile: Potassium Dichromate ($"K"_2"Cr"_2"O"_7$)
@@ -285,17 +297,15 @@ $ "Cr"_2 "O"_7^(2-) + 14 "H"^+ + 6 e^- arrow.r 2 "Cr"^(3+) " (Green)" + 7 "H"_2 
   [*Oxocations*], [Do not form oxocations.], [Readily form oxocations ($"UO"_2^(2+), "PuO"_2^(2+)$).],
 )
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_dblock_mindmap.png", width: 78%),
+  placement: auto,
+  image("assets/chem_dblock_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Architecture: Complete Unit IV cognitive roadmap integrating electronic configurations, periodic trends, redox ladders, coordination properties, and inner-transition elements.],
 )
 
-#v(-4pt)
 
 #cheatsheet-box(title: "Unit IV Master Formula & High-Yield Cheatsheet")[
-  #set text(size: 8.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 3.5pt,
@@ -312,10 +322,9 @@ $ "Cr"_2 "O"_7^(2-) + 14 "H"^+ + 6 e^- arrow.r 2 "Cr"^(3+) " (Green)" + 7 "H"_2 
   )
 ]
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [Which of the following electronic configurations corresponds to the ground state of a Chromium atom ($Z = 24$)?], (
@@ -348,10 +357,9 @@ $ "Cr"_2 "O"_7^(2-) + 14 "H"^+ + 6 e^- arrow.r 2 "Cr"^(3+) " (Green)" + 7 "H"_2 
 ))
 #solution(5, [Mn in $"KMnO"_4$ is in $+7$ state with $3d^0$. Its intense purple color is caused by LMCT: an electron momentarily transitions from filled $O(2p)$ orbitals to empty $"Mn"(3d)$ orbitals.], answer: [B])
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [When one mole of Potassium Permanganate ($"KMnO"_4$) oxidises Ferrous ions in acidic medium, the number of moles of electrons transferred per mole of permanganate is:], (
@@ -384,10 +392,9 @@ $ "Cr"_2 "O"_7^(2-) + 14 "H"^+ + 6 e^- arrow.r 2 "Cr"^(3+) " (Green)" + 7 "H"_2 
 ))
 #solution(10, [Small non-metal atoms ($C, H, N$) occupy interstitial voids within the transition metal crystal lattice, forming non-stoichiometric, exceptionally hard interstitial compounds that retain metallic electrical conductivity.], answer: [B])
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [Among the following lanthanoid ions, which one acts as a powerful analytical oxidising agent due to an empty $4f^0$ configuration?], (
@@ -421,7 +428,7 @@ $ "Cr"_2 "O"_7^(2-) + 14 "H"^+ + 6 e^- arrow.r 2 "Cr"^(3+) " (Green)" + 7 "H"_2 
 #solution(15, [Mischmetal consists of approximately $95\%$ lanthanoids (principally Cerium $approx 50\%$, Lanthanum, and Neodymium) with $approx 5\%$ Iron and trace non-metals, renowned for its pyrophoric sparking properties.], answer: [A])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt, weight: 600)[
+  #align(center, text(fill: om-grey, size: 11pt, weight: 600)[
     © OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit IV: d- and f-Block Elements · 2027 Examination Baseline
   ])
 ]

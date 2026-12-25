@@ -10,7 +10,6 @@
 = Syllabus Alignment
 
 #align(top)[
-#set text(size: 8.5pt)
 #table(inset: 3pt, 
   columns: (1.1fr, 2fr, 1.15fr),
   table.header[*Sub-topic*][*Official syllabus pointer (NTA CUET(UG) Chemistry syllabus, the current 2027 baseline, Unit VII)*][*Skills the questions test*],
@@ -48,15 +47,9 @@
 
 ]
 
-#v(-2pt)
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VII (Alcohols, Phenols and Ethers) contributes 4 to 6 questions focusing on Lucas & Victor Meyer distinctions, Williamson synthesis with $3^circle$ halides, Kolbe and Reimer-Tiemann mechanisms, ether cleavage with $"HI"$, and phenol substituent acidity trends.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VII (Alcohols, Phenols and Ethers) contributes 4 to 6 questions focusing on Lucas & Victor Meyer distinctions, Williamson synthesis with $3^circle$ halides, Kolbe and Reimer-Tiemann mechanisms, ether cleavage with $"HI"$, and phenol substituent acidity trends.
 ]
-
-#pagebreak()
-
-#set text(size: 10.2pt)
-#set par(leading: 0.62em, spacing: 0.85em)
 
 = Module 1: Classification, Nomenclature & Structural Geometry
 
@@ -141,8 +134,14 @@ In alcohols, phenols, and ethers, the oxygen atom is $s p^3$-hybridised with two
    Benzene is sulphonated with oleum; sodium benzenesulphonate is fused with solid sodium hydroxide at $573 "K"$, yielding sodium phenoxide which on acidification gives phenol.
 
 #figure(
-  image("assets/chem_alcohol_map.png", width: 76%),
+  placement: auto,
+  image("assets/chem_alcohol_map.pdf", width: 100%),
   caption: [Alcohol classification, diagnostic distinction tests (Lucas turbidity kinetics & Victor Meyer colorimetry), Cu/573 K catalytic divergence, and relative acidities.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_alcohol_map_2.pdf", width: 100%),
+  caption: [Alcohol classification, diagnostic distinction tests (Lucas turbidity kinetics & Victor Meyer colorimetry), Cu/573 K catalytic divergence, and relative acidities (continued).],
 )
 
 = Module 3: Physical Properties & Distinction Tests of Alcohols
@@ -205,8 +204,19 @@ Alcohols act as versatile amphoteric compounds (both weak Brønsted acids and Le
      $ ("CH"_3)_3 C-"OH" arrow.r^("Cu" / 573 "K") ("CH"_3)_2 C = "CH"_2 + "H"_2 "O" quad ("2-methylpropene") $
 
 #figure(
-  image("assets/chem_alcohol_phenol_tests.png", width: 76%),
+  placement: auto,
+  image("assets/chem_alcohol_phenol_tests.pdf", width: 100%),
   caption: [Phenols acidity mechanisms, phenoxide resonance stabilization, hallmark name reactions (Kolbe, Reimer-Tiemann), Williamson ether synthesis constraints, and $"HI"$ cleavage regiochemistry.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_alcohol_phenol_tests_2.pdf", width: 100%),
+  caption: [Phenols acidity mechanisms, phenoxide resonance stabilization, hallmark name reactions (Kolbe, Reimer-Tiemann), Williamson ether synthesis constraints, and $"HI"$ cleavage regiochemistry (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_alcohol_phenol_tests_3.pdf", width: 100%),
+  caption: [Phenols acidity mechanisms, phenoxide resonance stabilization, hallmark name reactions (Kolbe, Reimer-Tiemann), Williamson ether synthesis constraints, and $"HI"$ cleavage regiochemistry (continued).],
 )
 
 = Module 4: Chemical Properties & Name Reactions of Phenols
@@ -324,14 +334,12 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
      Fermentation terminates naturally when ethanol concentration reaches $14%$, because higher concentrations poison the yeast enzyme.
    - *Denatured Alcohol (Methylated Spirit):* Commercial ethanol is rendered unfit for drinking by adding $5%$ toxic methanol, copper sulphate (imparting a warning blue colour), and pyridine (a foul-smelling liquid) to curb industrial tax evasion.
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_alcohol_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/chem_alcohol_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Architecture: Complete Unit VII cognitive roadmap integrating alcohol distinctions, phenoxide resonance, hallmark name reactions, Williamson ether rules, and $"HI"$ cleavage mechanisms.],
 )
-
-
 
 #exam-pointer(title: "Master Synthesis Map & Strategic Reaction Pathways Breakdown")[
   The cognitive architecture diagram above synthesises the core reactive transformations across Unit VII:
@@ -341,10 +349,8 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
   - *Williamson Synthesis Constraints:* Always check the alkyl halide substrate first—primary halides ($1^circle$) undergo productive $S_N 2$ etherification, whereas tertiary halides ($3^circle$) undergo $100%$ elimination to form alkenes due to the basicity of alkoxide ions.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Unit VII Master Formula & High-Yield Cheatsheet")[
-  #set text(size: 7.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 2.2pt,
@@ -364,10 +370,7 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
   )
 ]
 
-
-
 #exception-box(title: "Top 7 High-Frequency CUET Traps & Pitfalls")[
-  #set text(size: 7.5pt)
   1. *Dehydrogenation of Tertiary Alcohols over Heated Copper:* Primary and secondary alcohols undergo dehydrogenation to aldehydes and ketones respectively over $"Cu"/573 "K"$. Tertiary alcohols have no $alpha$-hydrogen and *cannot dehydrogenate*; they undergo catalytic *dehydration to an alkene* ($("CH"_3)_3 C-"OH" arrow.r ("CH"_3)_2 C = "CH"_2 + "H"_2 "O"$).
   2. *Lucas Test with Allylic and Benzylic Alcohols:* While ordinary primary aliphatic alcohols do not form turbidity at room temperature, *allylic* and *benzylic* alcohols yield instantaneous turbidity because their carbocations are powerfully stabilized by resonance!
   3. *Acidity Comparison Between Methanol and Water:* Water ($p K_a = 15.7$) is more acidic than almost all aliphatic alcohols ($p K_a = 16-18$), *except Methanol ($p K_a = 15.5$)*. Methanol is slightly *more acidic than water*, making alkoxide ions stronger bases than hydroxide ion, except methoxide.
@@ -377,12 +380,9 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
   7. *Solvent Control in Phenol Bromination:* Phenol with aqueous bromine ($"Br"_2/"H"_2 "O"$) gives a *white precipitate of 2,4,6-tribromophenol*, because water ionizes phenol to phenoxide which hyperactivates the ring. In non-polar $"CS"_2$ at $273 "K"$, phenol remains unionized and yields *p-bromophenol* as major product.
 ]
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [An unknown alcohol reacts with Lucas reagent (concentrated $"HCl"$ and anhydrous $"ZnCl"_2$) at room temperature to produce immediate turbidity. Which of the following compounds is the unknown alcohol?], (
@@ -425,9 +425,8 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
 ))
 #solution(5, [In the Reimer-Tiemann reaction, chloroform undergoes $alpha$-elimination by hydroxide base to form the neutral, electron-deficient sextet intermediate *dichlorocarbene ($: "CCl"_2$)*, which acts as the active electrophile attacking the hyperactivated phenoxide ring at the ortho position to yield salicylaldehyde.], answer: [D])
 
-#pagebreak()
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [When phenol is heated with carbon dioxide ($"CO"_2$) at $400 "K"$ under $4-7 "atm"$ pressure in the presence of sodium hydroxide, followed by acidification, the major product formed is:], (
@@ -470,9 +469,8 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
 ))
 #solution(10, [Absence of reaction with sodium metal confirms the absence of an active hydroxyl group (not an alcohol), indicating an ether. Since it yields only ONE type of alkyl halide upon heating with excess $"HI"$, the ether must be symmetrical. Diethyl ether ($"C"_2 "H"_5 - O - "C"_2 "H"_5$, $"C"_4 "H"_(10) "O"$) undergoes cleavage to produce two equivalents of *ethyl iodide ($"C"_2 "H"_5 "I"$)*.], answer: [B])
 
-#pagebreak()
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [Cleavage of tert-butyl methyl ether with one equivalent of concentrated hydriodic acid ($"HI"$) at room temperature produces:], (
@@ -517,7 +515,7 @@ The methoxy group ($-"OCH"_3$) in anisole is activating and ortho/para-directing
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Chemistry · Alcohols, Phenols and Ethers · 2027 Cycle
   ]
 ]

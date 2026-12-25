@@ -10,7 +10,6 @@
 = Syllabus Alignment
 
 #align(top)[
-#set text(size: 8.5pt)
 #table(inset: 3pt, 
   columns: (1.1fr, 2fr, 1.15fr),
   table.header[*Sub-topic*][*Official Syllabus Pointer (NTA CUET UG Baseline)*][*Skills & Competencies Tested*],
@@ -33,16 +32,9 @@
 
 ]
 
-#v(-2pt)
 #exam-pointer[
   *CUET UG Exam Strategy:* Unit III Chemical Kinetics regularly yields 4 to 5 questions in the CUET UG paper (+5, -1 mark scheme). The highest-yield concepts tested include: (1) reading reaction order from the physical units of $k$ ($s^(-1)$ for 1st order, $"mol L"^(-1)" s"^(-1)$ for zero order, $"L mol"^(-1)" s"^(-1)$ for 2nd order), (2) the independence of 1st order half-life on initial concentration ($t_(1/2) = 0.693/k$), (3) multi-step relations like $t_(75%) = 2 times t_(50%)$ and $t_(99.9%) approx 10 times t_(50%)$, and (4) the fact that a catalyst lowers $E_a$ but leaves $Delta H$ and equilibrium constant $K_c$ completely unchanged.
 ]
-
-#pagebreak()
-
-
-#set text(size: 10.3pt)
-#set par(leading: 0.64em, spacing: 0.88em)
 
 = Concept Module 1: Rate of Chemical Reaction
 
@@ -171,8 +163,19 @@ $ [R] = [R]_0 - k t quad "or" quad k = ([R]_0 - [R]) / t $
 - *Time for 100% Completion:* $t_(100%) = [R]_0 / k = 2 times t_(1/2)$.
 
 #figure(
-  image("assets/chem_rate_laws_halflife.png", width: 76%),
+  placement: auto,
+  image("assets/chem_rate_laws_halflife.pdf", width: 100%),
   caption: [Integrated Rate Laws: Zero Order vs First Order linear kinetics, half-life concentration invariance, and pseudo-first-order solvent excess mechanics.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_rate_laws_halflife_2.pdf", width: 100%),
+  caption: [Integrated Rate Laws: Zero Order vs First Order linear kinetics, half-life concentration invariance, and pseudo-first-order solvent excess mechanics (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_rate_laws_halflife_3.pdf", width: 100%),
+  caption: [Integrated Rate Laws: Zero Order vs First Order linear kinetics, half-life concentration invariance, and pseudo-first-order solvent excess mechanics (continued).],
 )
 
 == 2. First Order Reactions
@@ -276,8 +279,14 @@ $ k = A e^(-E_a / (R T)) $
 - $e^(-E_a / (R T))$: The *Boltzmann Fraction* of molecules possessing kinetic energy greater than or equal to $E_a$.
 
 #figure(
-  image("assets/chem_energy_profile.png", width: 76%),
+  placement: auto,
+  image("assets/chem_energy_profile.pdf", width: 100%),
   caption: [Potential Energy Profile: Activation energy barrier ($E_a$), transition state (X\*), and the lowering of $E_a$ via an alternate catalysed reaction pathway.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_energy_profile_2.pdf", width: 100%),
+  caption: [Potential Energy Profile: Activation energy barrier ($E_a$), transition state (X\*), and the lowering of $E_a$ via an alternate catalysed reaction pathway (continued).],
 )
 
 == Logarithmic Forms of Arrhenius Equation
@@ -341,10 +350,10 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
      - The equilibrium constant ($K_c$).
      - The equilibrium concentrations of reactants and products.
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_kinetics_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/chem_kinetics_mindmap.pdf", width: 100%),
   caption: [Unit III Chemical Kinetics Master Mindmap: Comprehensive synthesis of rates, order vs molecularity, integrated rate laws, temperature scaling, Arrhenius kinetics, and collision theory.],
 )
 
@@ -358,11 +367,7 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
   - *Arrhenius Energetics:* On the $log k$ vs $1/T$ plot, the slope is strictly $-E_a / (2.303 R)$. Catalysts lower the activation energy equally for both forward and reverse reactions, increasing rate constants without altering $Delta H, Delta G,$ or equilibrium constant $K_("eq")$.
 ]
 
-
-#pagebreak()
-
 #cheatsheet-box(title: "Unit III Master Kinetics Formula & High-Yield Cheatsheet")[
-  #set text(size: 7.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 2.2pt,
@@ -385,7 +390,6 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
 #v(2pt)
 
 #exception-box(title: "Top 7 High-Frequency CUET Traps & Pitfalls")[
-  #set text(size: 7.5pt)
   1. *Rate vs Rate Constant Units:* The units of reaction rate are ALWAYS $"mol L"^(-1)" s"^(-1)$ regardless of order. The units of rate constant $k$ vary with order: $("mol L"^(-1))^(1-n)" s"^(-1)$. For a first order reaction, $k$ is expressed in $"s"^(-1)$ and is completely independent of concentration units.
   2. *Order vs Molecularity:* Order can be zero, fractional, negative, or an integer and is strictly experimentally determined. Molecularity can ONLY be a positive integer ($1, 2, 3$) and applies strictly to elementary reactions; complex reactions have NO overall molecularity.
   3. *Half-Life Concentration Dependence:* For a first order reaction, $t_(1/2) = 0.693/k$ is independent of initial concentration $[R]_0$. For a zero order reaction, $t_(1/2) = [R]_0 / (2 k)$ is *directly proportional* to $[R]_0$. If doubling $[R]_0$ doubles the half-life, the reaction order is ZERO, not first!
@@ -395,14 +399,9 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
   7. *Arrhenius Plot Slope:* For a plot of $log k$ versus $1/T$, the slope is $-E_a / (2.303 R)$. For a plot of $ln k$ versus $1/T$, the slope is $-E_a / R$. Forgetting the factor $2.303$ in base-10 logarithmic problems is the most common numerical error in CUET!
 ]
 
-
-
-#pagebreak()
-
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   1,
@@ -484,12 +483,10 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
   answer: [C],
 )
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   6,
@@ -571,12 +568,10 @@ A *catalyst* is a substance that alters the rate of a chemical reaction without 
   answer: [A],
 )
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   11,

@@ -25,7 +25,7 @@
   [*Isomerism*], [
     Structural isomerism (ionisation, solvate/hydrate, linkage, coordination) and stereoisomerism (geometrical cis/trans, fac/mer, and optical chirality).
   ], [
-    Classifying isomer pairs, predicting stereoisomers in $[M a_2 b_2], [M a_4 b_2], [M a_3 b_3]$, and determining optical activity in bis/tris-chelate complexes.
+    Classifying isomer pairs, predicting stereoisomers in $[M a_2 b_2]$, $[M a_4 b_2]$, $[M a_3 b_3]$, and determining optical activity in bis/tris-chelate complexes.
   ],
   [*Bonding: VBT & CFT*], [
     Valence Bond Theory (hybridisation, inner/outer orbital, magnetic moment, limitations), Crystal Field Theory (octahedral and tetrahedral splitting, spectrochemical series, $Delta_o$ vs $P$, colour).
@@ -40,7 +40,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit V (Coordination Compounds) contributes 4 to 6 questions focusing on Werner's precipitation stoichiometry, IUPAC naming, _fac_/_mer_ and optical isomerism, and CFT electronic configurations.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit V (Coordination Compounds) contributes 4 to 6 questions focusing on Werner's precipitation stoichiometry, IUPAC naming, _fac_/_mer_ and optical isomerism, and CFT electronic configurations.
 ]
 
 = Module 1: Foundational Vocabulary & Werner's Theory
@@ -71,8 +71,14 @@ Taking potassium hexacyanidoferrate(II), $K_4 ["Fe"("CN")_6]$, as the canonical 
    - Thiocyanate ion: Coordinates via sulphur ($"SCN"^-$, thiocyanato) OR via nitrogen ($"NCS"^-$, isothiocyanato).
 
 #figure(
-  image("assets/chem_coordination_isomerism_werner.png", width: 82%),
+  placement: auto,
+  image("assets/chem_coordination_isomerism_werner.pdf", width: 100%),
   caption: [Werner's classical precipitation experiments on cobalt ammines, dual valency principles, and systematic classification of structural and stereoisomerism in coordination compounds.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_coordination_isomerism_werner_2.pdf", width: 100%),
+  caption: [Werner's classical precipitation experiments on cobalt ammines, dual valency principles, and systematic classification of structural and stereoisomerism in coordination compounds (continued).],
 )
 
 = Quantitative Analysis: Werner's Coordination Theory
@@ -161,8 +167,8 @@ Proposed by Linus Pauling, VBT describes coordination bonding as the overlap of 
   table.header[*CN*][*Hybridisation*][*Geometry*][*Representative Complex Archetype*],
   [4], [$s p^3$], [Tetrahedral], [$["NiCl"_4]^(2-)$ (Paramagnetic, $mu = 2.83 "BM"$)],
   [4], [$d s p^2$], [Square Planar], [$["Ni"("CN")_4]^(2-)$ (Diamagnetic, $mu = 0 "BM"$)],
-  [6], [$d^2 s p^3$], [Inner Octahedral], [$["Co"("NH"_3)_6]^(3+), ["Fe"("CN")_6]^(4-)$ (Low-spin)],
-  [6], [$s p^3 d^2$], [Outer Octahedral], [$["CoF"_6]^(3-), ["Fe"("H"_2 "O")_6]^(2+)$ (High-spin)],
+  [6], [$d^2 s p^3$], [Inner Octahedral], [$["Co"("NH"_3)_6]^(3+)$, $["Fe"("CN")_6]^(4-)$ (Low-spin)],
+  [6], [$s p^3 d^2$], [Outer Octahedral], [$["CoF"_6]^(3-)$, $["Fe"("H"_2 "O")_6]^(2+)$ (High-spin)],
 )
 
 == 2. Inner vs Outer Orbital Complexes
@@ -196,8 +202,14 @@ To predict the hybridisation, magnetic character, and geometry of any coordinati
 )
 
 #figure(
-  image("assets/chem_cft_splitting.png", width: 82%),
+  placement: auto,
+  image("assets/chem_cft_splitting.pdf", width: 100%),
   caption: [Crystal Field Theory orbital splitting in octahedral ($Delta_o$) and tetrahedral ($Delta_t$) fields, high-spin vs low-spin decision criteria, and the complete Spectrochemical Series.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_cft_splitting_2.pdf", width: 100%),
+  caption: [Crystal Field Theory orbital splitting in octahedral ($Delta_o$) and tetrahedral ($Delta_t$) fields, high-spin vs low-spin decision criteria, and the complete Spectrochemical Series (continued).],
 )
 
 = Module 5: Crystal Field Theory (CFT) & Metal Carbonyls
@@ -287,17 +299,15 @@ $ beta_4 = K_1 dot K_2 dot K_3 dot K_4 quad <==> quad log beta_4 = log K_1 + log
   2. *Steric Factor:* Increasing steric crowding around the coordination sphere impedes the approach of subsequent bulky ligands.
   3. *Electrostatic Factor:* Binding of anionic ligands diminishes the effective positive charge of the central metal cation.
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_coord_mindmap.png", width: 78%),
+  placement: auto,
+  { image("assets/chem_coord_mindmap.pdf", width: 100%); v(35pt) },
   caption: [Master Synthesis Architecture: Complete Unit V cognitive roadmap integrating Werner's theory, nomenclature, bonding theories (VBT & CFT), isomerism, and practical applications.],
 )
 
-#v(-4pt)
 
 #cheatsheet-box(title: "Unit V Master Formula & High-Yield Cheatsheet")[
-  #set text(size: 8.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 3.5pt,
@@ -314,10 +324,9 @@ $ beta_4 = K_1 dot K_2 dot K_3 dot K_4 quad <==> quad log beta_4 = log K_1 + log
   )
 ]
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [The coordination number and oxidation state of Cobalt in the complex $["Co"("en")_2 "Cl"_2] "Cl"$ are respectively:], (
@@ -350,10 +359,9 @@ $ beta_4 = K_1 dot K_2 dot K_3 dot K_4 quad <==> quad log beta_4 = log K_1 + log
 ))
 #solution(5, [In tetrahedral geometry, all four coordination sites are mutually adjacent ($109.5^circle.small$), preventing cis/trans isomerism. However, with four different ligands, the complex lacks any plane of symmetry and is optically active.], answer: [B])
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [In the complex $["CoF"_6]^(3-)$, Cobalt(III) ($3d^6$) possesses 4 unpaired electrons. The hybridisation and orbital classification of this complex are:], (
@@ -386,10 +394,9 @@ $ beta_4 = K_1 dot K_2 dot K_3 dot K_4 quad <==> quad log beta_4 = log K_1 + log
 ))
 #solution(10, [cis-Diamminedichloridoplatinum(II) has adjacent cis chlorides ($90^circle.small$) that bind to DNA guanine bases, cross-linking cancer cell DNA. The trans isomer is therapeutically ineffective.], answer: [B])
 
-#pagebreak()
 
 #block(fill: om-navy, inset: (y: 6pt, x: 12pt), radius: 4pt, width: 100%)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [When 0.1 mol of $["Co"("NH"_3)_5 "SO"_4] "Br"$ and 0.1 mol of $["Co"("NH"_3)_5 "Br"] "SO"_4$ are treated separately with excess aqueous $"BaCl"_2$, what precipitate is obtained?], (
@@ -423,7 +430,7 @@ $ beta_4 = K_1 dot K_2 dot K_3 dot K_4 quad <==> quad log beta_4 = log K_1 + log
 #solution(15, [$["Fe"("ox")_3]^(3-)$ contains three bidentate oxalate ligands that form three 5-membered chelate rings around iron. The chelate effect substantially increases thermodynamic stability ($Delta S > 0$) relative to monodentate complexes.], answer: [C])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt, weight: 600)[
+  #align(center, text(fill: om-grey, size: 11pt, weight: 600)[
     © OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit V: Coordination Compounds · 2027 Examination Baseline
   ])
 ]

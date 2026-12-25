@@ -122,7 +122,8 @@ Employees join an enterprise to satisfy personal aspirations. Management harmoni
 - *Higher-Level Psychological Needs:* Challenging assignments, opportunities for training and personal growth, recognition of merit, and operational autonomy.
 
 #figure(
-  image("assets/bs_levels_pyramid.png", width: 88%),
+  placement: auto,
+  image("assets/bs_levels_pyramid.pdf", width: 100%),
   caption: [Levels of Management and Functional Pyramid: Top strategic direction, middle tactical bridging, and supervisory operational control across the enterprise hierarchy.],
 )
 
@@ -222,8 +223,14 @@ A profession is an occupation backed by specialized knowledge and training, to w
 ]
 
 #figure(
-  image("assets/bs_nature_management_framework_and_coordination.png", width: 88%),
+  placement: auto,
+  image("assets/bs_nature_management_framework_and_coordination.pdf", width: 100%),
   caption: [Foundational Architecture of Management: Integrating core characteristics, the tripartite objectives matrix, epistemic status, and the unifying essence of coordination.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_nature_management_framework_and_coordination_2.pdf", width: 100%),
+  caption: [Foundational Architecture of Management: Integrating core characteristics, the tripartite objectives matrix, epistemic status, and the unifying essence of coordination (continued).],
 )
 
 = 5. The Five Interlocking Functions of Management
@@ -325,12 +332,12 @@ Organizational coordination varies depending on how operational departments inte
 - *Enterprise Resource Planning (ERP) Systems:* Integrated digital software platforms (e.g., SAP, Oracle) providing unified, real-time data across procurement, manufacturing, inventory, sales, and accounts.
 - *Standard Operating Procedures (SOPs):* Prescribed institutional routines ensuring uniform quality and predictable handoffs across departments.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_mgmt_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_mgmt_mindmap.pdf", width: 100%),
   caption: [Cognitive architectural mindmap of Nature and Significance of Management: Synthesizing core dimensions, objectives, epistemic nature, functional flow, and coordination.],
 )
 
@@ -343,7 +350,6 @@ Organizational coordination varies depending on how operational departments inte
   - *Cooperation without Coordination:* Generates wasted efforts and chaos; deliberate management is non-negotiable.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Nature & Significance of Management")[
   *1. Core Concept & Objectives:*
@@ -375,11 +381,6 @@ Organizational coordination varies depending on how operational departments inte
   6. *The Cooperation Substitution Error:* Assuming voluntary employee cooperation replaces coordination. Cooperation without coordination produces chaos.
   7. *The Intangible Equals Ineffective Trap:* Assuming intangible management cannot be evaluated. It is concretely measured via target attainment, profit, and orderliness.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -440,7 +441,6 @@ Therefore, management is an *inexact social science* (Option B).], answer: [B])
 - Competitive salaries, technical upskilling, and healthcare insurance satisfy employee career and welfare needs $arrow.r$ *Personal Objective*.
 Therefore, the firm harmonizes *Social and Personal objectives* (Option A).], answer: [A])
 
-#pagebreak()
 
 == Part 2: Hierarchical Levels & Functional Scope (Q6 to Q10)
 
@@ -510,7 +510,6 @@ C. Long-range strategic survival and competitive vision (5–10 years)], (
 - Supervisory Management focuses on immediate daily shift operations and safety: (3-A).
 Therefore, the correct matching is *1-C, 2-B, 3-A* (Option A).], answer: [A])
 
-#pagebreak()
 
 == Part 3: Coordination Dynamics & Case Scenarios (Q11 to Q15)
 

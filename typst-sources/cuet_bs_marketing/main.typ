@@ -74,7 +74,8 @@ NCERT delineates twelve foundational operational functions performed by marketin
 12. *Storage and Warehousing:* Preserving goods safely from their point of production until their eventual market consumption, overcoming temporal gaps.
 
 #figure(
-  image("assets/bs_marketing_mix.png", width: 84%),
+  placement: auto,
+  image("assets/bs_marketing_mix.pdf", width: 100%),
   caption: [The Classical 4Ps Framework: Product, Price, Place, and Promotion Elements],
 )
 
@@ -152,8 +153,14 @@ The ideological orientation governing an enterprise's commercial efforts has evo
 )
 
 #figure(
-  image("assets/bs_marketing_mix_4ps_and_philosophies.png", width: 84%),
+  placement: auto,
+  image("assets/bs_marketing_mix_4ps_and_philosophies.pdf", width: 100%),
   caption: [Comparative Matrix: 5 Marketing Philosophies & Promotion Mix Quadrants],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_marketing_mix_4ps_and_philosophies_2.pdf", width: 100%),
+  caption: [Comparative Matrix: 5 Marketing Philosophies & Promotion Mix Quadrants (continued).],
 )
 
 = The Marketing Mix: The Four Ps Framework
@@ -342,12 +349,12 @@ Physical distribution is not merely transportation; it is an integrated logistic
 Modern supply chain management rejects optimizing individual logistics components in isolation. Instead, it applies the *Total Cost Approach*:
 $ "Total Logistics Cost" = "Transportation" + "Fixed Warehousing" + "Variable Warehousing" + "Inventory Carrying" + "Cost of Lost Sales" $
 Marketers recognize that choosing faster air transport increases transportation costs, but drastically reduces warehousing and inventory carrying costs, resulting in a lower net total cost and superior customer service.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_marketing_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/bs_marketing_mindmap.pdf", width: 100%); v(25pt) },
   caption: [Hierarchical Knowledge Architecture: Marketing Concepts, 4Ps Framework, and Promotion Mix],
 )
 
@@ -362,7 +369,6 @@ Marketers recognize that choosing faster air transport increases transportation 
   - *Public Relations (PR):* Builds corporate goodwill, manages rumors, press releases, corporate social responsibility (CSR), lobbying.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Marketing Management")[
   *1. Core Epistemic Nature:*
@@ -387,11 +393,6 @@ Marketers recognize that choosing faster air transport increases transportation 
   - *Trap 6: Sampling Target:* Free samples are used primarily for *new product introductions* to induce consumer trial, NOT to clear old inventory.
   - *Trap 7: Public Relations vs Advertising:* Advertising is paid, impersonal promotion; PR is building corporate reputation and handling rumors via non-paid media publicity.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -453,7 +454,6 @@ Therefore, this sales promotion technique is a *Rebate* (Option A).], answer: [A
 - The corrugated box used for shipping is the *Transportation Package*.
 Therefore, the cardboard carton is the *Secondary Package* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Marketing Mix & Channel Decisions (Q6 to Q10)
 
@@ -524,7 +524,6 @@ Therefore, the correct matching code is A-3, B-4, C-1, D-2 (Option C).], answer:
 - By law (Weights and Measures Act, FSSAI regulations, Consumer Protection Act), the label must carry *statutory warnings* (e.g. tobacco warnings), *Maximum Retail Price (MRP inclusive of all taxes)*, batch number, date of manufacture, and expiry date.
 Therefore, Option B represents statutory labelling requirements.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Real-World Vignettes (Q11 to Q15)
 

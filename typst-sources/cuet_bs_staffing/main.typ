@@ -74,7 +74,8 @@ In large corporations, the specialized Human Resource Department executes eight 
 8. *Social Security & Legal Compliance:* Ensuring full adherence to labor laws (EPF, ESI, Gratuity, POSH).
 
 #figure(
-  image("assets/bs_staffing_process.png", width: 84%),
+  placement: auto,
+  image("assets/bs_staffing_process.pdf", width: 100%),
   caption: [The Eight Sequential Steps of the Staffing Process: From workforce estimation to performance appraisal and compensation.],
 )
 
@@ -114,8 +115,14 @@ The complete staffing cycle follows a rigorous eight-stage sequential pipeline:
 - *Core Activity:* Formulating equitable remuneration structures, encompassing direct financial payments (basic pay, allowances, bonuses) and indirect benefits (medical insurance, housing, retirement pensions).
 
 #figure(
-  image("assets/bs_staffing_recruitment_selection_and_training.png", width: 84%),
+  placement: auto,
+  image("assets/bs_staffing_recruitment_selection_and_training.pdf", width: 100%),
   caption: [Staffing Dynamics Taxonomy: Internal vs External Recruitment Channels, the 8-Stage Selection Funnel, and Training Paradigms.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_staffing_recruitment_selection_and_training_2.pdf", width: 100%),
+  caption: [Staffing Dynamics Taxonomy: Internal vs External Recruitment Channels, the 8-Stage Selection Funnel, and Training Paradigms (continued).],
 )
 
 = Sourcing Paradigms: Recruitment (Positive Process)
@@ -221,7 +228,6 @@ Training and Development represent systematic investments in upgrading human cap
 === 2. Off-the-Job Training Methods (Learning before Doing)
 - *Vestibule Training:* Trainees are trained on actual production machinery located in an off-the-floor simulated workshop (*vestibule*) that perfectly replicates factory floor conditions. Enables operators to gain muscle memory and technical confidence without risking catastrophic machine breakdowns or interrupting assembly lines.
 - *Case Studies, Computer Modelling & Programmed Instruction:* Classroom simulations of complex executive decision dilemmas.
-#pagebreak()
 
 = Advanced Psychometric Selection Testing & Technical Evaluation Suite
 
@@ -263,12 +269,12 @@ Infosys trains over 14,000 engineers simultaneously at Mysore. Over 500,000 grad
 == Case Study 2: The German Dual Apprenticeship Model (*Duale Ausbildung*)
 Germany's precision manufacturing is anchored by its *Dual Apprenticeship System*: students spend 70% of their week as paid apprentices inside plants under a master craftsperson (*Meister*) and 30% in vocational schools studying engineering theory, virtually eliminating technical skill deficits.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_staffing_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_staffing_mindmap.pdf", width: 100%),
   caption: [Cognitive architectural mindmap of Staffing: Synthesizing concept, HRM context, process, recruitment channels, selection tests, and training methods.],
 )
 
@@ -283,7 +289,6 @@ Germany's precision manufacturing is anchored by its *Dual Apprenticeship System
   - *Apprenticeship vs Internship:* Apprenticeship = master craftsperson for manual trades; Internship = joint academic-business program.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Staffing")[
   *1. Core Concept & Process:*
@@ -312,11 +317,6 @@ Germany's precision manufacturing is anchored by its *Dual Apprenticeship System
   6. *Recruitment vs Selection Tone Trap:* Recruitment is *positive* (attracting); Selection is *negative* (rejecting).
   7. *Transfer vs Promotion Rank Trap:* Transfers involve *zero change in rank or pay*; Promotions involve *higher rank, pay, and status*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -385,7 +385,6 @@ Therefore, the correct chronological sequence is IV $arrow.r$ II $arrow.r$ III $
 - Employment exchanges handle routine clerical jobs, while direct recruitment targets casual labor.
 Therefore, the ideal source is *Management Consultants / Placement Agencies* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & Sourcing Paradigms (Q6 to Q10)
 
@@ -440,7 +439,6 @@ Therefore, this illustrates that *fresh talent is blocked and employees become c
 - The *Contract of Employment* is the subsequent legal agreement signed containing comprehensive service terms.
 Therefore, this document is a *Job Offer* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Comparative Case Vignettes (Q11 to Q15)
 

@@ -59,15 +59,19 @@ Understanding and internalizing management principles equips modern executives w
 5. *Fulfilling Social Responsibility:* Directs businesses toward ethical governance, workplace equity, fair living wages, and eco-friendly practices.
 6. *Management Training, Education & Research:* Forms the conceptual core of professional business curricula and ongoing organizational research.
 
-
-
 = Henri Fayol's 14 Principles of General Management
 
 Henri Fayol (1841–1925), a French mining engineer and top-tier industrial executive, is celebrated worldwide as the *Father of Modern General Management Theory*. In his groundbreaking 1916 treatise *Administration Industrielle et Générale*, Fayol presented an integrated administrative theory that viewed management from the top-executive perspective.
 
 #figure(
-  image("assets/bs_pom_fayol_principles_and_taylor_comparison.png", width: 84%),
+  placement: auto,
+  image("assets/bs_pom_fayol_principles_and_taylor_comparison.pdf", width: 100%),
   caption: [Systematic architectural taxonomy of Henri Fayol's 14 Principles of Management: Structural, operational, relational, and motivational dimensions.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_pom_fayol_principles_and_taylor_comparison_2.pdf", width: 100%),
+  caption: [Systematic architectural taxonomy of Henri Fayol's 14 Principles of Management: Structural, operational, relational, and motivational dimensions (continued).],
 )
 
 == Detailed Analysis of the 14 Principles
@@ -107,8 +111,6 @@ Henri Fayol (1841–1925), a French mining engineer and top-tier industrial exec
   [*Implication*], [Dual authority causes disobedience, buck-passing, and chaos.], [Absence of unified plan causes corporate drift and resource wastage.]
 )
 
-
-
 === 6. Subordination of Individual Interest to General Interest
 - *Core Tenet:* The collective organizational interest supersedes personal or parochial interests.
 - *Managerial Mandate:* Managers must align personal aspirations with organizational goals, avoiding nepotism, favoritism, or personal aggrandizement.
@@ -127,15 +129,14 @@ Henri Fayol (1841–1925), a French mining engineer and top-tier industrial exec
 - *The Gang Plank:* In acute operational emergencies where normal chain delays would be catastrophic, two employees of *equal organizational rank* can communicate directly, provided superiors are informed immediately.
 
 #figure(
-  image("assets/bs_functional_foremanship.png", width: 84%),
+  placement: auto,
+  image("assets/bs_functional_foremanship.pdf", width: 100%),
   caption: [F.W. Taylor's Functional Foremanship architecture: Complete separation of Planning and Execution departments supervising the shop-floor worker.],
 )
 
 === 10. Order (Social & Material Order)
 - *Core Tenet:* "A place for everything (everyone), and everything (everyone) in its (his/her) place."
 - *Material & Social Order:* Designated places for tools and materials eliminate search waste; proper selection and assignment place the right person on the right job.
-
-
 
 === 11. Equity
 - *Core Tenet:* Kindliness, fairness, and justice for all employees without prejudice.
@@ -185,8 +186,6 @@ Frederick Winslow Taylor (1856–1915), an American mechanical engineer who rose
 - *Implementation:*
   - Personnel must be selected scientifically based on physical, mental, and psychological suitability for designated tasks.
   - Once appointed, workers must undergo systematic, continuous training in modern scientific methods to maximize their productive capability, earning power, and organizational contribution.
-
-
 
 = Taylor's Scientific Techniques of Management
 
@@ -253,8 +252,6 @@ To operationalize his four principles on the factory floor, Taylor developed sev
   - Worker B produces 18 units: Total earnings = $18 times 40 = 720$.
   - Difference in earnings = ₹600 for a difference of merely 4 units! This colossal economic penalty acts as a tremendous incentive for inefficient workers to upgrade their performance.
 
-
-
 = Taylor vs. Fayol: Comprehensive Comparative Synthesis
 
 Both Frederick Winslow Taylor and Henri Fayol made monumental, enduring contributions to the discipline of management. However, their divergent professional backgrounds, industrial environments, and research methodologies generated distinct administrative paradigms.
@@ -281,12 +278,12 @@ Modern management does not view Taylor and Fayol as antagonistic rivals; rather,
 - *Taylor* supplies the technical micro-tools, demonstrating how individual workflows, machine tools, human movements, and operational tasks must be engineered to achieve flawless execution.
 - Contemporary organizational philosophies—such as *Toyota's Lean Production System*, *Six Sigma Quality Engineering*, *Kaizen (Continuous Improvement)*, and *Agile Sprint Methodologies*—are direct, sophisticated descendants of Taylor's work-study and simplification techniques merged with Fayol's emphasis on team spirit (*Esprit de Corps*) and initiative.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_pom_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/bs_pom_mindmap.pdf", width: 100%); v(24pt) },
   caption: [Cognitive architectural mindmap of Principles of Management: Synthesizing nature, significance, Fayol's 14 principles, Taylor's scientific principles and techniques, and comparative matrices.],
 )
 
@@ -300,7 +297,6 @@ Modern management does not view Taylor and Fayol as antagonistic rivals; rather,
   - *Differential Piece Wage System:* Strong incentive tool with two rates; penalizes inefficient workers while rewarding efficient ones.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Principles of Management")[
   *1. Epistemic Nature:* Broad general guidelines, flexible, formed by empirical research, mainly behavioral, cause-and-effect oriented, contingent upon situational factors. Pervasive across all enterprises.
@@ -328,11 +324,6 @@ Modern management does not view Taylor and Fayol as antagonistic rivals; rather,
   6. *Fatigue Study Parameter Trap:* Fatigue study scientifically determines the *frequency* and *duration* of rest pauses.
   7. *Differential Wage Rate Error:* Achieving the standard entitles the worker to the higher rate on *all units produced*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -395,7 +386,6 @@ Therefore, the principle exemplified is *Order* (Option B).], answer: [B])
 - *Disciplinarian:* Enforces workplace rules and decorum.
 Therefore, keeping tools and equipment ready is the duty of the *Gang Boss* (Option A).], answer: [A])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & Scientific Techniques (Q6 to Q10)
 
@@ -455,7 +445,6 @@ Therefore, this reflects the *Optimum balance between Centralisation and Decentr
 - Instead of fighting over the division of existing corporate profits, both parties must focus on maximizing overall output and productivity, making profits larger and wages higher.
 Therefore, the core transformation is *cooperative wealth creation* (Option D).], answer: [D])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Comparative Case Vignettes (Q11 to Q15)
 

@@ -10,7 +10,6 @@
 = Syllabus Alignment
 
 #align(top)[
-#set text(size: 8.5pt)
 #table(inset: 3pt, 
   columns: (1.1fr, 2fr, 1.15fr),
   table.header[*Sub-topic*][*Official Syllabus Pointer (NTA CUET UG Baseline)*][*Skills & Competencies Tested*],
@@ -43,16 +42,9 @@
 
 ]
 
-#v(-2pt)
 #exam-pointer[
   *CUET UG Exam Strategy:* Unit II contributes 4 to 6 questions in the compulsory 50-question chemistry paper (+5, -1 mark scheme). The most frequently tested traps involve: (1) sign of electrodes (anode is negative in galvanic cells, but positive in electrolytic cells), (2) subtracting reduction potentials rather than adding them, (3) opposite dilution trends of $kappa$ (falls) and $Lambda_m$ (rises), and (4) overpotential dictating $C l_2$ discharge over $O_2$ at the anode during brine electrolysis.
 ]
-
-#pagebreak()
-
-
-#set text(size: 10.4pt)
-#set par(leading: 0.64em, spacing: 0.88em)
 
 = Concept Module 1: Electrochemical Cells & The Daniell Cell
 
@@ -72,8 +64,19 @@ The model galvanic cell couples a zinc half-cell with a copper half-cell:
   $ Z n(s) + C u^(2+)("aq") arrow.r Z n^(2+)("aq") + C u(s) quad (E^0_"cell" = +1.10" V") $
 
 #figure(
-  image("assets/chem_daniell_cell.png", width: 76%),
+  placement: auto,
+  image("assets/chem_daniell_cell.pdf", width: 100%),
   caption: [The Daniell Cell: Zn oxidation anode, Cu reduction cathode, porous salt bridge, and external electron flow through the voltmeter.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_daniell_cell_2.pdf", width: 100%),
+  caption: [The Daniell Cell: Zn oxidation anode, Cu reduction cathode, porous salt bridge, and external electron flow through the voltmeter (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_daniell_cell_3.pdf", width: 100%),
+  caption: [The Daniell Cell: Zn oxidation anode, Cu reduction cathode, porous salt bridge, and external electron flow through the voltmeter (continued).],
 )
 
 == The Salt Bridge: Functions & Composition
@@ -196,8 +199,19 @@ Electric current passes through solutions via the movement of hydrated ions (*el
    where $C$ is molar concentration ($"mol/L"$). (In SI units: $Lambda_m = kappa / (1000 times C)$ in $"S m"^2" mol"^(-1)$).
 
 #figure(
-  image("assets/chem_conductance_kohlrausch.png", width: 76%),
+  placement: auto,
+  image("assets/chem_conductance_kohlrausch.pdf", width: 100%),
   caption: [Electrolytic Conductance & Kohlrausch's Law: Dilution dynamics of strong vs weak electrolytes, Debye-Hückel-Onsager plot, and Faraday's electrolysis stoichiometry.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_conductance_kohlrausch_2.pdf", width: 100%),
+  caption: [Electrolytic Conductance & Kohlrausch's Law: Dilution dynamics of strong vs weak electrolytes, Debye-Hückel-Onsager plot, and Faraday's electrolysis stoichiometry (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_conductance_kohlrausch_3.pdf", width: 100%),
+  caption: [Electrolytic Conductance & Kohlrausch's Law: Dilution dynamics of strong vs weak electrolytes, Debye-Hückel-Onsager plot, and Faraday's electrolysis stoichiometry (continued).],
 )
 
 == Effect of Dilution on Conductivity ($kappa$) vs Molar Conductivity ($Lambda_m$)
@@ -319,10 +333,10 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
   1. *Barrier Protection:* Painting, oiling, or grease coating.
   2. *Sacrificial Protection (Galvanisation):* Coating iron with a thin layer of *Zinc* ($E^0 = -0.76" V"$). Because Zinc has a more negative reduction potential than iron ($E^0 = -0.44" V"$), Zinc corrodes preferentially even when scratched!
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_electrochem_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/chem_electrochem_mindmap.pdf", width: 100%),
   caption: [Unit II Electrochemistry Master Architectural Mindmap: Integrated overview of galvanic cells, thermodynamic equations, electrolytic conductance dynamics, Kohlrausch's law, Faraday's electrolysis laws, and commercial batteries.],
 )
 
@@ -336,11 +350,7 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
   - *Commercial Battery Architectures:* Note why mercury cells deliver an unwavering $1.35 "V"$ potential—their overall cell reaction involves zero aqueous ions whose concentrations could vary during discharge.
 ]
 
-
-#pagebreak()
-
 #cheatsheet-box(title: "Unit II Master Electrochemistry Formula & High-Yield Cheatsheet")[
-  #set text(size: 7.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 2.2pt,
@@ -363,7 +373,6 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
 #v(2pt)
 
 #exception-box(title: "Top 7 High-Frequency CUET Traps & Pitfalls")[
-  #set text(size: 7.5pt)
   1. *External Voltage Regimes on Daniell Cell:* When $E_("ext") < 1.10 "V"$, electrons flow $"Zn" arrow.r "Cu"$ (galvanic). When $E_("ext") = 1.10 "V"$, zero current flows (equilibrium). When $E_("ext") > 1.10 "V"$, polarity reverses! Electrons flow $"Cu" arrow.r "Zn"$, $"Zn"$ deposits, and the device functions as an *electrolytic cell*.
   2. *Reduction Potential Sign Convention:* All IUPAC standard potentials are reduction potentials. A more negative $E^0$ indicates a *stronger reducing agent* ($"Li"^+ / "Li" = -3.05 "V"$ is strongest reducing agent). A more positive $E^0$ indicates a stronger oxidising agent ($"F"_2 / "F"^- = +2.87 "V"$).
   3. *Nernst Equation Stoichiometry:* In $E = E^0 - (0.0591/n) log Q$, concentrations of pure solids ($"Zn"(s), "Cu"(s)$) and pure liquids ($"H"_2 "O"$) are strictly taken as unity ($1$). Never insert solid concentrations into $Q$! Always balance the redox reaction to find $n$.
@@ -373,14 +382,9 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
   7. *Mercury Cell vs Lead Storage Accumulator:* Mercury cells maintain an unvarying potential of $1.35 "V"$ throughout their life because their overall cell reaction involves *no ions in solution* whose concentration can change. In lead storage batteries, sulphuric acid is consumed during discharge ($"density falls from " 1.30 " to " < 1.20 " g cm"^(-3)$).
 ]
 
-
-
-#pagebreak()
-
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   1,
@@ -462,12 +466,10 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
   answer: [A],
 )
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   6,
@@ -549,12 +551,10 @@ An electrochemical phenomenon where metal surfaces undergo oxidation:
   answer: [B],
 )
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 4pt, x: 8pt), fill: om-navy, radius: 3pt)[
-  #text(fill: white, font: om-display-font, size: 12pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
-#set text(size: 8.5pt)
 
 #mcq(
   11,

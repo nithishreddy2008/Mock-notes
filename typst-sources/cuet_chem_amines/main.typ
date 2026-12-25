@@ -46,7 +46,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit IX (Amines) consistently supplies 4 to 6 questions focusing on aqueous basicity rankings (methyl vs ethyl series), Hinsberg test differentiation, Hoffmann bromamide migration, aniline nitration meta-yield ($47\%$), and diazonium coupling conditions ($"pH" 9-10$ for phenol, $"pH" 4-5$ for aniline).
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit IX (Amines) consistently supplies 4 to 6 questions focusing on aqueous basicity rankings (methyl vs ethyl series), Hinsberg test differentiation, Hoffmann bromamide migration, aniline nitration meta-yield ($47\%$), and diazonium coupling conditions ($"pH" 9-10$ for phenol, $"pH" 4-5$ for aniline).
 ]
 
 = Module 1: Classification, Nomenclature & Molecular Geometry
@@ -126,8 +126,19 @@ A landmark method developed to prepare pure primary aliphatic amines without con
 - *CUET Conversion Powerhouse:* Used universally for *stepping down the carbon chain* (e.g. converting ethanoic acid to methanamine via ethanamide).
 
 #figure(
-  image("assets/chem_amines_basicity_distinction.png", width: 82%),
+  placement: auto,
+  image("assets/chem_amines_basicity_distinction.pdf", width: 100%),
   caption: [Amine basicity progression in gas vs aqueous phase (213 vs 231 rule), aniline resonance suppression, Hinsberg separation mechanism, and carbylamine diagnostic distinction.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_amines_basicity_distinction_2.pdf", width: 100%),
+  caption: [Amine basicity progression in gas vs aqueous phase (213 vs 231 rule), aniline resonance suppression, Hinsberg separation mechanism, and carbylamine diagnostic distinction (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_amines_basicity_distinction_3.pdf", width: 100%),
+  caption: [Amine basicity progression in gas vs aqueous phase (213 vs 231 rule), aniline resonance suppression, Hinsberg separation mechanism, and carbylamine diagnostic distinction (continued).],
 )
 
 = Module 3: Basicity Architecture & Resonance in Arylamines
@@ -159,7 +170,7 @@ $ K_b = ([ R-"NH"_3^+ ][ "OH"^- ]) / [ R-"NH"_2 ], quad p K_b = - log K_b $
 1. *Resonance Delocalization:*
    In aniline, the unshared electron pair on nitrogen is conjugated with the $pi$-electrons of the aromatic ring ($+R$ resonance donation). It is delocalized over the ortho and para carbons across five contributing canonical structures, dramatically reducing lone-pair availability for protonation.
 2. *Anilinium Ion Destabilization:*
-   Aniline is stabilized by 5 resonance structures. Upon accepting a proton, the resulting anilinium ion ($"C"_6 "H"_5 -"NH"_3^+$) has NO unshared pair to delocalize and possesses only *two resonance structures*. Protonation reduces resonance stabilization! Hence, aniline strongly prefers to remain unprotonated.
+   Aniline is stabilized by 5 resonance structures. Upon accepting a proton, the resulting anilinium ion ($"C"_6 "H"_5 -"NH"_3^+$) has NO unshared pair to delocalize and possesses only *two resonance structures*. Protonation reduces resonance stabilization! Hence, aniline strongly favours to remain unprotonated.
 3. *Substituent Effects on Aniline Basicity:*
    - *Electron-Withdrawing Groups ($-I, -M$):* (e.g. $-"NO"_2, -"CN", -"COOH"$) withdraw electron density from nitrogen and *severely decrease basicity* (increase $p K_b$). Nitro group at ortho and para positions exerts maximum base-weakening.
    - *Electron-Donating Groups ($+I, +M$):* (e.g. $-"OCH"_3, -"CH"_3$) increase electron density on nitrogen and *increase basicity* (decrease $p K_b$).
@@ -197,8 +208,19 @@ Nitrous acid is unstable and generated in situ from *Sodium Nitrite and Hydrochl
 4. *Tertiary ($3^circle$) Amines:* Aliphatic tertiary amines dissolve in cold $"HNO"_2$ to form soluble trialkylammonium nitrite salts; aromatic tertiary amines undergo electrophilic aromatic substitution to yield *p-nitroso derivatives*.
 
 #figure(
-  image("assets/chem_diazonium.png", width: 84%),
+  placement: auto,
+  image("assets/chem_diazonium.pdf", width: 100%),
   caption: [Arenediazonium salt architecture: Diazotisation protocol at 273-278 K, Sandmeyer/Gattermann/Schiemann exits, deamination via H3PO2, and azo dye coupling mechanisms.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_diazonium_2.pdf", width: 100%),
+  caption: [Arenediazonium salt architecture: Diazotisation protocol at 273-278 K, Sandmeyer/Gattermann/Schiemann exits, deamination via H3PO2, and azo dye coupling mechanisms (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_diazonium_3.pdf", width: 100%),
+  caption: [Arenediazonium salt architecture: Diazotisation protocol at 273-278 K, Sandmeyer/Gattermann/Schiemann exits, deamination via H3PO2, and azo dye coupling mechanisms (continued).],
 )
 
 = Module 5: Electrophilic Aromatic Substitution of Aniline
@@ -270,14 +292,13 @@ Arenediazonium cations act as weak electrophiles, attacking the para-position of
    - Reaction carried out in *mildly acidic medium ($"pH" = 4 - 5$)*:
    $ "C"_6 "H"_5 -"N"_2^+ "Cl"^- + "C"_6 "H"_5 -"NH"_2 arrow.r^("pH 4-5") "p-aminoazobenzene" quad ("Brilliant Yellow Dye") + "HCl" $
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_amines_mindmap.png", width: 78%),
+  placement: auto,
+  image("assets/chem_amines_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Architecture: Complete Unit IX cognitive roadmap integrating amine preparations, basicity rules, diagnostic tests, and diazonium conversions.],
 )
 
-#v(-4pt)
 
 #cheatsheet-box(title: "Unit IX Master Formula & High-Yield Cheatsheet")[
   #table(
@@ -305,13 +326,8 @@ Arenediazonium cations act as weak electrophiles, attacking the para-position of
   )
 ]
 
-#pagebreak()
-
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
-
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [Which of the following represents the correct decreasing order of basic strength among substituted methylamines in aqueous solution?], (
@@ -354,10 +370,9 @@ Arenediazonium cations act as weak electrophiles, attacking the para-position of
 ))
 #solution(5, [In the Hoffmann bromamide degradation, a primary acid amide reacts with one mole of bromine and four moles of sodium hydroxide: $"CH"_3 "CONH"_2 + "Br"_2 + 4 "NaOH" arrow.r "CH"_3 "NH"_2 + "Na"_2 "CO"_3 + 2 "NaBr" + 2 "H"_2 "O"$. The carbonyl carbon is eliminated as sodium carbonate, stepping down the carbon chain by one carbon to yield *Methanamine*, consuming exactly *4 moles of $"NaOH"$*.], answer: [A])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [An unknown amine reacts with benzenesulphonyl chloride (Hinsberg's reagent) to form a solid product that remains completely INSOLUBLE in aqueous potassium hydroxide. The amine is:], (
@@ -400,10 +415,9 @@ Arenediazonium cations act as weak electrophiles, attacking the para-position of
 ))
 #solution(10, [Anhydrous aluminium chloride ($"AlCl"_3$) is a potent Lewis acid, while the amino group of aniline possesses an unshared electron pair acting as a Lewis base. They react spontaneously in an acid-base neutralization to form a coordination complex ($"C"_6 "H"_5 -"NH"_2^+ -"AlCl"_3^-$). The formal positive charge on nitrogen exerts an intense electron-withdrawing ($-I$) effect, strongly deactivating the aromatic ring towards electrophilic attack and preventing Friedel-Crafts reaction.], answer: [B])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [Which of the following isomeric amines has the HIGHEST boiling point?], (
@@ -447,5 +461,5 @@ Arenediazonium cations act as weak electrophiles, attacking the para-position of
 #solution(15, [The *Sandmeyer reaction* specifically employs copper(I) salts (*Cuprous chloride $"Cu"_2 "Cl"_2$, Cuprous bromide $"Cu"_2 "Br"_2$, or Cuprous cyanide $"CuCN"$*) dissolved in corresponding halogen acids to displace the diazonium group with high yields. The variant that uses copper metal powder ($"Cu"$) instead of cuprous salts is known as the *Gattermann reaction* and gives lower synthetic yields.], answer: [B])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit IX: Amines & Diazonium Salts · 2027 Examination Baseline])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit IX: Amines & Diazonium Salts · 2027 Examination Baseline])
 ]

@@ -66,7 +66,8 @@ NCERT delineates four vital institutional contributions rendered by financial ma
 4. *Reducing the Cost of Transactions:* By consolidating trading information onto transparent, centralized platforms, financial markets save market participants enormous expenditures of time, search effort, and diligence costs.
 
 #figure(
-  image("assets/bs_finmarkets_tree.png", width: 84%),
+  placement: auto,
+  image("assets/bs_finmarkets_tree.pdf", width: 100%),
   caption: [Hierarchical Knowledge Architecture: Financial Markets, Sub-Markets, and Structural Components],
 )
 
@@ -111,8 +112,14 @@ The money market comprises institutional giants: the Reserve Bank of India (RBI)
 - *Liquidity Function:* The seller can hold the bill until its maturity (typically 30, 60, or 90 days) or immediately *discount it with a commercial bank* to secure instant cash liquidity.
 
 #figure(
-  image("assets/bs_finmarkets_money_vs_capital_and_sebi.png", width: 84%),
+  placement: auto,
+  image("assets/bs_finmarkets_money_vs_capital_and_sebi.pdf", width: 100%),
   caption: [Comparative Matrix: Money Market Instruments, Trading Pipeline & SEBI Functional Triad],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_finmarkets_money_vs_capital_and_sebi_2.pdf", width: 100%),
+  caption: [Comparative Matrix: Money Market Instruments, Trading Pipeline & SEBI Functional Triad (continued).],
 )
 
 = The Capital Market: Primary Market and Secondary Market
@@ -318,12 +325,12 @@ The establishment of the National Stock Exchange of India (NSE) in 1992 marked a
 - *Market Segments:* Operates two primary market segments:
   - *Wholesale Debt Market (WDM):* For trading government securities, treasury bills, corporate bonds, and commercial paper.
   - *Capital Market (CM) & Derivatives:* For trading equity shares, preference shares, debentures, and index futures/options.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_finmarkets_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_finmarkets_mindmap.pdf", width: 100%),
   caption: [Hierarchical Knowledge Architecture: Financial Markets, Instruments, Trading Pipeline, and SEBI Triad],
 )
 
@@ -339,7 +346,6 @@ The establishment of the National Stock Exchange of India (NSE) in 1992 marked a
   - *SEBI Triad:* Regulatory (registrations, audits, fees); Development (training, internet trading); Protective (insider trading ban, price rigging ban, investor education).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Financial Markets")[
   *1. Core Market Types:*
@@ -370,11 +376,6 @@ The establishment of the National Stock Exchange of India (NSE) in 1992 marked a
   - *Trap 6: Primary vs Secondary Capital:* Primary market contributes *directly* to capital formation; secondary market provides *liquidity* to existing holders.
   - *Trap 7: SEBI Function Identification:* Prohibiting insider trading or price rigging is *Protective*; registering mutual funds is *Regulatory*; training brokers is *Development*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -445,7 +446,6 @@ Therefore, the correct sequence is II $arrow.r$ IV $arrow.r$ III $arrow.r$ I $ar
 - Upon acceptance by the drawee (buyer), the drawer (seller) can *discount it with a commercial bank* prior to maturity to obtain immediate cash.
 Therefore, this instrument is a *Commercial Bill* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Capital Markets & Primary Floatation (Q6 to Q10)
 
@@ -516,7 +516,6 @@ Therefore, the correct matching code is A-2, B-1, C-4, D-3 (Option C).], answer:
 - The Contract Note must contain the Unique Client Code (UCC), order details, execution price, and statutory brokerage charges.
 Therefore, the statutory limit is *within 24 hours* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Regulatory Scenarios (Q11 to Q15)
 

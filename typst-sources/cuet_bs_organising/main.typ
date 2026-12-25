@@ -55,7 +55,8 @@ A meticulously designed organizational framework yields seven vital institutiona
 7. *Expansion and Growth:* By allowing the seamless addition of new departments, product lines, geographic territories, and sales channels, organising provides the structural architecture for scalable corporate growth.
 
 #figure(
-  image("assets/bs_organising_process.png", width: 84%),
+  placement: auto,
+  image("assets/bs_organising_process.pdf", width: 100%),
   caption: [The Four Sequential Steps of the Organising Process: From task identification to formal reporting relationships.],
 )
 
@@ -93,8 +94,14 @@ An *Organisation Structure* is the formal framework within which managerial and 
   - *Wide Span of Management:* A superior manages a large number of subordinates. This produces a *Flat Structure* with few hierarchical levels, decentralized operational autonomy, rapid communication, and lower overhead costs.
 
 #figure(
-  image("assets/bs_organising_structures_and_delegation.png", width: 84%),
+  placement: auto,
+  image("assets/bs_organising_structures_and_delegation.pdf", width: 100%),
   caption: [Taxonomy of Organisation Structures (Functional vs. Divisional) and the Delegation Triad Architecture.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_organising_structures_and_delegation_2.pdf", width: 100%),
+  caption: [Taxonomy of Organisation Structures (Functional vs (continued).],
 )
 
 = Functional vs. Divisional Organisation Structures
@@ -216,7 +223,6 @@ Decentralisation is a conscious, systematic policy philosophy of dispersing deci
 - *Scope & Nature:* Delegation is a mandatory two-person operational devolution of authority required for daily functioning; Decentralisation is an optional enterprise-wide structural policy chosen by top leadership.
 - *Freedom of Action:* Delegation provides limited subordinate autonomy under close superior oversight; Decentralisation provides broad operational latitude to divisional managers.
 - *Purpose:* Delegation aims to lessen executive burden; Decentralisation aims to empower lower-level managers and foster grassroots leadership.
-#pagebreak()
 
 = Advanced Theoretical Foundations: Span of Management & Graicunas' Model
 
@@ -272,12 +278,12 @@ In complex multi-national enterprises, pure functional or pure divisional struct
 - *Dual Authority System:* An aerospace engineer reports simultaneously to two superiors: a *Functional Manager* (Vice President of Propulsion Engineering, who oversees technical standards and career development) and a *Project Manager* (Head of the Boeing 777X Engine Programme, who controls delivery deadlines and project budgets).
 - *CUET Analytical Note:* While Matrix structures maximize technical resource sharing, they deliberately violate Henri Fayol's *Unity of Command*, demanding high interpersonal maturity to prevent executive conflict.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_organising_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_organising_mindmap.pdf", width: 100%),
   caption: [Cognitive architectural mindmap of Organising: Synthesizing concept, process, structure taxonomy, formal/informal dynamics, delegation triad, and decentralisation.],
 )
 
@@ -292,7 +298,6 @@ In complex multi-national enterprises, pure functional or pure divisional struct
   - *Delegation vs Decentralisation:* Delegation is a routine two-person transfer; Decentralisation is an enterprise-wide policy philosophy.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Organising")[
   *1. Core Concept & Process:*
@@ -326,11 +331,6 @@ In complex multi-national enterprises, pure functional or pure divisional struct
   6. *Delegation vs Decentralisation Equivalence:* Treating them as identical. Delegation is a two-person necessity; Decentralisation is an *enterprise-wide structural philosophy*.
   7. *Departmentalisation Bases Trap:* Mixing up functional and divisional bases. Grouping by jobs = *Functional*; grouping by product lines = *Divisional*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -397,7 +397,6 @@ Therefore, the correct sequence is IV $arrow.r$ I $arrow.r$ II $arrow.r$ III (Op
 - An *Informal Organisation* is a spontaneous network of personal and social relationships that emerges naturally among employees. It has no written rules, satisfies psychological needs, and communicates via the grapevine.
 Therefore, Option C accurately describes the informal organization.], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & Delegation Triad (Q6 to Q10)
 
@@ -454,7 +453,6 @@ Therefore, the disadvantage is *Difficulty in developing general management pers
 - The informal communication network within an organization is known as the *Grapevine*. It cuts across formal reporting lines, spreads information with astonishing speed, but carries a high risk of transmitting distorted rumors.
 Therefore, this channel is the *Grapevine* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Comparative Case Vignettes (Q11 to Q15)
 

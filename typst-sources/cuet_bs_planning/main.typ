@@ -66,7 +66,8 @@ Far from being an academic luxury, systematic planning is an indispensable opera
 6. *Planning Establishes Standards for Controlling:* Controlling involves comparing actual performance against predetermined benchmarks and correcting deviations. If there are no planned standards, there is nothing to measure actual results against. Thus, *planning provides the foundational standards against which controlling measures performance*.
 
 #figure(
-  image("assets/bs_planning_process.png", width: 84%),
+  placement: auto,
+  image("assets/bs_planning_process.pdf", width: 100%),
   caption: [The Seven Sequential Steps of the Planning Process: From setting organizational objectives to systematic follow-up review.],
 )
 
@@ -123,8 +124,19 @@ The planning process follows a logical, chronological sequence of seven essentia
 - *Feedback Loop:* If environmental conditions change or deviations occur, timely follow-up enables managers to execute tactical adjustments and modify plans before failure occurs.
 
 #figure(
-  image("assets/bs_planning_types_matrix.png", width: 84%),
+  placement: auto,
+  image("assets/bs_planning_types_matrix.pdf", width: 100%),
   caption: [Comprehensive Taxonomy of Organizational Plans: Single-Use vs. Standing Plans & Comparative Structural Matrix.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_planning_types_matrix_2.pdf", width: 100%),
+  caption: [Comprehensive Taxonomy of Organizational Plans: Single-Use vs (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_planning_types_matrix_3.pdf", width: 100%),
+  caption: [Comprehensive Taxonomy of Organizational Plans: Single-Use vs (continued).],
 )
 
 = Types of Plans: Comprehensive Analytical Taxonomy
@@ -206,7 +218,6 @@ Planning and Controlling are inextricably linked, twin functions of management:
 1. *Planning is Looking Ahead, Controlling is Looking Back:* Planning projects into the future, anticipating trends and setting targets. Controlling reviews past performance against those planned targets.
 2. *Controlling is Blind Without Planning:* The controlling process begins with comparing actual performance against standards. If planning has not established measurable standards, controlling is impossible.
 3. *Planning is Meaningless Without Controlling:* If actual performance is not monitored, measured, and corrected through controlling, plans remain mere academic exercises on paper.
-#pagebreak()
 
 = Advanced Conceptual Foundations of Planning Premises & Forecasting
 
@@ -278,12 +289,12 @@ India's historic lunar landing by the Indian Space Research Organisation (ISRO) 
 - *Selecting & Implementing:* ISRO selected a redundant trajectory with expanded landing zone parameters (4 km $times$ 2.4 km) and automated contingency overrides.
 - *Budgetary Discipline:* Accomplished with an extraordinary budget of merely ₹615 crore (substantially lower than Hollywood space movies), demonstrating unmatched planning efficiency.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_planning_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/bs_planning_mindmap.pdf", width: 100%); v(25pt) },
   caption: [Cognitive architectural mindmap of Planning: Synthesizing concept, features, importance, limitations, sequential process, and the 8 types of plans.],
 )
 
@@ -298,7 +309,6 @@ India's historic lunar landing by the Indian Space Research Organisation (ISRO) 
   - *Budget Dual Nature:* Statement of expected results in numerical terms; acts as planning tool and controlling standard.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Planning")[
   *1. Core Concept & Features:*
@@ -330,11 +340,6 @@ India's historic lunar landing by the Indian Space Research Organisation (ISRO) 
   6. *Premises Ordering Error:* Forgetting where premises fit. Developing premises comes *immediately after setting objectives*, before finding alternatives.
   7. *Budget Category Confusion:* Treating budgets only as accounting tools. A budget is a *single-use plan* expressed numerically that acts as a controlling standard.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -391,7 +396,6 @@ Therefore, the correct chronological sequence is in Option D.], answer: [D])
 - A *Procedure* consists of a series of chronological, sequential steps specified in advance to handle routine, repetitive activities from beginning to end.
 - The 4-step credit verification workflow represents a *Procedure* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & Types of Plans (Q6 to Q10)
 
@@ -448,7 +452,6 @@ Therefore, this illustrates that *Planning does not guarantee success* (Option B
 - A *Method* prescribes the standardized, formal manner in which a single specific task or operation within a procedure is executed to ensure efficiency and uniformity.
 - Selecting the straight-line depreciation formula for asset valuation represents a *Method* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Comparative Case Vignettes (Q11 to Q15)
 

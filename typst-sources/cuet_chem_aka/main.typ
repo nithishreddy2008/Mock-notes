@@ -46,7 +46,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VIII (Aldehydes, Ketones and Carboxylic Acids) is the highest-weight organic chemistry unit, contributing 6 to 8 questions focusing on Rosenmund catalyst poisoning, Aldol/Cannizzaro discriminating rules, Tollens'/Fehling's/Iodoform tests, and Carboxylic acid $p K_a$ substituent orders.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VIII (Aldehydes, Ketones and Carboxylic Acids) is the highest-weight organic chemistry unit, contributing 6 to 8 questions focusing on Rosenmund catalyst poisoning, Aldol/Cannizzaro discriminating rules, Tollens'/Fehling's/Iodoform tests, and Carboxylic acid $p K_a$ substituent orders.
 ]
 
 = Module 1: Nomenclature, Carbonyl Geometry & Molecular Polarity
@@ -127,8 +127,14 @@
    $ "C"_6 "H"_6 + "CH"_3 "COCl" arrow.r^("anhy. AlCl"_3) "C"_6 "H"_5 -"COCH"_3 + "HCl" $
 
 #figure(
-  image("assets/chem_carbonyl_mechanisms_conversions.png", width: 82%),
+  placement: auto,
+  image("assets/chem_carbonyl_mechanisms_conversions.pdf", width: 100%),
   caption: [Carbonyl nucleophilic addition kinetics, orbital geometry changes, nitrogen derivatives (2,4-DNP, semicarbazone), Aldol vs Cannizzaro divergence, Clemmensen/Wolff-Kishner deoxygenation, and HVZ reaction.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_carbonyl_mechanisms_conversions_2.pdf", width: 100%),
+  caption: [Carbonyl nucleophilic addition kinetics, orbital geometry changes, nitrogen derivatives (2,4-DNP, semicarbazone), Aldol vs Cannizzaro divergence, Clemmensen/Wolff-Kishner deoxygenation, and HVZ reaction (continued).],
 )
 
 = Module 3: Nucleophilic Addition Reactions & Nitrogen Derivatives
@@ -199,8 +205,14 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
    - *Limitation:* Must NOT be used if the substrate contains base-sensitive groups (such as halogen atoms or ester linkages).
 
 #figure(
-  image("assets/chem_carbonyl_tests.png", width: 84%),
+  placement: auto,
+  image("assets/chem_carbonyl_tests.pdf", width: 100%),
   caption: [Diagnostic chemical tests (Tollens', Fehling's, Iodoform, Schiff's), carboxylate resonance equivalence, and substituent inductive effects on carboxylic acid pKa hierarchies.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_carbonyl_tests_2.pdf", width: 100%),
+  caption: [Diagnostic chemical tests (Tollens', Fehling's, Iodoform, Schiff's), carboxylate resonance equivalence, and substituent inductive effects on carboxylic acid pKa hierarchies (continued).],
 )
 
 = Module 5: Diagnostic Distinction Tests & Functional Fingerprints
@@ -273,14 +285,13 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
    - Heating sodium salts of carboxylic acids with *Soda-Lime ($"NaOH" + "CaO"$ in $3:1$ ratio)* eliminates carbon dioxide to produce an alkane with *one fewer carbon atom*:
    $ R-"COONa" + "NaOH" arrow.r^("CaO", Delta) R-"H" + "Na"_2 "CO"_3 $
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_carbonyl_mindmap.png", width: 78%),
+  placement: auto,
+  image("assets/chem_carbonyl_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Architecture: Complete Unit VIII cognitive roadmap integrating aldehyde/ketone preparations, nucleophilic additions, name reactions, diagnostic tests, and carboxylic acid acidity.],
 )
 
-#v(-4pt)
 
 #cheatsheet-box(title: "Unit VIII Master Formula & High-Yield Cheatsheet")[
   #table(
@@ -308,13 +319,8 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
   )
 ]
 
-#pagebreak()
-
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
-
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [Which of the following organic carbonyl compounds yields a positive silver mirror with Tollens' reagent but FAILS to reduce Fehling's solution to red-brown cuprous oxide?], (
@@ -357,10 +363,9 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
 ))
 #solution(5, [Grignard reagents ($R-"MgX"$) and organolithium reagents ($R-"Li"$) are intensely nucleophilic; when they react with acyl chlorides, the initially formed ketone is even more electrophilic and rapidly undergoes a second addition to yield a tertiary alcohol. In contrast, dialkylcadmium ($R_2 "Cd"$) is far less nucleophilic (owing to the higher electronegativity and covalent character of cadmium); it reacts smoothly with acyl chlorides to yield ketones and stops completely without reacting with the ketone product.], answer: [C])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [Which of the following represents the correct decreasing order of acidic strength among the given carboxylic acids?], (
@@ -403,10 +408,9 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
 ))
 #solution(10, [This is the *Gattermann-Koch reaction*. Carbon monoxide and $"HCl"$ react under high pressure in the presence of anhydrous $"AlCl"_3$ and $"CuCl"$ to generate formyl chloride ($"HCOCl"$) in situ, which acts as the electrophile in an electrophilic aromatic substitution to install a formyl ($-"CHO"$) group directly onto the benzene ring, producing *Benzaldehyde*. Acetophenone requires acetyl chloride in Friedel-Crafts acylation.], answer: [B])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [Which of the following reagents can cleanly reduce butan-2-one directly to butane under basic reaction conditions without affecting an ester group if present?], (
@@ -450,5 +454,5 @@ The hydrogen atoms attached to the carbon adjacent to the carbonyl group ($alpha
 #solution(15, [Ketones react reluctantly with monohydric alcohols; however, treatment of propan-2-one with excess dry monohydric alcohol in the presence of anhydrous $"HCl"$ gas can yield a ketal (2,2-diethoxypropane). More importantly, for synthetic protection in organic chemistry, ketones react with *1,2-diols (ethylene glycol)* in the presence of dry $"HCl"$ or p-toluenesulphonic acid to form highly stable *cyclic ketals (ethylene glycol ketals)*, which are immune to basic reagents.], answer: [A])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit VIII: Aldehydes, Ketones and Carboxylic Acids · 2027 Examination Baseline])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit VIII: Aldehydes, Ketones and Carboxylic Acids · 2027 Examination Baseline])
 ]

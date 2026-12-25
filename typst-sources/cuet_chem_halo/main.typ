@@ -45,7 +45,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VI (Haloalkanes and Haloarenes) opens the Class 12 organic syllabus and contributes 4 to 6 questions focusing on $S_N 1$ vs $S_N 2$ stereochemistry, Saytzeff dehydrohalogenation, ambidentate nucleophiles, Dow's process activation, and polyhalogen environmental impacts.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit VI (Haloalkanes and Haloarenes) opens the Class 12 organic syllabus and contributes 4 to 6 questions focusing on $S_N 1$ vs $S_N 2$ stereochemistry, Saytzeff dehydrohalogenation, ambidentate nucleophiles, Dow's process activation, and polyhalogen environmental impacts.
 ]
 
 = Module 1: Classification, Nomenclature & Nature of the C–X Bond
@@ -136,8 +136,14 @@ Specialised routes to synthesise alkyl iodides and fluorides that are inaccessib
    $ "Ar"-"N"_2^+ "Cl"^- + "HBF"_4 arrow.r "Ar"-"N"_2^+ "BF"_4^- arrow.r^(Delta) "Ar"-F + "BF"_3 arrow.t + "N"_2 arrow.t $
 
 #figure(
-  image("assets/chem_sn_board.png", width: 82%),
+  placement: auto,
+  image("assets/chem_sn_board.pdf", width: 100%),
   caption: [Bimolecular ($S_N 2$) vs Unimolecular ($S_N 1$) nucleophilic substitution comparison matrix: reaction coordinates, rate laws, stereochemical inversion vs racemisation, substrate orders, and Saytzeff elimination rules.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_sn_board_2.pdf", width: 100%),
+  caption: [Bimolecular ($S_N 2$) vs Unimolecular ($S_N 1$) nucleophilic substitution comparison matrix: reaction coordinates, rate laws, stereochemical inversion vs racemisation, substrate orders, and Saytzeff elimination rules (continued).],
 )
 
 = Module 3: Physical Properties & Substitution Mechanisms ($S_N 1$ vs $S_N 2$)
@@ -191,8 +197,14 @@ Nucleophiles possessing two distinct donor atoms through either of which they ca
    - *Reaction with $"AgNO"_2$ (Covalent):* Forms nitroalkanes ($R-"NO"_2$) via attack through nitrogen.
 
 #figure(
-  image("assets/chem_halo_reactions_conversions.png", width: 82%),
+  placement: auto,
+  image("assets/chem_halo_reactions_conversions.pdf", width: 100%),
   caption: [Haloalkane & haloarene organometallic transformations: Grignard reagent hydrolysis, Wurtz-Fittig cross-couplings, Dow's process $S_N"Ar"$ activation, and electrophilic substitution regiochemistry.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_halo_reactions_conversions_2.pdf", width: 100%),
+  caption: [Haloalkane & haloarene organometallic transformations: Grignard reagent hydrolysis, Wurtz-Fittig cross-couplings, Dow's process $S_N"Ar"$ activation, and electrophilic substitution regiochemistry (continued).],
 )
 
 = Module 4: Elimination Reactions & Organometallic Couplings
@@ -283,17 +295,15 @@ Halogen atoms on benzene exert two conflicting effects:
      $ 2 "C"_6 "H"_5 "Cl" + "CCl"_3 "CHO" arrow.r^("conc. H"_2 "SO"_4) ("p-Cl-C"_6 "H"_4)_2 "CH"-"CCl"_3 + "H"_2 "O" $
    - *Ecological Bioaccumulation:* Highly fat-soluble and chemically indestructible; cannot be metabolized by animals. Accumulates progressively up food chains (*biomagnification*), causing severe calcium metabolism disruption in birds (thin eggshells and population crashes). Banned globally.
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_halo_mindmap.png", width: 78%),
+  placement: auto,
+  { image("assets/chem_halo_mindmap.pdf", width: 100%); v(34pt) },
   caption: [Master Synthesis Architecture: Complete Unit VI cognitive roadmap integrating preparation routes, C-X bond properties, substitution mechanisms, organometallics, and environmental polyhalogens.],
 )
 
-#v(-4pt)
 
 #cheatsheet-box(title: "Unit VI Master Formula & High-Yield Cheatsheet")[
-  #set text(size: 8.5pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 3.5pt,
@@ -314,10 +324,9 @@ Halogen atoms on benzene exert two conflicting effects:
   )
 ]
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [Which of the following alkyl halides undergoes nucleophilic substitution by the $S_N 2$ mechanism at the FASTEST rate?], (
@@ -360,10 +369,9 @@ Halogen atoms on benzene exert two conflicting effects:
 ))
 #solution(5, [Cyanide is an ambidentate nucleophile. Potassium cyanide ($"KCN"$) is ionic and provides cyanide ions; because the $C-C$ bond is more stable than the $C-N$ bond, nucleophilic attack occurs through carbon, forming ethyl cyanide / propanenitrile ($"CH"_3 "CH"_2 "CN"$). Silver cyanide ($"AgCN"$) is predominantly covalent; only the nitrogen atom possesses a free lone pair to donate, producing ethyl isocyanide ($"CH"_3 "CH"_2 "NC"$).], answer: [C])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [Heating 2-bromopentane with hot "alc"oholic potassium hydroxide ($"alc. KOH"$) produces pent-2-ene as the major product ($approx 81%$) rather than pent-1-ene. This regiochemical outcome is governed by:], (
@@ -406,10 +414,9 @@ Halogen atoms on benzene exert two conflicting effects:
 ))
 #solution(10, [Aryl halide inertness arises from: (1) resonance partial double-bond character, (2) $s p^2$ carbon with 33% s-character shortening the bond, (3) instability of phenyl cation preventing $S_N 1$, and (4) electrostatic repulsion between the $pi$-cloud and incoming nucleophiles. The nucleophilicity of ring hydrogens is physically meaningless in this context.], answer: [D])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [In the Finkelstein reaction, alkyl iodides are prepared by reacting alkyl bromides or chlorides with sodium iodide in "dry acetone". The principal driving force shifting the reaction to completion is:], (
@@ -453,5 +460,5 @@ Halogen atoms on benzene exert two conflicting effects:
 #solution(15, [DDT is extremely non-biodegradable and fat-soluble. When ingested by insects, aquatic organisms, and fish, it cannot be metabolized or excreted, depositing in lipid tissues. Its concentration multiplies exponentially at successive trophic levels (*biomagnification*), causing critical calcium metabolic collapse and reproductive failure in apex predators.], answer: [C])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit VI: Haloalkanes and Haloarenes · 2027 Examination Baseline])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit VI: Haloalkanes and Haloarenes · 2027 Examination Baseline])
 ]

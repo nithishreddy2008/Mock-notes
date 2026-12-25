@@ -41,7 +41,7 @@
 )
 
 #exam-pointer[
-  *CUET UG Paper Pattern & Weightage:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit X (Biomolecules) accounts for 4 to 6 high-speed questions. Because the unit is descriptive and factual, questions heavily reward precise knowledge of reaction reagents (glucose open-chain proof), sugar linkages, protein structure levels, Chargaff's rules, and vitamin deficiency pairings.
+  *CUET UG Paper Pattern & Marks Share:* The Chemistry paper carries *50 compulsory questions* in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect). Unit X (Biomolecules) accounts for 4 to 6 high-speed questions. Because the unit is descriptive and factual, questions heavily reward precise knowledge of reaction reagents (glucose open-chain proof), sugar linkages, protein structure levels, Chargaff's rules, and vitamin deficiency pairings.
 ]
 
 = Module 1: Carbohydrates: Classification & Open-Chain Structure
@@ -125,8 +125,19 @@ Although the open-chain structure explains many reactions, it fails to explain k
 - *Mutarotation Mechanism:* In aqueous solution, the hemiacetal ring opens reversibly via the trace open-chain aldehyde form ($< 0.1\%$), establishing dynamic equilibrium between $alpha$ ($36\%$) and $beta$ ($64\%$) anomers with $[alpha]_D = +52.7^circle$.
 
 #figure(
-  image("assets/chem_carbohydrates_haworth.png", width: 82%),
+  placement: auto,
+  image("assets/chem_carbohydrates_haworth.pdf", width: 100%),
   caption: [Carbohydrate Architecture: Glucose open-chain chemical proof, Haworth pyranose anomers, mutarotation equilibrium, and glycosidic linkages in di- and polysaccharides.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_carbohydrates_haworth_2.pdf", width: 100%),
+  caption: [Carbohydrate Architecture: Glucose open-chain chemical proof, Haworth pyranose anomers, mutarotation equilibrium, and glycosidic linkages in di- and polysaccharides (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_carbohydrates_haworth_3.pdf", width: 100%),
+  caption: [Carbohydrate Architecture: Glucose open-chain chemical proof, Haworth pyranose anomers, mutarotation equilibrium, and glycosidic linkages in di- and polysaccharides (continued).],
 )
 
 == 3. Structure of D-Fructose (Ketohexose, $"C"_6 "H"_12 "O"_6$)
@@ -227,8 +238,19 @@ Amino acids contain both an amino ($-"NH"_2$) group and a carboxylic ($-"COOH"$)
 4. *Quaternary Structure ($4^circle$):* The spatial arrangement and assembly of two or more individual polypeptide chains (termed subunits or protomers) into an oligomeric functional protein complex. Example: *Haemoglobin* is a tetramer consisting of two identical $alpha$-subunits and two identical $beta$-subunits ($2alpha + 2beta$) coordinated to four heme iron groups.
 
 #figure(
-  image("assets/chem_proteins_nucleic_acids.png", width: 82%),
+  placement: auto,
+  image("assets/chem_proteins_nucleic_acids.pdf", width: 100%),
   caption: [Proteins, Nucleic Acids & Vitamins: Hierarchy of protein folding, denaturation thermodynamics, DNA vs RNA base pairing, and master vitamin deficiency reference.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_proteins_nucleic_acids_2.pdf", width: 100%),
+  caption: [Proteins, Nucleic Acids & Vitamins: Hierarchy of protein folding, denaturation thermodynamics, DNA vs RNA base pairing, and master vitamin deficiency reference (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_proteins_nucleic_acids_3.pdf", width: 100%),
+  caption: [Proteins, Nucleic Acids & Vitamins: Hierarchy of protein folding, denaturation thermodynamics, DNA vs RNA base pairing, and master vitamin deficiency reference (continued).],
 )
 
 == 3. Denaturation of Proteins
@@ -298,17 +320,16 @@ Vitamins are essential organic micronutrients required in small amounts for norm
   - *Peptides / Proteins:* Water-soluble. Examples: *Insulin* (51 amino acids, regulates blood glucose), *Glucagon*, *Oxytocin*, *Vasopressin*.
   - *Amine Derivatives:* Derived from amino acids (e.g. tyrosine). Examples: *Epinephrine (Adrenaline)*, *Norepinephrine*, *Thyroxine* (iodinated thyroid hormone; deficiency causes goitre).
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_biomol_mindmap.png", width: 72%),
+  placement: auto,
+  { image("assets/chem_biomol_mindmap.pdf", width: 100%); v(41pt) },
   caption: [Master Synthesis Architecture: Complete Unit X cognitive roadmap uniting carbohydrates, amino acids, proteins, enzymes, vitamins, nucleic acids, and hormonal regulators.],
 )
 
-#v(-6pt)
 
 #cheatsheet-box(title: "Unit X Master Formula & High-Yield Cheatsheet")[
-  #text(size: 8.8pt)[
+  #text(size: 11pt)[
   #table(
     columns: (1.25fr, 1.9fr, 1.85fr),
     inset: (x: 3.5pt, y: 1.8pt),
@@ -333,13 +354,8 @@ Vitamins are essential organic micronutrients required in small amounts for norm
   ]
 ]
 
-#pagebreak()
-
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
-
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(1, [On prolonged heating with hydroiodic acid ($"HI"$) in the presence of red phosphorus, D-glucose yields:], (
@@ -382,10 +398,9 @@ Vitamins are essential organic micronutrients required in small amounts for norm
 ))
 #solution(5, [An amino acid is optically active if its $alpha$-carbon is chiral (bonded to four different chemical groups: $-"NH"_2$, $-"COOH"$, $-"H"$, and side chain $-R$). In *Glycine*, the side chain $R$ is a hydrogen atom ($"H"_2 "N"-"CH"_2 -"COOH"$). The $alpha$-carbon is bonded to two identical hydrogen atoms and is therefore achiral (symmetric), rendering glycine the *only standard amino acid that is optically inactive*.], answer: [C])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(6, [During the denaturation of a globular protein by heating or pH change, which structural level remains COMPLETELY UNCHANGED?], (
@@ -428,10 +443,9 @@ Vitamins are essential organic micronutrients required in small amounts for norm
 ))
 #solution(10, [*Vitamin $B_{12}$ (Cyanocobalamin)* is essential for the maturation of red blood cells (erythrocytes) and normal nervous system function. Its severe deficiency results in *Pernicious Anaemia*, characterized by abnormal, enlarged, immature red blood cells and neurological damage. Unlike other water-soluble vitamins, Vitamin $B_{12}$ contains cobalt and is stored in the human liver for several years.], answer: [D])
 
-#pagebreak()
 
 #block(width: 100%, inset: (y: 3.5pt, x: 8pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 11pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(11, [In a sample of double-stranded DNA, chemical analysis reveals that Cytosine constitutes 32% of total bases. What is the percentage of Adenine?], (
@@ -475,5 +489,5 @@ Vitamins are essential organic micronutrients required in small amounts for norm
 #solution(15, [*Insulin* is a peptide hormone produced by the $beta$-cells of the islets of Langerhans in the pancreas. It consists of 51 amino acids arranged in two polypeptide chains (Chain A with 21 residues and Chain B with 30 residues) linked by two inter-chain disulfide bridges. Insulin promotes cellular glucose uptake and glycogen synthesis, lowering blood glucose; its deficiency causes *Diabetes mellitus*. Thyroxine and adrenaline are amino acid derivatives, while cortisone is a steroid hormone.], answer: [C])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit X: Biomolecules · 2027 Examination Baseline])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Chemistry · Unit X: Biomolecules · 2027 Examination Baseline])
 ]
