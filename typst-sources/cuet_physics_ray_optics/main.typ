@@ -9,6 +9,7 @@
 
 = Syllabus Alignment
 
+#set table.cell(breakable: false)
 #table(
   columns: (0.95fr, 1.75fr, 1.15fr),
   table.header[*Sub-topic*][*Official syllabus pointer (NTA Physics-322, Unit 6)*][*Skills the questions test*],
@@ -48,8 +49,6 @@
   *CUET UG Pattern (NTA 2026–2027 Baseline):* The Physics paper contains 50 compulsory MCQs in 60 minutes ($+5$ marks for correct, $-1$ mark for incorrect). Unit 6 (Ray Optics & Optical Instruments) typically yields 4 to 6 questions spanning mirror/lens sign conventions, TIR critical angle conditions, minimum deviation of prisms, and telescope/microscope tube lengths.
 ]
 
-#set text(size: 10.5pt)
-#set par(leading: 0.44em, spacing: 0.46em)
 
 = Reflection at Spherical Mirrors
 
@@ -78,6 +77,12 @@ From geometry of similar right triangles formed by paraxial rays:
 3. Virtual images are formed behind the mirror ($v > 0$); hence magnification $m = -(+v)/(-u) > 0$ is *positive* (virtual images are always *erect*).
 4. Convex mirrors always produce $|v| < f$ with $v > 0$, yielding *virtual, erect, and diminished* images ($0 < m < 1$) regardless of object position!
 
+#figure(
+  placement: auto,
+  image("assets/ray_optics_concave.svg", width: 100%),
+  caption: [The mirror in the worked example: object at 30 cm, focal length 20 cm, image at 60 cm.],
+)
+
 #worked-example("Worked Example — Concave Mirror Image Tracing")[
   An object of height $2.5" cm"$ is placed at a distance of $30.0" cm"$ in front of a concave mirror of radius of curvature $40.0" cm"$. Find the position, nature, and height of the image.
 
@@ -100,10 +105,10 @@ Light travels at speed $c approx 3.00 times 10^8" m/s"$ in vacuum, but slows dow
 $ mu = c / v $
 Where $v$ is the phase speed of light in that medium.
 
-#note[
+#block(breakable: false)[#note[
   *The Invariance of Frequency:* When a light wave crosses an interface between two media, its *frequency $nu$ remains strictly invariant* because frequency is determined solely by the source oscillations ($E = h nu = "const"$). Consequently, because $v = nu lambda$, the wavelength *compresses* inside the medium:
   $ lambda' = lambda / mu $
-]
+]]
 
 == Snell's Law of Refraction
 For a light ray incident at angle $i$ in medium 1 ($mu_1$) and refracting at angle $r$ in medium 2 ($mu_2$):
@@ -130,8 +135,9 @@ $ x = (t sin(i - r)) / (cos r) $
 Where $t$ is the thickness of the slab.
 
 #figure(
-  image("assets/physics_ray_optics_refraction_tir_prism.png", width: 78%),
-  caption: [Refraction, Total Internal Reflection & Prism Dynamics: Snell's law geometry, apparent depth shift, critical angle conditions in optical fibres, and minimum deviation symmetry in triangular prisms.],
+  placement: auto,
+  image("assets/physics_ray_optics_refraction_tir_prism.svg", width: 100%),
+  caption: [Refraction at a surface, apparent depth, total internal reflection, and a prism at minimum deviation.],
 )
 
 = Total Internal Reflection (TIR) & Critical Angle
@@ -207,6 +213,12 @@ Combining with the object-image relation yields the *Gaussian Thin Lens Equation
 - *Convex (Converging) Lens:* Thicker at centre; $f > 0$; forms real inverted images for $u > f$ and virtual erect magnified images for $u < f$.
 - *Concave (Diverging) Lens:* Thinner at centre; $f < 0$; always forms virtual, erect, and diminished images between optical centre and focus ($0 < m < 1$).
 
+#figure(
+  placement: auto,
+  image("assets/physics_ray_optics_lens.svg", width: 100%),
+  caption: [Image formation by a convex lens (object beyond F) and a concave lens.],
+)
+
 == Power of a Lens & Combination in Contact
 The *power $P$* of a lens measures its ability to converge or diverge incident light:
 $ P = 1 / (f " (in metres)") = 100 / (f " (in cm)") $
@@ -235,11 +247,6 @@ $ (1/f_("liq")) / (1/f_("air")) = ((mu_g / mu_l - 1)) / (mu_g - 1) ==> f_("liq")
 == Lens Cutting Dynamics
 - *Cut Along Principal Axis (Longitudinal):* Radii $R_1, R_2$ and $(mu - 1)$ are unaltered. Focal length of each half remains *$f' = f$*, power remains *$P' = P$*, but aperture area is halved, so image *intensity is halved* ($I' = I / 2$).
 - *Cut Perpendicular to Principal Axis (Transverse):* An equiconvex lens ($R_1 = R, R_2 = -R$) has $1/f = (mu-1)(2/R)$. Each resulting plano-convex half has surfaces $R$ and $oo$, so $1/f' = (mu-1)(1/R) = 1/(2f)$. The focal length *doubles* ($f' = 2f$) and power is *halved* ($P' = P / 2$).
-
-#figure(
-  image("assets/physics_ray_optics_lenses_instruments.png", width: 78%),
-  caption: [Lensmaker's Formula & Optical Instruments: Biconvex lens curvature and focal convergence, compound microscope two-stage magnification relay, and astronomical vs Cassegrain reflecting telescopes.],
-)
 
 = Prisms, Minimum Deviation & Dispersion
 
@@ -314,6 +321,12 @@ Employs two coaxial convex lenses to achieve magnifications beyond the aberratio
 ]
 Where $L$ is the distance between the second focal point of the objective and the first focal point of the eyepiece.
 
+#figure(
+  placement: auto,
+  image("assets/physics_ray_optics_lenses_instruments.svg", width: 100%),
+  caption: [Ray paths in a compound microscope and an astronomical telescope.],
+)
+
 == Astronomical Refracting Telescope
 Designed to view distant astronomical objects ($u approx oo$):
 1. *Objective Lens:* Large focal length ($f_o$) and very large aperture to maximize light collection and diffraction resolution. Forms a *real, inverted, diminished intermediate image* at its focal plane $F_o$.
@@ -333,22 +346,14 @@ Modern astronomical observatories exclusively utilize reflecting telescopes with
 4. *Giant Light-Gathering Power:* High-diameter apertures ($D_a > 10" m"$) gather vast amounts of light ($I prop D_a^2$) and provide razor-sharp angular resolution:
    $ theta = (1.22 lambda) / D_a $
 
-#pagebreak()
-= Master Mindmap: Ray Optics & Optical Instruments
+#figure(
+  placement: auto,
+  image("assets/physics_ray_optics_mindmap.svg", width: 100%),
+  caption: [Whole-unit map of Ray Optics and Optical Instruments.],
+)
 
-#v(1em)
-#align(center)[
-  #figure(
-    image("assets/physics_ray_optics_mindmap.png", width: 70%),
-    caption: [Master Synthesis Mindmap: Structural framework of Unit 6 Ray Optics and Optical Instruments.],
-  )
-]
-
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Ray Optics & Optical Instruments Revision Cheatsheet")[
   - *Mirror Equation:* $1/v + 1/u = 1/f = 2/R$ | Magnification: $m = -v/u = f/(f-u)$.
@@ -374,12 +379,8 @@ Modern astronomical observatories exclusively utilize reflecting telescopes with
   6. *Prism Minimum Deviation Base-Parallel Trap:* The ray inside a prism travels parallel to the base *only* when the prism is equilateral or isosceles *and* operating at minimum deviation ($i = e$).
   7. *Telescope vs Microscope Objective Trap:* A telescope requires a *large* $f_o$ and large aperture for high $M$ and resolution; a microscope requires a *very small* $f_o$ to maximize linear magnification $m_o approx L/f_o$!
 ]
-#pagebreak()
-
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 
 #mcq(
@@ -414,7 +415,7 @@ Modern astronomical observatories exclusively utilize reflecting telescopes with
 #solution(
   2,
   [
-    For a convex mirror ($f > 0$), $1/v = 1/f + 1/|u| > 1/f ==> 0 < v < f$ for all real object distances $u < 0$. The image is always virtual, erect, and diminished.
+    For a convex mirror ($f > 0$), $1/v = 1/f + 1/abs(u) > 1/f ==> 0 < v < f$ for all real object distances $u < 0$. The image is always virtual, erect, and diminished.
   ],
   answer: [B],
 )
@@ -475,7 +476,6 @@ Modern astronomical observatories exclusively utilize reflecting telescopes with
   answer: [A],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -569,7 +569,6 @@ Modern astronomical observatories exclusively utilize reflecting telescopes with
   answer: [B],
 )
 
-#pagebreak()
 
 #mcq(
   11,

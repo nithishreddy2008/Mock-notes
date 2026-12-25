@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 348" width="490" height="348">
+<path d="M245.00 48.00 L245.00 295.15" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 102.10 L233.00 102.10" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="66.0" width="232.0" height="72.2" rx="8" fill="white" stroke="#1F5EFF" stroke-width="1.4"/>
+<text x="11.00" y="85.00" font-family="Arial" font-size="13.50" fill="#1F5EFF" font-weight="700" xml:space="preserve">1. Variables</text>
+<ellipse cx="14.00" cy="100.00" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Name what you choose: x and y</text>
+<ellipse cx="14.00" cy="118.10" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Always add </text>
+<text x="87.62" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">x ≥ 0, y ≥ 0</text>
+<path d="M245.00 102.10 L257.00 102.10" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="66.0" width="232.0" height="72.2" rx="8" fill="white" stroke="#6D28D9" stroke-width="1.4"/>
+<text x="268.00" y="85.00" font-family="Arial" font-size="13.50" fill="#6D28D9" font-weight="700" xml:space="preserve">2. Feasible region</text>
+<ellipse cx="271.00" cy="100.00" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Common part of all constraints</text>
+<ellipse cx="271.00" cy="118.10" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Test the origin to pick the side</text>
+<path d="M245.00 194.10 L233.00 194.10" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="150.2" width="232.0" height="87.8" rx="8" fill="white" stroke="#0B7A6C" stroke-width="1.4"/>
+<text x="11.00" y="169.20" font-family="Arial" font-size="13.50" fill="#0B7A6C" font-weight="700" xml:space="preserve">3. Objective</text>
+<ellipse cx="14.00" cy="184.20" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="188.20" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">Z = ax + by</text>
+<text x="85.10" y="188.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, maximise or minimise</text>
+<ellipse cx="14.00" cy="202.30" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="206.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Must be linear: no x</text>
+<text x="127.76" y="201.98" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">2</text>
+<text x="132.82" y="206.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> or xy</text>
+<path d="M245.00 194.10 L257.00 194.10" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="150.2" width="232.0" height="87.8" rx="8" fill="white" stroke="#15803D" stroke-width="1.4"/>
+<text x="268.00" y="169.20" font-family="Arial" font-size="13.50" fill="#15803D" font-weight="700" xml:space="preserve">4. Corner points</text>
+<ellipse cx="271.00" cy="184.20" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="188.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Find Z at </text>
+<text x="330.70" y="188.20" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">every corner</text>
+<ellipse cx="271.00" cy="202.30" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="206.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Bounded: maximum and minimum</text>
+<text x="280.00" y="221.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">exist</text>
+<path d="M245.00 295.15 L233.00 295.15" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="250.0" width="232.0" height="90.3" rx="8" fill="white" stroke="#C2500A" stroke-width="1.4"/>
+<text x="11.00" y="269.00" font-family="Arial" font-size="13.50" fill="#C2500A" font-weight="700" xml:space="preserve">5. Constraints</text>
+<ellipse cx="14.00" cy="284.00" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="288.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">“At most”, “available”: ≤</text>
+<ellipse cx="14.00" cy="302.10" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="306.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">“At least”, “minimum”: ≥</text>
+<path d="M245.00 295.15 L257.00 295.15" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="250.0" width="232.0" height="90.3" rx="8" fill="white" stroke="#C81E1E" stroke-width="1.4"/>
+<text x="268.00" y="269.00" font-family="Arial" font-size="13.50" fill="#C81E1E" font-weight="700" xml:space="preserve">6. Special cases</text>
+<ellipse cx="271.00" cy="284.00" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="288.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Unbounded: do the half-plane test</text>
+<ellipse cx="271.00" cy="302.10" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="306.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Z </text>
+<text x="290.68" y="306.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">∥</text>
+<text x="299.68" y="306.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> edge: infinitely many optima</text>
+<ellipse cx="271.00" cy="320.20" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="324.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">No common region: infeasible</text>
+<ellipse cx="245.00" cy="102.10" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="194.10" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="295.15" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<rect x="110.3" y="1.0" width="269.4" height="49.0" rx="8" fill="#071A4D" stroke="#071A4D" stroke-width="1"/>
+<text x="161.87" y="22.00" font-family="Arial" font-size="17.00" fill="white" font-weight="700" xml:space="preserve">Linear Programming</text>
+<text x="132.29" y="40.00" font-family="Arial" font-size="12.00" fill="#B8FF34" xml:space="preserve">COMEDK UGET · Mathematics · Class 12</text>
+</svg>

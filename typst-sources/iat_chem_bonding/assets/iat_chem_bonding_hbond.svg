@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 236" width="490" height="236">
+<rect x="0.5" y="0.5" width="238.0" height="235.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="21.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">Intermolecular: water</text>
+<rect x="251.5" y="0.5" width="238.0" height="235.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="263.00" y="21.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">Intramolecular: o-nitrophenol</text>
+<path d="M101.25 86.17 L129.93 96.79" fill="none" stroke="#6D28D9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M163.66 149.43 L171.43 173.71" fill="none" stroke="#6D28D9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M52.00 68.00 L28.00 96.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.00 68.00 L90.00 82.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="28.00" cy="96.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="23.68" y="100.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="90.00" cy="82.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="85.68" y="86.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="52.00" cy="68.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="47.32" y="72.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<path d="M144.00 102.00 L178.00 80.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144.00 102.00 L160.00 138.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="178.00" cy="80.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="173.68" y="84.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="160.00" cy="138.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="155.68" y="142.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="144.00" cy="102.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="139.32" y="106.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<path d="M176.00 188.00 L206.00 166.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.00 188.00 L206.00 208.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="206.00" cy="166.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="201.68" y="170.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="206.00" cy="208.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="201.68" y="212.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="176.00" cy="188.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="171.32" y="192.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<text x="16.00" y="166.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">Molecules associate:</text>
+<text x="16.00" y="183.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">higher boiling point</text>
+<text x="14.00" y="224.00" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">Dotted line: hydrogen bond</text>
+<path d="M317.00 82.00 L346.44 99.00 L346.44 133.00 L317.00 150.00 L287.56 133.00 L287.56 99.00 Z" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317.00 88.80 L340.56 102.40" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340.56 129.60 L317.00 143.20" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M293.44 129.60 L293.44 102.40" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M346.44 99.00 L387.00 72.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M387.00 72.00 L423.00 90.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M346.44 133.00 L387.00 156.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M387.00 156.00 L427.00 142.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389.60 156.00 L389.60 196.00" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384.40 156.00 L384.40 196.00" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423.92 101.96 L425.85 127.04" fill="none" stroke="#6D28D9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<ellipse cx="387.00" cy="72.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="382.32" y="76.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<ellipse cx="423.00" cy="90.00" rx="10.00" ry="10.00" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="418.68" y="94.30" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="387.00" cy="156.00" rx="13.00" ry="13.00" fill="white" stroke="#1F5EFF" stroke-width="1.6"/>
+<text x="382.68" y="160.30" font-family="Arial" font-size="12.00" fill="#1F5EFF" font-weight="700" xml:space="preserve">N</text>
+<ellipse cx="427.00" cy="142.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="422.32" y="146.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<ellipse cx="387.00" cy="196.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="382.32" y="200.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<text x="362.90" y="174.00" font-family="Arial" font-size="14.00" fill="#1F5EFF" font-weight="700" xml:space="preserve">+</text>
+<text x="443.61" y="147.00" font-family="Arial" font-size="15.00" fill="#C81E1E" font-weight="700" xml:space="preserve">−</text>
+<text x="263.00" y="186.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">No association:</text>
+<text x="263.00" y="203.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">more volatile than</text>
+<text x="263.00" y="220.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">p-nitrophenol</text>
+</svg>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 420" width="490" height="420">
+<rect x="0.5" y="0.5" width="238.0" height="262.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="251.5" y="0.5" width="238.0" height="262.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="21.00" font-family="Arial" font-size="14.00" fill="#15803D" font-weight="700" xml:space="preserve">Plant cell</text>
+<text x="263.00" y="21.00" font-family="Arial" font-size="14.00" fill="#C2500A" font-weight="700" xml:space="preserve">Animal cell</text>
+<rect x="14.0" y="36.0" width="210.0" height="212.0" rx="12" fill="#D9EBC8" stroke="#15803D" stroke-width="1.6"/>
+<rect x="21.0" y="43.0" width="196.0" height="198.0" rx="9" fill="#F6FBF0" stroke="#B7791F" stroke-width="1.6"/>
+<rect x="92.0" y="92.0" width="92.0" height="100.0" rx="26" fill="#D6ECFB" stroke="#0284C7" stroke-width="1.6"/>
+<ellipse cx="76.00" cy="70.00" rx="23.00" ry="23.00" fill="#DDE6FF" stroke="#1F5EFF" stroke-width="2.6"/>
+<ellipse cx="81.00" cy="67.00" rx="7.00" ry="7.00" fill="#8FA9F5" stroke="none" stroke-width="0"/>
+<path d="M47 55 q-7 15 0 30" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 57 q-7 13 0 26" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M35 59 q-7 11 0 22" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="40.00" cy="63.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="39.00" cy="70.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="40.00" cy="77.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="34.00" cy="63.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="33.00" cy="70.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="34.00" cy="77.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="28.00" cy="63.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="27.00" cy="70.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="28.00" cy="77.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<path d="M124 58 q16 7 32 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 63 q14 7 28 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128 68 q12 7 24 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 73 q10 7 20 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="160.00" cy="62.00" rx="2.60" ry="2.60" fill="#E9DDFF" stroke="#6D28D9" stroke-width="1.2"/>
+<ellipse cx="157.00" cy="71.00" rx="2.60" ry="2.60" fill="#E9DDFF" stroke="#6D28D9" stroke-width="1.2"/>
+<ellipse cx="56.00" cy="218.00" rx="17.00" ry="9.00" fill="#FFD9C2" stroke="#C2500A" stroke-width="1.5" transform="rotate(12 56.00 218.00)"/>
+<path d="M44.26 215.51 L49.21 211.45 L51.05 222.06 L57.04 213.11 L58.87 223.72 L64.86 214.77 L67.74 220.49" fill="none" stroke="#C2500A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="56.00" cy="150.00" rx="18.00" ry="10.00" fill="#CDEFCB" stroke="#15803D" stroke-width="1.6"/>
+<rect x="45.4" y="145.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="53.4" y="145.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="61.4" y="145.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<ellipse cx="196.00" cy="208.00" rx="18.00" ry="10.00" fill="#CDEFCB" stroke="#15803D" stroke-width="1.6"/>
+<rect x="185.4" y="203.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="193.4" y="203.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="201.4" y="203.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<ellipse cx="192.00" cy="74.00" rx="18.00" ry="10.00" fill="#CDEFCB" stroke="#15803D" stroke-width="1.6"/>
+<rect x="181.4" y="69.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="189.4" y="69.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="197.4" y="69.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<ellipse cx="150.00" cy="218.00" rx="17.00" ry="9.00" fill="#FFD9C2" stroke="#C2500A" stroke-width="1.5" transform="rotate(-8 150.00 218.00)"/>
+<path d="M138.12 219.67 L141.38 214.16 L146.73 223.51 L149.30 213.05 L154.66 222.39 L157.23 211.94 L161.88 216.33" fill="none" stroke="#C2500A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="102.00" cy="216.00" rx="18.00" ry="10.00" fill="#CDEFCB" stroke="#15803D" stroke-width="1.6"/>
+<rect x="91.4" y="211.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="99.4" y="211.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<rect x="107.4" y="211.0" width="5.2" height="10.0" rx="1" fill="#15803D" stroke="none" stroke-width="0"/>
+<ellipse cx="17.00" cy="118.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="13.67" y="122.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">1</text>
+<ellipse cx="24.00" cy="180.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="20.67" y="184.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">2</text>
+<ellipse cx="138.00" cy="142.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="134.67" y="146.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">3</text>
+<ellipse cx="56.00" cy="134.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="52.67" y="138.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">4</text>
+<ellipse cx="88.00" cy="54.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="84.67" y="58.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">5</text>
+<ellipse cx="44.00" cy="102.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="40.67" y="106.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">6</text>
+<ellipse cx="168.00" cy="54.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="164.67" y="58.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">7</text>
+<ellipse cx="150.00" cy="234.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="146.67" y="238.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">8</text>
+<path d="M475.00 143.00 L474.81 153.81 L473.44 164.47 L470.87 174.87 L467.09 184.88 L462.15 194.40 L456.10 203.35 L449.04 211.65 L441.08 219.24 L432.36 226.06 L423.00 232.02 L413.14 237.06 L402.91 241.08 L392.41 244.02 L381.75 245.81 L371.00 246.41 L360.25 245.81 L349.59 244.02 L339.09 241.08 L328.86 237.06 L319.00 232.02 L309.64 226.06 L300.92 219.24 L292.96 211.65 L285.90 203.35 L279.85 194.40 L274.91 184.88 L271.13 174.87 L268.56 164.47 L267.19 153.81 L267.00 143.00 L267.95 132.19 L269.99 121.53 L273.05 111.13 L277.08 101.12 L282.01 91.60 L287.82 82.65 L294.46 74.35 L301.90 66.76 L310.10 59.94 L319.00 53.98 L328.54 48.94 L338.64 44.92 L349.17 41.98 L360.00 40.19 L371.00 39.59 L382.00 40.19 L392.83 41.98 L403.36 44.92 L413.46 48.94 L423.00 53.98 L431.90 59.94 L440.10 66.76 L447.54 74.35 L454.18 82.65 L459.99 91.60 L464.92 101.12 L468.95 111.13 L472.01 121.53 L474.05 132.19 Z" fill="#FFF7EC" stroke="#B7791F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="366.00" cy="142.00" rx="29.00" ry="29.00" fill="#DDE6FF" stroke="#1F5EFF" stroke-width="2.6"/>
+<ellipse cx="371.00" cy="139.00" rx="7.00" ry="7.00" fill="#8FA9F5" stroke="none" stroke-width="0"/>
+<path d="M331 127 q-7 15 0 30" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 129 q-7 13 0 26" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319 131 q-7 11 0 22" fill="none" stroke="#1F5EFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="324.00" cy="135.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="323.00" cy="142.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="324.00" cy="149.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="318.00" cy="135.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="317.00" cy="142.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="318.00" cy="149.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="312.00" cy="135.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="311.00" cy="142.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<ellipse cx="312.00" cy="149.00" rx="1.50" ry="1.50" fill="#7C2D12" stroke="none" stroke-width="0"/>
+<path d="M398 84 q16 7 32 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400 89 q14 7 28 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 94 q12 7 24 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M404 99 q10 7 20 0" fill="none" stroke="#6D28D9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="434.00" cy="88.00" rx="2.60" ry="2.60" fill="#E9DDFF" stroke="#6D28D9" stroke-width="1.2"/>
+<ellipse cx="431.00" cy="97.00" rx="2.60" ry="2.60" fill="#E9DDFF" stroke="#6D28D9" stroke-width="1.2"/>
+<ellipse cx="330.00" cy="82.00" rx="17.00" ry="9.00" fill="#FFD9C2" stroke="#C2500A" stroke-width="1.5" transform="rotate(-20 330.00 82.00)"/>
+<path d="M318.72 86.10 L320.77 80.04 L327.95 88.07 L328.29 77.30 L335.47 85.33 L335.81 74.57 L341.28 77.90" fill="none" stroke="#C2500A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="408.00" cy="212.00" rx="17.00" ry="9.00" fill="#FFD9C2" stroke="#C2500A" stroke-width="1.5" transform="rotate(15 408.00 212.00)"/>
+<path d="M396.41 208.89 L401.57 205.10 L402.84 215.79 L409.29 207.17 L410.57 217.86 L417.02 209.24 L419.59 215.11" fill="none" stroke="#C2500A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="312.00" cy="190.00" rx="17.00" ry="9.00" fill="#FFD9C2" stroke="#C2500A" stroke-width="1.5" transform="rotate(30 312.00 190.00)"/>
+<path d="M301.61 184.00 L307.57 181.67 L306.04 192.33 L314.50 185.67 L312.96 196.33 L321.43 189.67 L322.39 196.00" fill="none" stroke="#C2500A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="420.0" y="156.0" width="7.0" height="16.0" rx="1" fill="#FFE08A" stroke="#92710C" stroke-width="1.4"/>
+<rect x="431.0" y="166.0" width="16.0" height="7.0" rx="1" fill="#FFE08A" stroke="#92710C" stroke-width="1.4"/>
+<ellipse cx="362.00" cy="206.00" rx="7.50" ry="7.50" fill="#F9C6D0" stroke="#C81E1E" stroke-width="1.4"/>
+<ellipse cx="440.00" cy="130.00" rx="7.50" ry="7.50" fill="#F9C6D0" stroke="#C81E1E" stroke-width="1.4"/>
+<ellipse cx="352.00" cy="70.00" rx="7.50" ry="7.50" fill="#F9C6D0" stroke="#C81E1E" stroke-width="1.4"/>
+<ellipse cx="270.00" cy="136.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="266.67" y="140.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">2</text>
+<ellipse cx="384.00" cy="124.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="380.67" y="128.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">5</text>
+<ellipse cx="312.00" cy="146.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="308.67" y="150.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">6</text>
+<ellipse cx="440.00" cy="80.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="436.67" y="84.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">7</text>
+<ellipse cx="330.00" cy="64.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="326.67" y="68.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">8</text>
+<ellipse cx="440.00" cy="186.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="436.67" y="190.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">9</text>
+<ellipse cx="362.00" cy="222.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="355.34" y="226.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">10</text>
+<ellipse cx="14.00" cy="286.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="10.67" y="290.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">1</text>
+<text x="30.00" y="290.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Cell wall</text>
+<text x="82.38" y="290.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">plant only</text>
+<ellipse cx="14.00" cy="310.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="10.67" y="314.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">2</text>
+<text x="30.00" y="314.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Plasma membrane</text>
+<ellipse cx="14.00" cy="334.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="10.67" y="338.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">3</text>
+<text x="30.00" y="338.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Large central vacuole</text>
+<text x="155.44" y="338.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">plant only</text>
+<ellipse cx="14.00" cy="358.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="10.67" y="362.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">4</text>
+<text x="30.00" y="362.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Chloroplast (plastid)</text>
+<text x="147.06" y="362.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">plant only</text>
+<ellipse cx="14.00" cy="382.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="10.67" y="386.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">5</text>
+<text x="30.00" y="386.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Nucleus and nucleolus</text>
+<ellipse cx="265.00" cy="286.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="261.67" y="290.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">6</text>
+<text x="281.00" y="290.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Endoplasmic reticulum</text>
+<ellipse cx="265.00" cy="310.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="261.67" y="314.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">7</text>
+<text x="281.00" y="314.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Golgi apparatus</text>
+<ellipse cx="265.00" cy="334.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="261.67" y="338.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">8</text>
+<text x="281.00" y="338.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Mitochondrion</text>
+<ellipse cx="265.00" cy="358.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="261.67" y="362.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">9</text>
+<text x="281.00" y="362.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Centrioles</text>
+<text x="343.19" y="362.50" font-family="Arial" font-size="12.00" fill="#C2500A" font-weight="700" xml:space="preserve">animal only</text>
+<ellipse cx="265.00" cy="382.00" rx="8.50" ry="8.50" fill="#071A4D" stroke="white" stroke-width="1"/>
+<text x="258.34" y="386.20" font-family="Arial" font-size="12.00" fill="white" font-weight="700" xml:space="preserve">10</text>
+<text x="281.00" y="386.50" font-family="Arial" font-size="12.50" fill="#1B2333" xml:space="preserve">Lysosome</text>
+<text x="22.40" y="412.00" font-family="Arial" font-size="11.50" fill="#475569" xml:space="preserve">Centrioles are absent in almost all plant cells. Lysosome labelled in the animal cell only.</text>
+</svg>

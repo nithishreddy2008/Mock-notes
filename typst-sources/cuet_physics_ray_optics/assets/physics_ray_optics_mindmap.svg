@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 454" width="490" height="454">
+<path d="M245.00 48.00 L245.00 384.40" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 128.00 L233.00 128.00" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="66.0" width="232.0" height="124.0" rx="8" fill="white" stroke="#1F5EFF" stroke-width="1.4"/>
+<text x="11.00" y="85.00" font-family="Arial" font-size="13.50" fill="#1F5EFF" font-weight="700" xml:space="preserve">1. Spherical mirrors</text>
+<ellipse cx="14.00" cy="100.00" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">1/v + 1/u = 1/f = 2/R</text>
+<ellipse cx="14.00" cy="118.10" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">m = −v/u = h′/h</text>
+<ellipse cx="14.00" cy="136.20" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="140.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Real image: m negative, inverted</text>
+<ellipse cx="14.00" cy="154.30" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="158.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Convex mirror: always virtual, erect,</text>
+<text x="23.00" y="173.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">smaller</text>
+<path d="M245.00 128.00 L257.00 128.00" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="66.0" width="232.0" height="124.0" rx="8" fill="white" stroke="#6D28D9" stroke-width="1.4"/>
+<text x="268.00" y="85.00" font-family="Arial" font-size="13.50" fill="#6D28D9" font-weight="700" xml:space="preserve">2. Thin lenses</text>
+<ellipse cx="271.00" cy="100.00" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">1/v − 1/u = 1/f</text>
+<text x="355.54" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, m = v/u</text>
+<ellipse cx="271.00" cy="118.10" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">1/f = (μ − 1)(1/R</text>
+<text x="365.14" y="124.74" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">1</text>
+<text x="370.20" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> − 1/R</text>
+<text x="402.60" y="124.74" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">2</text>
+<text x="407.66" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">)</text>
+<ellipse cx="271.00" cy="136.20" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="140.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">P = 1/f in metres; P = P</text>
+<text x="404.25" y="142.84" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">1</text>
+<text x="409.31" y="140.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> + P</text>
+<text x="431.03" y="142.84" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">2</text>
+<ellipse cx="271.00" cy="154.30" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="158.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Glass lens in water: f becomes 4</text>
+<text x="280.00" y="173.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">times</text>
+<path d="M245.00 256.20 L233.00 256.20" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="202.0" width="232.0" height="108.4" rx="8" fill="white" stroke="#0B7A6C" stroke-width="1.4"/>
+<text x="11.00" y="221.00" font-family="Arial" font-size="13.50" fill="#0B7A6C" font-weight="700" xml:space="preserve">3. Refraction</text>
+<ellipse cx="14.00" cy="236.00" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">μ</text>
+<text x="30.32" y="242.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">1</text>
+<text x="35.38" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve"> sin i = μ</text>
+<text x="83.86" y="242.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">2</text>
+<text x="88.92" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve"> sin r</text>
+<ellipse cx="14.00" cy="254.10" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="258.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Frequency stays the same; λ′ = λ/μ</text>
+<ellipse cx="14.00" cy="272.20" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="276.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Apparent depth d′ = d/μ</text>
+<ellipse cx="14.00" cy="290.30" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="294.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Normal shift = d(1 − 1/μ)</text>
+<path d="M245.00 256.20 L257.00 256.20" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="202.0" width="232.0" height="108.4" rx="8" fill="white" stroke="#15803D" stroke-width="1.4"/>
+<text x="268.00" y="221.00" font-family="Arial" font-size="13.50" fill="#15803D" font-weight="700" xml:space="preserve">4. Prism and dispersion</text>
+<ellipse cx="271.00" cy="236.00" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">A = r</text>
+<text x="305.73" y="242.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">1</text>
+<text x="310.79" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> + r</text>
+<text x="328.55" y="242.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">2</text>
+<text x="333.61" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, δ = i + e − A</text>
+<ellipse cx="271.00" cy="254.10" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="258.10" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">μ = sin[(A + δ</text>
+<text x="356.07" y="260.74" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">m</text>
+<text x="364.19" y="258.10" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">)/2] / sin(A/2)</text>
+<ellipse cx="271.00" cy="272.20" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="276.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Thin prism: δ = (μ − 1)A</text>
+<ellipse cx="271.00" cy="290.30" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="294.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Violet bends most, red least</text>
+<path d="M245.00 384.40 L233.00 384.40" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="322.4" width="232.0" height="124.0" rx="8" fill="white" stroke="#C2500A" stroke-width="1.4"/>
+<text x="11.00" y="341.40" font-family="Arial" font-size="13.50" fill="#C2500A" font-weight="700" xml:space="preserve">5. Total internal reflection</text>
+<ellipse cx="14.00" cy="356.40" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="360.40" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Denser to rarer medium, </text>
+<text x="156.50" y="360.40" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">i &gt; θ</text>
+<text x="180.08" y="363.04" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">c</text>
+<ellipse cx="14.00" cy="374.50" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">sin θ</text>
+<text x="48.32" y="381.14" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">c</text>
+<text x="52.88" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> = 1/μ</text>
+<ellipse cx="14.00" cy="392.60" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Glass 42°, water 48.6°, diamond</text>
+<text x="23.00" y="412.20" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">24.4°</text>
+<ellipse cx="14.00" cy="426.30" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="430.30" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Optical fibres, prisms, mirage</text>
+<path d="M245.00 384.40 L257.00 384.40" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="322.4" width="232.0" height="124.0" rx="8" fill="white" stroke="#C81E1E" stroke-width="1.4"/>
+<text x="268.00" y="341.40" font-family="Arial" font-size="13.50" fill="#C81E1E" font-weight="700" xml:space="preserve">6. Optical instruments</text>
+<ellipse cx="271.00" cy="356.40" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="360.40" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Simple microscope: M = 1 + D/f</text>
+<ellipse cx="271.00" cy="374.50" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Compound: </text>
+<text x="345.34" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">M = −(L/f</text>
+<text x="394.84" y="381.14" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">o</text>
+<text x="400.40" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">)(D/f</text>
+<text x="424.46" y="381.14" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">e</text>
+<text x="429.52" y="378.50" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">)</text>
+<ellipse cx="271.00" cy="392.60" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Telescope: </text>
+<text x="341.96" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">M = −f</text>
+<text x="376.76" y="399.24" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">o</text>
+<text x="382.32" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">/f</text>
+<text x="389.70" y="399.24" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">e</text>
+<text x="394.76" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, L = f</text>
+<text x="425.24" y="399.24" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">o</text>
+<text x="430.30" y="396.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> + f</text>
+<text x="447.40" y="399.24" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">e</text>
+<ellipse cx="271.00" cy="410.70" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="414.70" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Reflecting type: no colour error</text>
+<ellipse cx="245.00" cy="128.00" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="256.20" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="384.40" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<rect x="78.8" y="1.0" width="332.3" height="49.0" rx="8" fill="#071A4D" stroke="#071A4D" stroke-width="1"/>
+<text x="100.84" y="22.00" font-family="Arial" font-size="17.00" fill="white" font-weight="700" xml:space="preserve">Ray Optics and Optical Instruments</text>
+<text x="174.68" y="40.00" font-family="Arial" font-size="12.00" fill="#B8FF34" xml:space="preserve">CUET UG Physics · Unit 6</text>
+</svg>

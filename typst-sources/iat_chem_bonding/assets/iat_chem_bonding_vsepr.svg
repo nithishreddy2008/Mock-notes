@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 660" width="490" height="660">
+<rect x="0.5" y="0.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M68.50 54.00 L49.02 54.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.50 54.00 L109.98 54.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="39.02" cy="54.00" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="33.02" y="58.30" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="119.98" cy="54.00" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="113.98" y="58.30" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="79.50" cy="54.00" rx="13.00" ry="13.00" fill="white" stroke="#6D28D9" stroke-width="1.6"/>
+<text x="71.85" y="58.30" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">Be</text>
+<text x="60.00" y="118.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Linear</text>
+<text x="46.28" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">BeCl</text>
+<text x="73.58" y="135.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">2</text>
+<text x="78.64" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 2 bp</text>
+<text x="57.42" y="149.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp, 180°</text>
+<rect x="166.0" y="0.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M245.00 43.00 L245.00 27.20" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.39 59.74 L269.59 69.03" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.61 59.74 L220.41 69.03" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="245.00" cy="17.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="241.34" y="21.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="278.12" cy="74.24" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="274.46" y="78.54" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="211.88" cy="74.24" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="208.22" y="78.54" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="245.00" cy="54.00" rx="13.00" ry="13.00" fill="white" stroke="#6D28D9" stroke-width="1.6"/>
+<text x="240.68" y="58.30" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">B</text>
+<text x="198.04" y="118.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Trigonal planar</text>
+<text x="217.45" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">BF</text>
+<text x="233.41" y="135.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">3</text>
+<text x="238.47" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 3 bp</text>
+<text x="220.39" y="149.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="233.05" y="145.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="238.11" y="149.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, 120°</text>
+<rect x="331.5" y="0.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M402.47 61.95 L387.27 71.24" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399.76 57.52 L384.56 66.81" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M421.24 57.52 L436.44 66.81" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M418.53 61.95 L433.73 71.24" fill="none" stroke="#1B2333" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="410.50" cy="30.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-90.0 410.50 30.00)"/>
+<ellipse cx="407.10" cy="30.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="413.90" cy="30.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="377.38" cy="74.24" rx="11.50" ry="11.50" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="372.70" y="78.54" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<ellipse cx="443.62" cy="74.24" rx="11.50" ry="11.50" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="438.94" y="78.54" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<ellipse cx="410.50" cy="54.00" rx="13.00" ry="13.00" fill="white" stroke="#A16207" stroke-width="1.6"/>
+<text x="406.51" y="58.30" font-family="Arial" font-size="12.00" fill="#A16207" font-weight="700" xml:space="preserve">S</text>
+<text x="396.07" y="118.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Bent</text>
+<text x="365.73" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">SO</text>
+<text x="383.07" y="135.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">2</text>
+<text x="388.13" y="133.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 2 bp + 1 lp</text>
+<text x="368.58" y="149.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="381.24" y="145.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="386.30" y="149.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, below 120°</text>
+<rect x="0.5" y="161.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M93.24 219.03 L93.70 216.85" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94.72 219.91 L95.41 216.65" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96.21 220.79 L97.13 216.44" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97.70 221.67 L98.84 216.23" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99.18 222.55 L100.56 216.03" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100.67 223.43 L102.27 215.82" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102.16 224.31 L103.99 215.61" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.64 225.19 L105.70 215.41" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.50 204.00 L79.50 188.20" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M69.09 218.56 L54.00 223.72" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.81 225.49 L82.76 241.93 L92.30 238.92 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="79.50" cy="178.20" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="75.18" y="182.50" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="44.54" cy="226.96" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="40.22" y="231.26" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="90.54" cy="249.96" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="86.22" y="254.26" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="114.46" cy="222.36" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="110.14" y="226.66" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="79.50" cy="215.00" rx="13.00" ry="13.00" fill="white" stroke="#334155" stroke-width="1.6"/>
+<text x="75.18" y="219.30" font-family="Arial" font-size="12.00" fill="#334155" font-weight="700" xml:space="preserve">C</text>
+<text x="44.12" y="279.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Tetrahedral</text>
+<text x="51.29" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">CH</text>
+<text x="68.57" y="296.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">4</text>
+<text x="73.63" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 4 bp</text>
+<text x="49.88" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="62.54" y="306.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="67.60" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, 109.5°</text>
+<rect x="166.0" y="161.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M258.68 219.38 L259.19 217.22" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.16 220.30 L260.93 217.06" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.65 221.23 L262.67 216.90" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.13 222.15 L264.41 216.74" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M264.62 223.07 L266.16 216.58" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266.11 224.00 L267.90 216.43" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M267.59 224.92 L269.64 216.27" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269.08 225.84 L271.38 216.11" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234.68 218.80 L219.42 224.42" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248.31 225.49 L248.26 241.93 L257.80 238.92 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="245.00" cy="191.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-90.0 245.00 191.00)"/>
+<ellipse cx="241.60" cy="191.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="248.40" cy="191.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="210.04" cy="227.88" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="205.72" y="232.18" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="256.04" cy="249.96" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="251.72" y="254.26" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="279.96" cy="223.28" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="275.64" y="227.58" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="245.00" cy="215.00" rx="13.00" ry="13.00" fill="white" stroke="#1F5EFF" stroke-width="1.6"/>
+<text x="240.68" y="219.30" font-family="Arial" font-size="12.00" fill="#1F5EFF" font-weight="700" xml:space="preserve">N</text>
+<text x="186.83" y="279.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Trigonal pyramidal</text>
+<text x="200.26" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">NH</text>
+<text x="217.54" y="296.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">3</text>
+<text x="222.60" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 3 bp + 1 lp</text>
+<text x="220.39" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="233.05" y="306.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="238.11" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, 107°</text>
+<rect x="331.5" y="161.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M401.76 221.68 L387.16 232.85" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M419.24 221.68 L433.84 232.85" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="395.57" cy="196.21" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-128.48019824834302 395.57 196.21)"/>
+<ellipse cx="392.90" cy="198.33" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="398.23" cy="194.10" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="425.43" cy="196.21" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-51.519801751656985 425.43 196.21)"/>
+<ellipse cx="422.77" cy="194.10" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="428.10" cy="198.33" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="379.22" cy="238.92" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="374.90" y="243.22" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="441.78" cy="238.92" rx="11.50" ry="11.50" fill="white" stroke="#64748B" stroke-width="1.6"/>
+<text x="437.46" y="243.22" font-family="Arial" font-size="12.00" fill="#64748B" font-weight="700" xml:space="preserve">H</text>
+<ellipse cx="410.50" cy="215.00" rx="13.00" ry="13.00" fill="white" stroke="#C81E1E" stroke-width="1.6"/>
+<text x="405.82" y="219.30" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">O</text>
+<text x="385.57" y="279.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Bent (V)</text>
+<text x="365.40" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">H</text>
+<text x="374.04" y="296.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">2</text>
+<text x="379.10" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">O</text>
+<text x="388.46" y="294.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 2 bp + 2 lp</text>
+<text x="380.88" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="393.54" y="306.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="398.60" y="310.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, 104.5°</text>
+<rect x="0.5" y="322.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M92.61 370.69 L91.62 368.70" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94.25 370.49 L92.76 367.51" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95.89 370.29 L93.90 366.32" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97.52 370.09 L95.04 365.12" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99.16 369.90 L96.18 363.93" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100.80 369.70 L97.32 362.74" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102.43 369.50 L98.46 361.55" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.07 369.30 L99.60 360.36" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.50 365.00 L79.50 347.36" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.50 387.00 L79.50 404.64" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68.50 376.00 L50.86 376.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.10 381.37 L99.61 392.97 L104.49 384.24 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="79.50" cy="337.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="73.50" y="341.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="79.50" cy="414.64" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="73.50" y="418.94" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="40.86" cy="376.00" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="34.86" y="380.30" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="110.78" cy="393.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="104.78" y="397.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="110.78" cy="360.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="104.78" y="364.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<ellipse cx="79.50" cy="376.00" rx="13.00" ry="13.00" fill="white" stroke="#C2500A" stroke-width="1.6"/>
+<text x="75.51" y="380.30" font-family="Arial" font-size="12.00" fill="#C2500A" font-weight="700" xml:space="preserve">P</text>
+<text x="15.55" y="440.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Trigonal bipyramidal</text>
+<text x="49.94" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">PCl</text>
+<text x="69.92" y="457.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">5</text>
+<text x="74.98" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 5 bp</text>
+<text x="29.15" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="41.81" y="467.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="46.87" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d, 120° and 90°</text>
+<rect x="166.0" y="322.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M258.11 370.69 L257.12 368.70" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259.75 370.49 L258.26 367.51" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.39 370.29 L259.40 366.32" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.02 370.09 L260.54 365.12" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M264.66 369.90 L261.68 363.93" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266.30 369.70 L262.82 362.74" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M267.93 369.50 L263.96 361.55" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269.57 369.30 L265.10 360.36" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 365.00 L245.00 347.36" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 387.00 L245.00 404.64" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.60 381.37 L265.11 392.97 L269.99 384.24 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="221.00" cy="376.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(180.0 221.00 376.00)"/>
+<ellipse cx="221.00" cy="379.40" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="221.00" cy="372.60" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="337.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="241.34" y="341.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="245.00" cy="414.64" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="241.34" y="418.94" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="276.28" cy="393.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="272.62" y="397.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="276.28" cy="360.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="272.62" y="364.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="245.00" cy="376.00" rx="13.00" ry="13.00" fill="white" stroke="#A16207" stroke-width="1.6"/>
+<text x="241.01" y="380.30" font-family="Arial" font-size="12.00" fill="#A16207" font-weight="700" xml:space="preserve">S</text>
+<text x="219.00" y="440.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">See-saw</text>
+<text x="201.25" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">SF</text>
+<text x="216.55" y="457.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">4</text>
+<text x="221.61" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 4 bp + 1 lp</text>
+<text x="232.81" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="245.47" y="467.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="250.53" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d</text>
+<rect x="331.5" y="322.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M410.50 365.00 L410.50 347.36" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.50 387.00 L410.50 404.64" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M421.50 376.00 L439.14 376.00" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="391.30" cy="361.60" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-143.13010235415598 391.30 361.60)"/>
+<ellipse cx="389.26" cy="364.32" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="393.34" cy="358.88" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="391.30" cy="390.40" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(143.13010235415598 391.30 390.40)"/>
+<ellipse cx="393.34" cy="393.12" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="389.26" cy="387.68" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="410.50" cy="337.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="406.84" y="341.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="410.50" cy="414.64" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="406.84" y="418.94" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="449.14" cy="376.00" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="445.48" y="380.30" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="410.50" cy="376.00" rx="13.00" ry="13.00" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="404.50" y="380.30" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Cl</text>
+<text x="381.65" y="440.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">T-shaped</text>
+<text x="364.74" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">ClF</text>
+<text x="384.06" y="457.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">3</text>
+<text x="389.12" y="455.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 3 bp + 2 lp</text>
+<text x="398.31" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="410.97" y="467.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="416.03" y="471.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d</text>
+<rect x="0.5" y="483.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M66.25 530.57 L65.43 532.64" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64.74 529.38 L63.51 532.48" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63.23 528.19 L61.60 532.32" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61.72 526.99 L59.68 532.16" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60.21 525.80 L57.76 532.00" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58.70 524.61 L55.84 531.84" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57.19 523.41 L53.92 531.68" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55.68 522.22 L52.01 531.52" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93.57 532.64 L92.75 530.57" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95.49 532.48 L94.26 529.38" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97.40 532.32 L95.77 528.19" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99.32 532.16 L97.28 526.99" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.24 532.00 L98.79 525.80" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.16 531.84 L100.30 524.61" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105.08 531.68 L101.81 523.41" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106.99 531.52 L103.32 522.22" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.50 526.00 L79.50 508.36" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.50 548.00 L79.50 565.64" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M69.77 542.13 L52.89 545.39 L57.56 554.23 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.23 542.13 L101.44 554.23 L106.11 545.39 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="79.50" cy="498.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="75.84" y="502.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="79.50" cy="575.64" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="75.84" y="579.94" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="44.54" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="40.88" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="114.46" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="110.80" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="46.38" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="42.72" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="112.62" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="108.96" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="79.50" cy="537.00" rx="13.00" ry="13.00" fill="white" stroke="#A16207" stroke-width="1.6"/>
+<text x="75.51" y="541.30" font-family="Arial" font-size="12.00" fill="#A16207" font-weight="700" xml:space="preserve">S</text>
+<text x="45.54" y="601.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Octahedral</text>
+<text x="52.28" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">SF</text>
+<text x="67.58" y="618.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">6</text>
+<text x="72.64" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 6 bp</text>
+<text x="52.36" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="65.02" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="70.08" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d</text>
+<text x="76.74" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="81.80" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">, 90°</text>
+<rect x="166.0" y="483.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M231.75 530.57 L230.93 532.64" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230.24 529.38 L229.01 532.48" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228.73 528.19 L227.10 532.32" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227.22 526.99 L225.18 532.16" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225.71 525.80 L223.26 532.00" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224.20 524.61 L221.34 531.84" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222.69 523.41 L219.42 531.68" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221.18 522.22 L217.51 531.52" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259.07 532.64 L258.25 530.57" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.99 532.48 L259.76 529.38" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.90 532.32 L261.27 528.19" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M264.82 532.16 L262.78 526.99" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266.74 532.00 L264.29 525.80" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268.66 531.84 L265.80 524.61" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270.58 531.68 L267.31 523.41" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.49 531.52 L268.82 522.22" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 526.00 L245.00 508.36" fill="none" stroke="#1B2333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.27 542.13 L218.39 545.39 L223.06 554.23 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.73 542.13 L266.94 554.23 L271.61 545.39 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="245.00" cy="561.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(90.0 245.00 561.00)"/>
+<ellipse cx="248.40" cy="561.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="241.60" cy="561.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="498.36" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="241.34" y="502.66" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="210.04" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="206.38" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="279.96" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="276.30" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="211.88" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="208.22" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="278.12" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="274.46" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="245.00" cy="537.00" rx="13.00" ry="13.00" fill="white" stroke="#9A3412" stroke-width="1.6"/>
+<text x="238.34" y="541.30" font-family="Arial" font-size="12.00" fill="#9A3412" font-weight="700" xml:space="preserve">Br</text>
+<text x="190.47" y="601.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Square pyramidal</text>
+<text x="198.58" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">BrF</text>
+<text x="219.22" y="618.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">5</text>
+<text x="224.28" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 5 bp + 1 lp</text>
+<text x="230.28" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="242.94" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="248.00" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d</text>
+<text x="254.66" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<rect x="331.5" y="483.5" width="158.0" height="154.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M397.25 530.57 L396.43 532.64" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395.74 529.38 L394.51 532.48" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394.23 528.19 L392.60 532.32" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392.72 526.99 L390.68 532.16" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M391.21 525.80 L388.76 532.00" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389.70 524.61 L386.84 531.84" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388.19 523.41 L384.92 531.68" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386.68 522.22 L383.01 531.52" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424.57 532.64 L423.75 530.57" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.49 532.48 L425.26 529.38" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428.40 532.32 L426.77 528.19" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.32 532.16 L428.28 526.99" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432.24 532.00 L429.79 525.80" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M434.16 531.84 L431.30 524.61" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M436.08 531.68 L432.81 523.41" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M437.99 531.52 L434.32 522.22" fill="none" stroke="#1B2333" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.77 542.13 L383.89 545.39 L388.56 554.23 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420.23 542.13 L432.44 554.23 L437.11 545.39 Z" fill="#1B2333" stroke="#1B2333" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="410.50" cy="513.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(-90.0 410.50 513.00)"/>
+<ellipse cx="407.10" cy="513.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="413.90" cy="513.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="410.50" cy="561.00" rx="12.00" ry="7.50" fill="#FFF1C9" stroke="#B98500" stroke-width="1.2" transform="rotate(90.0 410.50 561.00)"/>
+<ellipse cx="413.90" cy="561.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="407.10" cy="561.00" rx="1.70" ry="1.70" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="375.54" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="371.88" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="445.46" cy="523.20" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="441.80" y="527.50" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="377.38" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="373.72" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="443.62" cy="554.48" rx="11.50" ry="11.50" fill="white" stroke="#15803D" stroke-width="1.6"/>
+<text x="439.96" y="558.78" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">F</text>
+<ellipse cx="410.50" cy="537.00" rx="13.00" ry="13.00" fill="white" stroke="#0B7A6C" stroke-width="1.6"/>
+<text x="403.18" y="541.30" font-family="Arial" font-size="12.00" fill="#0B7A6C" font-weight="700" xml:space="preserve">Xe</text>
+<text x="367.18" y="601.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">Square planar</text>
+<text x="363.42" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">XeF</text>
+<text x="385.38" y="618.64" font-family="Arial" font-size="9.12" fill="#1B2333" font-weight="700" xml:space="preserve">4</text>
+<text x="390.44" y="616.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve"> · 4 bp + 2 lp</text>
+<text x="395.78" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">sp</text>
+<text x="408.44" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">3</text>
+<text x="413.50" y="632.50" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">d</text>
+<text x="420.16" y="628.18" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="28.06" y="654.00" font-family="Arial" font-size="11.50" fill="#475569" xml:space="preserve">bp = bond pair, lp = lone pair (yellow lobe). Solid wedge: towards you. Dashed: away.</text>
+</svg>

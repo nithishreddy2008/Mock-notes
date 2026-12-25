@@ -42,10 +42,10 @@
     grid(
       columns: (1fr, auto),
       align: (left, right),
-      text(fill: om-grey, size: 7.5pt, weight: 600, tracking: 0.05em)[
+      text(fill: om-grey, size: 9pt, weight: 600, tracking: 0.05em)[
         OURMOCKS · #upper(exam-name) · 2027 NOTES
       ],
-      text(fill: om-blue, size: 7.5pt, weight: 800)[#om-site],
+      text(fill: om-blue, size: 9pt, weight: 800)[#om-site],
     )
     v(-2pt)
     line(length: 100%, stroke: 0.6pt + om-navy.lighten(60%))
@@ -57,8 +57,8 @@
   let i = counter(page).at(here()).first()
   if i > 1 {
     grid(columns: (1fr, auto), align: (left, right),
-      text(fill: om-grey, size: 7.5pt)[OurMocks · #exam-name #h(6pt) #subject-name],
-      text(fill: om-navy, size: 8pt, weight: 700)[#i],
+      text(fill: om-grey, size: 9pt)[OurMocks · #exam-name #h(6pt) #subject-name],
+      text(fill: om-navy, size: 10pt, weight: 700)[#i],
     )
   }
 }
@@ -155,10 +155,9 @@
   fill: om-blue-soft,
   radius: 6pt,
   stroke: (left: 2.5pt + om-blue),
-  breakable: true,
+  breakable: false,
 )[
-  #text(fill: om-blue, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-blue, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -171,10 +170,9 @@
   stroke: (left: 2.5pt + rgb("#D2481F")),
   breakable: true,
 )[
-  #text(fill: rgb("#B4380F"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B4380F"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
@@ -187,10 +185,9 @@
   stroke: (left: 2.5pt + rgb("#C9A20C")),
   breakable: true,
 )[
-  #text(fill: rgb("#9A7B07"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#9A7B07"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
@@ -203,10 +200,9 @@
   stroke: (left: 2.5pt + rgb("#7FB800")),
   breakable: true,
 )[
-  #text(fill: rgb("#4E7A00"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#4E7A00"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
@@ -219,8 +215,7 @@
   stroke: (left: 2.5pt + rgb("#0284C7")),
   breakable: true,
 )[
-  #text(fill: rgb("#0369A1"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#0369A1"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -232,8 +227,7 @@
   stroke: (left: 2.5pt + rgb("#16A34A")),
   breakable: true,
 )[
-  #text(fill: rgb("#15803D"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#15803D"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -245,8 +239,7 @@
   stroke: (left: 2.5pt + rgb("#DC2626")),
   breakable: true,
 )[
-  #text(fill: rgb("#B91C1C"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B91C1C"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -258,8 +251,7 @@
   stroke: (left: 2.5pt + rgb("#D97706")),
   breakable: true,
 )[
-  #text(fill: rgb("#B45309"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B45309"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -271,8 +263,7 @@
   stroke: (left: 2.5pt + rgb("#475569")),
   breakable: true,
 )[
-  #text(fill: rgb("#334155"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#334155"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -281,7 +272,7 @@
   breakable: true,
 )[
   #if title != "" [
-    #text(fill: om-navy, weight: 800, size: 10.5pt, font: om-display-font)[#title]
+    #text(fill: om-navy, weight: 800, size: 14pt, font: om-display-font)[#title]
     #v(3pt)
   ]
   #body
@@ -299,8 +290,7 @@
   stroke: (left: 2.5pt + om-navy),
   breakable: true,
 )[
-  #text(fill: om-navy, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-navy, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -315,8 +305,7 @@
   above: 8pt,
   below: 8pt,
 )[
-  #text(fill: om-blue, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-blue, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -325,20 +314,21 @@
 // array dump (the bug seen in the v1 PDFs).
 #let mcq(number, question, options, marks-note: none) = block(
   width: 100%,
-  inset: (x: 9pt, y: 4.5pt),
+  inset: (x: 10pt, y: 8pt),
   radius: 5pt,
   stroke: 0.7pt + om-navy.lighten(55%),
   breakable: false,
-  above: 3pt,
-  below: 3pt,
+  above: 10pt,
+  below: 6pt,
 )[
+  #set par(justify: false)
   #text(weight: 800, fill: om-navy)[Q#number.] #h(3pt) #question
-  #if marks-note != none { text(fill: om-grey, size: 8pt)[ #marks-note] }
-  #v(3pt)
+  #if marks-note != none { text(fill: om-grey, size: 11pt)[ #marks-note] }
+  #v(4pt)
   #grid(
     columns: (1fr, 1fr),
-    column-gutter: 10pt,
-    row-gutter: 3pt,
+    column-gutter: 14pt,
+    row-gutter: 9pt,
     ..options.enumerate(start: 1).map(pair => {
       let letter = "ABCD".at(pair.first() - 1)
       [#text(fill: om-blue, weight: 800)[(#letter)] #h(3pt) #pair.at(1)]
@@ -349,17 +339,17 @@
 // Solution block — inline answer line (no separate answer key anywhere)
 #let solution(number, body, answer: none) = block(
   width: 100%,
-  inset: (x: 9pt, y: 4.5pt),
+  inset: (x: 10pt, y: 7pt),
   fill: rgb("#FAFBFD"),
   radius: 5pt,
   stroke: (left: 2.5pt + om-lime.darken(10%)),
-  breakable: true,
-  above: 2.8pt,
-  below: 2.8pt,
+  breakable: false,
+  above: 6pt,
+  below: 10pt,
 )[
   #text(fill: om-navy, weight: 800)[Sol. Q#number.]  #body
   #if answer != none [
-    #v(1.5pt)
+    #v(2pt)
     #text(fill: rgb("#4E7A00"), weight: 800)[Answer: ( #answer )]
   ]
 ]
@@ -369,7 +359,7 @@
 #let om-doc(exam: "", subject: "", topic-title: "", subtitle: "", body) = {
   om-cover(exam, subject, topic-title, subtitle)
 
-  set text(font: om-body-font, lang: "en", size: 11.5pt, fill: om-ink)
+  set text(font: om-body-font, lang: "en", size: 13pt, fill: om-ink)
   set page(
     numbering: "1",
     margin: (x: 1.85cm, top: 2.15cm, bottom: 1.95cm),
@@ -383,20 +373,29 @@
   show heading.where(level: 1): it => block(
     width: 100%, above: 17pt, below: 12pt, breakable: false)[
     #block(width: 100%, inset: (y: 9pt, x: 13pt), fill: om-navy, radius: 6pt)[
-      #text(fill: white, font: om-display-font, size: 16pt, weight: 800)[#it.body]
+      #text(fill: white, font: om-display-font, size: 20pt, weight: 800)[#it.body]
     ]
   ]
   // Sub-headings: navy with a blue underline bar
-  show heading.where(level: 2): it => block(above: 11pt, below: 6pt)[
-    #text(fill: om-navy, font: om-display-font, size: 13.5pt, weight: 800)[#it.body]
+  show heading.where(level: 2): it => block(above: 17pt, below: 10pt, sticky: true)[
+    #text(fill: om-navy, font: om-display-font, size: 16.5pt, weight: 800)[#it.body]
     #v(-4pt)
     #block(width: 100%, stroke: (bottom: 1.1pt + om-blue.lighten(45%)), inset: (bottom: 2pt))
   ]
-  show heading.where(level: 3): it => block(above: 9pt, below: 4pt)[
-    #text(fill: om-blue, font: om-display-font, size: 12pt, weight: 800)[#it.body]
+  show heading.where(level: 3): it => block(above: 14pt, below: 8pt, sticky: true)[
+    #text(fill: om-blue, font: om-display-font, size: 14.5pt, weight: 800)[#it.body]
   ]
 
+  // Inline fractions at full size, so they stay readable
+  show math.frac: it => math.display(it)
+  // ...and give lines holding them enough height
+  let strut = box(width: 0pt, height: 2.02em, baseline: 0.74em)
+  show math.equation.where(block: false): it => if repr(it.body).contains("frac(") {
+    strut + sym.wj + it + sym.wj + strut
+  } else { it }
+
   // Lists: left-aligned (never justified), dense, branded markers
+  show table: set par(justify: false)
   show list: set par(justify: false)
   show enum: set par(justify: false)
   set list(indent: 10pt, body-indent: 7pt, spacing: 0.78em,
@@ -404,7 +403,7 @@
   set enum(indent: 10pt, body-indent: 7pt, spacing: 0.78em, number-align: center)
   set table(inset: 6pt, stroke: 0.7pt + om-navy.lighten(45%),
     fill: (x, y) => if y == 0 { om-navy-soft })
-  show figure.caption: set text(size: 9.5pt, fill: om-grey)
+  show figure.caption: set text(size: 11.5pt, fill: om-grey)
   show link: set text(fill: om-blue)
 
   body

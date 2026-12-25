@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 464" width="490" height="464">
+<rect x="0.5" y="0.5" width="489.0" height="235.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="21.00" font-family="Arial" font-size="14.00" fill="#071A4D" font-weight="700" xml:space="preserve">Compound microscope</text>
+<path d="M14.00 92.00 L478.00 92.00" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 58 Q124 92 112 126 Q100 92 112 58Z" fill="#DCEBFF" stroke="#1F5EFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 44 Q372 116 352 188 Q332 116 352 44Z" fill="#DCEBFF" stroke="#1F5EFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58.67 78.00 L112.00 78.00" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.67,78.00 83.36,74.74 83.36,81.26" fill="#C2500A"/>
+<path d="M112.00 78.00 L352.00 162.00" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="232.00,120.00 226.18,114.51 224.03,120.67" fill="#C2500A"/>
+<path d="M352.00 162.00 L452.00 148.39" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="412.00,153.83 404.32,151.59 405.20,158.05" fill="#C2500A"/>
+<path d="M352.00 162.00 L172.00 186.50" fill="none" stroke="#C2500A" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M58.67 78.00 L112.00 92.00" fill="none" stroke="#1F5EFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.67,86.40 84.43,81.39 82.77,87.70" fill="#1F5EFF"/>
+<path d="M112.00 92.00 L352.00 155.00" fill="none" stroke="#1F5EFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="208.00,117.20 201.76,112.19 200.11,118.50" fill="#1F5EFF"/>
+<path d="M352.00 155.00 L452.00 137.50" fill="none" stroke="#1F5EFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="412.00,144.50 404.24,142.55 405.37,148.97" fill="#1F5EFF"/>
+<path d="M352.00 155.00 L172.00 186.50" fill="none" stroke="#1F5EFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M58.67 92.00 L58.67 83.60" fill="none" stroke="#15803D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="58.67,78.00 55.40,85.30 61.93,85.30" fill="#15803D"/>
+<path d="M272.00 92.00 L272.00 128.40" fill="none" stroke="#6D28D9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="272.00,134.00 275.26,126.70 268.74,126.70" fill="#6D28D9"/>
+<path d="M172.00 92.00 L172.00 180.20" fill="none" stroke="#C81E1E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="172.00,186.50 175.67,178.28 168.33,178.28" fill="#C81E1E"/>
+<ellipse cx="152.00" cy="92.00" rx="2.80" ry="2.80" fill="#071A4D" stroke="none" stroke-width="0"/>
+<text x="146.29" y="84.00" font-family="Arial" font-size="12.50" fill="#071A4D" font-weight="700" xml:space="preserve">F</text>
+<text x="153.91" y="86.75" font-family="Arial" font-size="9.50" fill="#071A4D" font-weight="700" xml:space="preserve">o</text>
+<text x="37.98" y="68.00" font-family="Arial" font-size="12.00" fill="#15803D" font-weight="700" xml:space="preserve">Object</text>
+<text x="112.00" y="52.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Objective (short f</text>
+<text x="202.78" y="54.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">o</text>
+<text x="207.84" y="52.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">)</text>
+<text x="317.46" y="36.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Eyepiece (f</text>
+<text x="377.46" y="38.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">e</text>
+<text x="382.52" y="36.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">)</text>
+<text x="230.76" y="84.00" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">First image A′B′</text>
+<text x="65.79" y="174.50" font-family="Arial" font-size="12.00" fill="#C81E1E" font-weight="700" xml:space="preserve">Final image A″B″</text>
+<text x="73.34" y="190.50" font-family="Arial" font-size="12.00" fill="#C81E1E" xml:space="preserve">virtual, magnified</text>
+<text x="452.70" y="128.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">Eye</text>
+<text x="140.91" y="223.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">Relaxed eye:  M = −(L / f</text>
+<text x="294.20" y="225.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">o</text>
+<text x="300.46" y="223.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">) (D / f</text>
+<text x="338.87" y="225.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">e</text>
+<text x="344.56" y="223.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">)</text>
+<rect x="0.5" y="248.5" width="489.0" height="215.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="269.00" font-family="Arial" font-size="14.00" fill="#071A4D" font-weight="700" xml:space="preserve">Astronomical telescope (final image at infinity)</text>
+<path d="M14.00 350.00 L478.00 350.00" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 300 Q100 350 84 400 Q68 350 84 300Z" fill="#DCEBFF" stroke="#1F5EFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 310 Q394 350 380 390 Q366 350 380 310Z" fill="#DCEBFF" stroke="#1F5EFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16.00 308.90 L84.00 314.00" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="50.00,311.45 42.96,307.65 42.47,314.16" fill="#C2500A"/>
+<path d="M84.00 314.00 L380.00 382.13" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.40,341.25 196.01,336.43 194.55,342.79" fill="#C2500A"/>
+<path d="M380.00 382.13 L462.00 359.84" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="437.40,366.53 429.50,365.29 431.21,371.59" fill="#C2500A"/>
+<path d="M16.00 344.90 L84.00 350.00" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="50.00,347.45 42.96,343.65 42.47,350.16" fill="#C2500A"/>
+<path d="M84.00 350.00 L380.00 372.20" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.40,358.88 195.36,355.08 194.87,361.59" fill="#C2500A"/>
+<path d="M380.00 372.20 L462.00 349.91" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="437.40,356.59 429.50,355.36 431.21,361.66" fill="#C2500A"/>
+<path d="M16.00 380.90 L84.00 386.00" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="50.00,383.45 42.96,379.65 42.47,386.16" fill="#C2500A"/>
+<path d="M84.00 386.00 L380.00 362.27" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.40,376.51 194.86,373.84 195.38,380.34" fill="#C2500A"/>
+<path d="M380.00 362.27 L462.00 339.98" fill="none" stroke="#C2500A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="437.40,346.66 429.50,345.43 431.21,351.73" fill="#C2500A"/>
+<path d="M316.00 350.00 L316.00 362.50" fill="none" stroke="#6D28D9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="316.00,367.40 318.85,361.01 313.15,361.01" fill="#6D28D9"/>
+<text x="84.00" y="296.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Objective (long f</text>
+<text x="170.70" y="298.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">o</text>
+<text x="175.76" y="296.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, wide)</text>
+<text x="330.43" y="304.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Eyepiece (short f</text>
+<text x="420.49" y="306.64" font-family="Arial" font-size="9.12" fill="#1B2333" xml:space="preserve">e</text>
+<text x="425.55" y="304.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">)</text>
+<text x="267.97" y="386.00" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">Image at F</text>
+<text x="327.37" y="388.64" font-family="Arial" font-size="9.12" fill="#6D28D9" font-weight="700" xml:space="preserve">o</text>
+<text x="332.93" y="386.00" font-family="Arial" font-size="12.00" fill="#6D28D9" font-weight="700" xml:space="preserve">, F</text>
+<text x="346.97" y="388.64" font-family="Arial" font-size="9.12" fill="#6D28D9" font-weight="700" xml:space="preserve">e</text>
+<path d="M88.90 416.00 L311.10 416.00" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="316.00,416.00 309.61,413.15 309.61,418.85" fill="#475569"/>
+<polygon points="84.00,416.00 90.39,418.85 90.39,413.15" fill="#475569"/>
+<text x="194.81" y="410.00" font-family="Arial" font-size="13.00" fill="#1B2333" font-weight="700" xml:space="preserve">f</text>
+<text x="199.16" y="412.86" font-family="Arial" font-size="9.88" fill="#1B2333" font-weight="700" xml:space="preserve">o</text>
+<path d="M320.90 416.00 L375.10 416.00" fill="none" stroke="#475569" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.00,416.00 373.61,413.15 373.61,418.85" fill="#475569"/>
+<polygon points="316.00,416.00 322.39,418.85 322.39,413.15" fill="#475569"/>
+<text x="343.08" y="410.00" font-family="Arial" font-size="13.00" fill="#1B2333" font-weight="700" xml:space="preserve">f</text>
+<text x="347.44" y="412.86" font-family="Arial" font-size="9.88" fill="#1B2333" font-weight="700" xml:space="preserve">e</text>
+<text x="131.87" y="451.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">M = −f</text>
+<text x="171.02" y="453.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">o</text>
+<text x="177.28" y="451.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve"> / f</text>
+<text x="193.15" y="453.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">e</text>
+<text x="198.84" y="451.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve">     Tube length L = f</text>
+<text x="326.19" y="453.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">o</text>
+<text x="332.45" y="451.00" font-family="Arial" font-size="13.50" fill="#071A4D" font-weight="700" xml:space="preserve"> + f</text>
+<text x="352.43" y="453.97" font-family="Arial" font-size="10.26" fill="#071A4D" font-weight="700" xml:space="preserve">e</text>
+</svg>

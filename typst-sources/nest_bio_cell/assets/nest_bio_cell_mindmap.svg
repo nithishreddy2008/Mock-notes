@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 416" width="490" height="416">
+<path d="M245.00 48.00 L245.00 354.75" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.00 118.95 L233.00 118.95" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="66.0" width="232.0" height="105.9" rx="8" fill="white" stroke="#1F5EFF" stroke-width="1.4"/>
+<text x="11.00" y="85.00" font-family="Arial" font-size="13.50" fill="#1F5EFF" font-weight="700" xml:space="preserve">1. Cell theory</text>
+<ellipse cx="14.00" cy="100.00" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Schleiden (1838), Schwann (1839)</text>
+<ellipse cx="14.00" cy="118.10" rx="2.10" ry="2.10" fill="#1F5EFF" stroke="none" stroke-width="0"/>
+<text x="23.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Virchow (1855): </text>
+<text x="110.36" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">cells come from</text>
+<text x="23.00" y="137.70" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">pre-existing cells</text>
+<path d="M245.00 118.95 L257.00 118.95" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="66.0" width="232.0" height="105.9" rx="8" fill="white" stroke="#6D28D9" stroke-width="1.4"/>
+<text x="268.00" y="85.00" font-family="Arial" font-size="13.50" fill="#6D28D9" font-weight="700" xml:space="preserve">2. Endomembrane system</text>
+<ellipse cx="271.00" cy="100.00" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="104.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">ER, Golgi, lysosomes, vacuoles</text>
+<ellipse cx="271.00" cy="118.10" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="122.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Golgi: cis (forming) → trans</text>
+<text x="280.00" y="137.70" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">(maturing)</text>
+<ellipse cx="271.00" cy="151.80" rx="2.10" ry="2.10" fill="#6D28D9" stroke="none" stroke-width="0"/>
+<text x="280.00" y="155.80" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Lysosome enzymes: acidic pH</text>
+<path d="M245.00 236.85 L233.00 236.85" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="183.9" width="232.0" height="105.9" rx="8" fill="white" stroke="#0B7A6C" stroke-width="1.4"/>
+<text x="11.00" y="202.90" font-family="Arial" font-size="13.50" fill="#0B7A6C" font-weight="700" xml:space="preserve">3. Prokaryotic cell</text>
+<ellipse cx="14.00" cy="217.90" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="221.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Glycocalyx, cell wall, membrane</text>
+<ellipse cx="14.00" cy="236.00" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">Mesosome</text>
+<text x="84.98" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">, plasmids, 70S</text>
+<text x="23.00" y="255.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">ribosomes</text>
+<ellipse cx="14.00" cy="269.70" rx="2.10" ry="2.10" fill="#0B7A6C" stroke="none" stroke-width="0"/>
+<text x="23.00" y="273.70" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Pili and fimbriae do not give motility</text>
+<path d="M245.00 236.85 L257.00 236.85" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="183.9" width="232.0" height="105.9" rx="8" fill="white" stroke="#15803D" stroke-width="1.4"/>
+<text x="268.00" y="202.90" font-family="Arial" font-size="13.50" fill="#15803D" font-weight="700" xml:space="preserve">4. Energy organelles</text>
+<ellipse cx="271.00" cy="217.90" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="221.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Mitochondria: cristae, matrix, ATP</text>
+<ellipse cx="271.00" cy="236.00" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="240.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Chloroplast: grana, stroma, lamellae</text>
+<ellipse cx="271.00" cy="254.10" rx="2.10" ry="2.10" fill="#15803D" stroke="none" stroke-width="0"/>
+<text x="280.00" y="258.10" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Both: 2 membranes, DNA, </text>
+<text x="423.46" y="258.10" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">70S</text>
+<path d="M245.00 354.75 L233.00 354.75" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0.5" y="301.8" width="232.0" height="105.9" rx="8" fill="white" stroke="#C2500A" stroke-width="1.4"/>
+<text x="11.00" y="320.80" font-family="Arial" font-size="13.50" fill="#C2500A" font-weight="700" xml:space="preserve">5. Membrane and wall</text>
+<ellipse cx="14.00" cy="335.80" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="339.80" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Fluid mosaic (Singer, Nicolson,</text>
+<text x="23.00" y="355.40" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">1972)</text>
+<ellipse cx="14.00" cy="369.50" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="373.50" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">RBC: 52% protein, 40% lipid</text>
+<ellipse cx="14.00" cy="387.60" rx="2.10" ry="2.10" fill="#C2500A" stroke="none" stroke-width="0"/>
+<text x="23.00" y="391.60" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Middle lamella: </text>
+<text x="106.28" y="391.60" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">calcium pectate</text>
+<path d="M245.00 354.75 L257.00 354.75" fill="none" stroke="#071A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257.5" y="301.8" width="232.0" height="105.9" rx="8" fill="white" stroke="#C81E1E" stroke-width="1.4"/>
+<text x="268.00" y="320.80" font-family="Arial" font-size="13.50" fill="#C81E1E" font-weight="700" xml:space="preserve">6. Nucleus and skeleton</text>
+<ellipse cx="271.00" cy="335.80" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="339.80" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Pores, nucleolus (rRNA), chromatin</text>
+<ellipse cx="271.00" cy="353.90" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="357.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Axoneme </text>
+<text x="334.00" y="357.90" font-family="Arial" font-size="12.00" fill="#1B2333" font-weight="700" xml:space="preserve">9 + 2</text>
+<text x="361.06" y="357.90" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">; centriole 9 triplets</text>
+<ellipse cx="271.00" cy="372.00" rx="2.10" ry="2.10" fill="#C81E1E" stroke="none" stroke-width="0"/>
+<text x="280.00" y="376.00" font-family="Arial" font-size="12.00" fill="#1B2333" xml:space="preserve">Meta-, sub-meta-, acro-, telocentric</text>
+<ellipse cx="245.00" cy="118.95" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="236.85" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<ellipse cx="245.00" cy="354.75" rx="3.60" ry="3.60" fill="#071A4D" stroke="none" stroke-width="0"/>
+<rect x="133.4" y="1.0" width="223.2" height="49.0" rx="8" fill="#071A4D" stroke="#071A4D" stroke-width="1"/>
+<text x="162.25" y="22.00" font-family="Arial" font-size="17.00" fill="white" font-weight="700" xml:space="preserve">Cell: The Unit of Life</text>
+<text x="155.40" y="40.00" font-family="Arial" font-size="12.00" fill="#B8FF34" xml:space="preserve">NISER NEST · Biology · Class 11</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 248" width="490" height="248">
+<rect x="0.5" y="0.5" width="238.0" height="119.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="20.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">s–s overlap: σ bond</text>
+<text x="46.95" y="111.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">H</text>
+<text x="55.59" y="113.64" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="60.65" y="111.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">: head-on, along the axis</text>
+<path d="M26.00 60.00 L213.00 60.00" fill="none" stroke="#475569" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<ellipse cx="100.00" cy="60.00" rx="27.00" ry="27.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.4" opacity="0.85"/>
+<ellipse cx="139.00" cy="60.00" rx="27.00" ry="27.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.4" opacity="0.7"/>
+<rect x="251.5" y="0.5" width="238.0" height="119.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="263.00" y="20.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">s–p overlap: σ bond</text>
+<text x="302.82" y="111.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">HF: s orbital with a p lobe</text>
+<path d="M277.00 60.00 L464.00 60.00" fill="none" stroke="#475569" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<ellipse cx="367.00" cy="60.00" rx="30.00" ry="11.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.3" opacity="0.85"/>
+<ellipse cx="427.00" cy="60.00" rx="30.00" ry="11.00" fill="#FFD9B8" stroke="#1F5EFF" stroke-width="1.3" opacity="0.85"/>
+<ellipse cx="331.00" cy="60.00" rx="24.00" ry="24.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.4" opacity="0.75"/>
+<ellipse cx="397.00" cy="60.00" rx="2.40" ry="2.40" fill="#1B2333" stroke="none" stroke-width="0"/>
+<rect x="0.5" y="128.5" width="238.0" height="119.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="12.00" y="148.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">p–p axial overlap: σ bond</text>
+<text x="48.60" y="239.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">Cl</text>
+<text x="59.88" y="241.64" font-family="Arial" font-size="9.12" fill="#475569" xml:space="preserve">2</text>
+<text x="64.94" y="239.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">: lobes meet end to end</text>
+<path d="M26.00 188.00 L213.00 188.00" fill="none" stroke="#475569" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<ellipse cx="50.00" cy="188.00" rx="26.00" ry="11.00" fill="#FFD9B8" stroke="#1F5EFF" stroke-width="1.3" opacity="0.85"/>
+<ellipse cx="102.00" cy="188.00" rx="26.00" ry="11.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.3" opacity="0.85"/>
+<ellipse cx="137.00" cy="188.00" rx="26.00" ry="11.00" fill="#BFD3FF" stroke="#1F5EFF" stroke-width="1.3" opacity="0.75"/>
+<ellipse cx="189.00" cy="188.00" rx="26.00" ry="11.00" fill="#FFD9B8" stroke="#1F5EFF" stroke-width="1.3" opacity="0.75"/>
+<ellipse cx="76.00" cy="188.00" rx="2.40" ry="2.40" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="163.00" cy="188.00" rx="2.40" ry="2.40" fill="#1B2333" stroke="none" stroke-width="0"/>
+<rect x="251.5" y="128.5" width="238.0" height="119.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="263.00" y="148.00" font-family="Arial" font-size="13.00" fill="#071A4D" font-weight="700" xml:space="preserve">p–p sideways overlap: π bond</text>
+<text x="261.45" y="239.00" font-family="Arial" font-size="12.00" fill="#475569" xml:space="preserve">above and below the axis; weaker than σ</text>
+<path d="M277.00 188.00 L464.00 188.00" fill="none" stroke="#475569" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<ellipse cx="351.00" cy="174.00" rx="22.00" ry="15.00" fill="#BFD3FF" stroke="#6D28D9" stroke-width="1.4" opacity="0.75"/>
+<ellipse cx="351.00" cy="204.00" rx="22.00" ry="15.00" fill="#FFD9B8" stroke="#6D28D9" stroke-width="1.4" opacity="0.75"/>
+<ellipse cx="351.00" cy="189.00" rx="2.40" ry="2.40" fill="#1B2333" stroke="none" stroke-width="0"/>
+<ellipse cx="390.00" cy="174.00" rx="22.00" ry="15.00" fill="#BFD3FF" stroke="#6D28D9" stroke-width="1.4" opacity="0.75"/>
+<ellipse cx="390.00" cy="204.00" rx="22.00" ry="15.00" fill="#FFD9B8" stroke="#6D28D9" stroke-width="1.4" opacity="0.75"/>
+<ellipse cx="390.00" cy="189.00" rx="2.40" ry="2.40" fill="#1B2333" stroke="none" stroke-width="0"/>
+</svg>
