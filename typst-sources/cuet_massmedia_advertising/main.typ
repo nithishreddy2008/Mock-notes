@@ -7,8 +7,6 @@
   subtitle: "Nature of Advertising, Agency Structure, AIDA & DAGMAR Models, USP & Brand Positioning, Creative Strategy, Appeals, Media Planning & ASCI Code",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Nature, History & Agency Structure*],
   [AMA & Kotler definitions; Volney B. Palmer (1841); Indian agency pioneers: B. Dattaram (1902), Clarion, JWT, Ogilvy; Agency departments: Client Servicing, Account Planning, Creative (Copy & Art), Media Planning/Buying; Agency remuneration (15% commission vs fee-based); Creative Brief.],
   [Very High (3-4 Questions); historical milestones, agency department functions, and creative brief anatomy.],
@@ -48,18 +46,13 @@
   5. *Surrogate Advertising Violation:* Promoting banned products (alcohol, tobacco) under identical branding of legal extension goods (club soda, music CDs, elaichi) is *Surrogate Advertising*, strictly banned under ASCI Code and CCPA 2022 guidelines!
 ]
 
-#pagebreak()
-
-#set text(size: 8.05pt)
-#set par(leading: 0.35em, spacing: 0.35em)
-
 = 1. Foundations, Nature & History of Advertising
 
 *Advertising* is a ubiquitous, persuasive communication phenomenon situated at the intersection of business marketing, mass communication, psychology, and popular culture. Derived from the Latin verb *advertere* (meaning "to turn the mind toward"), advertising systematically directs public attention toward a product, brand, service, candidate, or social cause.
 
 == 1.1 Formal Definitions & Core Invariants
 The authoritative, globally recognized definition formulated by the *American Marketing Association (AMA)* and popularized by marketing scholar *Philip Kotler* establishes the foundational parameters of the discipline:
-$ "Advertising is any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor." $
+#align(center)[*“Advertising is any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor.”*]
 - *Deconstructing the Four Non-Negotiable Invariants:*
   1. *Paid Form:* Advertising space or airtime is commercially purchased from media owners (newspapers, television channels, billboard operators, digital networks). This fundamentally separates advertising from *Publicity* or *Public Relations (PR)*, where media coverage is earned organically without purchasing space.
   2. *Non-Personal Presentation:* The message is transmitted via mass communication channels (print, broadcast, outdoor, internet) to a collective mass audience simultaneously, unlike *Personal Selling*, which involves direct, one-on-one interpersonal sales pitches.
@@ -151,7 +144,7 @@ Formulated in the 1940s and published in *Reality in Advertising (1961)* by Ross
 Articulated by Al Ries and Jack Trout in their seminal 1972 articles and 1981 book *Positioning: The Battle for Your Mind*:
 - *Core Philosophy:* In an over-communicated society bombarded by thousands of daily commercial messages, the human mind filters out excess information by ranking brands on mental ladders (the *"product ladder"*).
 - *The Positioning Maxim:*
-$ "Positioning is not what you do to a product. Positioning is what you do to the mind of the prospect." $
+#align(center)[*“Positioning is not what you do to a product. Positioning is what you do to the mind of the prospect.”*]
 - *Owning a Word in the Mind:* A triumphant positioning strategy stakes out an unoccupied niche in the consumer's mind and owns a single conceptual attribute:
   - *Volvo* owns *"Safety"*.
   - *BMW* owns *"The Ultimate Driving Machine"* (Performance).
@@ -182,8 +175,9 @@ Brand Equity represents the commercial value that derives from consumer percepti
 5. *Proprietary Brand Assets:* Trademarks, patents, trade dress, and exclusive distribution channel relationships that protect competitive advantage.
 
 #figure(
-  image("assets/mm_advertising_models_appeals_matrix.png", width: 78%),
-  caption: [Fig 1: Comprehensive Comparative Matrix — Advertising Theoretical Frameworks, Strategic Appeals & Metrics],
+  placement: auto,
+  image("assets/mm_advertising_models_appeals_matrix.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Advertising Theoretical Frameworks, Strategic Appeals & Metrics],
 )
 
 = 3. The Advertising Agency: Organizational Architecture & Workflow
@@ -233,8 +227,9 @@ A standard print display advertisement consists of five structurally coordinated
 5. *Slogan / Tagline & Logo (Sign-Off):* The enduring brand motto (*"Just Do It"*, *"Think Different"*) alongside the official corporate trademark logo, accompanied by a contact Call-to-Action (website URL, retail address).
 
 #figure(
-  image("assets/mm_advertising_campaign_agency_workflow.png", width: 78%),
-  caption: [Fig 2: Thematic Production Lifecycle — Agency Campaign Architecture, Creative Execution & Media Planning Chain],
+  placement: auto,
+  image("assets/mm_advertising_campaign_agency_workflow.pdf", width: 100%),
+  caption: [Thematic Production Lifecycle — Agency Campaign Architecture, Creative Execution & Media Planning Chain],
 )
 
 = 4. Creative Strategy: Advertising Appeals & Endorsements
@@ -433,20 +428,16 @@ With the growth of social media marketing, self-regulatory and statutory framewo
   - *Regulatory Violation:* The influencer's claim violates ASCI 2021 Guidelines and CCPA Rules 2022. Any material connection (free products, compensation) mandates unambiguous `\#ad` disclosure.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Advertising Concepts, Agency Operations & Ethics
 
 #figure(
-  image("assets/mm_advertising_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Advertising Concepts, Agency Operations & Regulatory Ethics],
+  placement: auto,
+  { image("assets/mm_advertising_synthesis_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Master Synthesis Mindmap — Advertising Concepts, Agency Operations & Regulatory Ethics],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Advertising Concepts, Agency Systems & Ethics Reference Cheatsheet")[
   #table(
@@ -498,12 +489,9 @@ With the growth of social media marketing, self-regulatory and statutory framewo
   7. *Trap 7: Believing ASCI is a Statutory Court with Police Powers:* ASCI is a *voluntary, self-regulatory council*, not a government ministry or court! It exercises moral peer pressure and coordinates with statutory authorities like the CCPA and MIB.
 ]
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 1 (Q1 – Q5)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -595,12 +583,9 @@ With the growth of social media marketing, self-regulatory and statutory framewo
   answer: [A],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 2 (Q6 – Q10)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -692,12 +677,9 @@ With the growth of social media marketing, self-regulatory and statutory framewo
   answer: [B],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 3 (Q11 – Q15)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

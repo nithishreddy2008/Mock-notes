@@ -33,7 +33,6 @@ Differential equations represent the dynamic language of the mathematical scienc
   [Linear DEs & IF], [First-order linear equations $frac(d y, d x) + P y = Q$ and $frac(d x, d y) + P x = Q$, integrating factor.], [2–3 MCQs (Integrating factor, dual form)],
 )
 
----
 
 = 1. Order, Degree, and Polynomial Criteria
 
@@ -65,7 +64,6 @@ The *degree* of a differential equation is the power (exponent) of the highest-o
   - In $e^(frac(d y, d x)) + y = 0$: The exponential captures the *derivative $frac(d y, d x)$*. This equation CANNOT be expressed as a polynomial in derivatives. Hence, $"Order" = 1, "Degree" = bold("NOT DEFINED")$.
 ]
 
----
 
 = 2. Formation of Differential Equations from Families of Curves
 
@@ -125,8 +123,14 @@ A mathematical equation governing a physical phenomenon provides a spectrum of p
 ]
 
 #figure(
-  image("assets/math_diffeq_order_degree_family.png", width: 100%),
-  caption: [Figure 1: Differential Equations Fundamentals — Order, Degree, Polynomial Criteria, and Formation from Families of Curves.],
+  placement: auto,
+  image("assets/math_diffeq_order_degree_family.pdf", width: 100%),
+  caption: [Differential Equations Fundamentals — Order, Degree, Polynomial Criteria, and Formation from Families of Curves.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_diffeq_order_degree_family_2.pdf", width: 100%),
+  caption: [Differential Equations Fundamentals — Order, Degree, Polynomial Criteria, and Formation from Families of Curves (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -196,7 +200,7 @@ A differential equation of the form $frac(d y, d x) = frac(f(x, y), g(x, y))$ is
 $ frac(d y, d x) = F(frac(y, x)) $
 
 == 2. Type 1 Homogeneous Equations ($frac(d y, d x) = F(y/x)$)
-#tip-box(title: "The $y = v x$ Substitution Protocol")[
+#tip-box(title: [The y = vx Substitution Protocol])[
   1. Let $y = v x$. By the product rule:
      $ frac(d y, d x) = v + x frac(d v, d x) $
   2. Substitute into $frac(d y, d x) = F(y/x)$:
@@ -247,8 +251,9 @@ Where $P(y)$ and $Q(y)$ are functions of $y$ alone (or constants).
   $ x dot "IF" = integral [Q(y) dot "IF"] d y + C $
 
 #figure(
-  image("assets/math_diffeq_solver_methods.png", width: 100%),
-  caption: [Figure 2: First-Order First-Degree Differential Equations — The Three-Tier Solving Engine (Separable, Homogeneous, Linear & Integrating Factor).],
+  placement: auto,
+  image("assets/math_diffeq_solver_methods.pdf", width: 100%),
+  caption: [First-Order First-Degree Differential Equations — The Three-Tier Solving Engine (Separable, Homogeneous, Linear & Integrating Factor).],
 )
 
 *Key Analytical Takeaways from Figure 2:*
@@ -294,8 +299,9 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
    $ frac(d T, d t) = -k(T - T_s) ==> T(t) = T_s + (T_0 - T_s) e^(-k t) $
 
 #figure(
-  image("assets/math_diffeq_mindmap.png", width: 100%),
-  caption: [Figure 3: Differential Equations Architectural Mindmap — Synthesis of Taxonomy, Solution Algorithms, Physical Modeling & Diagnostic Traps.],
+  placement: auto,
+  image("assets/math_diffeq_mindmap.pdf", width: 100%),
+  caption: [Differential Equations Architectural Mindmap — Synthesis of Taxonomy, Solution Algorithms, Physical Modeling & Diagnostic Traps.],
 )
 
 *Key Architectural Takeaways from Figure 3:*
@@ -303,7 +309,6 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
 2. *Algorithmic Routing:* Inspect equation structure before integrating. A misplaced method wastes precious examination minutes.
 3. *Constant Tracking:* Keep track of $+ C$ from the very first integration step; never append $C$ after dividing through by the integrating factor.
 
-#pagebreak()
 
 = 8. High-Yield Revision Cheatsheet
 
@@ -326,7 +331,6 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
   [Harmonic Family], [$y = A cos(k x) + B sin(k x)$], [$y'' + k^2 y = 0$ (Order 2, Degree 1).],
 )
 
-#pagebreak()
 
 = 9. NTA Common Traps & High-Risk Fallacies
 
@@ -356,11 +360,6 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
   3. *Constant Count Reflex:* For arbitrary constants in a *particular solution*, answer $0$ instantly without solving!
   4. *Reverse Check (Point Testing):* In initial value problems $y(x_0) = y_0$, substitute $(x_0, y_0)$ into options. Frequently 2 or 3 options immediately fail!
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -404,7 +403,6 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
 ))
 #solution(5, [Factor out $e^(-y)$: $frac(d y, d x) = e^(-y)(e^x + x^2) ==> e^y d y = (e^x + x^2) d x$. Integrating both sides: $integral e^y d y = integral (e^x + x^2) d x ==> e^y = e^x + frac(x^3, 3) + C$.], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -448,7 +446,6 @@ Many applied questions in Section A Unit 4 present real-world growth/decay conte
 ))
 #solution(10, [Put $y = v x ==> v + x frac(d v, d x) = v + sin v ==> x frac(d v, d x) = sin v ==> csc v d v = frac(d x, x)$. Integrating: $ln|tan(v/2)| = ln|C x| ==> tan(v/2) = C x ==> tan(frac(y, 2x)) = C x$.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

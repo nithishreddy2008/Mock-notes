@@ -31,7 +31,6 @@ In the NTA CUET (UG) Applied Mathematics examination, *Probability Distributions
   Master these three signatures to immediately eliminate distractor options.
 ]
 
----
 
 = 1. Random Variables, Expectation & Variance
 
@@ -95,7 +94,6 @@ For any constants $a$ and $b$:
      $ "Var"(X) = E(X^2) - [E(X)]^2 = 43/8 - (17/8)^2 = 43/8 - 289/64 = (344 - 289) / 64 = 55 / 64 approx 0.8594. $
 ]
 
----
 
 
 == Cumulative Distribution Function (CDF)
@@ -129,7 +127,6 @@ $ F(x) = P(X <= x) = cases(
   4. $P(X > 1) = 1 - F(1) = 1 - (3(1)^2 - 1^3) / 4 = 1 - 2/4 = 1 - 0.5 = 0.5$.
 ]
 
----
 
 = 2. The Binomial Distribution
 
@@ -173,7 +170,6 @@ The mode is the value of $r$ that maximizes $P(X = r)$. It depends on the value 
   3. $P(X >= 1) = 1 - P(X = 0) = 1 - (3/4)^16$.
 ]
 
----
 
 
 #worked-example("Worked Example — Determining the Mode of a Binomial Model")[
@@ -189,14 +185,13 @@ The mode is the value of $r$ that maximizes $P(X = r)$. It depends on the value 
   $ P(X = 4) = binom(15, 4) (1/4)^4 (3/4)^11 = 1365 dot (3^11 / 4^15) = 455 dot (3^12 / 4^15) approx 0.2252. $
 ]
 
----
 
 #figure(
-  image("assets/math_probdist_families.png", width: 88%),
-  caption: [Figure 1: The Three Distribution Families Compared — Structural Parameters, Moments & Decision Trees.],
+  placement: auto,
+  image("assets/math_probdist_families.pdf", width: 100%),
+  caption: [The Three Distribution Families Compared — Structural Parameters, Moments & Decision Trees.],
 )
 
----
 
 = 3. The Poisson Distribution
 
@@ -240,7 +235,6 @@ The *Poisson distribution* was introduced by Siméon Denis Poisson (1837) as a l
   3. $P(X >= 1) = 1 - P(X = 0) = 1 - 0.0498 = 0.9502$ (or $95.02%$).
 ]
 
----
 
 = 4. The Gaussian Normal Distribution
 
@@ -297,7 +291,6 @@ For any normal distribution, the probability of an observation falling within sp
   $ P(Z > 1.5) = P(Z > 0) - P(0 < Z < 1.5) = 0.5000 - 0.4332 = 0.0668 text(" (or 6.68%)"). $
 ]
 
----
 
 
 == Parameter Recovery from Normal Percentiles (Inverse Normal Problem)
@@ -332,20 +325,24 @@ Because a continuous distribution replaces a discrete variable, an integer count
 - $P(X >= r) approx P(X_"norm" >= r - 0.5)$
 - $P(X <= r) approx P(X_"norm" <= r + 0.5)$
 
----
 
 #figure(
-  image("assets/math_probdist_poisson_normal.png", width: 88%),
-  caption: [Figure 2: Poisson Process Modeling, Gaussian Bell Curve Geometry & The Standard Normal Z-Score Transformation.],
+  placement: auto,
+  image("assets/math_probdist_poisson_normal.pdf", width: 100%),
+  caption: [Poisson Process Modeling, Gaussian Bell Curve Geometry & The Standard Normal Z-Score Transformation.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_probdist_poisson_normal_2.pdf", width: 100%),
+  caption: [Poisson Process Modeling, Gaussian Bell Curve Geometry & The Standard Normal Z-Score Transformation (continued).],
 )
 
----
 
-#pagebreak()
 
 #figure(
-  image("assets/math_probdist_mindmap.png", width: 88%),
-  caption: [Figure 3: Comprehensive Probability Distributions Mindmap — Interconnecting Discrete PMF & Continuous PDF Architectures.],
+  placement: auto,
+  image("assets/math_probdist_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Probability Distributions Mindmap — Interconnecting Discrete PMF & Continuous PDF Architectures.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -360,9 +357,7 @@ Because a continuous distribution replaces a discrete variable, an integer count
   - *Empirical Bands:* $68.27%$ in $plus.minus 1 sigma$, $95.45%$ in $plus.minus 2 sigma$, $99.73%$ in $plus.minus 3 sigma$.
 ]
 
----
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Probability Distributions")[
   *1. Moments & Linear Transformations:*
@@ -391,11 +386,7 @@ Because a continuous distribution replaces a discrete variable, an integer count
   7. *Poisson "At Least One" Exponent Slip:* Calculating $P(X >= 1)$ as $e^(-lambda)$. Remember: $e^(-lambda) = P(X = 0)$; therefore $P(X >= 1) = 1 - e^(-lambda)$!
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -460,7 +451,6 @@ Divide both sides by $e^(-lambda) lambda$ (since $lambda > 0$):
 $ 1 / 1 = lambda / 2 ==> lambda = 2. $
 Matches Option B.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -519,7 +509,6 @@ $ r = lambda - 1 quad "and" quad r = lambda. $
 Here $lambda = 4$ is an integer. Thus, the modes are $4 - 1 = 3$ and $4$.
 (Check: $P(3) = (e^(-4) 4^3) / 6 = (64/6) e^(-4) = 10.67 e^(-4)$; and $P(4) = (e^(-4) 4^4) / 24 = (256/24) e^(-4) = 10.67 e^(-4)$).], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

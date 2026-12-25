@@ -7,8 +7,6 @@
   subtitle: "Core News Determinants, Inverted Pyramid Writing, Qualities of a Journalist, Paid News & Disinformation, Defamation, Sting Operations, Press Laws & Article 19(1)(a)",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Qualities of a Journalist*],
   ["Nose for News" (news sense); inquisitiveness and skepticism; linguistic clarity; empathy; verification rigor; sourcing rules (on-the-record, on background, deep background / off-the-record); objectivity vs neutrality.],
   [Very High (3-4 Questions); professional attributes, sourcing protocols, and ethical conduct.],
@@ -47,11 +45,6 @@
   4. *The Inverted Pyramid Civil War Origin:* The Inverted Pyramid style originated during the *American Civil War (1860s)* when war correspondents used electric telegraph wires, which were frequently sabotaged or cut, forcing reporters to transmit the most critical facts (5 Ws & 1 H) first.
   5. *PCI Has No Punitive Teeth:* The *Press Council of India (PCI)* is a statutory, quasi-judicial watchdog established under the Press Council Act 1978. It can warn, admonish, or censure newspapers and journalists, but *it cannot impose fines, cancel licenses, or imprison journalists*!
 ]
-
-#pagebreak()
-
-#set text(size: 8.1pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = 1. Foundations, Democratic Mandate and the Fourth Estate
 
@@ -149,8 +142,9 @@ $ "When a dog bites a man, that is not news; but when a man bites a dog, that is
 )
 
 #figure(
-  image("assets/mm_journalism_news_values_ethics_matrix.png", width: 78%),
-  caption: [Fig 1: Comprehensive Comparative Matrix — News Values, Lead Typologies and Ethical Boundaries],
+  placement: auto,
+  image("assets/mm_journalism_news_values_ethics_matrix.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — News Values, Lead Typologies and Ethical Boundaries],
 )
 
 = 3. Anatomy of News Writing, Structure & Headline Mechanics
@@ -210,8 +204,9 @@ A newspaper newsroom is a finely tuned, hierarchical production organism operati
 9. *Stringers and Freelancers:* Part-time regional contributors based in small towns, districts, or rural hubs. Stringers are paid per column centimeter or accepted story; they are the lifeline of grassroots district reporting.
 
 #figure(
-  image("assets/mm_journalism_reporting_editorial_workflow.png", width: 78%),
-  caption: [Fig 2: Thematic Architecture — Newsroom Editorial Workflow, Fact-Checking and Verification Pipeline],
+  placement: auto,
+  image("assets/mm_journalism_reporting_editorial_workflow.pdf", width: 100%),
+  caption: [Thematic Architecture — Newsroom Editorial Workflow, Fact-Checking and Verification Pipeline],
 )
 
 == 4.2 News Agencies and Wire Services: Wholesale Information Networks
@@ -400,20 +395,16 @@ The Contempt of Court Act distinguishes between:
   - *Verdict & Breach:* Illegal *Entrapment*. Under *Rajat Prasad v. CBI (2014)*, journalists who actively induce or manufacture a crime enjoy no press immunity and can be prosecuted for abetment.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Journalism, News Values & Editorial Ethics
 
 #figure(
-  image("assets/mm_journalism_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Journalism, News Values & Editorial Ethics],
+  placement: auto,
+  image("assets/mm_journalism_synthesis_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap — Journalism, News Values & Editorial Ethics],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Journalism & Media Ethics Reference Cheatsheet")[
   #table(
@@ -462,12 +453,9 @@ The Contempt of Court Act distinguishes between:
   7. *Trap 7: Thinking Libel and Slander are Treated Differently in Indian Criminal Law:* In English civil common law, Libel is actionable per se while Slander requires proof of special damage. But under Indian criminal law (IPC 499), both spoken and written defamation are treated equally!
 ]
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 1 (Q1 – Q5)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -559,12 +547,9 @@ The Contempt of Court Act distinguishes between:
   answer: [A],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 2 (Q6 – Q10)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -656,12 +641,9 @@ The Contempt of Court Act distinguishes between:
   answer: [B],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 3 (Q11 – Q15)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

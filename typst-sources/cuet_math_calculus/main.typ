@@ -7,9 +7,6 @@
   subtitle: "Continuity, Differentiability, Logarithmic/Parametric Derivatives & Applications of Derivatives · Section A Unit 2 & Section B1 Unit III",
 )
 
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
-#set table(inset: (x: 4pt, y: 1.6pt))
 
 = Syllabus Alignment & Exam Blueprint
 
@@ -37,10 +34,6 @@
   *CUET UG Scoring Blueprint:* Calculus is the single largest thematic weight in the CUET UG Mathematics examination. It appears prominently as *Section A Unit 2 (compulsory for all candidates)* and constitutes the core of *Section B1 Unit III (Core Mathematics)* and *Section B2 Unit III (Applied Mathematics)*. Expect *8 to 12 questions (40 to 60 marks)* across the paper. Primary NTA traps include: *parametric second derivatives missing $d t / d x$*, *forgetting boundary endpoints in absolute extrema*, and *confusing non-differentiable corners with discontinuities*.
 ]
 
-#pagebreak()
-#set text(size: 9.2pt)
-#set par(leading: 0.48em, spacing: 0.52em)
-#set table(inset: (x: 4pt, y: 2.0pt))
 
 = Continuity & Differentiability Foundations
 
@@ -88,7 +81,6 @@ $f$ is *differentiable at $x = c$* if and only if $L f'(c) = R f'(c)$.
     Since $L f'(0) != R f'(0)$, $f(x) = |x|$ has a *sharp corner (kink)* at the origin and is non-differentiable there!
 ]
 
-#pagebreak()
 
 = Differentiation Techniques & Core Theorems
 
@@ -134,11 +126,16 @@ $ frac(d^2 y, d x^2) = frac(d, d x) [frac(d y, d x)] = frac(d, d t) [frac(d y, d
   $ f'(c) = frac(f(b) - f(a), b - a) $
   Geometrically, the tangent at $x = c$ is parallel to the secant line connecting $(a, f(a))$ and $(b, f(b))$.
 
-#pagebreak()
 
 #figure(
-  image("assets/math_calculus_differentiation_rules.png", width: 100%),
-  caption: [Figure 1: Core differentiation engine — Three-fold continuity checklist, differentiability vs continuity implication, logarithmic protocols, and the parametric second-derivative chain multiplier.],
+  placement: auto,
+  image("assets/math_calculus_differentiation_rules.pdf", width: 100%),
+  caption: [Core differentiation engine — Three-fold continuity checklist, differentiability vs continuity implication, logarithmic protocols, and the parametric second-derivative chain multiplier.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_calculus_differentiation_rules_2.pdf", width: 100%),
+  caption: [Core differentiation engine — Three-fold continuity checklist, differentiability vs continuity implication, logarithmic protocols, and the parametric second-derivative chain multiplier (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -146,7 +143,6 @@ $ frac(d^2 y, d x^2) = frac(d, d x) [frac(d y, d x)] = frac(d, d t) [frac(d y, d
 2. *Logarithmic Differentiation Requirement:* Whenever a function has the algebraic structure $[u(x)]^(v(x))$ (variable base raised to variable power), direct power rules ($frac(d, d x)[x^n] = n x^(n-1)$) or exponential rules ($frac(d, d x)[a^x] = a^x ln a$) do NOT apply. Natural logarithms must be taken first.
 3. *Second-Order Parametric Execution:* When differentiating $frac(d y, d x)$ a second time, remember that the differentiation operator is with respect to $x$, while the expression is in terms of parameter $t$. The chain rule necessitates multiplying by $frac(d t, d x) = frac(1, f'(t))$.
 
-#pagebreak()
 
 = Rate of Change & Tangents/Normals
 
@@ -190,7 +186,6 @@ $ tan theta = abs(frac(m_1 - m_2, 1 + m_1 m_2)) $
 - *Orthogonal Curves:* Two curves intersect orthogonally (at right angles) if and only if:
   $ m_1 dot m_2 = -1 $
 
-#pagebreak()
 
 = Monotonicity: Increasing & Decreasing Functions
 
@@ -226,7 +221,6 @@ To determine the intervals where a differentiable function $f(x)$ is increasing 
    - If $f'(x) > 0$ on $(c_i, c_(i+1)) ==>$ $f(x)$ is strictly increasing on $(c_i, c_(i+1))$.
    - If $f'(x) < 0$ on $(c_i, c_(i+1)) ==>$ $f(x)$ is strictly decreasing on $(c_i, c_(i+1))$.
 
-#pagebreak()
 
 = Maxima, Minima & Optimization Engine
 
@@ -262,11 +256,16 @@ Let $f$ be twice differentiable at $c$ such that $f'(c) = 0$:
   *Warning:* Never omit the endpoints $a$ and $b$! The absolute extremum frequently occurs at a boundary where $f'(x) != 0$.
 ]
 
-#pagebreak()
 
 #figure(
-  image("assets/math_calculus_aod_engine.png", width: 100%),
-  caption: [Figure 2: Applications of derivatives engine — Geometric rate measure equations, tangent/normal slope relationships, monotonicity intervals, and first/second derivative optimization tests.],
+  placement: auto,
+  image("assets/math_calculus_aod_engine.pdf", width: 100%),
+  caption: [Applications of derivatives engine — Geometric rate measure equations, tangent/normal slope relationships, monotonicity intervals, and first/second derivative optimization tests.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_calculus_aod_engine_2.pdf", width: 100%),
+  caption: [Applications of derivatives engine — Geometric rate measure equations, tangent/normal slope relationships, monotonicity intervals, and first/second derivative optimization tests (continued).],
 )
 
 *Key Analytical Takeaways from Figure 2:*
@@ -274,7 +273,6 @@ Let $f$ be twice differentiable at $c$ such that $f'(c) = 0$:
 2. *Tangent vs Normal Slopes:* Tangent slope is $m = f'(x_0)$, while normal slope is $m_N = -1 / f'(x_0)$. For vertical tangents ($m -> oo$), the normal is horizontal ($m_N = 0$).
 3. *Second Derivative Sign Rule:* A negative second derivative ($f'' < 0$) indicates local *maximum* (concave down), while a positive second derivative ($f'' > 0$) indicates local *minimum* (concave up). Many students mistakenly associate "negative" with minimum.
 
-#pagebreak()
 
 = Applied Optimization & Linear Approximations
 
@@ -311,12 +309,9 @@ $ Delta y approx d y = f'(x) d x = f'(x) Delta x $
   - Relative Error: $frac(Delta x, x)$
   - Percentage Error: $frac(Delta x, x) times 100%$
 
-#pagebreak()
 
 = Key Facts & Terms Cheatsheet
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.4pt)
 
 #cheatsheet-box(title: "Master Diagnostic & Conceptual Cheatsheet — Differential Calculus")[
   #table(
@@ -347,12 +342,9 @@ $ Delta y approx d y = f'(x) d x = f'(x) Delta x $
   )
 ]
 
-#pagebreak()
 
 = Common Errors and High-Yield CUET Traps
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.5pt)
 
 #exception-box(title: "Common Student Mistakes & Diagnostic Traps — Differential Calculus")[
   #table(
@@ -385,18 +377,12 @@ $ Delta y approx d y = f'(x) d x = f'(x) Delta x $
   )
 ]
 
-#pagebreak()
-
-= The Whole Chapter on One Page
 
 #figure(
-  image("assets/math_calculus_mindmap.png", width: 100%),
-  caption: [Figure 3: Master synthesis mindmap — integrated architecture of Continuity, Differentiability, Advanced Derivative Toolkit, Tangents/Normals, and Optimization Engine.],
+  placement: auto,
+  image("assets/math_calculus_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — integrated architecture of Continuity, Differentiability, Advanced Derivative Toolkit, Tangents/Normals, and Optimization Engine.],
 )
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -468,7 +454,6 @@ $ frac(d y, d x) = y(1 + ln x) = x^x (1 + ln x) $
 At $x = 1$:
 $ frac(d y, d x) = 1^1 (1 + ln 1) = 1(1 + 0) = 1 $], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -540,9 +525,6 @@ $ frac(1 - ln x, x^2) < 0 ==> 1 - ln x < 0 quad ("since" x^2 > 0 "for" x > 0) $
 $ ln x > 1 ==> x > e $
 Thus, $f(x)$ is strictly decreasing in $(e, oo)$.], answer: [C])
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.32em, spacing: 0.34em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

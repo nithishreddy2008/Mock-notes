@@ -7,7 +7,7 @@
   subtitle: "Formulation, Feasible Regions, Corner Point Theorem, Unbounded Half-Plane Tests & Optimization",
 )
 
-= Syllabus & Exam Weightage
+= Syllabus & Exam Marks Share
 
 In the NTA CUET (UG) Mathematics examination, *Linear Programming* is a core component appearing in both *Section A* (the compulsory common section for all candidates) and *Section B1* (Core Mathematics). Typically accounting for *3 to 5 questions* (15 to 25 marks), this chapter offers unmatched scoring efficiency for students who master the geometric and algebraic principles of two-variable convex optimization.
 
@@ -27,7 +27,6 @@ In the NTA CUET (UG) Mathematics examination, *Linear Programming* is a core com
   CUET questions on Linear Programming are designed to test your understanding of *boundary slopes*, *vertex coordinates*, and *the open half-plane test* rather than tedious manual graphing. By understanding how the slope of the objective function $m = -a/b$ sweeps across the feasible polygon, you can often identify the optimal corner point in under 45 seconds without drawing the full graph.
 ]
 
----
 
 = 1. Mathematical Architecture of an LPP
 
@@ -76,11 +75,16 @@ Linear programming problems in competitive examinations arise from four classica
 ]
 
 #figure(
-  image("assets/math_lpp_formulation_archetypes.png", width: 95%),
-  caption: [Figure 1: Mathematical Architecture of LPP, Core Pillars, Classical Archetypes, and Inequality Decoders],
+  placement: auto,
+  image("assets/math_lpp_formulation_archetypes.pdf", width: 100%),
+  caption: [Mathematical Architecture of LPP, Core Pillars, Classical Archetypes, and Inequality Decoders],
+)
+#figure(
+  placement: auto,
+  image("assets/math_lpp_formulation_archetypes_2.pdf", width: 100%),
+  caption: [Mathematical Architecture of LPP, Core Pillars, Classical Archetypes, and Inequality Decoders (continued).],
 )
 
----
 
 = 2. Geometric Foundations: Convex Sets & Feasible Regions
 
@@ -110,11 +114,16 @@ Every closed half-plane defined by a linear inequality $a x + b y <= c$ is a con
 2. *Unbounded Feasible Region:* A feasible region that extends indefinitely into space in at least one direction. It cannot be enclosed within any finite circle.
 
 #figure(
-  image("assets/math_lpp_graphical_corner.png", width: 95%),
-  caption: [Figure 2: Convex Polygon Feasible Regions, Corner Point Protocol, and Unbounded Open Half-Plane Tests],
+  placement: auto,
+  image("assets/math_lpp_graphical_corner.pdf", width: 100%),
+  caption: [Convex Polygon Feasible Regions, Corner Point Protocol, and Unbounded Open Half-Plane Tests],
+)
+#figure(
+  placement: auto,
+  image("assets/math_lpp_graphical_corner_2.pdf", width: 100%),
+  caption: [Convex Polygon Feasible Regions, Corner Point Protocol, and Unbounded Open Half-Plane Tests (continued).],
 )
 
----
 
 = 3. The Fundamental Theorems of Linear Programming
 
@@ -137,7 +146,6 @@ The entire mathematical validity of graphical optimization rests upon two founda
   - However, you *cannot* merely take the largest or smallest value from the corner points table without verifying existence via the *Open Half-Plane Test*!
 ]
 
----
 
 = 4. The Corner Point Algorithm
 
@@ -184,7 +192,6 @@ While the Corner Point Method is universally applicable, an alternative powerful
   - *Iso-Profit Method:* Extremely fast for competitive multiple-choice exams like CUET when multiple choices represent corner points. Comparing the slope $m_Z = -a/b$ with the slopes of adjacent constraint boundaries allows you to instantly determine which vertex is extreme without calculating $Z$ at every single point!
 ]
 
----
 
 = 5. The Open Half-Plane Test for Unbounded Regions
 
@@ -256,7 +263,6 @@ When the feasible region extends infinitely, an objective function designed for 
   *Conclusion:* The objective function $Z$ can grow arbitrarily large as $(x, y)$ moves outward along the wedge. Therefore, *$Z$ has NO maximum value* (Unbounded solution).
 ])
 
----
 
 = 6. Special Phenomena & Geometric Anomalies
 
@@ -336,10 +342,10 @@ A common higher-order thinking skill tested in CUET is determining the *range of
   $ m_1 <= -frac(a, b) <= m_2 $
 - If $-a/b$ equals $m_1$, the solution degenerates into infinite optimal solutions along boundary $L_1$. If $-a/b < m_1$, the optimal solution jumps to an adjacent corner point!
 
-#pagebreak()
 #figure(
-  image("assets/math_lpp_mindmap.png", width: 85%),
-  caption: [Figure 3: Master Synthesis Mindmap of Linear Programming Taxonomy, Theorems, and Traps],
+  placement: auto,
+  image("assets/math_lpp_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap of Linear Programming Taxonomy, Theorems, and Traps],
 )
 
 #v(4pt)
@@ -351,9 +357,6 @@ A common higher-order thinking skill tested in CUET is determining the *range of
   - *CUET Optimization Protocol:* Always confirm non-negativity $x, y >= 0$, check for redundant constraints, and evaluate all vertices before drawing conclusions on unbounded spaces.
 ]
 
-#pagebreak()
-#set text(size: 7.2pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 = 7. High-Yield Formula Cheatsheet & The Seven Fatal CUET Traps
 
@@ -388,9 +391,6 @@ A common higher-order thinking skill tested in CUET is determining the *range of
   7. *Non-Linear Objective Function Fallacy:* The Fundamental Corner Point Theorem applies *strictly* to linear objective functions and linear constraints. If the objective function contains quadratic terms ($x^2 + y^2$), corner point optimization fails completely!
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -448,7 +448,6 @@ This condition ensures that the slope of $Z$ matches the slope of the line segme
 ))
 #solution(5, [According to the Open Half-Plane Test for unbounded minimization problems, a candidate minimum $m$ is the true minimum if and only if the strictly open half-plane $a x + b y < m$ (here $4x + 2y < 12$) has *no points in common* with the feasible region. If it shares any common points, no minimum exists.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -510,7 +509,6 @@ The difference is $M - m = 2500 - 0 = 2500$.], answer: [B])
 ))
 #solution(10, [If the open half-plane $a x + b y > M$ shares even a single point with the feasible region, it implies there exist feasible points where the objective function evaluates to values strictly greater than $M$. Since the region extends infinitely, $Z$ can grow without bound. Hence, $Z$ has *no maximum value*.], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

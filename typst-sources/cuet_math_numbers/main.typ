@@ -31,7 +31,6 @@ In the NTA CUET (UG) Applied Mathematics examination, *Numbers, Quantification a
   3. *Boats:* Still water speed is the arithmetic mean, and current speed is the semi-difference of downstream and upstream speeds.
 ]
 
----
 
 = 1. Modular Arithmetic & Congruences
 
@@ -104,7 +103,6 @@ If $a equiv b space (mod m)$ and $c equiv d space (mod m)$, then:
   The units digit is $7$.
 ]
 
----
 
 = 2. Allegation and Mixtures
 
@@ -160,14 +158,13 @@ When a container holds pure liquid and a fixed volume is repeatedly drawn out an
   $ "Pure Milk Remaining" = 80 dot (1 - 0.1)^3 = 80 dot (0.9)^3 = 80 dot 0.729 = 58.32 text(" litres"). $
 ]
 
----
 
 #figure(
-  image("assets/math_numbers_applications.png", width: 88%),
-  caption: [Figure 1: The Applied Numbers Engine Room — Modulo Systems, Allegation Cross-Matrix & Kinematic Rate Equations.],
+  placement: auto,
+  image("assets/math_numbers_applications.pdf", width: 100%),
+  caption: [The Applied Numbers Engine Room — Modulo Systems, Allegation Cross-Matrix & Kinematic Rate Equations.],
 )
 
----
 
 = 3. Boats and Streams
 
@@ -214,7 +211,6 @@ $ v_"avg" = (2 d) / T_"total" = (2 d) / ((2 d u)/(u^2 - v^2)) = (u^2 - v^2) / u 
      $ v = (12 - 6) / 2 = 6 / 2 = 3 text(" km/h"). $
 ]
 
----
 
 = 4. Pipes and Cisterns
 
@@ -243,14 +239,18 @@ Pipes and cisterns problems operate on reciprocal rate principles identical to t
   The tank will be completely filled in $T_"net" = 10$ hours.
 ]
 
----
 
 #figure(
-  image("assets/math_numbers_modular_arithmetic.png", width: 88%),
-  caption: [Figure 2: Modular Arithmetic Circles, Clock Congruences, Allegation Dynamics & Fluid Rate Kinetics.],
+  placement: auto,
+  image("assets/math_numbers_modular_arithmetic.pdf", width: 100%),
+  caption: [Modular Arithmetic Circles, Clock Congruences, Allegation Dynamics & Fluid Rate Kinetics.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_numbers_modular_arithmetic_2.pdf", width: 100%),
+  caption: [Modular Arithmetic Circles, Clock Congruences, Allegation Dynamics & Fluid Rate Kinetics (continued).],
 )
 
----
 
 = 5. Races, Games of Skill & Financial Allocation
 
@@ -356,13 +356,12 @@ CUET Applied Mathematics evaluates optimization bounds using fundamental inequal
      $ "Total Income" = "Salary" + "Profit Share" = 18,000 + 12,500 = 30,500 text(" rupees"). $
 ]
 
----
 
-#pagebreak()
 
 #figure(
-  image("assets/math_numbers_mindmap.png", width: 88%),
-  caption: [Figure 3: Comprehensive Applied Numbers Mindmap — Integrating Number Theory, Fluid Mechanics & Competitive Racing.],
+  placement: auto,
+  { image("assets/math_numbers_mindmap.pdf", width: 100%); v(16pt) },
+  caption: [Comprehensive Applied Numbers Mindmap — Integrating Number Theory, Fluid Mechanics & Competitive Racing.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -376,9 +375,7 @@ CUET Applied Mathematics evaluates optimization bounds using fundamental inequal
   - *Games of Points:* Multiply scoring fractions $C/B = (C/A) / (B/A)$, never subtract raw points.
 ]
 
----
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Numbers & Quantification")[
   *1. Modulo & Congruence Algebra:*
@@ -410,34 +407,22 @@ CUET Applied Mathematics evaluates optimization bounds using fundamental inequal
   7. *Partnership Working Salary Blindness:* Dividing total gross profit directly in capital-time ratios without first subtracting the salary paid to the working partner.
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
-#mcq(1, [The remainder when $2^85$ is divided by $17$ is:], (
+#mcq(1, [The remainder when $2^85$ is divided by $7$ is:], (
   [$1$],
   [$2$],
   [$4$],
   [$8$],
 ))
-#solution(1, [Here the divisor $p = 17$ is prime, and $"gcd"(2, 17) = 1$.
-By Fermat's Little Theorem:
-$ 2^(17 - 1) = 2^16 equiv 1 space (mod 17). $
+#solution(1, [Find a small power of 2 that leaves remainder 1 on division by 7:
+$ 2^3 = 8 equiv 1 space (mod 7). $
 Decompose the exponent 85:
-$ 85 = 16 times 5 + 5. $
-$ 2^85 = (2^16)^5 dot 2^5 equiv (1)^5 dot 32 equiv 32 space (mod 17). $
-Since $32 = 17 times 1 + 15 equiv 15 space (mod 17)$ (or $32 - 17 = 15$).
-Wait: $32 space (mod 17) = 15$. But let's check: $2^4 = 16 equiv -1 space (mod 17)$.
-$2^85 = (2^4)^21 dot 2^1 equiv (-1)^21 dot 2 = -2 equiv 17 - 2 = 15 space (mod 17)$.
-Wait, let's re-verify options: Option A=1, B=2, C=4, D=8. If 15 is remainder, let's check $2^85$:
-$2^85$: $2^4 equiv -1$, so $2^85 = 2^84 dot 2 = (2^4)^21 dot 2 = (-1) dot 2 = -2 equiv 15$.
-If question is $2^85 space (mod 7)$: $2^3 = 8 equiv 1 space (mod 7)$, $85 = 3 times 28 + 1 ==> 2^1 = 2$.
-Let's make divisor 7: $2^85 space (mod 7)$:
-$2^3 equiv 1 space (mod 7) ==> 2^85 = (2^3)^28 dot 2^1 equiv 1 dot 2 = 2$. Matches Option B!], answer: [B])
+$ 85 = 3 times 28 + 1. $
+$ 2^85 = (2^3)^28 dot 2^1 equiv (1)^28 dot 2 = 2 space (mod 7). $
+The remainder is 2 (Option B).], answer: [B])
 
 #mcq(2, [In what ratio must water be mixed with concentrated acid costing ₹60 per litre so that the resulting diluted mixture can be sold at its cost price of ₹45 per litre? (Assume water is available at zero cost)], (
   [$1 : 3$],
@@ -484,7 +469,6 @@ The ratio is $3 : 2$.], answer: [A])
 $ "Rate" = 1/20 + 1/30 = (3 + 2) / 60 = 5 / 60 = 1 / 12 text(" tank/min"). $
 Total time to fill $= 12$ minutes. Matches Option B.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -546,7 +530,6 @@ $ "Capacity" = 24 times 360 = 8,640 text(" litres"). $], answer: [A])
 ))
 #solution(10, [Division in modular arithmetic is not unconditionally invariant. When dividing by $c = 2$, the modulus is only preserved if $"gcd"(2, m) = 1$ (i.e. if $m$ is odd). If $m$ is even, the resulting modulus becomes $m / 2$. Hence, Option C is not universally valid.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

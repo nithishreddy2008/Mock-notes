@@ -31,7 +31,6 @@ In the NTA CUET (UG) Applied Mathematics examination, *Inferential Statistics* (
   3. *Degrees of Freedom:* For a single-group $t$-test, $"df" = n - 1$.
 ]
 
----
 
 = 1. Population, Sample & Sampling Theory
 
@@ -61,7 +60,6 @@ Total statistical error in any empirical inquiry arises from two distinct source
 1. *Sampling Error:* The inevitable mathematical difference between a sample statistic ($macron(x)$) and the true population parameter ($mu$) resulting from observing only a fraction of the population. Sampling error is *random*; as sample size $n$ increases, sampling error strictly decreases ($"SE" prop 1/sqrt(n)$).
 2. *Non-Sampling Error:* Errors arising from faulty measurement instruments, poor questionnaire design, investigator bias, non-response, recording mistakes, or inaccurate data entry. Non-sampling errors can occur in both sample surveys and complete censuses; unlike sampling errors, they do not automatically diminish with larger sample sizes.
 
----
 
 = 2. Probability Sampling Designs
 
@@ -117,7 +115,6 @@ There are two primary modes of SRS:
      - 30th (final) patient: $r + (n - 1)k = 11 + (29 times 20) = 11 + 580 = 591$.
 ]
 
----
 
 = 3. Parameters, Statistics & Sampling Distributions
 
@@ -151,14 +148,13 @@ $ hat("SE")(macron(x)) = s / sqrt(n) $
   - *Standard Error ($"SE"$):* Measures the precision of a sample estimator. It quantifies how much the sample statistic ($macron(x)$) is expected to fluctuate from one random sample to another due to sampling variability. As sample size $n$ quadruples, the standard error is halved ($"SE"_2 = "SE"_1 / 2$).
 ]
 
----
 
 #figure(
-  image("assets/math_inferential_sampling_map.png", width: 88%),
-  caption: [Figure 1: The Statistical Inference Pipeline — Connecting Population Parameters, Sampling Designs, Sampling Distributions & Statistical Decisions.],
+  placement: auto,
+  image("assets/math_inferential_sampling_map.pdf", width: 100%),
+  caption: [The Statistical Inference Pipeline — Connecting Population Parameters, Sampling Designs, Sampling Distributions & Statistical Decisions.],
 )
 
----
 
 = 4. The Central Limit Theorem (CLT)
 
@@ -189,7 +185,6 @@ The *Central Limit Theorem (CLT)* is arguably the most vital theorem in all appl
   $ P(macron(X) > 820) = P(Z > 2.0) = 0.0228 text(" (or 2.28%)"). $
 ]
 
----
 
 
 == Point Estimation vs Interval Estimation (Confidence Intervals)
@@ -198,7 +193,7 @@ In inferential statistics, estimating an unknown population parameter takes two 
 1. *Point Estimate:* A single numerical value calculated from sample data used as the best guess for the unknown parameter (e.g., sample mean $macron(x)$ is the best point estimator of population mean $mu$). Point estimates provide no information regarding margin of error or reliability.
 2. *Interval Estimate (Confidence Interval):* A range of values, derived from sample data, that is expected to contain the true population parameter with a specified degree of confidence $(1 - alpha)$.
 
-#formula-box(title: "Large Sample Confidence Interval for Population Mean ($n >= 30$)")[
+#formula-box(title: [Large Sample Confidence Interval for Population Mean (n ≥ 30)])[
   When sample size is large ($n >= 30$), by the Central Limit Theorem:
   $ "CI"_(1 - alpha) = macron(x) plus.minus Z_(alpha / 2) dot "SE"(macron(x)) = macron(x) plus.minus Z_(alpha / 2) dot (sigma / sqrt(n)) $
   where $Z_(alpha / 2)$ is the critical standard normal value:
@@ -220,7 +215,6 @@ In inferential statistics, estimating an unknown population parameter takes two 
   *Interpretation:* We are 95% confident that the true average speed of all vehicles on this expressway lies between $80.54$ km/h and $84.46$ km/h.
 ]
 
----
 
 = 5. Statistical Hypothesis Testing Architecture
 
@@ -254,14 +248,18 @@ Because statistical inference relies on sample evidence rather than complete cer
   For a fixed sample size $n$, reducing the probability of Type I error ($alpha$) automatically increases the probability of Type II error ($beta$). The only rigorous mathematical way to simultaneously decrease both $alpha$ and $beta$ is to *increase the sample size $n$*.
 ]
 
----
 
 #figure(
-  image("assets/math_inferential_hypothesis_testing.png", width: 88%),
-  caption: [Figure 2: Hypothesis Testing Protocol, Error Matrix & Small Sample Student's t-Test Architecture.],
+  placement: auto,
+  image("assets/math_inferential_hypothesis_testing.pdf", width: 100%),
+  caption: [Hypothesis Testing Protocol, Error Matrix & Small Sample Student's t-Test Architecture.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_inferential_hypothesis_testing_2.pdf", width: 100%),
+  caption: [Hypothesis Testing Protocol, Error Matrix & Small Sample Student's t-Test Architecture (continued).],
 )
 
----
 
 = 6. The One-Sample Student's t-Test
 
@@ -309,7 +307,6 @@ Properties of the Student's $t$-Distribution:
      We *reject the null hypothesis $H_0$* at the 5% level of significance. There is statistically significant evidence to conclude that the milk cartons are being systematically underfilled.
 ]
 
----
 
 
 #worked-example("Worked Example 5 — Raw Telemetry Computation of t-Statistic")[
@@ -345,13 +342,12 @@ Properties of the Student's $t$-Distribution:
   [$"df" -> oo$ (Normal $Z$)], [$1.960$], [$2.576$], [Exact Standard Normal Distribution $N(0, 1)$],
 )
 
----
 
-#pagebreak()
 
 #figure(
-  image("assets/math_inferential_mindmap.png", width: 88%),
-  caption: [Figure 3: Comprehensive Inferential Statistics Mindmap — Interconnecting Sampling, Parameters, CLT & Hypothesis Testing.],
+  placement: auto,
+  image("assets/math_inferential_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Inferential Statistics Mindmap — Interconnecting Sampling, Parameters, CLT & Hypothesis Testing.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -365,9 +361,7 @@ Properties of the Student's $t$-Distribution:
   - *Decision:* Reject $H_0$ whenever $|t_"calc"| > t_"crit"$.
 ]
 
----
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Inferential Statistics")[
   *1. Sampling Designs:*
@@ -398,11 +392,7 @@ Properties of the Student's $t$-Distribution:
   7. *Two-Tailed vs One-Tailed Critical Value Mismatch:* Using a one-tailed critical value ($t_alpha$) for a non-directional test ($H_1: mu != mu_0$). A two-tailed test splits $alpha$ equally across both tails ($alpha / 2$).
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -455,7 +445,6 @@ Thus, the standard error is reduced to *one-half* (50%) of its original value.],
 ))
 #solution(5, [The fundamental breakthrough of the Central Limit Theorem is that it requires *no distributional assumptions* about the parent population (it holds for uniform, skewed, or bimodal distributions), provided the parent has finite variance and the sample size is sufficiently large (heuristically $n >= 30$).], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -508,7 +497,6 @@ Reject $H_0$ if $|t_"calc"| > t_"crit"$.
 Here, $|t_"calc"| = 2.85$ and $t_"crit" = 2.262$.
 Since $2.85 > 2.262$, the calculated $t$ falls into the rejection region (critical region). Therefore, we *reject $H_0$* at the 5% level of significance, indicating that the true mean differs significantly from 100.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

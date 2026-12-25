@@ -7,8 +7,6 @@
   subtitle: "Characteristics of New Media, Web 1.0 to 3.0, Participatory Culture, Citizen Journalism, Net Neutrality, IT Act & Digital Ethics",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 // ==========================================
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM ORIENTATION
@@ -22,7 +20,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 3.6pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Nature & Characteristics of New Media*],
   [Digital convergence (Negroponte: bits vs atoms); Martin Lister's 5 traits (Digitality, Interactivity, Hypertextuality, Dispersal, Virtuality); Lev Manovich's 5 Principles (Numerical representation, Modularity, Automation, Variability, Transcoding); Ted Nelson (Hypertext 1965); William Gibson (Cyberspace 1984); McLuhan's Tetrad of Media Effects.],
   [Very High (3-4 Questions); foundational definitions, pioneer attribution, and core structural traits.],
@@ -59,7 +57,6 @@
   7. *IT Rules 2021 Timelines:* Level I Intermediaries must appoint a Resident Grievance Officer; *acknowledge in 24 hours*; *resolve in 15 days*; and *remove non-consensual intimate imagery in 24 hours*!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3-11: COMPREHENSIVE ACADEMIC THEORY
@@ -143,8 +140,14 @@ In CUET examination questions, students are frequently tested on distinguishing 
 The evolution of the internet reflects a structural transition in user agency, data architecture, and institutional gatekeeping, progressing through three historical epochs:
 
 #figure(
-  image("assets/mm_newmedia_web_evolution_matrix.png", width: 78%),
-  caption: [Fig 1: Comparative Paradigm — Web 1.0 vs Web 2.0 vs Web 3.0 vs Traditional Media],
+  placement: auto,
+  image("assets/mm_newmedia_web_evolution_matrix.pdf", width: 100%),
+  caption: [Comparative Paradigm — Web 1.0 vs Web 2.0 vs Web 3.0 vs Traditional Media],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_newmedia_web_evolution_matrix_2.pdf", width: 100%),
+  caption: [Comparative Paradigm — Web 1.0 vs Web 2.0 vs Web 3.0 vs Traditional Media (continued).],
 )
 
 == 3.1 Web 1.0: The Static, Read-Only Web (1990s-Early 2000s)
@@ -240,10 +243,10 @@ In contemporary media scholarship, the loose colloquial term "Fake News" is reje
   columns: (1.2fr, 1.2fr, 1.8fr, 1.8fr),
   stroke: 0.5pt + rgb("#CBD5E1"),
   fill: (col, row) => if row == 0 { rgb("#F1F5F9") } else if calc.even(row) { rgb("#FAFBFD") } else { rgb("#FFFFFF") },
-  [#text(weight: "bold", size: 8pt)[Category]],
-  [#text(weight: "bold", size: 8pt)[Factual Truth]],
-  [#text(weight: "bold", size: 8pt)[Intent to Harm]],
-  [#text(weight: "bold", size: 8pt)[Operational Definition & Real-World Example]],
+  [#text(weight: "bold", size: 11pt)[Category]],
+  [#text(weight: "bold", size: 11pt)[Factual Truth]],
+  [#text(weight: "bold", size: 11pt)[Intent to Harm]],
+  [#text(weight: "bold", size: 11pt)[Operational Definition & Real-World Example]],
 
   [*Misinformation*],
   [False information.],
@@ -271,8 +274,14 @@ Professional newsrooms and fact-checking organizations (e.g., Alt News, Boom Liv
 = Section 6: Digital Media Governance & Cyber Laws in India
 
 #figure(
-  image("assets/mm_newmedia_convergence_governance.png", width: 78%),
-  caption: [Fig 2: Media Convergence Framework & Digital Grievance Governance Architecture],
+  placement: auto,
+  image("assets/mm_newmedia_convergence_governance.pdf", width: 100%),
+  caption: [Media Convergence Framework & Digital Grievance Governance Architecture],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_newmedia_convergence_governance_2.pdf", width: 100%),
+  caption: [Media Convergence Framework & Digital Grievance Governance Architecture (continued).],
 )
 
 The digital communication sphere in India is governed by comprehensive statutory frameworks that balance free speech, national security, consumer privacy, and corporate accountability.
@@ -400,7 +409,6 @@ Understanding the structural topology of the global internet is vital for contem
 - *The Ethical Dualism of Cryptographic Anonymity:* While the Dark Web is associated with black markets, it serves as a critical lifeline for human rights activists, whistleblowers, and independent journalists evading surveillance in totalitarian regimes.
 - *Digital Sovereignty & The India Stack:* Cyberspace is increasingly governed by national borders (*splinternet*). India has pioneered an open, sovereign digital public infrastructure known as the *India Stack*—comprising foundational identity (*Aadhaar*), real-time interoperable digital payments (*Unified Payments Interface - UPI*), paperless document storage (*DigiLocker*), and open digital commerce (*ONDC*), establishing democratic digital sovereignty against foreign corporate monopolies.
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: MASTER SYNTHESIS MINDMAP
@@ -409,11 +417,11 @@ Understanding the structural topology of the global internet is vital for contem
 = Master Synthesis Mindmap: New Media, Digital Convergence & Cyber Ethics
 
 #figure(
-  image("assets/mm_newmedia_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — New Media, Digital Convergence & Cyber Ethics],
+  placement: auto,
+  { image("assets/mm_newmedia_synthesis_mindmap.pdf", width: 100%); v(50pt) },
+  caption: [Master Synthesis Mindmap — New Media, Digital Convergence & Cyber Ethics],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & THE SEVEN FATAL CUET TRAPS
@@ -421,8 +429,6 @@ Understanding the structural topology of the global internet is vital for contem
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "New Media, Digital Convergence & Cyber Governance Reference Cheatsheet")[
   #table(
@@ -489,7 +495,6 @@ Understanding the structural topology of the global internet is vital for contem
   7. *Overlooking IT Rules 2021 Grievance Timelines:* Memorize the statutory triage windows: Intermediaries must acknowledge complaints within *24 hours*, resolve general grievances within *15 days*, and take down non-consensual sexual/intimate content within *24 hours*!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 14-16: EXACTLY 15 SOLVED MCQS ([5, 5, 5] SPLIT)
@@ -497,8 +502,6 @@ Understanding the structural topology of the global internet is vital for contem
 
 = Comprehensive Examination Practice: Solved MCQs (Part 1)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -590,12 +593,9 @@ Understanding the structural topology of the global internet is vital for contem
   answer: [A],
 )
 
-#pagebreak()
 
 = Comprehensive Examination Practice: Solved MCQs (Part 2)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -687,12 +687,9 @@ Understanding the structural topology of the global internet is vital for contem
   answer: [B],
 )
 
-#pagebreak()
 
 = Comprehensive Examination Practice: Solved MCQs (Part 3)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

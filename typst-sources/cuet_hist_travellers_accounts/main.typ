@@ -78,8 +78,14 @@ Al-Biruni was uniquely self-conscious of the intellectual hurdles that prevented
 3. *Ethnocentrism & Social Insularity:* The local population, especially orthodox Brahmanas, displayed profound insularity and intellectual arrogance, believing their country was peerless, their religion superior, and their sciences beyond comparison. Al-Biruni observed that if you asked them about other cultures, they withheld knowledge and treated foreigners with suspicion.
 
 #figure(
-  image("assets/hist_travel_comparative_matrix.png", width: 84%),
-  caption: [Figure 1 — Cross-Cultural Travel Perspectives: Comparative analytical matrix contrasting the textual Indology of Al-Biruni, empirical ethnography of Ibn Battuta, and Eurocentric binary lens of François Bernier.],
+  placement: auto,
+  image("assets/hist_travel_comparative_matrix.pdf", width: 100%),
+  caption: [Cross-Cultural Travel Perspectives: Comparative analytical matrix contrasting the textual Indology of Al-Biruni, empirical ethnography of Ibn Battuta, and Eurocentric binary lens of François Bernier.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_travel_comparative_matrix_2.pdf", width: 100%),
+  caption: [Cross-Cultural Travel Perspectives: Comparative analytical matrix contrasting the textual Indology of Al-Biruni, empirical ethnography of Ibn Battuta, and Eurocentric binary lens of François Bernier (continued).],
 )
 
 == Al-Biruni's Critique of the Caste System & Ritual Pollution
@@ -123,8 +129,9 @@ Ibn Battuta left an extraordinarily vivid architectural description of the imper
 How did the Delhi Sultanate effectively govern an empire stretching from the Indus to the southern Deccan? Ibn Battuta was mesmerized by the speed and efficiency of the imperial postal communication network:
 
 #figure(
-  image("assets/hist_travel_postal_flow.png", width: 84%),
-  caption: [Figure 2 — The Delhi Sultanate Postal Grid: Operational relay systems flow contrasting the Horse Post (Uluq, 4-mile relay) against the Acoustic Bell Foot Post (Dawa, 1/3-mile relay).],
+  placement: auto,
+  image("assets/hist_travel_postal_flow.pdf", width: 100%),
+  caption: [The Delhi Sultanate Postal Grid: Operational relay systems flow contrasting the Horse Post (Uluq, 4-mile relay) against the Acoustic Bell Foot Post (Dawa, 1/3-mile relay).],
 )
 
 The postal system functioned on two synchronized tracks:
@@ -224,13 +231,13 @@ Travel accounts also reveal women's crucial economic contributions:
 - *Artisanal & Agrarian Labor:* Women performed vital labor in agricultural transplantation, weeding, spinning cotton yarn, weaving, and selling merchandise in municipal bazaars.
 - *Elite Commercial Enterprise:* Royal Mughal women, including *Nur Jahan*, *Jahanara*, and *Roshanara*, owned commercial shipping vessels, invested in trans-oceanic spice and textile trade through Surat, and designed celebrated architectural monuments (such as *Chandni Chowk* in Delhi, designed by Princess Jahanara).
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_travel_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Medieval Society through Travellers' Accounts Summary Mindmap: Complete synthesis of Al-Biruni's Indology, Ibn Battuta's ethnography and postal systems, and Bernier's crown-ownership critique.],
+  placement: auto,
+  { image("assets/hist_travel_summary_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Medieval Society through Travellers' Accounts Summary Mindmap: Complete synthesis of Al-Biruni's Indology, Ibn Battuta's ethnography and postal systems, and Bernier's crown-ownership critique.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -243,7 +250,6 @@ Travel accounts also reveal women's crucial economic contributions:
   - *Urban & Social Reality:* *Camp towns* refuted by merchant guilds (*mahajans*, *nagarsheth*); *karkhanas*; open slave bazaars; graphic eyewitness account of *Sati* at Lahore.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Medieval Society through Travellers' Accounts")[
   - *Traveller Trio Comparison:*
@@ -265,11 +271,6 @@ Travel accounts also reveal women's crucial economic contributions:
   6. *Trap 6 (Al-Biruni on Pollution):* Assuming Al-Biruni endorsed caste purity. He explicitly *rejected* the concept of permanent social pollution as contrary to nature.
   7. *Trap 7 (Tarababad Location):* Placing Tarababad in Delhi. *Tarababad* was the marketplace for musicians located in *Daulatabad* (Maharashtra).
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -330,7 +331,6 @@ Therefore, Option C is the correct answer.], answer: [C])
 - Though socially segregated and considered low-born, they were essential to the urban economy.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Ibn Battuta, Urban Networks & The Postal Grid (Q6 to Q10)
 
@@ -385,7 +385,6 @@ Therefore, Option B accurately describes the Dawa system.], answer: [B])
 - *Tarababad* was an extraordinary marketplace in Daulatabad dedicated to male and female singers and entertainers, outfitted with swings, carpets, and fountains.
 Therefore, Option D is the correct answer.], answer: [D])
 
-#pagebreak()
 
 == Part 3: François Bernier, Crown Land & Comparative Historiography (Q11 to Q15)
 

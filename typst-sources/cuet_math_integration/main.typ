@@ -9,7 +9,7 @@
 
 = Chapter Overview: The Integral Calculus Engine
 
-Integration represents one of the dual pillars of infinitesimal calculus, serving both as the inverse operation to differentiation (the *antiderivative*) and as the rigorous foundational mechanism for computing continuous accumulations, total displacements, and geometrically bounded areas. In the CUET UG Mathematics examination, Integral Calculus constitutes between *18% to 22% of total exam weightage*, spanning both Section A (compulsory common core) and Section B1 (core mathematics).
+Integration represents one of the dual pillars of infinitesimal calculus, serving both as the inverse operation to differentiation (the *antiderivative*) and as the rigorous foundational mechanism for computing continuous accumulations, total displacements, and geometrically bounded areas. In the CUET UG Mathematics examination, Integral Calculus constitutes between *18% to 22% of total exam marks*, spanning both Section A (compulsory common core) and Section B1 (core mathematics).
 
 A mastery of integration demands far more than mechanical memorization of antiderivative tables. High-scoring aspirants must master three interconnected intellectual capabilities:
 1. *Pattern Recognition in Indefinite Integrals:* Instantly diagnosing whether an integrand yields to direct algebraic manipulation, trigonometric substitution, integration by parts via the ILATE hierarchy, partial fraction decomposition, or one of the 9 special quadratic forms.
@@ -23,7 +23,6 @@ A mastery of integration demands far more than mechanical memorization of antide
   - *The Second Fundamental Theorem of Calculus (FTC 2):* If $F'(x) = f(x)$ on $[a, b]$, then $integral_a^b f(x) d x = [F(x)]_a^b = F(b) - F(a)$. The arbitrary constant $C$ identically cancels out.
 ]
 
----
 
 = 1. Indefinite Integration: Methods & Core Forms
 
@@ -150,8 +149,14 @@ When integrating a rational function $frac(P(x), Q(x))$:
 
 
 #figure(
-  image("assets/math_integration_methods_vault.png", width: 84%),
-  caption: [Figure 1: Comprehensive Indefinite Integration Methods, Special 9 Forms, ILATE Strategy, and Partial Fraction Decompositions.],
+  placement: auto,
+  image("assets/math_integration_methods_vault.pdf", width: 100%),
+  caption: [Comprehensive Indefinite Integration Methods, Special 9 Forms, ILATE Strategy, and Partial Fraction Decompositions.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_integration_methods_vault_2.pdf", width: 100%),
+  caption: [Comprehensive Indefinite Integration Methods, Special 9 Forms, ILATE Strategy, and Partial Fraction Decompositions (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -171,7 +176,6 @@ When integrating a rational function $frac(P(x), Q(x))$:
   *CUET Speed Impact:* Solves the partial fraction decomposition in 20 seconds flat without setting up or solving a $3 times 3$ linear system!
 ])
 
-#pagebreak()
 
 = 4. Definite Integrals: The Master Properties ($P_0$ to $P_7$)
 
@@ -244,8 +248,14 @@ The Application of Integrals (AOI) in CUET tests geometric comprehension, spatia
 
 
 #figure(
-  image("assets/math_definite_properties_aoi.png", width: 84%),
-  caption: [Figure 2: Definite Integral Properties, Symmetry & Leibniz Rule, and Area Bounded by Curves Geometric Engine.],
+  placement: auto,
+  image("assets/math_definite_properties_aoi.pdf", width: 100%),
+  caption: [Definite Integral Properties, Symmetry & Leibniz Rule, and Area Bounded by Curves Geometric Engine.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_definite_properties_aoi_2.pdf", width: 100%),
+  caption: [Definite Integral Properties, Symmetry & Leibniz Rule, and Area Bounded by Curves Geometric Engine (continued).],
 )
 
 *Key Analytical Takeaways from Figure 2:*
@@ -253,7 +263,6 @@ The Application of Integrals (AOI) in CUET tests geometric comprehension, spatia
 2. *Orthogonal Parabola 16ab/3 Rule:* The region enclosed between two standard mutually orthogonal parabolas $y^2 = 4 a x$ and $x^2 = 4 b y$ is always equal to $frac(16 a b, 3)$ sq units. For $y^2 = 4x$ and $x^2 = 4y$, $a = 1, b = 1 ==> "Area" = 16/3$.
 3. *Parabola & Line Shortcut:* The area enclosed by the parabola $y^2 = 4 a x$ and the line $y = m x$ through the origin is given by $frac(8 a^2, 3 m^3)$.
 
-#pagebreak()
 
 = 6. High-Speed CUET Shortcuts for Area Calculations
 
@@ -283,12 +292,12 @@ To finish the 50-question CUET Mathematics paper within 60 minutes, aspirants mu
   - $"Area" = frac(2, 3) dot (4a) dot (a) = frac(8 a^2, 3)$ sq units!
 ]
 
-#pagebreak()
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/math_integration_mindmap.png", width: 70%),
-  caption: [Figure 3: Integral Calculus Architectural Mindmap — Synthesis of Indefinite Methods, Definite Integral Properties, and Area Bounded by Curves.],
+  placement: auto,
+  { image("assets/math_integration_mindmap.pdf", width: 100%); v(19pt) },
+  caption: [Integral Calculus Architectural Mindmap — Synthesis of Indefinite Methods, Definite Integral Properties, and Area Bounded by Curves.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -302,7 +311,6 @@ To finish the 50-question CUET Mathematics paper within 60 minutes, aspirants mu
 ]
 
 
-#pagebreak()
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Integral Calculus")[
   *1. Standard Radical & Quadratic Forms:*
   $ integral frac(d x, sqrt(a^2 - x^2)) = sin^(-1)(frac(x, a)) + C, quad quad integral frac(d x, x^2 + a^2) = frac(1, a) tan^(-1)(frac(x, a)) + C, quad quad integral frac(d x, sqrt(x^2 plus.minus a^2)) = ln|x + sqrt(x^2 plus.minus a^2)| + C $
@@ -330,11 +338,6 @@ To finish the 50-question CUET Mathematics paper within 60 minutes, aspirants mu
   6. *Omitting Limit Transformation in Substitutions:* Transforming $x -> t$ without updating the integration limits to $t_1 = g(a)$ and $t_2 = g(b)$.
   7. *Intersection Strip Mismatch in AOI:* Integrating with respect to $x$ when curves overlap vertically. Choosing horizontal strips ($d y$) avoids piecewise curve splitting.
 ]
-
-
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -383,7 +386,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(5, [Using repeated integration by parts (tabular method): signs are $+ - + -$, derivatives of $x^2$ are $x^2, 2x, 2, 0$, and integrals of $e^(3x)$ are $frac(e^(3x), 3), frac(e^(3x), 9), frac(e^(3x), 27)$. Summing products: $frac(x^2 e^(3x), 3) - frac(2x e^(3x), 9) + frac(2 e^(3x), 27) + C = frac(e^(3x), 27) (9 x^2 - 6 x + 2) + C$.], answer: [A])
 
 
-#pagebreak()
 == Part 2: Partial Fractions & Definite Integrals Properties
 
 #mcq(6, [The decomposition of $integral frac(x, (x - 1)(x - 2)) d x$ results in:], (
@@ -427,7 +429,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(10, [Let $I = integral_0^pi frac(x sin x, 1 + cos^2 x) d x$. Using $P_4$: $I = integral_0^pi frac((pi - x) sin x, 1 + cos^2 x) d x$. Adding: $2 I = pi integral_0^pi frac(sin x, 1 + cos^2 x) d x$. Let $t = cos x, d t = -sin x d x$. When $x = 0 arrow.r t = 1$, $x = pi arrow.r t = -1$. Then $2 I = pi integral_(-1)^1 frac(d t, 1 + t^2) = pi [tan^(-1) t]_(-1)^1 = pi [frac(pi, 4) - (-frac(pi, 4))] = frac(pi^2, 2) arrow.r I = frac(pi^2, 4)$.], answer: [A])
 
 
-#pagebreak()
 == Part 3: Advanced Definite Integrals & Area Bounded by Curves
 
 #mcq(11, [If $f(x) = integral_0^x t sin t d t$, then the derivative $f'(x)$ is:], (
@@ -471,5 +472,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [For the standard ellipse $frac(x^2, a^2) + frac(y^2, b^2) = 1$, semi-major axis $a = sqrt(16) = 4$ and semi-minor axis $b = sqrt(9) = 3$. The total enclosed area is $pi a b = pi dot 4 dot 3 = 12 pi$ sq units.], answer: [A])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Mathematics · Integration & Its Applications · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Mathematics · Integration & Its Applications · 2027 cycle])
 ]

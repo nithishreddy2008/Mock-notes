@@ -27,7 +27,6 @@ In the NTA CUET (UG) Applied Mathematics examination, *Financial Mathematics* (U
   Applied Financial Mathematics questions in CUET reward formula discipline. Over 75% of calculation mistakes arise from two pitfalls: (1) using an annual percentage rate $r$ directly in an EMI or semi-annual bond formula without dividing by compounding frequency ($m=12$ or $m=2$), and (2) applying percentages to the wrong base (e.g., computing depreciation on initial cost without subtracting salvage value). Master the period-conversion rules first.
 ]
 
----
 
 = 1. Perpetuity — Valuing Infinite Cash Flows
 
@@ -73,8 +72,14 @@ $ "PV"_"deferred" = (A/i) dot 1 / (1 + i)^m = A / (i (1 + i)^m) $
 ]
 
 #figure(
-  image("assets/math_finmath_value_engine.png", width: 80%),
-  caption: [Figure 1: The Financial Mathematics Computational Framework — Perpetuity, Sinking Fund, EMI, Returns, CAGR & Depreciation.],
+  placement: auto,
+  image("assets/math_finmath_value_engine.pdf", width: 100%),
+  caption: [The Financial Mathematics Computational Framework — Perpetuity, Sinking Fund, EMI, Returns, CAGR & Depreciation.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_finmath_value_engine_2.pdf", width: 100%),
+  caption: [The Financial Mathematics Computational Framework — Perpetuity, Sinking Fund, EMI, Returns, CAGR & Depreciation (continued).],
 )
 
 = 2. Sinking Funds — Systematic Corpus Accumulation
@@ -180,8 +185,14 @@ As the loan progresses, $B_(t-1)$ decreases monotonically; hence $I_t$ falls ste
 )
 
 #figure(
-  image("assets/math_finmath_bonds_amortization.png", width: 78%),
-  caption: [Figure 2: Bond Valuation Dynamics, Price-Yield Relationships & Sinking Fund vs Loan Amortization Schedules.],
+  placement: auto,
+  image("assets/math_finmath_bonds_amortization.pdf", width: 100%),
+  caption: [Bond Valuation Dynamics, Price-Yield Relationships & Sinking Fund vs Loan Amortization Schedules.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_finmath_bonds_amortization_2.pdf", width: 100%),
+  caption: [Bond Valuation Dynamics, Price-Yield Relationships & Sinking Fund vs Loan Amortization Schedules (continued).],
 )
 
 = 4. Returns, Nominal vs Effective Rates & CAGR
@@ -321,10 +332,6 @@ $ V_0 = C dot [ (1 - (1 + r)^(-n)) / r ] + F / (1 + r)^n $
   Because the market yield ($10%$) exceeds the coupon rate ($8%$), the bond trades *at a discount* ($V_0 < 1000$).
 ]
 
-
-
-
-
 == Special Bond Classes
 
 1. *Zero-Coupon Bonds (Deep Discount Bonds):*
@@ -350,14 +357,13 @@ $ V_0 = C dot [ (1 - (1 + r)^(-n)) / r ] + F / (1 + r)^n $
   Bond prices and interest rates share an *inverse relationship*: as market yields (YTM) rise, bond prices fall; when market yields decline, bond prices surge ($d V_0 / d r < 0$). Longer-maturity bonds exhibit higher percentage price volatility in response to yield shifts than shorter-maturity bonds.
 ]
 
----
 
-#pagebreak()
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/math_finmath_mindmap.png", width: 70%),
-  caption: [Figure 3: Comprehensive Applied Financial Mathematics Mindmap — Interconnecting All Six Quantitative Pillars.],
+  placement: auto,
+  image("assets/math_finmath_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Applied Financial Mathematics Mindmap — Interconnecting All Six Quantitative Pillars.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -371,7 +377,6 @@ $ V_0 = C dot [ (1 - (1 + r)^(-n)) / r ] + F / (1 + r)^n $
 ]
 
 
-#pagebreak()
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Financial Mathematics")[
   *1. Perpetuity Equations:*
   $ "Ordinary:" quad "PV" = A / i, quad quad "Due:" quad "PV" = A ((1 + i) / i), quad quad "Growing:" quad "PV" = A_1 / (i - g), quad quad "Deferred:" quad "PV" = A / (i (1 + i)^m) $
@@ -401,11 +406,6 @@ $ V_0 = C dot [ (1 - (1 + r)^(-n)) / r ] + F / (1 + r)^n $
   6. *Bond Par vs Coupon vs Yield Disconnect:* Forgetting that coupon rate is fixed on face value $F$, while market price fluctuates based on market yield. When $r > c$, $V_0 < F$ (Discount); when $r < c$, $V_0 > F$ (Premium).
   7. *Sinking Fund vs Savings Account Purpose:* Confusing general cash reserves with sinking funds. A sinking fund is contractually designated to retire a specific future debt and cannot be used for operational expenses.
 ]
-
-
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -454,7 +454,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(5, [In an amortization schedule with fixed EMI $E = I_t + P_t$, the interest component $I_t = B_(t-1) dot i$ decreases monotonically as principal is repaid. To maintain a constant EMI $E$, the principal repayment component $P_t = E - I_t$ must progressively increase.], answer: [C])
 
 
-#pagebreak()
 == Part 2: Returns, Rates, CAGR & Depreciation
 
 #mcq(6, [An investor purchased 200 equity shares of a listed pharmaceutical firm at ₹350 per share. Over a 1-year holding period, she collected ₹15 per share in interim cash dividends. At the end of the year, she liquidated her entire holding at ₹406 per share. Her total holding period rate of return is:], (
@@ -498,7 +497,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(10, [When contractual coupon rate ($c = 9%$) exceeds market yield ($r = 7.5%$), the bond delivers above-market cash flows. Investors bid up its price above face value ($V_0 > F$). Therefore, the bond trades at a premium. Matches Option C.], answer: [C])
 
 
-#pagebreak()
 == Part 3: Bond Valuation & Fixed Income Mathematics
 
 #mcq(11, [A zero-coupon bond has a face value of ₹10,000 and matures after 3 years. If the prevailing market interest rate is 8% compounded annually, the fair present market value of the bond is: (Given: $(1.08)^(-3) = 0.79383$)], (
@@ -542,5 +540,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [Opening balance $B_0 = 1,00,000$. Monthly interest rate $i = 12% / 12 = 1% = 0.01$. Interest in month 1: $I_1 = B_0 dot i = 1,00,000 times 0.01 = 1,000$. Principal repaid in month 1: $P_1 = E - I_1 = 8,884.88 - 1,000 = 7,884.88$. Matches Option B.], answer: [B])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Applied Mathematics · Financial Mathematics · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Applied Mathematics · Financial Mathematics · 2027 cycle])
 ]

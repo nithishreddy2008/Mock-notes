@@ -7,8 +7,6 @@
   subtitle: "Strategic Stakeholder Engagement, Crisis Leadership, Campaign Lifecycle & Professional Ethics",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 // ==========================================
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM ORIENTATION
@@ -22,7 +20,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Professional Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Foundations & History of PR*],
   [Definitions (Cutlip, IPR, Bernays); Ivy Ledbetter Lee and Declaration of Principles (1906); Edward L. Bernays (Crystallizing Public Opinion 1923, Torches of Freedom 1929); Indian evolution (Tata Steel 1943, PRSI 1958 Kolkata, 1st All India PR Conf 1968); Grunig-Hunt 4 Models of PR (Press Agentry, Public Info, Two-Way Asymmetrical, Two-Way Symmetrical).],
   [Very High (3-4 Questions); pioneers, watershed milestones, and Grunig-Hunt 4 models.],
@@ -55,7 +53,7 @@
   3. *Press Release Anatomy Invariants:* An *Embargo* prohibits publication before a designated date/hour. A *Boilerplate* is the standardized concluding company overview. *\#\#\#* or *-30-* marks the formal end of release text.
   4. *The "Golden Hour" & No "No Comment":* The first 60 minutes of a crisis dictate public narrative. The response "No Comment" is universally viewed as an admission of guilt. Issue an immediate, transparent *Holding Statement*.
   5. *Statutory CSR Mandate (Section 135, Companies Act 2013):* Applies to firms with Net Worth ≥ ₹500 Cr, OR Turnover ≥ ₹1,000 Cr, OR Net Profit ≥ ₹5 Cr. Mandates spending at least *2% of average net profits* of preceding *3 financial years* on Schedule VII activities!
-]#pagebreak()
+]
 
 // ==========================================
 // PAGES 3-11: COMPREHENSIVE ACADEMIC THEORY
@@ -108,10 +106,10 @@ In their seminal work *Managing Public Relations* (1984), James E. Grunig and To
   columns: (1.5fr, 1.5fr, 1.8fr, 1.8fr),
   stroke: 0.5pt + rgb("#CBD5E1"),
   fill: (col, row) => if row == 0 { rgb("#F1F5F9") } else if calc.even(row) { rgb("#FAFBFD") } else { rgb("#FFFFFF") },
-  [#text(weight: "bold", size: 8pt)[Grunig-Hunt Model]],
-  [#text(weight: "bold", size: 8pt)[Communication Flow]],
-  [#text(weight: "bold", size: 8pt)[Purpose & Nature]],
-  [#text(weight: "bold", size: 8pt)[Historical & Modern Example]],
+  [#text(weight: "bold", size: 11pt)[Grunig-Hunt Model]],
+  [#text(weight: "bold", size: 11pt)[Communication Flow]],
+  [#text(weight: "bold", size: 11pt)[Purpose & Nature]],
+  [#text(weight: "bold", size: 11pt)[Historical & Modern Example]],
 
   [*1. Press Agentry / Publicity*],
   [One-way; source to receiver with no feedback tracking.],
@@ -146,8 +144,14 @@ The fundamental operational dichotomy in mass media communication rests between 
 - *Longevity & Purpose:* Advertising is typically short-term and sales-oriented, designed to accelerate consumer purchasing decisions across the product lifecycle. Public relations is long-term and institutional, designed to build intangible goodwill, brand reputation, crisis resilience, and corporate credibility over decades.
 
 #figure(
-  image("assets/mm_pr_disciplines_comparison_matrix.png", width: 78%),
-  caption: [Fig 1: Comparative Paradigm — Public Relations vs Advertising vs Publicity vs Propaganda],
+  placement: auto,
+  image("assets/mm_pr_disciplines_comparison_matrix.pdf", width: 100%),
+  caption: [Comparative Paradigm — Public Relations vs Advertising vs Publicity vs Propaganda],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_pr_disciplines_comparison_matrix_2.pdf", width: 100%),
+  caption: [Comparative Paradigm — Public Relations vs Advertising vs Publicity vs Propaganda (continued).],
 )
 
 == 2.2 Public Relations vs. Publicity
@@ -218,8 +222,9 @@ Jerry Hendrix's ROPE framework refines Marston's model by accentuating clear obj
 Reputations built over half a century can be obliterated in sixty minutes of mishandled crisis communication. In modern media environments driven by 24/7 satellite television news and viral social media networks, crisis leadership constitutes the ultimate crucible of professional public relations.
 
 #figure(
-  image("assets/mm_pr_campaign_crisis_lifecycle.png", width: 78%),
-  caption: [Fig 2: Strategic PR Campaign Lifecycle & Corporate Crisis Response Protocol],
+  placement: auto,
+  image("assets/mm_pr_campaign_crisis_lifecycle.pdf", width: 100%),
+  caption: [Strategic PR Campaign Lifecycle & Corporate Crisis Response Protocol],
 )
 
 == 4.1 Defining an Organizational Crisis and Its Anatomical Stages
@@ -429,7 +434,6 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
   - *Statutory Violations:* (1) Shortfall: Spent ₹1.2 crore instead of ₹1.5 crore. (2) Disqualification: Under Schedule VII, programs benefitting *only company employees* are explicitly barred from qualifying as CSR.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: MASTER SYNTHESIS MINDMAP
@@ -438,11 +442,11 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
 = Master Synthesis Mindmap: Public Relations, Corporate Communication & Crisis Governance
 
 #figure(
-  image("assets/mm_pr_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Public Relations, Corporate Communication & Crisis Governance],
+  placement: auto,
+  image("assets/mm_pr_synthesis_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap — Public Relations, Corporate Communication & Crisis Governance],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & THE SEVEN FATAL CUET TRAPS
@@ -450,8 +454,6 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Public Relations, Corporate Communication & Crisis Governance Reference Cheatsheet")[
   #table(
@@ -514,7 +516,6 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
   7. *Overlooking the Exact Criteria of Section 135 (Companies Act, 2013):* The mandatory CSR threshold applies if *any one* of three criteria is met: Net Worth ≥ ₹500 Cr, OR Turnover ≥ ₹1,000 Cr, OR Net Profit ≥ ₹5 Cr. The required spend is *2% of average net profits* of the preceding *3 financial years* on *Schedule VII* activities.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 14-16: EXACTLY 15 SOLVED MCQS ([5, 5, 5] SPLIT)
@@ -522,8 +523,6 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
 
 = Comprehensive Examination Practice: Solved MCQs (Part 1)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -615,12 +614,9 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
   answer: [A],
 )
 
-#pagebreak()
 
 = Comprehensive Examination Practice: Solved MCQs (Part 2)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -712,12 +708,9 @@ In modern multi-platform ecosystems, public relations has expanded into real-tim
   answer: [B],
 )
 
-#pagebreak()
 
 = Comprehensive Examination Practice: Solved MCQs (Part 3)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

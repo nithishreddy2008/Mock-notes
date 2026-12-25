@@ -7,8 +7,6 @@
   subtitle: "Early Inventions, World Film Movements, Indian Cinema Milestones, Golden Age & Parallel Cinema, Mise-en-scène, Editing & CBFC Film Regulation",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Historical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Historical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Early Cinema & Inventions*],
   [Persistence of vision, Phi phenomenon; Muybridge; Edison Kinetoscope (1891); Lumière Cinématographe (28 Dec 1895); Georges Méliès trick films; Edwin S. Porter cross-cutting; D.W. Griffith classical continuity.],
   [Very High (3-4 Questions); pioneer inventors, screening dates, technological milestones, and film titles.],
@@ -47,11 +45,6 @@
   4. *Diegetic vs. Non-Diegetic Sound:* If the character inside the film can hear the sound (dialogue, footsteps, radio playing on a table), it is *Diegetic*. If only the audience can hear it (background orchestral score, unseen narrator voice-over), it is *Non-Diegetic*!
   5. *Auteur Theory Origin:* Propounded by François Truffaut in the journal *Cahiers du Cinéma (1954)*, asserting that the director—not the screenwriter or studio producer—is the primary author (*auteur*) of a film, exhibiting a consistent visual signature across their oeuvre.
 ]
-
-#pagebreak()
-
-#set text(size: 8.05pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = 1. The Birth of Motion Pictures, Optical Physics & Early Pioneers
 
@@ -172,8 +165,14 @@ A movement born not in film studios, but in the Parisian cinema clubs (*Cinémat
   - *Breathless (À bout de souffle, Jean-Luc Godard, 1960):* Starring Jean-Paul Belmondo and Jean Seberg; exploded classical film grammar with frantic jump cuts, philosophical asides, and jazz rhythms.
 
 #figure(
-  image("assets/mm_cinema_movements_grammar_matrix.png", width: 78%),
-  caption: [Fig 1: Comprehensive Comparative Matrix — Landmark World Film Movements, Auteur Theories & Aesthetics],
+  placement: auto,
+  image("assets/mm_cinema_movements_grammar_matrix.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Landmark World Film Movements, Auteur Theories & Aesthetics],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_cinema_movements_grammar_matrix_2.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Landmark World Film Movements, Auteur Theories & Aesthetics (continued).],
 )
 
 = 3. The Historical Evolution of Indian Cinema
@@ -255,8 +254,9 @@ Running parallel to mainstream commercial Bollywood melodrama, Indian Parallel C
 - *Regional Auteurs:* Adoor Gopalakrishnan (*Swayamvaram*, 1972, Kerala), G. Aravindan, Girish Karnad and B.V. Karanth (*Samskara*, 1970, Karnataka).
 
 #figure(
-  image("assets/mm_cinema_miseen_scene_montage_workflow.png", width: 78%),
-  caption: [Fig 2: Thematic Production Lifecycle — Mise-en-scène, Aspect Ratios, Soviet Montage & CBFC Regulatory Pipeline],
+  placement: auto,
+  image("assets/mm_cinema_miseen_scene_montage_workflow.pdf", width: 100%),
+  caption: [Thematic Production Lifecycle — Mise-en-scène, Aspect Ratios, Soviet Montage & CBFC Regulatory Pipeline],
 )
 
 = 4. Film Language, Mise-en-scène & The Mechanics of Editing
@@ -387,20 +387,16 @@ Cinema in India is subject to statutory pre-censorship under the *Cinematograph 
   - *Statutory Meaning:* The film is certified for public exhibition with parental guidance advised for children below 13 years, reflecting the modern tripartite age classification (U/A 7+, U/A 13+, U/A 16+).
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Cinema History, Film Aesthetics & Language
 
 #figure(
-  image("assets/mm_cinema_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Cinema History, Film Aesthetics & Language],
+  placement: auto,
+  { image("assets/mm_cinema_synthesis_mindmap.pdf", width: 100%); v(35pt) },
+  caption: [Master Synthesis Mindmap — Cinema History, Film Aesthetics & Language],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Cinema Studies, Film History & Aesthetics Reference Cheatsheet")[
   #table(
@@ -452,12 +448,9 @@ Cinema in India is subject to statutory pre-censorship under the *Cinematograph 
   7. *Trap 7: Forgetting the 2023 CBFC U/A Sub-Tiers:* The Cinematograph (Amendment) Act 2023 officially subdivided the U/A category into *U/A 7+*, *U/A 13+*, and *U/A 16+*!
 ]
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 1 (Q1 – Q5)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -549,12 +542,9 @@ Cinema in India is subject to statutory pre-censorship under the *Cinematograph 
   answer: [A],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 2 (Q6 – Q10)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -646,12 +636,9 @@ Cinema in India is subject to statutory pre-censorship under the *Cinematograph 
   answer: [B],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 3 (Q11 – Q15)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

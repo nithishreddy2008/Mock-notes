@@ -109,8 +109,9 @@ Around 1000 BCE, Brahmanas instituted the *gotra* system to classify individuals
   2. *Gotra Exogamy:* Members belonging to the same gotra could not marry each other (*sagotra* prohibition), preventing incestuous lineage unions.
 
 #figure(
-  image("assets/hist_social_quadrant_matrix.png", width: 84%),
-  caption: [Figure 1 — Kinship, Gender & Authority: Comparative quadrant matrix contrasting orthodox Brahmanical shastric prescriptions against Satavahana epigraphy, polyandry, and the Buddhist social contract.],
+  placement: auto,
+  image("assets/hist_social_quadrant_matrix.pdf", width: 100%),
+  caption: [Kinship, Gender & Authority: Comparative quadrant matrix contrasting orthodox Brahmanical shastric prescriptions against Satavahana epigraphy, polyandry, and the Buddhist social contract.],
 )
 
 == The Satavahana Epigraphic Contradiction
@@ -167,8 +168,14 @@ According to the Shastras, only Kshatriyas possessed the divine right to rule. H
 While the number of *varnas* was eternally fixed at four, there was no numerical ceiling on *jatis*. Whenever Brahmanical theorists encountered occupational communities, craft specialists, or forest tribes that could not be easily accommodated within the fourfold schema, they designated them as separate jatis:
 
 #figure(
-  image("assets/hist_social_varna_pyramid.png", width: 84%),
-  caption: [Figure 2 — Social Order: Brahmanical Varna hierarchy contrasted with historical Jati multiplicity, silk-weavers' corporate guild at Mandasor, and marginalized outcaste communities.],
+  placement: auto,
+  image("assets/hist_social_varna_pyramid.pdf", width: 100%),
+  caption: [Social Order: Brahmanical Varna hierarchy contrasted with historical Jati multiplicity, silk-weavers' corporate guild at Mandasor, and marginalized outcaste communities.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_social_varna_pyramid_2.pdf", width: 100%),
+  caption: [Social Order: Brahmanical Varna hierarchy contrasted with historical Jati multiplicity, silk-weavers' corporate guild at Mandasor, and marginalized outcaste communities (continued).],
 )
 
 == The Mandasor Inscription: Silk Weavers' Guild (*Shreni*)
@@ -260,13 +267,13 @@ Classical Sanskrit literature also portrays instances of people pursuing calling
 - *Kshatriya Ascetics:* The founders of Jainism and Buddhism, Vardhamana Mahavira and Gautama Buddha, were Kshatriya princes who renounced martial and ruling duties to establish ascetic, egalitarian monastic orders.
 - *Royal Donors of Low Varna:* Several regional donor inscriptions from Western Indian rock-cut Buddhist caves record merchants (*gahapatis*), perfumers (*gandhikas*), blacksmiths (*kammaras*), and artisans funding monasteries, demonstrating that non-Kshatriya communities possessed substantial disposable wealth and religious influence.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_social_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Early Societies & The Mahabharata Topic Summary Mindmap: Complete synthesis of the Critical Edition, kinship, gotra deviations, varna realities, property, and textual historiography.],
+  placement: auto,
+  image("assets/hist_social_summary_mindmap.pdf", width: 100%),
+  caption: [Early Societies & The Mahabharata Topic Summary Mindmap: Complete synthesis of the Critical Edition, kinship, gotra deviations, varna realities, property, and textual historiography.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -280,7 +287,6 @@ Classical Sanskrit literature also portrays instances of people pursuing calling
   - *Hastinapura Excavation:* 1951–1952 by *B.B. Lal*; 5 occupational periods; Period II = *Painted Grey Ware (PGW)* wattle-and-daub; Period III = baked brick & terracotta ring wells.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Social Histories & Mahabharata")[
   - *Textual Dichotomy:* Never treat prescriptive texts (*Dharmasutras*, *Manusmriti*) as actual social descriptions. Always look for epigraphic counter-evidence (e.g., Satavahana gotra practices, Prabhavati Gupta land grant).
@@ -299,11 +305,6 @@ Classical Sanskrit literature also portrays instances of people pursuing calling
   6. *Trap 6 (Buddhist Social Contract Authority):* Attaching divine sanction to Mahasammata. He was chosen by *human consensus* (*social contract*), not divine ordination.
   7. *Trap 7 (Hastinapura Archaeologist):* Mixing up B.B. Lal with John Marshall or Alexander Cunningham. *B.B. Lal* excavated Hastinapura in *1951–1952*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -361,7 +362,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - Epigraphic records show Satavahana queens retained their paternal gotras (Gautama and Vashistha) after marriage, and monarchs practiced *endogamy* by marrying within the same gotra or kin group (cross-cousins).
 Therefore, Option B accurately identifies their deviation from Shastric norms.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Social Stratification, Jatis & Guild Mobility (Q6 to Q10)
 
@@ -418,7 +418,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - It was legally hers, inherited by her children, and the husband had no legal claim to divide or seize it.
 Therefore, Option C is the correct answer.], answer: [C])
 
-#pagebreak()
 
 == Part 3: Gender, Property, Buddhist Philosophy & Archaeology (Q11 to Q15)
 

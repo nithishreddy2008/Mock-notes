@@ -31,7 +31,6 @@ In the NTA CUET (UG) Applied Mathematics examination, *Time Based Data* (Unit VI
   3. *Moving Averages:* An $m$-period moving average loses $(m - 1)/2$ data points at the start and $(m - 1)/2$ points at the end.
 ]
 
----
 
 = 1. Nature & Architecture of Time Series
 
@@ -50,7 +49,6 @@ where $t$ represents the independent chronological time variable, and $Y_t$ repr
 3. *Forecasting / Projection:* Extrapolating historical patterns to predict future values ($Y_(n+k)$) for business planning and budgetary allocation.
 4. *Performance Evaluation & Quality Control:* Comparing actual operational results against projected secular trend baselines to identify anomalies.
 
----
 
 = 2. The Four Components of a Time Series
 
@@ -70,7 +68,6 @@ Classical time series decomposition asserts that any observed value $Y_t$ is the
   - *Examples:* Production halts due to earthquakes, sudden factory strikes, supply chain bottlenecks during a global pandemic.],
 )
 
----
 
 = 3. Mathematical Decomposition Models
 
@@ -95,14 +92,13 @@ To express the relationship between the observed value $Y_t$ and its four underl
   If the amplitude of seasonal fluctuations remains constant in absolute size regardless of whether the trend is high or low, use the *Additive Model*. If seasonal swings expand in absolute magnitude as the business grows, use the *Multiplicative Model*.
 ]
 
----
 
 #figure(
-  image("assets/math_timedata_trend_methods.png", width: 88%),
-  caption: [Figure 1: Time Series Decomposition Pipeline — The Four Components & Trend Measurement Methodologies.],
+  placement: auto,
+  image("assets/math_timedata_trend_methods.pdf", width: 100%),
+  caption: [Time Series Decomposition Pipeline — The Four Components & Trend Measurement Methodologies.],
 )
 
----
 
 = 4. Measurement of Secular Trend
 
@@ -160,7 +156,6 @@ To completely eliminate periodic fluctuations of cycle length $m$ (e.g. 4-quarte
   [*Data Loss at Boundaries*], [Loses $(m - 1)/2$ points at the beginning and $(m - 1)/2$ points at the end.], [Loses $m / 2$ points at the beginning and $m / 2$ points at the end.],
 )
 
----
 
 
 #worked-example("Worked Example — Centered 4-Quarter Moving Average")[
@@ -187,7 +182,6 @@ To completely eliminate periodic fluctuations of cycle length $m$ (e.g. 4-quarte
   Notice how this centered average aligns *precisely* with Q3 of 2022, effectively washing out the seasonal quarterly oscillation!
 ]
 
----
 
 = 5. Method of Least Squares
 
@@ -258,7 +252,6 @@ Differentiating $S$ partially with respect to parameters $a$ and $b$ and setting
     $ Y_(2026) = 24 + 3.2(5) = 24 + 16 = 40 text(" units"). $
 ]
 
----
 
 
 #worked-example("Worked Example — Least Squares Linear Trend for Even Years (n = 6)")[
@@ -291,14 +284,18 @@ Differentiating $S$ partially with respect to parameters $a$ and $b$ and setting
   $ Y_(2026) = 60.67 + 2.2286(11) = 60.67 + 24.51 = 85.18 text(" ₹ Lakhs"). $
 ]
 
----
 
 #figure(
-  image("assets/math_timedata_components_smoothing.png", width: 88%),
-  caption: [Figure 2: Time Series Estimation Mechanics — Least Squares Normal Equations, Centered Moving Averages & Exponential Smoothing.],
+  placement: auto,
+  image("assets/math_timedata_components_smoothing.pdf", width: 100%),
+  caption: [Time Series Estimation Mechanics — Least Squares Normal Equations, Centered Moving Averages & Exponential Smoothing.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_timedata_components_smoothing_2.pdf", width: 100%),
+  caption: [Time Series Estimation Mechanics — Least Squares Normal Equations, Centered Moving Averages & Exponential Smoothing (continued).],
 )
 
----
 
 = 6. Exponential Smoothing
 
@@ -334,10 +331,6 @@ Differentiating $S$ partially with respect to parameters $a$ and $b$ and setting
      (Or using direct formula: $F_(t+1) = 0.3(500) + (1 - 0.3)(450) = 150 + 315 = 465$ units).
 ]
 
----
-
-#pagebreak()
-
 
 == Forecast Evaluation Metrics (MAD, MSE & MAPE)
 
@@ -353,11 +346,11 @@ To objectively evaluate whether an exponential smoothing forecast model or a cho
   [*Mean Absolute Percentage Error (MAPE)*], [$1/n sum |(Y_t - F_t) / Y_t| times 100%$], [Unitless scale-free metric; allows comparison across different product categories or currencies.],
 )
 
----
 
 #figure(
-  image("assets/math_timedata_mindmap.png", width: 88%),
-  caption: [Figure 3: Comprehensive Time Based Data Mindmap — Interconnecting the Four Forces, Trend Filters & Forecasting Algorithms.],
+  placement: auto,
+  image("assets/math_timedata_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Time Based Data Mindmap — Interconnecting the Four Forces, Trend Filters & Forecasting Algorithms.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks for CUET 2027")[
@@ -371,9 +364,7 @@ To objectively evaluate whether an exponential smoothing forecast model or a cho
   - *Exponential Smoothing:* $F_(t+1) = F_t + alpha(Y_t - F_t)$.
 ]
 
----
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Formula & Decision Cheatsheet — Time Based Data")[
   *1. Decomposition Equations:*
@@ -402,11 +393,7 @@ To objectively evaluate whether an exponential smoothing forecast model or a cho
   7. *Exponential Smoothing Weight Inversion:* Multiplying current actual demand by $(1 - alpha)$ and historical forecast by $alpha$. The correct weighting is $alpha Y_t + (1 - alpha) F_t$!
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -459,7 +446,6 @@ Given $F_"Apr" = 200$, $Y_"Apr" = 250$, and $alpha = 0.2$:
 $ F_"May" = 200 + 0.2(250 - 200) = 200 + 0.2(50) = 200 + 10 = 210 text(" units"). $
 Matches Option B.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -511,7 +497,6 @@ When $alpha = 1.0$:
 $ F_(t+1) = (1.0) Y_t + (1 - 1.0) F_t = Y_t + 0 = Y_t. $
 The model exhibits zero memory and merely adopts the most recent actual observation as the next forecast (naive forecast).], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

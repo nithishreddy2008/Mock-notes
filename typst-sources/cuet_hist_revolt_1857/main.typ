@@ -88,8 +88,14 @@ The synchronized timing across widely separated stations indicated clandestine p
 Faced with the collapse of British administrative authority, rebels looked to traditional dynastic elites, regional landed gentry, and charismatic local leaders to organize government:
 
 #figure(
-  image("assets/hist_revolt_causes_matrix.png", width: 84%),
-  caption: [Figure 1 — Multi-Dimensional Causation Matrix of 1857: Synthesis of political annexation, religious violation, military grievances, and agrarian dispossession.],
+  placement: auto,
+  image("assets/hist_revolt_causes_matrix.pdf", width: 100%),
+  caption: [Multi-Dimensional Causation Matrix of 1857: Synthesis of political annexation, religious violation, military grievances, and agrarian dispossession.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_revolt_causes_matrix_2.pdf", width: 100%),
+  caption: [Multi-Dimensional Causation Matrix of 1857: Synthesis of political annexation, religious violation, military grievances, and agrarian dispossession (continued).],
 )
 
 == Major Regional Rebel Centers
@@ -148,8 +154,14 @@ Rebel proclamations consistently articulated a vision of inclusive, cross-commun
 Faced with the existential threat of imperial loss, the British mobilized the full military and legislative violence of their global empire:
 
 #figure(
-  image("assets/hist_revolt_timeline.png", width: 84%),
-  caption: [Figure 2 — Chronological Trajectory of 1857: Sequence of outbreaks, regional rebellions, military counter-offensives, and legislative aftermath (1857–1858 CE).],
+  placement: auto,
+  image("assets/hist_revolt_timeline.pdf", width: 100%),
+  caption: [Chronological Trajectory of 1857: Sequence of outbreaks, regional rebellions, military counter-offensives, and legislative aftermath (1857–1858 CE).],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_revolt_timeline_2.pdf", width: 100%),
+  caption: [Chronological Trajectory of 1857: Sequence of outbreaks, regional rebellions, military counter-offensives, and legislative aftermath (1857–1858 CE) (continued).],
 )
 
 == Legislative Terror and Martial Law
@@ -225,13 +237,13 @@ Recognizing that military solidarity across high-caste North Indian sepoys had n
 - *European Monopoly on Artillery:* All field artillery, heavy armaments, and advanced military technology were placed exclusively in European hands; Indians were completely barred from artillery units.
 - *The "Martial Races" Doctrine:* The British stopped recruiting from the "mutinous" populations of Awadh, Bihar, and Central India. Instead, recruitment shifted heavily to communities that had remained loyal during the rebellion—*Sikhs*, *Gurkhas*, *Pathans*, and *Punjabi Muslims*—who were classified under the pseudo-scientific imperial theory of *"Martial Races"*.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_revolt_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Revolt of 1857 Summary Mindmap: Complete synthesis of the Meerut outbreak, regional leadership, Awadh annexation, taluqdari dispossession, rumours, visual propaganda, and nationalist historiography.],
+  placement: auto,
+  image("assets/hist_revolt_summary_mindmap.pdf", width: 100%),
+  caption: [Revolt of 1857 Summary Mindmap: Complete synthesis of the Meerut outbreak, regional leadership, Awadh annexation, taluqdari dispossession, rumours, visual propaganda, and nationalist historiography.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -243,15 +255,14 @@ Recognizing that military solidarity across high-caste North Indian sepoys had n
   - *British Visual Artworks:* *Relief of Lucknow* by Thomas Jones Barker (Campbell's triumph); *In Memoriam* by Joseph Noel Paton (women huddled in prayer); *Clemency Canning* in *Punch*.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — REVOLT OF 1857")[
-  ▸*Meerut Outbreak (10 May 1857):* 3rd Native Cavalry mutinied following cartridge trials; marched to Delhi on 11 May, proclaiming Bahadur Shah Zafar Emperor of Hindustan.
-  ▸*Command Centers & Leaders:* Delhi (Bahadur Shah & General Bakht Khan); Kanpur (Nana Sahib & Tatya Tope); Lucknow (Begum Hazrat Mahal & Birjis Qadr); Jhansi (Rani Lakshmibai); Arrah (Kunwar Singh).
-  ▸*Awadh Crisis:* Imposed Subsidiary Alliance in 1801; annexed in Feb 1856 under Dalhousie; Summary Settlement reduced taluqdar villages from 67% to 38%; fueled by 75,000 Bengal Army recruits from Awadh.
-  ▸*Ideological Rumours:* Enfield grease cartridges (cow/pig fat); bone-dust flour; prophecy of Battle of Plassey centenary (23 June 1857); Bentinck's social legislation.
-  ▸*Azamgarh Proclamation:* Issued on 25 August 1857 appealing to zamindars, merchants, artisans, and pandits/maulvis; complete failure of British communal divide-and-rule (e.g. Rs 50,000 in Bareilly).
-  ▸*Visual Iconography:* Thomas Jones Barker's *Relief of Lucknow* (1859); Joseph Noel Paton's *In Memoriam* (1858); *Punch* satirical cartoons; Subhadra Kumari Chauhan's nationalist poetry on Rani Lakshmibai.
+  - *Meerut Outbreak (10 May 1857):* 3rd Native Cavalry mutinied following cartridge trials; marched to Delhi on 11 May, proclaiming Bahadur Shah Zafar Emperor of Hindustan.
+  - *Command Centers & Leaders:* Delhi (Bahadur Shah & General Bakht Khan); Kanpur (Nana Sahib & Tatya Tope); Lucknow (Begum Hazrat Mahal & Birjis Qadr); Jhansi (Rani Lakshmibai); Arrah (Kunwar Singh).
+  - *Awadh Crisis:* Imposed Subsidiary Alliance in 1801; annexed in Feb 1856 under Dalhousie; Summary Settlement reduced taluqdar villages from 67% to 38%; fueled by 75,000 Bengal Army recruits from Awadh.
+  - *Ideological Rumours:* Enfield grease cartridges (cow/pig fat); bone-dust flour; prophecy of Battle of Plassey centenary (23 June 1857); Bentinck's social legislation.
+  - *Azamgarh Proclamation:* Issued on 25 August 1857 appealing to zamindars, merchants, artisans, and pandits/maulvis; complete failure of British communal divide-and-rule (e.g. Rs 50,000 in Bareilly).
+  - *Visual Iconography:* Thomas Jones Barker's *Relief of Lucknow* (1859); Joseph Noel Paton's *In Memoriam* (1858); *Punch* satirical cartoons; Subhadra Kumari Chauhan's nationalist poetry on Rani Lakshmibai.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -264,9 +275,6 @@ Recognizing that military solidarity across high-caste North Indian sepoys had n
   7. *Trap 7 (Clemency Canning Satire):* Assuming Canning was praised by British public for mercy. He was mocked viciously in *Punch* as weak and indecisive for restraining summary executions.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -326,7 +334,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - He established a local council of justice and sent food caravans to rebel troops in Delhi until his death in battle.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Regional Strongholds, Awadh Taluqdars & Prophecies (Q6 to Q10)
 
@@ -385,7 +392,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - He led thousands of fighters in Awadh and routed Sir Henry Lawrence's forces at the *Battle of Chinhat* in June 1857.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Proclamations, Retribution & Nationalist Memory (Q11 to Q15)
 

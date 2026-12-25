@@ -7,9 +7,6 @@
   subtitle: "Matrix Taxonomy, Algebraic Operations, Inverses, Determinant Power Laws & Linear Systems · Section A Unit 1 & Section B1 Unit II",
 )
 
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
-#set table(inset: (x: 4pt, y: 1.6pt))
 
 = Syllabus Alignment & Exam Blueprint
 
@@ -37,10 +34,6 @@
   *CUET UG Scoring Blueprint:* Algebra (Matrices and Determinants) is universally mandatory across both the Common Section A (Unit 1) and the Domain Section B1 (Unit II) / Section B2 (Unit II). Candidates will encounter *5 to 8 questions (25 to 40 marks)* from this unit alone. Core NTA focus areas include: *determinant scalar power laws ($|k A| = k^n |A|$)*, *adjoint determinant powers ($|A|^(n-1)$)*, *inconsistency testing when $|A| = 0$*, and *reverse-order transposition/inversion laws*.
 ]
 
-#pagebreak()
-#set text(size: 9.2pt)
-#set par(leading: 0.48em, spacing: 0.52em)
-#set table(inset: (x: 4pt, y: 2.0pt))
 
 = Matrix Foundations, Classification & Special Types
 
@@ -87,7 +80,6 @@ Any square matrix $A$ can be *uniquely expressed* as the sum of a symmetric matr
 $ A = underbracket(frac(1, 2)(A + A^T), "Symmetric" P) + underbracket(frac(1, 2)(A - A^T), "Skew-Symmetric" Q) $
 Where $P^T = frac(1, 2)(A^T + (A^T)^T) = frac(1, 2)(A^T + A) = P$, and $Q^T = frac(1, 2)(A^T - A) = -frac(1, 2)(A - A^T) = -Q$.
 
-#pagebreak()
 
 = Matrix Operations Engine & Inversion
 
@@ -129,11 +121,16 @@ Then $B$ is uniquely determined and called the *inverse of $A$*, written as $B =
   $ (A B)^(-1) = B^(-1) A^(-1) quad "and" quad (A B C)^(-1) = C^(-1) B^(-1) A^(-1) $
 - *Transpose-Inverse Commutation:* $(A^T)^(-1) = (A^(-1))^T$.
 
-#pagebreak()
 
 #figure(
-  image("assets/math_algebra_matrix_board.png", width: 100%),
-  caption: [Figure 1: High-yield NCERT analytical framework — Matrix taxonomy, algebraic operations engine, zero divisors, transpose reversal laws, and determinant multiplicative rules.],
+  placement: auto,
+  image("assets/math_algebra_matrix_board.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Matrix taxonomy, algebraic operations engine, zero divisors, transpose reversal laws, and determinant multiplicative rules.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_algebra_matrix_board_2.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Matrix taxonomy, algebraic operations engine, zero divisors, transpose reversal laws, and determinant multiplicative rules (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -141,7 +138,6 @@ Then $B$ is uniquely determined and called the *inverse of $A$*, written as $B =
 2. *Skew-Symmetric Determinants:* The principal diagonal elements of any skew-symmetric matrix must be zero ($a_(i i) = 0$). For any odd dimension ($3 times 3, 5 times 5$), its determinant is identically zero.
 3. *Adjoint Power Sequence:* For an $n times n$ matrix, $|"adj"(A)| = |A|^(n-1)$ and $|"adj"("adj"(A))| = |A|^((n-1)^2)$. For $n = 3$, these simplify neatly to $|A|^2$ and $|A|^4$.
 
-#pagebreak()
 
 = Determinants: Definitions, Expansion & Properties
 
@@ -181,7 +177,6 @@ To every square matrix $A = [a_(i j)]$ of order $n$, we associate a unique scala
    $ |A B| = |A| dot |B| quad "and" quad |A^(-1)| = frac(1, |A|) $
 7. *Triangular Matrices:* If $A$ is upper triangular, lower triangular, or diagonal, its determinant equals the *product of its diagonal entries*: $|A| = a_(11) a_(22) dots a_(n n)$.
 
-#pagebreak()
 
 = Adjoint, Inverses & Matrix Equation Solvers
 
@@ -217,7 +212,6 @@ For a $2 times 2$ matrix $A = mat(a, b; c, d)$ with $|A| = a d - b c != 0$:
 3. *Divide by determinant:*
 $ A^(-1) = frac(1, a d - b c) mat(d, -b; -c, a) $
 
-#pagebreak()
 
 = Systems of Linear Equations & Consistency Criteria
 
@@ -261,11 +255,16 @@ $ a_1 x + b_1 y + c_1 z = 0, quad a_2 x + b_2 y + c_2 z = 0, quad a_3 x + b_3 y 
 - *Condition for Non-Trivial Solutions:*
   $ |A| = 0 <==> "Infinitely many non-trivial (non-zero) solutions exist." $
 
-#pagebreak()
 
 #figure(
-  image("assets/math_algebra_systems_cramer.png", width: 100%),
-  caption: [Figure 2: Systematic comparison matrix — Linear systems consistency flowchart ($A X = B$), adjoint shortcuts, $2 times 2$ lightning inverse, and geometric applications via determinants.],
+  placement: auto,
+  image("assets/math_algebra_systems_cramer.pdf", width: 100%),
+  caption: [Systematic comparison matrix — Linear systems consistency flowchart ($A X = B$), adjoint shortcuts, $2 times 2$ lightning inverse, and geometric applications via determinants.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_algebra_systems_cramer_2.pdf", width: 100%),
+  caption: [Systematic comparison matrix — Linear systems consistency flowchart ($A X = B$), adjoint shortcuts, $2 times 2$ lightning inverse, and geometric applications via determinants (continued).],
 )
 
 *Key Analytical Takeaways from Figure 2:*
@@ -273,7 +272,6 @@ $ a_1 x + b_1 y + c_1 z = 0, quad a_2 x + b_2 y + c_2 z = 0, quad a_3 x + b_3 y 
 2. *Homogeneous Systems ($A X = O$):* Because the constant vector is $O$, the trivial solution $x = y = z = 0$ always exists. Non-trivial (non-zero) solutions exist *if and only if $|A| = 0$*.
 3. *Cramer's Rule Engine:* In systems where $|A| != 0$, each variable $x_i$ is computed independently by replacing column $i$ of the coefficient matrix with the constant vector $B$: $x = D_x / D, y = D_y / D, z = D_z / D$.
 
-#pagebreak()
 
 = Advanced Matrix Applications & Geometric Toolkit
 
@@ -295,12 +293,9 @@ $ det(A - lambda I) = 0 $
 - *Line Equation:* The equation of the line passing through $(x_1, y_1)$ and $(x_2, y_2)$ is:
   $ mat(delim: "|", x, y, 1; x_1, y_1, 1; x_2, y_2, 1) = 0 $
 
-#pagebreak()
 
 = Key Facts & Terms Cheatsheet
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.4pt)
 
 #cheatsheet-box(title: "Master Diagnostic & Conceptual Cheatsheet — Matrices & Determinants")[
   #table(
@@ -331,12 +326,9 @@ $ det(A - lambda I) = 0 $
   )
 ]
 
-#pagebreak()
 
 = Common Errors and High-Yield CUET Traps
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.5pt)
 
 #exception-box(title: "Common Student Mistakes & Diagnostic Traps — Matrices & Determinants")[
   #table(
@@ -369,18 +361,12 @@ $ det(A - lambda I) = 0 $
   )
 ]
 
-#pagebreak()
-
-= The Whole Chapter on One Page
 
 #figure(
-  image("assets/math_algebra_mindmap.png", width: 100%),
-  caption: [Figure 3: Master synthesis mindmap — high-yield integrated architecture of Matrices, Determinants, Inverses, Adjoint power laws, and Linear Systems ($A X = B$).],
+  placement: auto,
+  image("assets/math_algebra_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — high-yield integrated architecture of Matrices, Determinants, Inverses, Adjoint power laws, and Linear Systems ($A X = B$).],
 )
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -442,7 +428,6 @@ $ |2 A| = 2^3 dot |A| = 8 dot 5 = 40 $
 2. $|"adj"("adj"(A))| = |A|^((n - 1)^2) = |A|^((3 - 1)^2) = |A|^(2^2) = |A|^4 = 4^4 = 256$.
 Thus, the values are 16 and 256 respectively.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -509,9 +494,6 @@ Now solve both cases:
 2. $50 - 10k = -70 => -10k = -120 => k = 12$
 Thus, $k = 12$ or $-2$. (NTA trap: students who forget the $-35$ branch find only $k = -2$).], answer: [C])
 
-#pagebreak()
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

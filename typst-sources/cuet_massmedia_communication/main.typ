@@ -7,8 +7,6 @@
   subtitle: "Levels of Communication, Transmission & Circular Models, Stuart Hall's Decoding, Media & Social Movements, History of Indian Press, Radio & Television",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Understanding Communication*],
   [Etymological root (*communis*); 4 levels: Intrapersonal, Interpersonal, Group, Mass; Transmission vs Circular Models: Aristotle, Lasswell, Shannon-Weaver, Berlo, Osgood-Schramm, Newcomb ABX, Gerbner; Noise typologies; Feedback mechanisms.],
   [Extremely High (4-5 Questions); foundational definitions, theorist-to-model matching, and noise classification.],
@@ -47,11 +45,6 @@
   4. *India's First Printed Newspaper:* James Augustus Hicky launched India's first newspaper, the *Bengal Gazette* (also called *Hicky's Bengal Gazette* or *Calcutta General Advertiser*), on *29 January 1780* in Calcutta.
   5. *SITE Milestone (1975-76):* The Satellite Instructional Television Experiment (SITE) utilized NASA's *ATS-6 satellite* to beam educational, agricultural, and health programming to 2,400 rural villages across 6 Indian states. It was hailed as the world's largest techno-social experiment.
 ]
-
-#pagebreak()
-
-#set text(size: 8.35pt)
-#set par(leading: 0.38em, spacing: 0.38em)
 
 = 1. Foundations, Nature and Levels of Communication
 
@@ -122,8 +115,14 @@ $ "Information Source" -> "Transmitter" -> underbrace("Signal", "Noise Source") 
   3. *Entropy and Redundancy:* Shannon quantified *Entropy* as the measure of uncertainty or unpredictability in a message, while *Redundancy* represents predictable structural elements that overcome channel noise.
 
 #figure(
-  image("assets/mm_communication_models_theories_matrix.png", width: 78%),
-  caption: [Fig 1: Classical & Modern Communication Models and Theoretical Frameworks],
+  placement: auto,
+  image("assets/mm_communication_models_theories_matrix.pdf", width: 100%),
+  caption: [Classical & Modern Communication Models and Theoretical Frameworks],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_communication_models_theories_matrix_2.pdf", width: 100%),
+  caption: [Classical & Modern Communication Models and Theoretical Frameworks (continued).],
 )
 
 == 2.4 Berlo's SMCR Model (David Berlo, 1960)
@@ -186,8 +185,9 @@ Mass media does not mirror reality; it constructs selective, ideologically motiv
 - *Systemic Bias:* Commercial media historically reinforces dominant power structures by stereotyping marginalized groups—portraying women exclusively in domestic or decorative roles, portraying minorities as security threats, or trivializing rural and working-class realities.
 
 #figure(
-  image("assets/mm_communication_social_change_lifecycle.png", width: 78%),
-  caption: [Fig 2: Mass Media as a Catalyst for Social Change & Cultural Transformation],
+  placement: auto,
+  image("assets/mm_communication_social_change_lifecycle.pdf", width: 100%),
+  caption: [Mass Media as a Catalyst for Social Change & Cultural Transformation],
 )
 
 = 5. Communication and Social Change: Paradigms and Case Studies
@@ -300,7 +300,6 @@ Reversing the traditional question "What does the media do to people?", U&G asks
   - *Negotiated:* A suburban shopkeeper agrees that national highways are necessary for the country, but objects to the specific route because local market access road connections were severed.
   - *Oppositional:* An indigenous farmer whose ancestral fertile farmland was acquired without rehabilitation decodes the advertisement as corporate land-grabbing, entirely rejecting the "progress" narrative.
 ]
-#pagebreak()
 
 
 = 9. Chronological Paradigms of Media Effects & Critical Theories
@@ -360,20 +359,16 @@ Recognizing that commercial FM and state broadcasting neglected localized rural 
 - *Pioneering Stations:*
   - *Sangham Radio (Pastapur, Telangana):* India's first NGO-operated rural community radio station, run entirely by semi-literate Dalit women belonging to the Deccan Development Society (DDS), broadcasting on biodiversity, local seed preservation, and gender justice.
   - *Radio Mewat (Nuh, Haryana):* Broadcasts in local Mewati dialect to combat female illiteracy and improve institutional child delivery.
-#pagebreak()
-
-= Master Synthesis Mindmap: Communication Models & Indian Media History
 
 #figure(
-  image("assets/mm_communication_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Communication Foundations, Theories & Indian Media History],
+  placement: auto,
+  image("assets/mm_communication_synthesis_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap — Communication Foundations, Theories & Indian Media History],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Communication & Media Studies Reference Cheatsheet")[
   #table(
@@ -431,10 +426,7 @@ Recognizing that commercial FM and state broadcasting neglected localized rural 
   6. *SITE vs Kheda Project Geography:* SITE (1975-76) was an extensive multi-state project covering 2,400 villages across 6 states via satellite. The Kheda Communications Project was a *localized, terrestrial community television station* operating specifically in Kheda district, Gujarat.
   7. *First Hindi Newspaper Location:* *Udant Martand* (1826) was the first Hindi language newspaper, but it was published in *Calcutta* (Kolkata) by Pt. Jugal Kishore Shukla, NOT in the Hindi heartland (Delhi or UP).
 ]
-#pagebreak()
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -528,11 +520,6 @@ Recognizing that commercial FM and state broadcasting neglected localized rural 
   answer: [A],
 )
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -624,11 +611,6 @@ Recognizing that commercial FM and state broadcasting neglected localized rural 
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

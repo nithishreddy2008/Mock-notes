@@ -7,8 +7,6 @@
   subtitle: "Evolution of Television, Public vs Commercial Broadcasting, Studio Floor & PCR Operations, Visual Grammar, Three-Point Lighting, Scripting & Audience Measurement",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Technical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Technical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*History & Evolution of Television*],
   [Mechanical (Baird, Nipkow) vs Electronic (Farnsworth, Zworykin); NTSC vs PAL vs SECAM broadcast standards; Indian TV: 1959 experimental, SITE (1975–76), Krishi Darshan, 1982 Asian Games color TV, Cable revolution (1991), DD Free Dish, DTH & OTT.],
   [Very High (3-4 Questions); milestone dates, technological shifts, SITE parameters, and policy landmarks.],
@@ -47,11 +45,6 @@
   4. *The 180-Degree Rule (Axis of Action):* An imaginary line drawn between two interacting characters. The camera *must strictly remain on one side of this axis*; crossing it causes "reverse screen direction", making characters appear to be looking away from each other!
   5. *PCR vs. MCR Distinction:* The *Production Control Room (PCR)* controls live shooting, camera switching, and studio recording. The *Master Control Room (MCR)* manages 24/7 broadcast playout, commercial advertisement insertion, and satellite uplink transmission!
 ]
-
-#pagebreak()
-
-#set text(size: 8.0pt)
-#set par(leading: 0.34em, spacing: 0.34em)
 
 = 1. History, Technical Evolution & the Indian Television Landscape
 
@@ -165,8 +158,14 @@ In the commercial broadcast landscape, time is currency. Broadcasters monetize t
   - *Audio Watermarking Technology:* BARC embeds an inaudible acoustic watermark into the audio track of every broadcast. Specially deployed *BAR-O-Meters* in over 55,000 statistically selected panel homes across urban and rural India automatically log the watermark second-by-second, publishing weekly TRP charts.
 
 #figure(
-  image("assets/mm_television_formats_framing_matrix.png", width: 78%),
-  caption: [Fig 1: Comprehensive Comparative Matrix — Television Program Formats, Camera Framing & Studio Parameters],
+  placement: auto,
+  image("assets/mm_television_formats_framing_matrix.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Television Program Formats, Camera Framing & Studio Parameters],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_television_formats_framing_matrix_2.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Television Program Formats, Camera Framing & Studio Parameters (continued).],
 )
 
 = 3. Visual Grammar, Shot Framing, Camera Movements & Three-Point Lighting
@@ -257,8 +256,9 @@ A professional television production facility consists of distinct, acoustically
    - Unlike the PCR (which operates only during active show shoots), the MCR operates 24/7/365, executing automated broadcast playlists, switching between studio feeds, remote satellite OB vans, syndicated programs, and commercial advertisements, while ensuring strict compliance with broadcast signal transmission standards before beaming signals to satellite uplinks.
 
 #figure(
-  image("assets/mm_television_production_pcr_workflow.png", width: 78%),
-  caption: [Fig 2: Thematic Production Lifecycle — Studio Floor, PCR Switching Console, Post-Production & MCR Playout],
+  placement: auto,
+  image("assets/mm_television_production_pcr_workflow.pdf", width: 100%),
+  caption: [Thematic Production Lifecycle — Studio Floor, PCR Switching Console, Post-Production & MCR Playout],
 )
 
 == 4.2 The Heart of the PCR: The Vision Mixer (Video Switcher)
@@ -386,20 +386,16 @@ Television networks broadcast a structured tapestry of programming formats tailo
   - *Rundown Adjustment:* The Producer drops Package 2 from the digital rundown, giving Package 1 a 60-second read, allowing a 15-second anchor sign-off and hitting the commercial break precisely on the second.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Television Production, Studio Systems & Broadcast Formats
 
 #figure(
-  image("assets/mm_television_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Television Production, Studio Systems & Broadcast Formats],
+  placement: auto,
+  image("assets/mm_television_synthesis_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap — Television Production, Studio Systems & Broadcast Formats],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Television Production & Broadcast Reference Cheatsheet")[
   #table(
@@ -451,12 +447,9 @@ Television networks broadcast a structured tapestry of programming formats tailo
   7. *Trap 7: Confusing Shot Sizes in News Anchoring:* News anchors are framed in *Medium Close-Up (MCU)*, NOT Long Shot or Extreme Close-Up. MCU frames from the chest up, allowing anchor facial clarity while leaving room for lower-third banners.
 ]
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 1 (Q1 – Q5)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -548,12 +541,9 @@ Television networks broadcast a structured tapestry of programming formats tailo
   answer: [A],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 2 (Q6 – Q10)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -645,12 +635,9 @@ Television networks broadcast a structured tapestry of programming formats tailo
   answer: [B],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 3 (Q11 – Q15)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

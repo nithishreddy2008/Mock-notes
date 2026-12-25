@@ -7,7 +7,7 @@
   subtitle: "Conditional Probability, Bayes' Theorem, Random Variables, Expectation, Variance & Binomial Distribution",
 )
 
-= Syllabus & Exam Weightage
+= Syllabus & Exam Marks Share
 
 In the NTA CUET (UG) Mathematics examination, *Probability* constitutes one of the most critical conceptual modules across both *Section A* (the compulsory common paper) and *Section B1* (Core Mathematics). Typically contributing *4 to 6 questions* (20 to 30 marks out of 200), probability questions rigorously test formal axiomatic set reasoning, multi-stage conditional modeling, reverse inference via Bayes' Theorem, and discrete probability distributions.
 
@@ -26,7 +26,6 @@ In the NTA CUET (UG) Mathematics examination, *Probability* constitutes one of t
   In CUET probability questions, *never calculate probabilities intuitively without defining the conditioning event*. Always write down the given information explicitly: What is the universe? Has sample space $S$ been reduced by an observed event $B$? If an event has already occurred, you are strictly in *conditional probability territory*.
 ]
 
----
 
 = 1. Conditional Probability & The Multiplication Rule
 
@@ -60,7 +59,6 @@ $ P(A inter B inter C) = P(A) dot P(B|A) dot P(C|A inter B) $
 This chain rule extends to any finite sequence of events $E_1, E_2, dots, E_n$:
 $ P(E_1 inter E_2 inter dots inter E_n) = P(E_1) P(E_2|E_1) P(E_3|E_1 inter E_2) dots P(E_n|E_1 inter dots inter E_(n-1)) $
 
----
 
 = 2. Independent Events
 
@@ -130,11 +128,16 @@ $ P(A inter B inter C) = P(A) dot P(B) dot P(C) $
 ]
 
 #figure(
-  image("assets/math_probability_conditional_bayes.png", width: 95%),
-  caption: [Figure 1: Conditional Probability Architecture, Sample Space Reduction, Independence Axioms, and Bayes' Inversion Engine],
+  placement: auto,
+  image("assets/math_probability_conditional_bayes.pdf", width: 100%),
+  caption: [Conditional Probability Architecture, Sample Space Reduction, Independence Axioms, and Bayes' Inversion Engine],
+)
+#figure(
+  placement: auto,
+  image("assets/math_probability_conditional_bayes_2.pdf", width: 100%),
+  caption: [Conditional Probability Architecture, Sample Space Reduction, Independence Axioms, and Bayes' Inversion Engine (continued).],
 )
 
----
 
 = 3. Theorem of Total Probability & Bayes' Theorem
 
@@ -211,7 +214,6 @@ Bayes' Theorem provides the mathematical mechanism to *reverse conditional proba
   $ P(E_2|A) = frac(P(E_2)P(A|E_2), P(A)) = frac((1/3)(3/9), 11/27) = frac(3/27, 11/27) = 3/11. $
 ])
 
----
 
 = 4. Random Variables & Probability Distributions
 
@@ -280,7 +282,6 @@ For a discrete random variable $X$, two complementary analytical tools are essen
    $ P(X = x_k) >= P(X = x_i) quad "for all" i $
    If two non-adjacent values achieve the same maximum probability, the distribution is bimodal.
 
----
 
 = 5. Bernoulli Trials & The Binomial Distribution
 
@@ -360,18 +361,23 @@ The value of $r$ that maximizes the binomial probability $P(X = r) = binom(n, r)
 ])
 
 #figure(
-  image("assets/math_probability_rv_binomial.png", width: 85%),
-  caption: [Figure 2: Discrete Random Variables, Mathematical Expectation, Variance Scaling, and the Binomial Distribution Model],
+  placement: auto,
+  image("assets/math_probability_rv_binomial.pdf", width: 100%),
+  caption: [Discrete Random Variables, Mathematical Expectation, Variance Scaling, and the Binomial Distribution Model],
+)
+#figure(
+  placement: auto,
+  image("assets/math_probability_rv_binomial_2.pdf", width: 100%),
+  caption: [Discrete Random Variables, Mathematical Expectation, Variance Scaling, and the Binomial Distribution Model (continued).],
 )
 
----
 
-#pagebreak()
 = 6. Master Synthesis Mindmap & High-Yield Summary
 
 #figure(
-  image("assets/math_probability_mindmap.png", width: 85%),
-  caption: [Figure 3: Probability Theory, Conditioning, Bayes' Inference, and Distribution Models Master Mindmap],
+  placement: auto,
+  { image("assets/math_probability_mindmap.pdf", width: 100%); v(30pt) },
+  caption: [Probability Theory, Conditioning, Bayes' Inference, and Distribution Models Master Mindmap],
 )
 
 #v(4pt)
@@ -383,9 +389,6 @@ The value of $r$ that maximizes the binomial probability $P(X = r) = binom(n, r)
   - *The Binomial Invariant:* In a Bernoulli process $B(n, p)$, the variance is strictly less than the mean ($n p q < n p$ since $q = 1 - p < 1$). The mode occurs at $floor((n + 1)p)$ if non-integer, or at two consecutive integers $(n+1)p - 1$ and $(n+1)p$ if integer.
 ]
 
-#pagebreak()
-#set text(size: 7.2pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 = 7. High-Yield Formula Cheatsheet & The Seven Fatal Traps
 
@@ -418,9 +421,6 @@ The value of $r$ that maximizes the binomial probability $P(X = r) = binom(n, r)
   7. *The "At Least Once" Complement Shortcut:* Calculating $P(X >= 1)$ by laboriously summing $P(X=1) + P(X=2) + dots$. Always use the complement: $P(X >= 1) = 1 - P(X = 0) = 1 - q^n$!
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -487,7 +487,6 @@ By set absorption, since $A subset.eq (A union B)$, we have $A inter (A union B)
 Therefore:
 $ P(A | A union B) = frac(P(A), P(A union B)). $], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -556,11 +555,6 @@ We need $P(X >= 5) = P(X = 5) + P(X = 6)$.
 $ P(X = 5) = binom(6, 5) (1/2)^5 (1/2)^1 = 6 times (1/2)^6 = frac(6, 64) $
 $ P(X = 6) = binom(6, 6) (1/2)^6 (1/2)^0 = 1 times (1/2)^6 = frac(1, 64) $
 $ P(X >= 5) = frac(6 + 1, 64) = 7/64. $], answer: [B])
-
-#pagebreak()
-
-#set text(size: 8.2pt)
-#set par(leading: 0.38em, spacing: 0.36em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

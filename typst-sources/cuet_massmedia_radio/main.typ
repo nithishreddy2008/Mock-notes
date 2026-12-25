@@ -7,8 +7,6 @@
   subtitle: "Nature of Radio, AM vs FM Modulation, Indian Radio History, All India Radio, Vividh Bharati, Community Radio Guidelines, Studio Acoustics, Microphones & Writing for the Ear",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Technical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Technical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Characteristics & Technical Foundations*],
   [Radio as an audio-only "blind medium"; "Theatre of the Mind"; intimacy, immediacy, low cost, literacy independence; AM (MW/SW, skywave, ionosphere) vs FM (VHF 88–108 MHz, ground wave, stereo fidelity); DRM (Digital Radio Mondiale).],
   [Very High (3-4 Questions); medium characteristics, propagation physics, and modulation distinctions.],
@@ -47,11 +45,6 @@
   4. *Community Radio Invariants:* Maximum transmitter power: *100 Watts ERP*; maximum antenna height: *30 meters*; effective coverage radius: *10–15 kilometers*; commercial advertising cap: strictly *5 minutes per hour*!
   5. *AM vs. FM Propagation Physics:* AM travels great distances at night via *skywave ionospheric reflection*, but suffers from electrical static. FM propagates via *line-of-sight ground waves* (radius ~50–70 km), delivering high-fidelity, static-free stereo audio!
 ]
-
-#pagebreak()
-
-#set text(size: 8.05pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = 1. Nature, Characteristics & Technical Foundations of Radio
 
@@ -98,8 +91,14 @@ Radio broadcasting relies on the transmission of electromagnetic energy discover
      - DRM transmits digital bitstreams over existing AM frequency allocations, delivering crystal-clear FM-like stereo audio and data text services across vast continental distances without static, fading, or co-channel interference. All India Radio has upgraded its nationwide high-power MW transmitters with DRM digital capability.
 
 #figure(
-  image("assets/mm_radio_formats_modulation_matrix.png", width: 78%),
-  caption: [Fig 1: Comprehensive Comparative Matrix — Radio Modulation Standards, Broadcast Tiers & Studio Parameters],
+  placement: auto,
+  image("assets/mm_radio_formats_modulation_matrix.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Radio Modulation Standards, Broadcast Tiers & Studio Parameters],
+)
+#figure(
+  placement: auto,
+  image("assets/mm_radio_formats_modulation_matrix_2.pdf", width: 100%),
+  caption: [Comprehensive Comparative Matrix — Radio Modulation Standards, Broadcast Tiers & Studio Parameters (continued).],
 )
 
 = 2. The Historical Evolution of Radio in India
@@ -190,8 +189,9 @@ To safeguard its non-commercial, localized character, the Ministry of I&B mandat
 )
 
 #figure(
-  image("assets/mm_radio_studio_broadcast_workflow.png", width: 78%),
-  caption: [Fig 2: Thematic Production Lifecycle — Audio Studio Acoustics, Console Signal Flow, Processing & Transmission Chain],
+  placement: auto,
+  image("assets/mm_radio_studio_broadcast_workflow.pdf", width: 100%),
+  caption: [Thematic Production Lifecycle — Audio Studio Acoustics, Console Signal Flow, Processing & Transmission Chain],
 )
 
 = 4. Audio Production, Studio Acoustics & Microphone Grammar
@@ -380,20 +380,16 @@ The twenty-first century has witnessed a profound digital renaissance in audio b
   - *Remedial Order:* The Ministry of Information and Broadcasting issues a formal penalty notice, mandating an on-air clarification and warning of license suspension.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Radio Broadcasting, Audio Systems & Community Airwaves
 
 #figure(
-  image("assets/mm_radio_synthesis_mindmap.png", width: 70%),
-  caption: [Fig 3: Master Synthesis Mindmap — Radio Broadcasting, Audio Systems & Community Airwaves],
+  placement: auto,
+  { image("assets/mm_radio_synthesis_mindmap.pdf", width: 100%); v(50pt) },
+  caption: [Master Synthesis Mindmap — Radio Broadcasting, Audio Systems & Community Airwaves],
 )
-#pagebreak()
+
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Radio Broadcasting & Audio Engineering Reference Cheatsheet")[
   #table(
@@ -442,12 +438,9 @@ The twenty-first century has witnessed a profound digital renaissance in audio b
   7. *Trap 7: Mixing up the Founders of Vividh Bharati vs. Radio Ceylon:* *Vividh Bharati was launched by All India Radio* in 1957. *Radio Ceylon* was the foreign commercial station in Colombo that broadcast Ameen Sayani's *Binaca Geetmala*!
 ]
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 1 (Q1 – Q5)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   1,
@@ -539,12 +532,9 @@ The twenty-first century has witnessed a profound digital renaissance in audio b
   answer: [A],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 2 (Q6 – Q10)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   6,
@@ -634,12 +624,9 @@ The twenty-first century has witnessed a profound digital renaissance in audio b
   answer: [B],
 )
 
-#pagebreak()
 
 = Solved Objective Question Bank: Part 3 (Q11 – Q15)
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #mcq(
   11,

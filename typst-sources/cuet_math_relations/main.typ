@@ -33,10 +33,6 @@
   *CUET UG Scoring Blueprint:* Relations, Functions, and Inverse Trigonometry constitute the core foundational language of the CUET UG Mathematics examination (Paper 319), contributing *4 to 6 questions (20 to 30 marks)* across Section A and Section B1. NTA questions test *exact branch definitions* ($[0, pi]$ vs $[-pi/2, pi/2]$), *unclosed transitivity chains*, *range-codomain matching for surjectivity*, and *boundary conditions for $tan^(-1)$ sum identities* ($x y < 1$).
 ]
 
-#pagebreak()
-#set text(size: 9.2pt)
-#set par(leading: 0.48em, spacing: 0.52em)
-#set table(inset: (x: 4pt, y: 2.0pt))
 
 = Relations & Equivalence Architecture
 
@@ -72,7 +68,6 @@ Let $R$ be an equivalence relation on set $A$. The *Equivalence Class* containin
 - *Total Relations:* $2^(n^2)$ | *Reflexive Relations:* $2^(n(n-1))$ (diagonal $n$ pairs mandatory)
 - *Symmetric Relations:* $2^(n(n+1)/2)$ | *Reflexive and Symmetric Relations:* $2^(n(n-1)/2)$
 
-#pagebreak()
 
 = Functions, Mappings & Classification Engine
 
@@ -122,11 +117,16 @@ A function $f: A -> B$ that is *both injective and surjective* is termed a *bije
   - If $m >= n$: Derived via Principle of Inclusion-Exclusion:
     $ N_"surj" = sum_(r=1)^n (-1)^(n - r) binom(n, r) r^m $
 
-#pagebreak()
 
 #figure(
-  image("assets/math_relations_classification.png", width: 100%),
-  caption: [Figure 1: High-yield NCERT analytical framework — Relations classification (reflexive, symmetric, transitive, equivalence partitions), mapping taxonomy (injective, surjective, bijective), and combinatorial counting formulas.],
+  placement: auto,
+  image("assets/math_relations_classification.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Relations classification (reflexive, symmetric, transitive, equivalence partitions), mapping taxonomy (injective, surjective, bijective), and combinatorial counting formulas.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_relations_classification_2.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Relations classification (reflexive, symmetric, transitive, equivalence partitions), mapping taxonomy (injective, surjective, bijective), and combinatorial counting formulas (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -134,7 +134,6 @@ A function $f: A -> B$ that is *both injective and surjective* is termed a *bije
 2. *Monotonicity Principle:* For any differentiable function, verifying that the first derivative does not change sign ($f'(x) > 0$ or $f'(x) < 0$ strictly) proves injectivity without laborious algebraic manipulation.
 3. *Bijection as Invertibility License:* A function cannot be inverted if it is many-one (the reverse mapping would fail uniqueness) or into (the reverse mapping would fail totality). Both conditions are mandatory.
 
-#pagebreak()
 
 = Composition of Functions & Invertibility
 
@@ -176,7 +175,6 @@ If $(a, b)$ lies on the curve $y = f(x)$, then by definition $f(a) = b$, which i
 - Consequently, the *graph of $y = f^(-1)(x)$ is the exact reflection of the graph of $y = f(x)$ about the identity diagonal $y = x$*.
 - Any points where a function intersects its own inverse must lie along the line of symmetry $y = x$ (i.e., $f(x) = x$).
 
-#pagebreak()
 
 = Inverse Trigonometric Functions: The Six Branches
 
@@ -218,11 +216,16 @@ Examiners frequently test expressions of the form $f^(-1)(f(x))$ and $f(f^(-1)(x
    - For $cos^(-1)(cos x)$:
      - For $pi <= x <= 2 pi$: $cos^(-1)(cos x) = 2 pi - x$
 
-#pagebreak()
 
 #figure(
-  image("assets/math_itf_branches.png", width: 100%),
-  caption: [Figure 2: Systematic comparison matrix — Inverse Trigonometric Functions: Domains, Principal Value Branches, Odd vs $pi$-Rule Negative Angle Identities, and the $tan^(-1)$ Addition Engine.],
+  placement: auto,
+  image("assets/math_itf_branches.pdf", width: 100%),
+  caption: [Systematic comparison matrix — Inverse Trigonometric Functions: Domains, Principal Value Branches, Odd vs $pi$-Rule Negative Angle Identities, and the $tan^(-1)$ Addition Engine.],
+)
+#figure(
+  placement: auto,
+  image("assets/math_itf_branches_2.pdf", width: 100%),
+  caption: [Systematic comparison matrix — Inverse Trigonometric Functions: Domains, Principal Value Branches, Odd vs $pi$-Rule Negative Angle Identities, and the $tan^(-1)$ Addition Engine (continued).],
 )
 
 *Key Analytical Takeaways from Figure 2:*
@@ -232,7 +235,6 @@ Examiners frequently test expressions of the form $f^(-1)(f(x))$ and $f(f^(-1)(x
    - *$pi$ - Subtraction Group ($cos^(-1), cot^(-1), sec^(-1)$):* Because ranges are non-negative ($[0, pi]$ or $(0, pi)$), negative inputs reflect across $pi/2$: $cos^(-1)(-x) = pi - cos^(-1) x$.
 3. *Co-Function Sum Identities:* The three complementary sums ($sin^(-1) x + cos^(-1) x = pi/2$, $tan^(-1) x + cot^(-1) x = pi/2$, $sec^(-1) x + csc^(-1) x = pi/2$) hold identically across their valid domains and instantly simplify complex algebraic sums.
 
-#pagebreak()
 
 = Advanced Identities & Algebraic Toolkit of ITF
 
@@ -265,7 +267,6 @@ $ 2 tan^(-1) x = sin^(-1)(frac(2x, 1 + x^2)) quad (|x| <= 1) = cos^(-1)(frac(1 -
 - For $sqrt(a^2 - x^2)$: $x = a sin theta$ or $a cos theta$ | For $sqrt(a^2 + x^2)$: $x = a tan theta$ or $a cot theta$
 - For $sqrt(x^2 - a^2)$: $x = a sec theta$ or $a csc theta$ | For $sqrt(frac(a - x, a + x))$: $x = a cos 2theta$
 
-#pagebreak()
 
 = Binary Operations (CUET Applied & Core Mathematics)
 
@@ -308,12 +309,9 @@ For a finite set $A = {a_1, a_2, dots, a_n}$, a binary operation can be complete
   - Total binary operations on a set with $n$ elements: $n^(n^2)$
   - Commutative binary operations: $n^(n(n+1)/2)$
 
-#pagebreak()
 
 = Key Facts & Terms Cheatsheet
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.4pt)
 
 #cheatsheet-box(title: "Master Diagnostic & Conceptual Cheatsheet — Relations, Functions & Inverse Trigonometry")[
   #table(
@@ -344,12 +342,9 @@ For a finite set $A = {a_1, a_2, dots, a_n}$, a binary operation can be complete
   )
 ]
 
-#pagebreak()
 
 = Common Errors and High-Yield CUET Traps
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.5pt)
 
 #exception-box(title: "Common Student Mistakes & Diagnostic Traps — Relations, Functions & ITF")[
   #table(
@@ -382,18 +377,12 @@ For a finite set $A = {a_1, a_2, dots, a_n}$, a binary operation can be complete
   )
 ]
 
-#pagebreak()
-
-= The Whole Chapter on One Page
 
 #figure(
-  image("assets/math_relations_mindmap.png", width: 100%),
-  caption: [Figure 3: Master synthesis mindmap — high-yield integrated architecture of Relations, Functions, and Inverse Trigonometry covering relation axioms, mapping taxonomy, composition, and the six principal branches.],
+  placement: auto,
+  image("assets/math_relations_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — high-yield integrated architecture of Relations, Functions, and Inverse Trigonometry covering relation axioms, mapping taxonomy, composition, and the six principal branches.],
 )
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -461,7 +450,6 @@ For the square root function to yield real values, the radicand must be non-nega
 $ 2x - 3 >= 0 => 2x >= 3 => x >= 3/2 $
 Thus, the domain of $(f compose g)$ is $[3/2, infinity)$.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -533,9 +521,6 @@ Check condition: $x y = (1/2)(1/3) = 1/6 < 1$.
 Since $x y < 1$, the standard formula applies without adding $pi$:
 $ tan^(-1)(1/2) + tan^(-1)(1/3) = tan^(-1)(frac(1/2 + 1/3, 1 - (1/2)(1/3))) = tan^(-1)(frac(5/6, 1 - 1/6)) = tan^(-1)(frac(5/6, 5/6)) = tan^(-1)(1) = frac(pi, 4) $], answer: [B])
 
-#pagebreak()
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

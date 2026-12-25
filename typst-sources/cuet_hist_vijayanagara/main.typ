@@ -118,8 +118,14 @@ The location was chosen to weave imperial power into deep regional sacred mythol
 - The monarchs claimed to rule as proxies of Lord Virupaksha. Royal decrees were formally signed with the Kannada invocation *"Sri Virupaksha"*. Kings also assumed the hybrid Sanskritized title *"Hindu Suratrana"* (meaning "Sultan among Hindu Kings"), signaling ideological parity with contemporary northern Sultanates.
 
 #figure(
-  image("assets/hist_vijayanagara_spatial_layers.png", width: 84%),
-  caption: [Figure 1 — Spatial Topography of Vijayanagara: Structural layering illustrating the Sacred Centre along the river, Urban Core residential tracts, and fortified Royal Centre.],
+  placement: auto,
+  image("assets/hist_vijayanagara_spatial_layers.pdf", width: 100%),
+  caption: [Spatial Topography of Vijayanagara: Structural layering illustrating the Sacred Centre along the river, Urban Core residential tracts, and fortified Royal Centre.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_vijayanagara_spatial_layers_2.pdf", width: 100%),
+  caption: [Spatial Topography of Vijayanagara: Structural layering illustrating the Sacred Centre along the river, Urban Core residential tracts, and fortified Royal Centre (continued).],
 )
 
 == The Four Dynasties of Vijayanagara
@@ -166,8 +172,9 @@ Cavalry was critical for victory in medieval warfare:
 Vijayanagara was situated in the semi-arid Deccan plateau, nestled in a natural granite amphitheater formed by the rushing waters of the *Tungabhadra* river:
 
 #figure(
-  image("assets/hist_vijayanagara_hydraulic_flow.png", width: 84%),
-  caption: [Figure 2 — Imperial Hydraulic Grid of Vijayanagara: Water flow architecture tracing catchment from the Tungabhadra river, Kamalapuram storage reservoir, and Hiriya masonry canal network.],
+  placement: auto,
+  image("assets/hist_vijayanagara_hydraulic_flow.pdf", width: 100%),
+  caption: [Imperial Hydraulic Grid of Vijayanagara: Water flow architecture tracing catchment from the Tungabhadra river, Kamalapuram storage reservoir, and Hiriya masonry canal network.],
 )
 
 To sustain a massive imperial population exceeding 500,000 citizens in an arid landscape, the Rayas pioneered extraordinary civil engineering works:
@@ -258,13 +265,13 @@ The architectural and urban achievements of Vijayanagara left a permanent imprin
   - *Thousand-Pillared Halls & Composite Columns:* They built vast *ayirakkal mandapas* (thousand-pillared halls) featuring monumental rearing mythical beasts (*yalis*) mounted by warriors, dynamic stone brackets, and intricately sculpted granite friezes.
   - *Pudumandapa & Corridor Architecture:* The Nayakas expanded temple enclosures with immense, cool pillared corridors and ceremonial marriage pavilions (*Kalyana Mandapas*), demonstrating the enduring institutional and artistic vitality of the Vijayanagara heritage across the early modern era.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_vijayanagara_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Vijayanagara Empire Summary Mindmap: Complete synthesis of Colin Mackenzie's discovery, foreign travel chronicles, dynastic chronologies, hydraulic networks, Amaranayaka feudalism, and monumental temple architecture.],
+  placement: auto,
+  image("assets/hist_vijayanagara_summary_mindmap.pdf", width: 100%),
+  caption: [Vijayanagara Empire Summary Mindmap: Complete synthesis of Colin Mackenzie's discovery, foreign travel chronicles, dynastic chronologies, hydraulic networks, Amaranayaka feudalism, and monumental temple architecture.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -278,7 +285,6 @@ The architectural and urban achievements of Vijayanagara left a permanent imprin
   - *Sacred vs Royal Architecture:* *Mahanavami Dibba* (40-ft platform, Navaratri review); *Lotus Mahal* (Indo-Islamic council chamber); *Vitthala Temple* (stone chariot, musical pillars); *Hazara Rama* (Ramayana reliefs).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Vijayanagara Empire")[
   - *Sacred Sovereignty Titulature:* Kings ruled on behalf of Lord Virupaksha, signing edicts as *"Sri Virupaksha"* in Kannada, while adopting the title *"Hindu Suratrana"* ("Sultan among Hindu Kings").
@@ -297,11 +303,6 @@ The architectural and urban achievements of Vijayanagara left a permanent imprin
   6. *Trap 6 (Mahanavami Dibba Material):* Believing it was built of imported marble. It was crafted entirely of *local granite stone*.
   7. *Trap 7 (First Surveyor General):* Confusing John Marshall or Alexander Cunningham with Colin Mackenzie. *Colin Mackenzie* became the first Surveyor General of India in *1815*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -358,7 +359,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The Battle of Talikota took place on *23 January 1565 CE*, when the combined armies of Bijapur, Ahmadnagar, and Golconda defeated the Vijayanagara army commanded by Aliya Rama Raya.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Statecraft, Amaranayakas & Hydraulic Engineering (Q6 to Q10)
 
@@ -413,7 +413,6 @@ Therefore, Option B is the correct answer.], answer: [B])
 - By enclosing agricultural tracts within the outer fortress walls, Vijayanagara maintained an internal food supply, rendering enemy sieges ineffective.
 Therefore, Option C is the correct answer.], answer: [C])
 
-#pagebreak()
 
 == Part 3: Sacred Architecture & The Fall of the City (Q11 to Q15)
 
