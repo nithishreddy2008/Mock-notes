@@ -62,8 +62,11 @@ $sum_(r=1)^n h f(a + r h)$. Now let the strips get thinner without limit
 in the limit the staircase *becomes* the region. When that limit exists, we call it
 the definite integral, and we say $f$ is integrable on $[a, b]$.
 
-#image("assets/definite_integration_area.png", width: 100%)
-#align(center)[#text(size: 8.5pt, fill: om-grey)[Figure 1 — Riemann strips converging to the signed area under the curve.]]
+#figure(
+  placement: auto,
+  image("assets/definite_integration_area.pdf", width: 100%),
+  caption: [Riemann strips converging to the signed area under the curve.],
+)
 
 The word *signed* carries the most weight in that definition, and it is where
 students lose marks. Rectangles built below the $x$-axis have negative height,
@@ -440,4 +443,4 @@ missed.
 #solution(10, [King's rule on $[pi/6, pi/3]$: reflect $x -> pi/2 - x$, turning $tan x$ into $cot x$. Adding the two forms, each integrand becomes $1$, so the value is the interval length $pi/3 - pi/6 = pi/12$.], answer: "A")
 
 #v(12pt)
-#align(center)[#text(fill: om-grey, size: 8.5pt)[© OurMocks · www.ourmocks.com · IISER IAT Mathematics · Definite Integration · 2027 cycle]]
+#align(center)[#text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · IISER IAT Mathematics · Definite Integration · 2027 cycle]]
