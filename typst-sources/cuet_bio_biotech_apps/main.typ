@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 
 #table(
   columns: (1.1fr, 1.8fr, 1.1fr),
@@ -33,9 +31,6 @@
   *CUET UG Scoring Blueprint:* Biotechnology and its Applications carries *3 to 5 questions (15 to 25 marks)* in the CUET UG Biology domain paper. NTA frequently tests *exact gene names* (_cryIAc_ vs _cryIAb_), *protoxin activation conditions* (alkaline pH and midgut epithelial receptors), *structural insulin facts* (absence of C-peptide in mature Humulin), *ADA therapy timelines*, and the *exact composition of Rosie's milk*.
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = 1. Agricultural Applications of Biotechnology
 
@@ -49,8 +44,14 @@ Genetically Modified Organisms (GMOs)—plants, bacteria, fungi, and animals who
 5. *Nutritional Fortification (Biofortification):* Golden Rice—genetically engineered with phytoene synthase ($p s y$) from daffodil (_Narcissus pseudonarcissus_) and carotene desaturase ($c r t I$) from the bacterium _Erwinia uredovora_—synthesizes elevated levels of $beta$-carotene (provitamin A) in the edible rice endosperm to eliminate childhood blindness.
 
 #figure(
-  image("assets/bio_bt_rnai_flow.png", width: 78%),
+  placement: auto,
+  image("assets/bio_bt_rnai_flow.pdf", width: 100%),
   caption: [Biotechnology in agriculture — molecular mechanisms of Bt crystal protoxin activation in insect alkaline midgut and post-transcriptional gene silencing via RNA interference (RNAi).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_bt_rnai_flow_2.pdf", width: 100%),
+  caption: [Biotechnology in agriculture — molecular mechanisms of Bt crystal protoxin activation in insect alkaline midgut and post-transcriptional gene silencing via RNA interference (RNAi) (continued).],
 )
 
 == Comprehensive Matrix of Transgenic Agricultural Breakthroughs
@@ -132,8 +133,14 @@ When conventional sexual crossing cannot meet commercial propagation targets or 
 Recombinant DNA technology fundamentally transformed clinical healthcare by enabling the mass biosynthesis of pure, safe, and highly effective therapeutic proteins and diagnostic tools. Prior to genetic engineering, therapeutic macromolecules were extracted directly from animal cadavers or slaughtered livestock carcasses, which often triggered severe immunogenic reactions, allergic anaphylaxis, or transmitted lethal zoonotic viruses. Today, more than *30 recombinant therapeutics* have received global regulatory clearance for human medical application, with over *12 marketed in India*.
 
 #figure(
-  image("assets/bio_gene_therapy_insulin_flow.png", width: 78%),
+  placement: auto,
+  image("assets/bio_gene_therapy_insulin_flow.pdf", width: 100%),
   caption: [Biomedical biotechnology — recombinant human insulin engineering by Eli Lilly (separate chain expression & in vitro disulfide bonding) alongside retroviral ex-vivo gene therapy for ADA-SCID deficiency.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_gene_therapy_insulin_flow_2.pdf", width: 100%),
+  caption: [Biomedical biotechnology — recombinant human insulin engineering by Eli Lilly (separate chain expression & in vitro disulfide bonding) alongside retroviral ex-vivo gene therapy for ADA-SCID deficiency (continued).],
 )
 
 == Recombinant Human Insulin (Humulin)
@@ -268,14 +275,12 @@ To prevent ecological damage and ensure public safety, the Government of India e
 - *Indian Legislative Safeguards:*
   - To defend national sovereignty over biological assets, the Indian Parliament enacted the *Biological Diversity Act (2002)* and amended the *Indian Patents Bill* to incorporate clear definitions of patentable subject matter, compulsory licensing, and equitable benefit-sharing.
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Strategic Synthesis: Applied Biotechnology Framework
 
 #figure(
-  image("assets/bio_biotech_apps_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/bio_biotech_apps_mindmap.pdf", width: 100%),
   caption: [Master synthesis mindmap — high-yield integrated architecture of Biotechnology and its Applications covering agriculture, medicine, transgenic animals, ethics, GEAC, and biopiracy.],
 )
 
@@ -285,9 +290,6 @@ To prevent ecological damage and ensure public safety, the Government of India e
   3. *Bioethics & Regulatory Triad:* Over 95% of transgenic animals are mice; transgenic cow Rosie (1997) yielded 2.4 g/L human $alpha$-lactalbumin milk; GEAC is an Indian statutory body under MoEFCC; biopiracy patents on Basmati (RiceTec), turmeric (wound healing), and neem (antifungal) were successfully contested and revoked.
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Master Diagnostic Cheatsheet & Fatal CUET Traps
 
@@ -316,9 +318,6 @@ To prevent ecological damage and ensure public safety, the Government of India e
   7. *The GEAC Statutory Status Trap:* GEAC is an *Indian statutory committee* under the Ministry of Environment, Forest and Climate Change (MoEFCC), NOT an international UN or WHO agency.
 ]
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -362,9 +361,6 @@ To prevent ecological damage and ensure public safety, the Government of India e
 ))
 #solution(5, [Because bacteria like _E. coli_ lack the post-translational enzymes to excise the eukaryotic C-peptide, Eli Lilly chemically synthesized *two separate artificial DNA sequences* corresponding to *Chain A* and *Chain B*. These sequences were inserted into plasmids of _E. coli_ and expressed separately. The synthesized chains were extracted, purified, and combined in vitro by chemical oxidation to form authentic *disulfide bonds*.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -408,9 +404,6 @@ To prevent ecological damage and ensure public safety, the Government of India e
 ))
 #solution(10, [According to the official NCERT text, transgenic animal disease models have been specifically engineered for the study of *Cancer*, *Cystic Fibrosis*, *Rheumatoid Arthritis*, and *Alzheimer's Disease*. Option D is an animal prion disease, not one of the four human disease models explicitly highlighted in NCERT.], answer: [D])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -456,7 +449,7 @@ To prevent ecological damage and ensure public safety, the Government of India e
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Biotechnology and its Applications · 2027 Cycle
   ]
 ]

@@ -43,8 +43,6 @@
   *CUET UG Exam Blueprint:* The Accountancy paper (Code 301) presents *50 compulsory questions* in *60 minutes* (+5 for correct, -1 for incorrect). Reconstitution forms the largest single thematic block in partnership accounting, contributing 8–10 questions. NTA heavily tests ratio transitions, AS-26 goodwill restrictions, Workmen Compensation Reserve claim brackets, hidden goodwill on admission, and Section 37 executor settlements.
 ]
 
-#set text(size: 9.8pt)
-#set par(leading: 0.58em, spacing: 0.75em)
 
 = 1. Changes in the Profit-Sharing Ratio
 
@@ -123,8 +121,19 @@ Assets and liabilities are recorded in the books at historical cost or unadjuste
 - *Closure:* The balance (net profit or loss on revaluation) is strictly transferred to the *Old Partners' Capital/Current Accounts in their OLD profit-sharing ratio*. It is never carried forward.
 
 #figure(
-  image("assets/acc_reconstitution_ratios_and_revaluation.png", width: 78%),
+  placement: auto,
+  image("assets/acc_reconstitution_ratios_and_revaluation.pdf", width: 100%),
   caption: [Reconstitution Mechanics: Sacrificing & Gaining Ratios, Revaluation Account rules, and Net Adjustment Entries.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_reconstitution_ratios_and_revaluation_2.pdf", width: 100%),
+  caption: [Reconstitution Mechanics: Sacrificing & Gaining Ratios, Revaluation Account rules, and Net Adjustment Entries (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_reconstitution_ratios_and_revaluation_3.pdf", width: 100%),
+  caption: [Reconstitution Mechanics: Sacrificing & Gaining Ratios, Revaluation Account rules, and Net Adjustment Entries (continued).],
 )
 
 == Comprehensive Revaluation Rules & Journal Entries
@@ -295,8 +304,19 @@ Under Section 31 of the Indian Partnership Act, 1932, a new partner can be admit
   $"New Share" = "Old Share" - "Sacrifice"$.
 
 #figure(
-  image("assets/acc_reconstitution_goodwill_admission_retirement.png", width: 78%),
+  placement: auto,
+  image("assets/acc_reconstitution_goodwill_admission_retirement.pdf", width: 100%),
   caption: [Admission, Retirement & Goodwill Protocols: Valuation equations, Premium pathways, and Section 37 dues.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_reconstitution_goodwill_admission_retirement_2.pdf", width: 100%),
+  caption: [Admission, Retirement & Goodwill Protocols: Valuation equations, Premium pathways, and Section 37 dues (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_reconstitution_goodwill_admission_retirement_3.pdf", width: 100%),
+  caption: [Admission, Retirement & Goodwill Protocols: Valuation equations, Premium pathways, and Section 37 dues (continued).],
 )
 
 == Accounting for Goodwill on Admission (AS-26 Protocols)
@@ -350,7 +370,7 @@ When the partnership agreement specifies the incoming partner's capital and prof
   - *General Reserve:* A receives $30,000 times 3/5 = "₹18,000"$; B receives $30,000 times 2/5 = "₹12,000"$.
   - *Adjusted Capitals:*
     - A: $1,50,000 + 9,000 + 10,800 + 18,000 = "₹1,87,800"$.
-    - B: $1,00,000 + 6,00,000$ (wait: $1,00,000 + 6,000 + 7,200 + 12,000 = "₹1,25,200"$).
+    - B: $1,00,000 + 6,000 + 7,200 + 12,000 = "₹1,25,200"$.
     - Combined Adjusted Capitals $= 1,87,800 + 1,25,200 = "₹3,13,000"$.
   - *C's Proportionate Capital:* Old partners represent $1 - 1/6 = 5/6$ share.
     $"Total Capital" = 3,13,000 times 6/5 = "₹3,75,600"$.
@@ -405,7 +425,6 @@ The balance in the deceased partner's Capital Account is transferred to the *Exe
   - *Total Payment over Two Years:* ₹1,09,000 (Principal ₹1,00,000 + Total Interest ₹9,000).
 ]
 
-#pagebreak()
 
 = 7. Strategic Examination Synthesis
 
@@ -417,12 +436,10 @@ The complete reconstitution framework integrates five interconnected transitions
 5. *Dissolution of Outgoing Claims:* Computing deceased or retiring partners' claims, interim profits, and applying Section 37 statutory interest (6% p.a.) on unpaid balances.
 
 #figure(
-  image("assets/acc_reconstitution_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/acc_reconstitution_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit II Reconstitution of a Partnership Firm.],
 )
-
-#pagebreak()
-
 
 #cheatsheet-box(title: "Master Reconstitution of Partnership Revision Cheatsheet")[
   - *Ratios:* Sacrificing Share = $"Old" - "New"$ | Gaining Share = $"New" - "Old"$ | $sum "Sacrifices" = sum "Gains"$.
@@ -446,7 +463,6 @@ The complete reconstitution framework integrates five interconnected transitions
   7. *Section 37 Charge:* Section 37 interest (6% p.a.) is a *mandatory charge against profit*, payable even in loss years!
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions
 
@@ -540,7 +556,6 @@ The complete reconstitution framework integrates five interconnected transitions
   answer: [D],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -632,7 +647,6 @@ The complete reconstitution framework integrates five interconnected transitions
   answer: [D],
 )
 
-#pagebreak()
 
 #mcq(
   11,
@@ -719,10 +733,10 @@ The complete reconstitution framework integrates five interconnected transitions
 #solution(
   15,
   [
-    Year 1 interest = ₹1,00,000 × 6% = ₹6,000. Year 2 interest on remaining ₹50,000 = ₹50,000 × 6% = ₹3,00,000 (wait: ₹3,000). Total interest = ₹6,000 + ₹3,000 = ₹9,000.
+    Year 1 interest = ₹1,00,000 × 6% = ₹6,000. Year 2 interest on remaining ₹50,000 = ₹50,000 × 6% = ₹3,000. Total interest = ₹6,000 + ₹3,000 = ₹9,000.
   ],
   answer: [B],
 )
 
 #v(10pt)
-#align(center)[#text(fill: om-grey, size: 9pt)[© OurMocks · www.ourmocks.com · CUET UG Accountancy · Unit II: Reconstitution of a Partnership Firm · 2027 cycle]]
+#align(center)[#text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Accountancy · Unit II: Reconstitution of a Partnership Firm · 2027 cycle]]

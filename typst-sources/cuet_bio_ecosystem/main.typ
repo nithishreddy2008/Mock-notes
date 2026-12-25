@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 
 #table(
   columns: (1.1fr, 1.8fr, 1.1fr),
@@ -36,8 +34,6 @@
   *CUET UG Scoring Blueprint:* Ecosystem accounts for *3 to 4 questions (15 to 20 marks)* in the CUET UG domain paper. NTA questions focus heavily on *productivity calculations* ($N P P = G P P - R$), the *exact 5-step sequence and chemical controls of decomposition*, the *inversion of the marine biomass pyramid*, the *energy capture percentages* (PAR under 50%, 2–10% capture), and *hydrarch/xerarch seral successions*.
 ]
 
-#pagebreak()
-#set text(size: 10pt)
 
 = Ecosystem Structure, Stratification & Productivity
 
@@ -76,7 +72,6 @@ Every ecosystem functions through four coordinated integrated processes:
    - *The Oceanic Paradox:* Although oceans cover approximately *70% of the Earth's surface*, their annual primary productivity is only *55 billion tons*! In contrast, terrestrial ecosystems (occupying just 30% of the surface) generate *115 billion tons*.
    - *Why are oceans less productive?* Solar light penetrates only the thin euphotic zone (upper 100–200 m); deep waters are completely dark; and crucial mineral nutrients (such as nitrogen, iron, and phosphorus) are scarce in open ocean waters.
 
-#pagebreak()
 
 = Decomposition & Energy Flow
 
@@ -128,9 +123,17 @@ Energy flow through all ecosystems on Earth is strictly *unidirectional*—origi
   - In *terrestrial ecosystems*, a *much larger fraction of total energy flows through the DFC* than through the GFC! Dead leaves and wood far exceed the biomass eaten by herbivores alive.
   - DFC and GFC are interconnected: detritivores from DFC are eaten by predators of GFC, forming an interconnected *Food Web*.
 
-#figure(image("assets/bio_energy_pyramids.png", width: 62%), caption: [Figure 1: Detailed geometric configurations of ecological pyramids — Number (grassland vs tree), Biomass (terrestrial vs inverted marine), and the universally upright Pyramid of Energy.])
+#figure(
+  placement: auto,
+  image("assets/bio_energy_pyramids.pdf", width: 100%),
+  caption: [Detailed geometric configurations of ecological pyramids — Number (grassland vs tree), Biomass (terrestrial vs inverted marine), and the universally upright Pyramid of Energy.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_energy_pyramids_2.pdf", width: 100%),
+  caption: [Detailed geometric configurations of ecological pyramids — Number (grassland vs tree), Biomass (terrestrial vs inverted marine), and the universally upright Pyramid of Energy (continued).],
+)
 
-#pagebreak()
 
 = Ecological Pyramids
 
@@ -169,9 +172,17 @@ While ecological pyramids provide valuable trophic insights, they possess three 
 2. They cannot accommodate a single species that operates across *multiple trophic levels simultaneously* (e.g., a sparrow acts as a primary consumer when eating cereal seeds, but acts as a secondary consumer when eating caterpillars).
 3. They *completely ignore saprophytes and decomposers*, giving them zero position in ecological pyramids, despite the fact that decomposers process a massive fraction of an ecosystem's total energy!
 
-#figure(image("assets/bio_nutrient_carbon_cycle.png", width: 62%), caption: [Figure 2: Material cycling and decomposition pathways — the 5 sequential stages of detrital mineralization and the global dynamics of Carbon (gaseous) and Phosphorus (sedimentary) cycles.])
+#figure(
+  placement: auto,
+  image("assets/bio_nutrient_carbon_cycle.pdf", width: 100%),
+  caption: [Material cycling and decomposition pathways — the 5 sequential stages of detrital mineralization and the global dynamics of Carbon (gaseous) and Phosphorus (sedimentary) cycles.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_nutrient_carbon_cycle_2.pdf", width: 100%),
+  caption: [Material cycling and decomposition pathways — the 5 sequential stages of detrital mineralization and the global dynamics of Carbon (gaseous) and Phosphorus (sedimentary) cycles (continued).],
+)
 
-#pagebreak()
 
 = Ecological Succession & Biogeochemical Cycles
 
@@ -230,7 +241,6 @@ Healthy ecosystems provide indispensable natural purification and life-support f
     - *Recreation:* Accounts for about *10%*.
     - *Nutrient Cycling & Climate Regulation:* Account for roughly *6% each*.
 
-#pagebreak()
 
 = Key Facts & Terms Cheatsheet
 
@@ -262,7 +272,6 @@ Healthy ecosystems provide indispensable natural purification and life-support f
   )
 ]
 
-#pagebreak()
 
 = Common Errors and Special Cases
 
@@ -297,15 +306,12 @@ Healthy ecosystems provide indispensable natural purification and life-support f
   )
 ]
 
-#pagebreak()
 
-= The Whole Chapter on One Page
-
-#figure(image("assets/bio_ecosystem_mindmap.png", width: 78%), caption: [Master synthesis mindmap — high-yield integrated architecture of Ecosystem covering productivity, decomposition, energy flow, pyramids, succession, and biogeochemical cycles.])
-
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
+#figure(
+  placement: auto,
+  image("assets/bio_ecosystem_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — high-yield integrated architecture of Ecosystem covering productivity, decomposition, energy flow, pyramids, succession, and biogeochemical cycles.],
+)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -351,9 +357,6 @@ Option B is the exact mathematically verified value.], answer: [B])
 ))
 #solution(5, [Of the total incident solar radiation, *less than 50%* falls within the *Photosynthetically Active Radiation (PAR)* spectrum (400–700 nm). Furthermore, photosynthetic plants capture only *2% to 10% of this PAR* (which amounts to just *1% to 5% of total incident solar radiation*), which sustains the entire living world.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -405,9 +408,6 @@ Option B is the exact mathematically verified value.], answer: [B])
 $ "Phytoplankton (Pioneers)" arrow.r "Submerged plant stage" arrow.r "Submerged free-floating stage" arrow.r "Reed-swamp stage" arrow.r "Marsh-meadow stage" arrow.r "Scrub stage" arrow.r "Forest (Climax)" $
 Thus, the *submerged free-floating plant stage* directly precedes the reed-swamp stage.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

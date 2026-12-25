@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1.1fr, 1.9fr, 1.2fr),
   table.header[*Sub-Topic*][*Official NTA CUET UG Syllabus Scope*][*High-Yield Exam Focus*],
@@ -52,14 +50,10 @@
 )
 
 #v(4pt)
-#set text(size: 9pt)
-#exam-pointer(title: "CUET High-Yield Exam Architecture & Weightage Guide")[
+#exam-pointer(title: "CUET High-Yield Exam Architecture & Marks Share Guide")[
   *Microbes in Human Welfare* is one of the most reliable and high-scoring memory-based chapters in CUET UG Biology, yielding *3 to 5 compulsory questions (12–20 marks)* per test session. Questions focus strictly on precise two-part matching pairs (Organism $arrow.r$ Product/Function): (1) Household fermentation and cheese makers (_P. sharmanii_ vs _P. roqueforti_); (2) Organic acids and their source fungal/bacterial species; (3) The "Holy Trinity" of bioactive molecules: Streptokinase (clot buster), Cyclosporin A (immunosuppressant), and Statins (HMG-CoA reductase inhibitor); (4) Sewage treatment sequence, flocs composition, and BOD relationships; and (5) Specific ecological attributes of Baculoviruses (NPV) and Mycorrhiza (_Glomus_).
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = 1. Microbes in Household Food Processing
 
@@ -103,8 +97,14 @@ Cheese is one of the oldest microbial food preservation techniques known to huma
 When microorganisms are exploited to manufacture valuable biochemicals, therapeutic proteins, or beverages on an industrial scale, microbial cultivation must be scaled up from laboratory glassware to enormous industrial culture vessels termed *Fermentors* or *Bioreactors*, which hold capacities ranging from hundreds to tens of thousands of liters.
 
 #figure(
-  image("assets/bio_microbes_industry_biofertilizer.png", width: 78%),
+  placement: auto,
+  image("assets/bio_microbes_industry_biofertilizer.pdf", width: 100%),
   caption: [Industrial microbiology & agro-ecological biotechnology — microbial fermentations for organic acids, enzymes, and bioactive molecules alongside biofertiliser nitrogen-fixing networks.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_microbes_industry_biofertilizer_2.pdf", width: 100%),
+  caption: [Industrial microbiology & agro-ecological biotechnology — microbial fermentations for organic acids, enzymes, and bioactive molecules alongside biofertiliser nitrogen-fixing networks (continued).],
 )
 
 == Alcoholic Fermented Beverages
@@ -179,8 +179,19 @@ Modern industrial biotechnology harnesses specific bacterial and fungal strains 
 Municipal wastewater—commonly termed *sewage*—is generated daily in millions of liters across urban centers. Sewage contains massive quantities of human excreta, household greywater, dissolved organic pollutants, and pathogenic enteric bacteria. Raw municipal sewage cannot be discharged directly into natural watercourses like rivers or lakes because high organic loads rapidly deplete dissolved oxygen, leading to catastrophic aquatic mortality. Sewage must undergo sequential treatment in *Sewage Treatment Plants (STPs)*, primarily utilizing heterotrophic microbes.
 
 #figure(
-  image("assets/bio_stp_biogas_flow.png", width: 78%),
+  placement: auto,
+  image("assets/bio_stp_biogas_flow.pdf", width: 100%),
   caption: [Sewage treatment architecture & biogas kinetics — sequential mechanical primary treatment, aerobic secondary aeration with microbial flocs, and anaerobic sludge digestion generating methane biogas.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_stp_biogas_flow_2.pdf", width: 100%),
+  caption: [Sewage treatment architecture & biogas kinetics — sequential mechanical primary treatment, aerobic secondary aeration with microbial flocs, and anaerobic sludge digestion generating methane biogas (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_stp_biogas_flow_3.pdf", width: 100%),
+  caption: [Sewage treatment architecture & biogas kinetics — sequential mechanical primary treatment, aerobic secondary aeration with microbial flocs, and anaerobic sludge digestion generating methane biogas (continued).],
 )
 
 == Primary Treatment (Physical Separation Phase)
@@ -304,14 +315,12 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
    - Key nitrogen-fixing genera include *_Anabaena_*, *_Nostoc_*, and *_Oscillatoria_*.
    - *The Paddy (Rice) Field Biofertiliser:* In flooded paddy agricultural ecosystems, cyanobacteria serve as the principal natural biofertiliser. A celebrated mutualism occurs between *_Anabaena azollae_* and the tiny floating freshwater aquatic fern *_Azolla pinnata_*. When _Azolla_ is grown as green manure in rice paddies, it multiplies rapidly, fixing substantial quantities of nitrogen and contributing vital organic matter, significantly reducing chemical nitrogen requirements.
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Strategic Synthesis: Microbes in Human Welfare
 
 #figure(
-  image("assets/bio_microbes_mindmap.png", width: 70%),
+  placement: auto,
+  { image("assets/bio_microbes_mindmap.pdf", width: 100%); v(18pt) },
   caption: [Master synthesis mindmap — high-yield integrated architecture of Microbes in Human Welfare covering household fermentations, industrial chemicals, antibiotics, STP sewage processing, biogas, biocontrol, and biofertilisers.],
 )
 
@@ -321,9 +330,6 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
   3. *Ecological Sewage, Biogas & Biofertiliser Triad:* Aerobic aeration flocs (bacteria + fungi) consume organic waste to drastically lower BOD; anaerobic digestion of activated sludge yields Biogas ($C H_4 + C O_2$); _Trichoderma_ protects roots from fungi; Baculoviruses (_Nucleopolyhedrovirus_) offer species-specific, narrow-spectrum insecticidal control with zero non-target toxicity; Mycorrhizae (_Glomus_) absorb phosphorus; Cyanobacteria (_Anabaena_, _Nostoc_) fertilize paddy fields.
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Master Diagnostic Cheatsheet & Fatal CUET Traps
 
@@ -352,9 +358,6 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
   7. *The Mycorrhizal Mineral Trap:* Mycorrhizal fungi (genus _Glomus_) specifically absorb *phosphorus* from the soil and pass it to host plants, NOT nitrogen!
 ]
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -398,9 +401,6 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
 ))
 #solution(5, [Biochemical Oxygen Demand (BOD) refers to the amount of dissolved oxygen required by aerobic microbes to oxidize all biodegradable organic matter in one liter of water. Because microbes consume oxygen in direct proportion to the quantity of organic substrate present, a *high BOD directly signifies heavy organic pollution and high polluting potential*. Once secondary treatment successfully reduces the organic load, the BOD drops significantly.], answer: [D])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -444,9 +444,6 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
 ))
 #solution(10, [*Streptokinase* is an enzyme produced by the bacterium *_Streptococcus_* and subsequently modified by genetic engineering. It functions as a potent *clot buster*, activating plasminogen to dissolve intravascular fibrin clots (thrombi) that occlude coronary blood vessels, thereby restoring myocardial blood perfusion in acute heart attack patients.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -492,7 +489,7 @@ Indiscriminate reliance on synthetic chemical fertilizers (urea, diammonium phos
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Microbes in Human Welfare · 2027 Cycle
   ]
 ]

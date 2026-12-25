@@ -63,7 +63,8 @@ Consumer protection encompasses the legal, institutional, and regulatory framewo
 - *Pre-empting Harsh Government Intervention:* If an enterprise voluntarily respects consumer rights and operates internal grievance cells, it avoids intrusive statutory state interventions, punitive regulatory sanctions, or commercial blacklisting.
 
 #figure(
-  image("assets/bs_cpa_tiers.png", width: 84%),
+  placement: auto,
+  image("assets/bs_cpa_tiers.pdf", width: 100%),
   caption: [The Three-Tier Quasi-Judicial Redressal Mechanism under Consumer Protection Act 2019],
 )
 
@@ -119,8 +120,14 @@ The right to acquire the knowledge and skills necessary to remain an informed, v
 - *Practical Implication:* Government consumer welfare initiatives like the *Jago Grahak Jago* campaign and consumer literacy curricula in schools.
 
 #figure(
-  image("assets/bs_cprotect_rights_redressal_and_cpa2019.png", width: 84%),
+  placement: auto,
+  image("assets/bs_cprotect_rights_redressal_and_cpa2019.pdf", width: 100%),
   caption: [The Six Statutory Consumer Rights, Responsibilities, and CPA 2019 Institutional Innovations],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_cprotect_rights_redressal_and_cpa2019_2.pdf", width: 100%),
+  caption: [The Six Statutory Consumer Rights, Responsibilities, and CPA 2019 Institutional Innovations (continued).],
 )
 
 = Consumer Responsibilities & Quality Certification Marks
@@ -313,12 +320,12 @@ NCERT specifically highlights several pioneering consumer advocacy institutions 
 5. *Providing Legal Counseling and Procedural Aid:* Operating free consumer legal aid desks to advise victims of commercial fraud, helping them draft formal legal notices and claims.
 6. *Filing Representative Complaints in Consumer Commissions:* Possessing statutory legal standing under Section 35 of CPA 2019 to institute formal complaints before District, State, and National commissions on behalf of aggrieved individual consumers.
 7. *Filing Public Interest Litigation (PIL):* Approaching the High Courts and the Supreme Court of India through PILs to demand statutory bans on hazardous products, recall of toxic adulterants, or strict safety enforcement on public transportation systems.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_cprotect_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_cprotect_mindmap.pdf", width: 100%),
   caption: [Hierarchical Knowledge Architecture: Consumer Protection Act 2019, Rights, Redressal, and CCPA],
 )
 
@@ -333,7 +340,6 @@ NCERT specifically highlights several pioneering consumer advocacy institutions 
   - *CCPA Powers:* Recall of goods, refund of price, penalties up to ₹10 Lakhs (₹50 Lakhs for repeat) for misleading ads and celebrity endorsers.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Consumer Protection")[
   *1. Core Legal Scope (CPA 2019):*
@@ -362,11 +368,6 @@ NCERT specifically highlights several pioneering consumer advocacy institutions 
   - *Trap 6: Hallmark vs AGMARK:* Hallmark is for gold/silver jewelry; AGMARK is for agricultural foods (ghee, spices).
   - *Trap 7: False Ads & Celebrity Endorsers:* CCPA can penalize both manufacturers AND celebrity endorsers for misleading advertisements.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -427,7 +428,6 @@ Therefore, Option A correctly explains the legal significance.], answer: [A])
 - (AGMARK is for agricultural food products; ISI is for industrial goods; FPO is for processed fruit products).
 Therefore, the consumer should have checked for *Hallmark* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Redressal Jurisdiction & Remedies (Q6 to Q10)
 
@@ -498,7 +498,6 @@ Therefore, the correct matching code is A-4, B-1, C-2, D-3 (Option C).], answer:
 - Since the consideration paid is ₹12 Crores (exceeding ₹10 Crores), original jurisdiction lies exclusively with the National Commission.
 Therefore, the complaint must be admitted by the *National Commission* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Real-World Vignettes (Q11 to Q15)
 

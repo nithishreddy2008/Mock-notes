@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1.1fr, 1.9fr, 1.2fr),
   table.header[*Sub-Topic*][*Official NTA CUET UG Syllabus Scope*][*High-Yield Exam Focus*],
@@ -52,13 +50,10 @@
 )
 
 #v(4pt)
-#set text(size: 9pt)
-#exam-pointer(title: "CUET High-Yield Exam Architecture & Weightage Guide")[
+#exam-pointer(title: "CUET High-Yield Exam Architecture & Marks Share Guide")[
   *Evolution (Unit VII)* forms an essential conceptual pillar in CUET UG Biology, contributing *4 to 6 questions (16–24 marks)* per exam session. Questions feature heavy rotation on three high-probability archetypes: (1) sorting organ pairs into *Homologous (Divergent)* vs *Analogous (Convergent)*, (2) Hardy-Weinberg population genetics equations ($p^2 + 2 p q + q^2 = 1$) where students confuse allele frequencies ($p, q$) with genotype frequencies ($p^2, 2 p q, q^2$), and (3) matching chronological hominid rungs with their exact cranial capacities, diets (meat vs fruit), and cultural innovations.
 ]
 
-#pagebreak()
-#set text(size: 11pt)
 
 = Module 1: Origin of Life: Chemistry Before Biology
 
@@ -129,8 +124,6 @@ Comparative morphology provides the most frequently tested evidence in entrance 
     - Flippers of penguins (flightless birds) and dolphins (aquatic placental mammals).
   - *Plant Examples:* Sweet potato (*Ipomoea batatas*, root modification for food storage) and common potato (*Solanum tuberosum*, underground stem tuber for food storage).
 
-#set table(inset: (x: 4pt, y: 2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1.2fr, 1.2fr, 1.3fr, 1fr),
   table.header[*Organ Pair*][*Anatomical Nature*][*Shared Feature / Divergence*][*Evolutionary Mode*],
@@ -142,14 +135,19 @@ Comparative morphology provides the most frequently tested evidence in entrance 
   [Penguin flipper & Dolphin flipper], [Avian wing vs mammalian forelimb], [Different vertebrate classes, both swim in sea], [Analogous (Convergent)],
   [Sweet potato & Potato tuber], [Adventitious root vs stem tuber], [Different plant organs, both store starch], [Analogous (Convergent)],
 )
-#set text(size: 11pt)
 
 #v(2pt)
 #align(center)[
   #figure(
-    image("assets/bio_evolution_evidence_human.png", width: 58%),
-    caption: [Figure 1: Comparative Anatomical Evidences (Homology vs Analogy, Adaptive Radiation) and Hominid Chronological Ladder],
-  )
+  placement: auto,
+  image("assets/bio_evolution_evidence_human.pdf", width: 100%),
+  caption: [Comparative Anatomical Evidences (Homology vs Analogy, Adaptive Radiation) and Hominid Chronological Ladder],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_evolution_evidence_human_2.pdf", width: 100%),
+  caption: [Comparative Anatomical Evidences (Homology vs Analogy, Adaptive Radiation) and Hominid Chronological Ladder (continued).],
+)
 ]
 #v(2pt)
 
@@ -231,9 +229,15 @@ Natural selection is not merely a theoretical historical deduction; its real-tim
 #v(2pt)
 #align(center)[
   #figure(
-    image("assets/bio_natural_selection_hardy_weinberg.png", width: 58%),
-    caption: [Figure 2: Three Modes of Natural Selection (Stabilising, Directional, Disruptive) and Hardy-Weinberg Dynamics],
-  )
+  placement: auto,
+  image("assets/bio_natural_selection_hardy_weinberg.pdf", width: 100%),
+  caption: [Three Modes of Natural Selection (Stabilising, Directional, Disruptive) and Hardy-Weinberg Dynamics],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_natural_selection_hardy_weinberg_2.pdf", width: 100%),
+  caption: [Three Modes of Natural Selection (Stabilising, Directional, Disruptive) and Hardy-Weinberg Dynamics (continued).],
+)
 ]
 #v(2pt)
 
@@ -304,8 +308,6 @@ Earth's 4.5-billion-year chronological history is subdivided into *Eras* (Palaeo
 - *200 mya (Mesozoic - Triassic/Jurassic):* Some land reptiles retreated back into the aquatic environment to evolve into fish-like marine reptiles, exemplified by *Ichthyosaurs*. Giant terrestrial reptiles (*Dinosaurs*) dominated the planet. The most formidable carnivorous dinosaur was *Tyrannosaurus rex*, standing about *20 feet in height* and possessing ferocious dagger-like teeth.
 - *65 mya (Cretaceous-Tertiary Boundary):* Dinosaurs abruptly disappeared from the geological record, possibly due to massive bolide asteroid impact and subsequent global climatic collapse. Mammals, which were previously small, shrew-like nocturnal creatures, radiated rapidly into vacated ecological niches.
 
-#set table(inset: (x: 4pt, y: 2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1fr, 1.3fr, 1.4fr),
   table.header[*Geological Era*][*Period & Chronology*][*Major Evolutionary Radiations & Extinctions*],
@@ -313,7 +315,6 @@ Earth's 4.5-billion-year chronological history is subdivided into *Eras* (Palaeo
   [Mesozoic\ (Age of Reptiles)], [Triassic, Jurassic, Cretaceous\ (250–65 mya)], [Ichthyosaurs return to water (200 mya); dinosaurs and cycads dominate; Archaeopteryx evolves; abrupt dinosaur extinction at 65 mya.],
   [Cenozoic\ (Age of Mammals)], [Tertiary & Quaternary\ (65 mya to Present)], [Adaptive radiation of placental mammals and birds; dominance of angiosperms; hominid evolution from Dryopithecus to modern Homo sapiens.],
 )
-#set text(size: 11pt)
 
 = Module 7: Origin and Evolution of Man (Hominid Phylogeny)
 
@@ -347,8 +348,6 @@ Human evolution represents one of the most meticulously documented and heavily t
    - *Brain Capacity:* *1,350 to 1,450 cc*.
    - *Cultural Milestones:* Prehistoric cave art developed approximately *18,000 years ago* (superb examples preserved at the Bhimbetka rock shelters in Raisen district, Madhya Pradesh); agriculture and human settlements commenced approximately *10,000 years ago*.
 
-#set table(inset: (x: 4pt, y: 1.8pt))
-#set text(size: 8.5pt)
 #table(
   columns: (1.1fr, 0.9fr, 0.9fr, 1.4fr),
   table.header[*Hominid Species*][*Chronological Age*][*Cranial Capacity*][*Salient Traits, Diet, & Culture*],
@@ -360,15 +359,11 @@ Human evolution represents one of the most meticulously documented and heavily t
   [Neanderthal Man], [100k–40k ya], [1,400 cc], [Near East & Central Asia; used animal hides for clothing; buried dead.],
   [Homo sapiens], [75k–10k ya], [1,350–1,450 cc], [Modern humans; cave paintings (Bhimbetka, 18k ya); agriculture (10k ya).],
 )
-#set text(size: 11pt)
 
-#pagebreak()
 
 = Key Facts & Concept Cheatsheet
 
 #cheatsheet-box(title: "High-Yield Evolution Examination Cheatsheet")[
-  #set table(inset: (x: 4pt, y: 1.8pt))
-  #set text(size: 8.2pt)
   #table(
     columns: (1.1fr, 1.7fr, 1.2fr),
     table.header[*Concept / Milestone*][*Biological Definition / Mechanism*][*NCERT Anchor Metric / Exam Rule*],
@@ -390,14 +385,12 @@ Human evolution represents one of the most meticulously documented and heavily t
 #v(4pt)
 #align(center)[
   #figure(
-    image("assets/bio_evolution_mindmap.png", width: 62%),
-    caption: [Figure 3: Whole-Chapter Concept Synthesis Mindmap: Origin of Life, Theories, Evidences, Mechanisms, Geological Milestones, and Hominid Lineage],
-  )
+  placement: auto,
+  image("assets/bio_evolution_mindmap.pdf", width: 100%),
+  caption: [Whole-Chapter Concept Synthesis Mindmap: Origin of Life, Theories, Evidences, Mechanisms, Geological Milestones, and Hominid Lineage],
+)
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -441,9 +434,6 @@ Human evolution represents one of the most meticulously documented and heavily t
 ))
 #solution(5, [Adaptive radiation is the evolutionary diversification of a single ancestral species into multiple distinctly specialized forms that radiate into different ecological niches within a geographical territory. Darwin's finches on the Galápagos Islands and Australian marsupials on the island continent of Australia are the two premier examples described in NCERT Class 12.], answer: [A])
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -487,9 +477,6 @@ Human evolution represents one of the most meticulously documented and heavily t
 ))
 #solution(10, [The Coelacanth is a lobefin fish that was long presumed to be extinct for 65 million years. Lobefins possessed stout, fleshy, muscular fins containing internal bones, enabling them to crawl onto muddy terrestrial banks and return to water. They represent the direct evolutionary transition between fishes and the earliest terrestrial amphibians that emerged approximately 350 million years ago.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.65em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -545,7 +532,7 @@ Human evolution represents one of the most meticulously documented and heavily t
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Evolution · 2027 Cycle
   ]
 ]

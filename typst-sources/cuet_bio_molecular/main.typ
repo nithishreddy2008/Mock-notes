@@ -45,11 +45,10 @@
 )
 
 #v(8pt)
-#exam-pointer(title: "CUET High-Yield Exam Architecture & Weightage Guide")[
+#exam-pointer(title: "CUET High-Yield Exam Architecture & Marks Share Guide")[
   *Molecular Basis of Inheritance* constitutes the single heaviest question bank in CUET UG Biology, reliably yielding *6 to 8 questions (24–32 marks)* per examination session. Questions rigorously test numerical calculations (base pair dimensions, Chargaff ratios, nucleosome counts, Meselson-Stahl generation fractions), experimental methodology sequencing (Avery, Hershey-Chase, Alec Jeffreys), and transcriptional/translational directionality. Directionality is the favorite NTA trap: replication, transcription, and translation proceed *strictly 5' to 3'*, while templates are read *strictly 3' to 5'*!
 ]
 
-#pagebreak()
 
 = Module 1: Structure and Packaging of the DNA Helix
 
@@ -192,8 +191,14 @@ Watson and Crick prophetically noted in 1953: _"It has not escaped our notice th
 Replication initiates at defined DNA coordinates termed the *Origin of Replication (ori)*. In prokaryotes, a single ori suffices; eukaryotic linear chromosomes possess thousands of replication origins firing synchronously.
 
 #figure(
-  image("assets/bio_dna_replication_fork.png", width: 63%),
-  caption: [Spatial architecture of the replication fork in Escherichia coli: coordinated enzymatic unwinding, continuous leading strand polymerization, and discontinuous lagging strand synthesis.]
+  placement: auto,
+  image("assets/bio_dna_replication_fork.pdf", width: 100%),
+  caption: [Spatial architecture of the replication fork in Escherichia coli: coordinated enzymatic unwinding, continuous leading strand polymerization, and discontinuous lagging strand synthesis.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_dna_replication_fork_2.pdf", width: 100%),
+  caption: [Spatial architecture of the replication fork in Escherichia coli: coordinated enzymatic unwinding, continuous leading strand polymerization, and discontinuous lagging strand synthesis (continued).],
 )
 
 - *Dual Purpose of Deoxyribonucleoside Triphosphates (dNTPs):*
@@ -274,7 +279,6 @@ The genetic code translates the 4-letter linear nucleotide alphabet of mRNA ($A,
 == 6 Salient Universal Features of the Genetic Code
 
 #block(width: 100%)[
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1fr, 1.2fr, 1.8fr),
     table.header[*Property*][*Scientific Meaning*][*Clinical / Biological Manifestation*],
@@ -329,8 +333,14 @@ Francis Crick postulated that an "adapter molecule" must bridge mRNA codons and 
 In prokaryotes, gene regulation occurs predominantly at the level of *transcription initiation*. The *Operon* represents a coordinated cluster of structural genes transcribed as a single *polycistronic mRNA* under the control of a common promoter and operator.
 
 #figure(
-  image("assets/bio_lac_operon_regulation.png", width: 63%),
-  caption: [The dual-state regulatory circuit of the Lac Operon in Escherichia coli: allosteric repressor switching between lactose-absent (OFF) and lactose-present (ON) physiological states.]
+  placement: auto,
+  image("assets/bio_lac_operon_regulation.pdf", width: 100%),
+  caption: [The dual-state regulatory circuit of the Lac Operon in Escherichia coli: allosteric repressor switching between lactose-absent (OFF) and lactose-present (ON) physiological states.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_lac_operon_regulation_2.pdf", width: 100%),
+  caption: [The dual-state regulatory circuit of the Lac Operon in Escherichia coli: allosteric repressor switching between lactose-absent (OFF) and lactose-present (ON) physiological states (continued).],
 )
 
 - *Structural & Control Elements of the Lactose Operon (Jacob & Monod, 1961):*
@@ -366,13 +376,10 @@ Exploits inheritable genomic *polymorphisms* within satellite non-coding repetit
   5. *Hybridization:* Probed with radioactive #super[32]P-labeled *VNTR probe*.
   6. *Autoradiography:* X-ray film exposure generates individual-specific banding barcode (*DNA Fingerprint*).
 
-#pagebreak()
 
 = High-Yield Formula & Concept Cheatsheet
 
 #block(width: 100%)[
-  #set text(size: 8.5pt)
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1.1fr, 1.1fr, 1.8fr),
     table.header[*Molecular Feature*][*Quantitative Metric / Rule*][*High-Yield Exam Trigger*],
@@ -390,13 +397,11 @@ Exploits inheritable genomic *polymorphisms* within satellite non-coding repetit
 ]
 
 #figure(
-  image("assets/bio_molecular_mindmap.png", width: 66%),
-  caption: [Master synthesis mindmap of Molecular Basis of Inheritance: coordinating DNA architecture, Central Dogma, genetic code, and genomic regulation.]
+  placement: auto,
+  image("assets/bio_molecular_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap of Molecular Basis of Inheritance: coordinating DNA architecture, Central Dogma, genetic code, and genomic regulation.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -440,9 +445,6 @@ Exploits inheritable genomic *polymorphisms* within satellite non-coding repetit
 ))
 #solution(5, [According to NCERT Class 12, deoxyribonucleoside triphosphates (dATP, dGTP, dCTP, dTTP) serve two distinct roles: (1) they act as substrates polymerized into the growing DNA chain, and (2) the hydrolysis of their two terminal high-energy phosphate bonds (pyrophosphate cleavage) provides the thermodynamic energy required to drive the endergonic polymerization reaction, analogous to ATP.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -486,9 +488,6 @@ Exploits inheritable genomic *polymorphisms* within satellite non-coding repetit
 ))
 #solution(10, [According to NCERT Class 12, peptide bond formation during bacterial translation is catalyzed by *23S rRNA* (a component of the large 50S ribosomal subunit) which functions as a *ribozyme* (peptidyl transferase). It is an RNA catalyst rather than a protein enzyme, demonstrating the evolutionary relic of the primordial RNA World.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -534,7 +533,7 @@ Exploits inheritable genomic *polymorphisms* within satellite non-coding repetit
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Molecular Basis of Inheritance · 2027 Cycle
   ]
 ]

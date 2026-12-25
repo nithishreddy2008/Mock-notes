@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1.1fr, 1.9fr, 1.2fr),
   table.header[*Sub-Topic*][*Official NTA CUET UG Syllabus Scope*][*High-Yield Exam Focus*],
@@ -52,17 +50,9 @@
 )
 
 #v(4pt)
-#set text(size: 9pt)
-#exam-pointer(title: "CUET High-Yield Exam Architecture & Weightage Guide")[
+#exam-pointer(title: "CUET High-Yield Exam Architecture & Marks Share Guide")[
   *Biotechnology: Principles and Processes* is one of the most core conceptually rigorous chapters in CUET UG Biology, contributing *4 to 6 compulsory questions (16–24 marks)* per examination session. Questions rigorously probe: (1) Decoding the precise 4-part nomenclature of restriction enzymes (_EcoRI_); (2) Palindromic sequence recognition and cleavage polarity; (3) The agarose gel electrophoresis matrix principles (anode migration, EtBr orange fluorescence under UV, elution); (4) Vector anatomy of pBR322 (_ori_, _rop_, insertional inactivation of _tet#super[R]_ via BamHI); (5) The three sequential temperature stages of PCR ($94^circle "C" arrow.r 54^circle "C" arrow.r 72^circle "C"$) and the source organism of thermostable _Taq_ polymerase (_Thermus aquaticus_); and (6) Distinguishing upstream microbial biosynthesis from downstream separation, purification, and clinical quality control.
 ]
-
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
-
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = 1. Foundations of Biotechnology & Genetic Engineering
 
@@ -92,8 +82,6 @@ To integrate traditional microbiological applications with modern recombinant DN
 == Historical Milestone: The First Recombinant DNA Molecule (1972)
 - *Pioneers:* Stanley Cohen and Herbert Boyer constructed the world's first artificial recombinant DNA molecule in *1972*.
 - *Experimental Protocol:* Cohen and Boyer isolated an antibiotic resistance gene by enzymatically cleaving a plasmid from the bacterium _Salmonella typhimurium_. They ligated this gene into a plasmid vector using DNA ligase and transferred it into _Escherichia coli_, where host DNA polymerase autonomously replicated the gene, generating millions of copies (gene cloning).
-
-
 
 = 2. Molecular Tools: Restriction Enzymes & Cleavage Kinetics
 
@@ -136,11 +124,15 @@ A *palindromic nucleotide sequence* reads identically on both complementary anti
   When restriction endonucleases cut both foreign donor DNA and plasmid vector DNA at identical palindromic sites, they produce complementary single-stranded overhanging "sticky ends." These overhangs form spontaneous hydrogen bonds with each other, facilitating rapid sealing of the sugar-phosphate backbone by *T4 DNA Ligase*.
 ]
 
-
-
 #figure(
-  image("assets/bio_rdna_pbr322_flow.png", width: 80%),
+  placement: auto,
+  image("assets/bio_rdna_pbr322_flow.pdf", width: 100%),
   caption: [Recombinant DNA tools & pBR322 vector architecture — restriction endonuclease palindromes, agarose gel electrophoresis, plasmid cloning sites, and selectable markers.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_rdna_pbr322_flow_2.pdf", width: 100%),
+  caption: [Recombinant DNA tools & pBR322 vector architecture — restriction endonuclease palindromes, agarose gel electrophoresis, plasmid cloning sites, and selectable markers (continued).],
 )
 
 = Agarose Gel Electrophoresis: Separation & Recovery of DNA
@@ -156,8 +148,6 @@ Following restriction endonuclease digestion, the resulting DNA fragments of var
 - *Ethidium Bromide (EtBr) Staining:* Pure DNA in an agarose gel is completely invisible to the naked human eye. Gels are stained with *Ethidium Bromide*, a flat planar intercalating dye that inserts between stacked nitrogenous base pairs.
 - *Ultraviolet Transillumination:* Upon exposure to ultraviolet (UV) radiation (wavelength 302–365 nm), EtBr-bound DNA fluoresces intensely as bright *orange-colored bands*. DNA cannot be visualized in ordinary daylight!
 - *Elution Protocol:* The separated target DNA band is physically excised from the agarose gel with a clean scalpel and chemically extracted from the gel slice using silica spin columns, a process termed *Elution*. The purified DNA is then ready for ligation into a cloning vector.
-
-
 
 = 3. Cloning Vectors Architecture & pBR322
 
@@ -184,8 +174,6 @@ Constructed by Bolivar and Rodriguez (p = plasmid, BR = Bolivar & Rodriguez, 322
 - *_amp_#super[R] Gene (Ampicillin Resistance):* Houses unique cleavage sites for *_Pst I_* and *_Pvu I_*.
 - *_tet_#super[R] Gene (Tetracycline Resistance):* Houses unique cleavage sites for *_BamHI_* and *_Sal I_*.
 - Additional unique restriction sites: *_EcoRI_*, *_Cla I_*, and *_Hind III_*.
-
-
 
 = 4. Selection Strategies: Insertional Inactivation & Blue-White Screening
 
@@ -214,8 +202,6 @@ To bypass the labor-intensive replica plating required by pBR322, modern vectors
 - *Non-Recombinant Plasmids:* Have an intact _lacZ_ gene. They synthesize functional $beta$-galactosidase, which cleaves X-Gal to yield a dark *blue-colored product* arrow.r.double *Blue Colonies*.
 - *Recombinant Plasmids:* Foreign DNA inserted into the MCS causes *insertional inactivation of _lacZ_*. No functional $beta$-galactosidase is produced; colonies fail to hydrolyze X-Gal and remain uncolored arrow.r.double *White Colonies*.
 - *Diagnostic Exam Rule:* *White colonies represent successful recombinant clones*!
-
-
 
 = 5. Vectors for Higher Organisms & Host Transformation Methods
 
@@ -251,8 +237,6 @@ Because DNA is a hydrophilic polyanion, it cannot spontaneously traverse the hyd
   [Bacterial cells, yeast, and mammalian protoplasts.],
 )
 
-
-
 = 6. Processes of Recombinant DNA: DNA Isolation & Enzymatic Lysis
 
 The end-to-end recombinant DNA workflow comprises six sequential steps: Isolation of pure DNA arrow.r.double Cleavage with restriction enzymes arrow.r.double Gel electrophoresis purification arrow.r.double Amplification via PCR arrow.r.double Ligation into vector arrow.r.double Transformation into host arrow.r.double Mass cultivation in bioreactor arrow.r.double Downstream processing.
@@ -279,11 +263,15 @@ For restriction endonucleases to cut DNA, it must be isolated in a pure macromol
 4. *Precipitation via Ice-Cold Ethanol:* When chilled ethanol (95–100% at -20°C) is gently layered over the aqueous phase, pure DNA instantly precipitates out of solution as a visible white fibrous meshwork.
 5. *Spooling:* The precipitated DNA threads are collected onto a clean glass rod by gentle rotation, a mechanical harvesting technique termed *Spooling*.
 
-
-
 #figure(
-  image("assets/bio_pcr_bioreactor_flow.png", width: 80%),
+  placement: auto,
+  image("assets/bio_pcr_bioreactor_flow.pdf", width: 100%),
   caption: [PCR thermocycling kinetics & bioreactor engineering — step-by-step DNA amplification (denaturation, annealing, Taq extension) alongside industrial stirred bioreactors and downstream processing.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_pcr_bioreactor_flow_2.pdf", width: 100%),
+  caption: [PCR thermocycling kinetics & bioreactor engineering — step-by-step DNA amplification (denaturation, annealing, Taq extension) alongside industrial stirred bioreactors and downstream processing (continued).],
 )
 
 = Step 2: Polymerase Chain Reaction (PCR) Thermocycling Kinetics
@@ -303,8 +291,6 @@ Invented by *Kary Mullis in 1983* (Nobel Prize in Chemistry, 1993), the *Polymer
 3. *Extension (72°C, ~1 minute per kb):* _Taq_ polymerase synthesizes new complementary strands by adding dNTPs in the $5' arrow.r 3'$ direction.
 - *Exponential Amplification Equation:* With each cycle, DNA copies double ($2^n$). After $n = 30$ continuous cycles:
   $ N = N_0 times 2^n arrow.r.double 1 times 2^(30) approx 10^9 "copies (approximately 1 billion-fold amplification!)" $
-
-
 
 = 7. Industrial Fermentation & Bioreactor Engineering
 
@@ -330,8 +316,6 @@ Bioreactors provide closed, computer-monitored environments that maintain optima
 - *Continuous Culture System:* An open system where *fresh nutrient medium is continuously pumped in from one side* while spent medium containing waste and harvested cells is continuously withdrawn from the other side at an equal rate.
 - *The Kinetic Advantage:* A continuous culture maintains the cell population continuously in their physiologically most active *exponential / log phase of growth*, achieving substantially higher biomass accumulation and recombinant protein production rates than batch cultivation.
 
-
-
 = 8. Downstream Processing (DSP) & Quality Control Analytics
 
 Following the completion of the biosynthetic fermentation phase in the bioreactor, the crude culture broth contains a heterogeneous slurry of microbial cells, nutrient salts, metabolic wastes, and trace target proteins. Transforming this crude broth into a commercial pharmaceutical product requires *Downstream Processing (DSP)*.
@@ -353,21 +337,19 @@ Following the completion of the biosynthetic fermentation phase in the bioreacto
    - *Statutory Requirement:* Any recombinant product formulated for human medical use (such as recombinant insulin, growth hormone, or erythropoietin) must undergo exhaustive *human clinical trials* before statutory regulatory approval.
    - *Diagnostic Rule:* Downstream processing protocols and QC testing *vary strictly from product to product* depending on biochemical properties and route of administration!
 
-#pagebreak()
-
-= Strategic Chapter Synthesis: Integrated Molecular Framework
 
 #figure(
-  image("assets/bio_biotech_mindmap.png", width: 70%),
+  placement: auto,
+  { image("assets/bio_biotech_mindmap.pdf", width: 100%); v(32pt) },
   caption: [Master synthesis mindmap — high-yield integrated architecture of Biotechnology: Principles and Processes covering tools, vectors, transformation, PCR, and industrial bioprocessing.],
 )
+
 
 == Core Conceptual Triad of Biotechnology: Principles and Processes
 1. *The Molecular Cleavage & Ligation Engine:* Restriction endonucleases (like _EcoRI_) cut at specific palindromes with sticky ends; T4 DNA ligase repairs the phosphodiester backbone to assemble chimeras.
 2. *The Vector Navigation & Selection Apparatus:* Plasmids like pBR322 provide an autonomous _ori_ copy controller, multi-cloning sites, and selectable marker systems (antibiotic insertional inactivation or chromogenic blue-white _lacZ_ screening).
 3. *The Kinetic Amplification & Bioprocess Scale-Up:* PCR drives geometric in vitro DNA amplification ($2^n$ via thermostable _Taq_ polymerase), while continuous sparged stirred-tank bioreactors and downstream processing translate molecular designs into pharmaceutical-grade therapeutics.
 
-#pagebreak()
 
 = Master Diagnostic Cheatsheet & High-Yield CUET Pitfalls
 
@@ -398,9 +380,6 @@ Following the completion of the biosynthetic fermentation phase in the bioreacto
   7. *Downstream Processing Scope Trap:* DSP does NOT include the biosynthetic fermentation phase in the bioreactor; DSP begins strictly *after* fermentation is terminated.
 ]
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -444,9 +423,6 @@ Following the completion of the biosynthetic fermentation phase in the bioreacto
 ))
 #solution(5, [Because DNA is hydrophilic and negatively charged, it cannot cross hydrophobic cell membranes. Bacterial cells are made competent by incubating them with *divalent cations*, specifically *calcium ions ($C a^(2+)$)*, which neutralize charges and create transient membrane pores. Following DNA addition, cells are given a brief *heat shock at 42°C* and returned to ice, forcing recombinant DNA into the bacterium.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -491,9 +467,6 @@ $ "Total Copies" = 2 times 2^5 = 2 times 32 = 64 "copies." $], answer: [C])
 ))
 #solution(10, [Downstream Processing (DSP) begins strictly after bioreactor biosynthesis. The correct verified sequence is: (1) *Cell separation* (filtration or centrifugation separating biomass from liquid broth); (2) *Purification* (isolation of the recombinant protein from impurities); (3) *Formulation* (blending with appropriate chemical preservatives and stabilizers); and (4) *Quality control testing and clinical trials* (for injectable human therapeutics).], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -539,7 +512,7 @@ $ "Total Copies" = 2 times 2^5 = 2 times 32 = 64 "copies." $], answer: [C])
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Biotechnology: Principles and Processes · 2027 Cycle
   ]
 ]

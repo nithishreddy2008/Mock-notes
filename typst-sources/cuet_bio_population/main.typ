@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 
 #table(
   columns: (1.1fr, 1.8fr, 1.1fr),
@@ -33,9 +31,6 @@
   *CUET UG Scoring Blueprint:* Organisms and Populations accounts for *3 to 4 questions (15 to 20 marks)* in the CUET UG domain paper. NTA frequently tests *exact mathematical formulations* of growth models ($d N / d t = r N ((K - N) / K)$ and $N_t = N_0 e^(r t)$), *per capita vital rate calculations*, *age pyramid morphology*, and *case study matching across the six interspecific interactions* (especially _Ophrys_, brood parasitism, and amensalism).
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = 1. Ecology, Abiotic Factors & Organismic Adaptations
 
@@ -157,8 +152,14 @@ Plotting the percentage individuals across three ecological age categories—*Pr
 3. *Declining Population (Urn-Shaped with Narrow Base):* Pre-reproductive cohort is significantly smaller than the reproductive class; negative population growth (birth rates fall below death rates).
 
 #figure(
-  image("assets/bio_growth_curves.png", width: 78%),
+  placement: auto,
+  image("assets/bio_growth_curves.pdf", width: 100%),
   caption: [Population growth kinetics — comparative mathematical trajectories of exponential J-shaped growth (unlimited resources) and Verhulst-Pearl logistic S-shaped sigmoid growth (carrying capacity K).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_growth_curves_2.pdf", width: 100%),
+  caption: [Population growth kinetics — comparative mathematical trajectories of exponential J-shaped growth (unlimited resources) and Verhulst-Pearl logistic S-shaped sigmoid growth (carrying capacity K) (continued).],
 )
 
 == Population Density & Vital Demographic Processes
@@ -203,8 +204,19 @@ Populations evolve reproductive strategies that maximize their evolutionary Darw
 In any biological community, no species can survive in isolation. Biological interactions between two distinct interacting species are termed *interspecific interactions*, categorized by beneficial ($+$), harmful ($-$), or neutral ($0$) outcomes:
 
 #figure(
-  image("assets/bio_population_interactions.png", width: 78%),
+  placement: auto,
+  image("assets/bio_population_interactions.pdf", width: 100%),
   caption: [Taxonomy of interspecific species interactions — ecological matrices of mutualism, competition, predation, parasitism, commensalism, and amensalism across terrestrial and marine ecosystems.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_population_interactions_2.pdf", width: 100%),
+  caption: [Taxonomy of interspecific species interactions — ecological matrices of mutualism, competition, predation, parasitism, commensalism, and amensalism across terrestrial and marine ecosystems (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_population_interactions_3.pdf", width: 100%),
+  caption: [Taxonomy of interspecific species interactions — ecological matrices of mutualism, competition, predation, parasitism, commensalism, and amensalism across terrestrial and marine ecosystems (continued).],
 )
 
 #table(
@@ -282,14 +294,12 @@ In co-evolutionary relationships, an evolutionary innovation in one species acts
   [Amensalism], [Harmed ($-$)], [Neutral ($0$)], [_Penicillium_ mold secreting penicillin; Black walnut tree producing juglone.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Strategic Synthesis: Organisms and Populations Architecture
 
 #figure(
-  image("assets/bio_population_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/bio_population_mindmap.pdf", width: 100%),
   caption: [Master synthesis mindmap — high-yield integrated architecture of Organisms and Populations covering environmental adaptations, population growth dynamics, and interspecific species interactions.],
 )
 
@@ -299,9 +309,6 @@ In co-evolutionary relationships, an evolutionary innovation in one species acts
   3. *Interspecific Interactions Triad:* Predation ($+ / -$, Paine's _Pisaster_ removal caused 10 invertebrate extinctions); Competition ($ - / - $, Connell's _Balanus_ excludes _Chthamalus_, MacArthur's warblers avoid exclusion via resource partitioning); Parasitism ($+ / -$, brood parasitism in cuckoo and crow); Commensalism ($+ / 0$, orchid on mango, clownfish and sea anemone); Mutualism ($+ / +$, fig and fig wasp, lichens, mycorrhizae); Amensalism ($ - / 0 $, _Penicillium_ producing penicillin inhibiting bacteria).
 ]
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Master Diagnostic Cheatsheet & Fatal CUET Traps
 
@@ -328,9 +335,6 @@ In co-evolutionary relationships, an evolutionary innovation in one species acts
   7. *The Brood Parasitism Identification Trap:* Brood parasitism is a specialized form of *Parasitism ($+ / -$, where host crow loses fitness)*, NOT commensalism.
 ]
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -376,9 +380,6 @@ Option D is the exact mathematically verified value.], answer: [D])
 ))
 #solution(5, [An age pyramid characterized by a *narrow base* where the pre-reproductive cohort is smaller than the reproductive age group is termed an *urn-shaped pyramid*. Because fewer young individuals are entering the breeding pool, birth rates fall below death rates, indicating that the population is *declining*. A wide triangular base indicates expanding growth; a bell-shaped pyramid indicates a stable population.], answer: [C])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -422,9 +423,6 @@ Option D is the exact mathematically verified value.], answer: [D])
 ))
 #solution(10, [While Gause's principle predicts that the inferior competitor will be driven to local extinction if resources are strictly limiting, competing species frequently avoid exclusion through *Resource Partitioning*. Robert MacArthur proved that five closely related species of *Warblers* successfully coexisted on the same spruce tree by foraging in different zones of the canopy and hunting at different times of day.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -470,7 +468,7 @@ Option D is the exact mathematically verified value.], answer: [D])
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Organisms and Populations · 2027 Cycle
   ]
 ]

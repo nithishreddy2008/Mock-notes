@@ -77,7 +77,8 @@ Supervision involves overseeing the work of subordinates at the ground level and
   - *On-the-Job Trainer:* Trains newly appointed machine operators in safety protocols, operational setups, and maintenance procedures.
 
 #figure(
-  image("assets/bs_maslow_pyramid.png", width: 84%),
+  placement: auto,
+  image("assets/bs_maslow_pyramid.pdf", width: 100%),
   caption: [Abraham Maslow's Hierarchy of Needs: Progression from physiological survival to self-actualisation alongside corporate organizational correlates.],
 )
 
@@ -131,8 +132,14 @@ Incentives that address higher-level social, esteem, and self-actualisation need
 - *Employee Empowerment:* Granting subordinates greater decision-making discretion and operational autonomy.
 
 #figure(
-  image("assets/bs_directing_elements_and_communication_barriers.png", width: 84%),
+  placement: auto,
+  image("assets/bs_directing_elements_and_communication_barriers.pdf", width: 100%),
   caption: [Leadership Styles Triad, Motivational Incentive Suite, and the Communication Process with the Four Barrier Classifications.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_directing_elements_and_communication_barriers_2.pdf", width: 100%),
+  caption: [Leadership Styles Triad, Motivational Incentive Suite, and the Communication Process with the Four Barrier Classifications (continued).],
 )
 
 = Element 3: Leadership
@@ -243,7 +250,6 @@ To eliminate communication friction and achieve organizational synergy, managers
 6. *Ensure Proper Feedback:* Solicit responses and ask clarifying questions to verify whether the message was comprehended accurately.
 7. *Follow Up Communications:* Regularly review whether instructions are being executed properly and resolve emergent hurdles.
 8. *Be a Good Listener:* Attentive, patient, and empathetic listening by managers builds mutual trust and encourages transparent reporting.
-#pagebreak()
 
 = Advanced Motivational Frameworks: Herzberg & McGregor
 
@@ -294,12 +300,12 @@ Pioneered by co-founder Herb Kelleher, Southwest Airlines built the most consist
 - *Core Philosophy:* "If you treat your employees right, they treat customers right, and customers return, which keeps shareholders happy."
 - *Motivational Integration:* Blended extensive financial incentives (the aviation industry's first profit-sharing plan) with powerful non-financial motivators (celebrating employee eccentricities, informal recognition awards, and exceptional job security during recessions).
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_directing_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/bs_directing_mindmap.pdf", width: 100%); v(25pt) },
   caption: [Cognitive architectural mindmap of Directing: Synthesizing concept, principles, supervision, Maslow's theory, incentives, leadership styles, communication loop, and barriers.],
 )
 
@@ -313,7 +319,6 @@ Pioneered by co-founder Herb Kelleher, Southwest Airlines built the most consist
   - *Communication Pipeline:* Sender $arrow.r$ Encoding $arrow.r$ Media $arrow.r$ Decoding $arrow.r$ Receiver $arrow.r$ Feedback (Noise impacts all).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Directing")[
   *1. Core Concept & Principles:*
@@ -338,11 +343,6 @@ Pioneered by co-founder Herb Kelleher, Southwest Airlines built the most consist
   6. *Maslow's Satisfied Need Fallacy:* Assuming an already satisfied need continues to motivate. A satisfied need *ceases to motivate behavior*.
   7. *Personal vs Organisational Barrier:* Fear of challenge to authority is a *Personal Barrier* of the superior; rigid corporate rules are *Organisational Barriers*.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -401,7 +401,6 @@ Therefore, this reflects *Laissez-Faire Leadership* (Option C).], answer: [C])
 - Gratuity, bonuses, and allowances are direct *Financial Incentives*.
 Therefore, the non-financial incentive is *Job Enrichment* (Option A).], answer: [A])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & Communication Barriers (Q6 to Q10)
 
@@ -456,7 +455,6 @@ Therefore, the correct upward sequence is in Option B.], answer: [B])
 - *Democratic Leadership* involves consulting subordinates, encouraging suggestions, promoting two-way communication, and making decisions through mutual consultation.
 - Consulting workers weekly on tools and safety reflects *Democratic Leadership* (Option D).], answer: [D])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Real-World Directing Vignettes (Q11 to Q15)
 

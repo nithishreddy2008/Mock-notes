@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 #table(
   columns: (1.1fr, 1.9fr, 1.2fr),
   table.header[*Sub-Topic*][*Official NTA CUET UG Syllabus Scope*][*High-Yield Exam Focus*],
@@ -52,14 +50,10 @@
 )
 
 #v(4pt)
-#set text(size: 9pt)
-#exam-pointer(title: "CUET High-Yield Exam Architecture & Weightage Guide")[
+#exam-pointer(title: "CUET High-Yield Exam Architecture & Marks Share Guide")[
   *Human Health and Disease* is one of the most consistently high-scoring units in CUET UG Biology, contributing *4 to 6 compulsory questions (16–24 marks)* per test session. Questions rigorously probe: (1) Match-the-following pairs connecting pathogens, vectors, and diagnostic tests; (2) The sequential stages of the _Plasmodium_ life cycle across hosts; (3) Barrier classifications of innate immunity; (4) Antibody heavy/light chain formulas and functional roles ($"IgG", "IgA", "IgE"$); (5) HIV retroviral replication mechanisms; (6) Distinctions between benign and metastatic malignant tumors; and (7) Source plants and physiological receptors of psychoactive drugs.
 ]
 
-#pagebreak()
-#set text(size: 10pt)
-#set table(inset: 5pt)
 
 = Common Human Diseases & Pathogen Profiles
 
@@ -118,7 +112,16 @@ A disease represents a physiological or psychological departure from complete he
   - *Transmission:* Direct skin contact, or fomites such as shared towels, clothing, and combs.
   - *Pathology:* Dry, scaly, erythematous, intensely pruritic (itchy) ring-like epidermal lesions. Fungal proliferation is strongly accelerated by warmth and perspiration in skin folds (groin, between toes).
 
-#figure(image("assets/bio_pathogens_malaria_cycle.png", width: 60%), caption: [Malaria life cycle & human pathogen matrix — tracing Plasmodium development across the human host and female Anopheles vector, alongside diagnostic signatures, vectors, and clinical hallmarks of 8 major human infectious diseases.])
+#figure(
+  placement: auto,
+  image("assets/bio_pathogens_malaria_cycle.pdf", width: 100%),
+  caption: [Malaria life cycle & human pathogen matrix — tracing Plasmodium development across the human host and female Anopheles vector, alongside diagnostic signatures, vectors, and clinical hallmarks of 8 major human infectious diseases.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_pathogens_malaria_cycle_2.pdf", width: 100%),
+  caption: [Malaria life cycle & human pathogen matrix — tracing Plasmodium development across the human host and female Anopheles vector, alongside diagnostic signatures, vectors, and clinical hallmarks of 8 major human infectious diseases (continued).],
+)
 
 = The Malarial Parasite Life Cycle
 
@@ -216,7 +219,16 @@ Antibodies (immunoglobulins, Ig) are complex glycoproteins synthesized by differ
   [Examples], [Natural infection; active vaccination with attenuated or killed microbes.], [*Colostrum* (rich in maternal IgA); transplacental IgG; anti-tetanus serum (ATS); anti-snake venom.],
 )
 
-#figure(image("assets/bio_immunity_hiv_lifecycle.png", width: 60%), caption: [Immunity architecture & HIV replication cycle — structural mechanics of antibody molecules (H2L2), humoral vs cell-mediated pathways, and the retroviral lifecycle from CD4 receptor engagement to viral budding and immune depletion.])
+#figure(
+  placement: auto,
+  image("assets/bio_immunity_hiv_lifecycle.pdf", width: 100%),
+  caption: [Immunity architecture & HIV replication cycle — structural mechanics of antibody molecules (H2L2), humoral vs cell-mediated pathways, and the retroviral lifecycle from CD4 receptor engagement to viral budding and immune depletion.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_immunity_hiv_lifecycle_2.pdf", width: 100%),
+  caption: [Immunity architecture & HIV replication cycle — structural mechanics of antibody molecules (H2L2), humoral vs cell-mediated pathways, and the retroviral lifecycle from CD4 receptor engagement to viral budding and immune depletion (continued).],
+)
 
 = Immune System Anatomy & Immunopathology
 
@@ -409,13 +421,11 @@ Cancer-inducing agents are known as *carcinogens*:
   )
 ]
 
-= The Whole Chapter on One Page
-
-#figure(image("assets/bio_health_mindmap.png", width: 66%), caption: [Master synthesis mindmap — high-yield integrated architecture of Human Health & Disease covering pathogen profiles, immune defenses, AIDS, oncology, and pharmacology.])
-
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
+#figure(
+  placement: auto,
+  image("assets/bio_health_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — high-yield integrated architecture of Human Health & Disease covering pathogen profiles, immune defenses, AIDS, oncology, and pharmacology.],
+)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -459,9 +469,6 @@ Cancer-inducing agents are known as *carcinogens*:
 ))
 #solution(5, [HIV targets cells expressing the CD4 surface receptor, notably *CD4+ Helper T-lymphocytes ($T_H$ cells)* and macrophages. Following viral entry, reverse transcription, and replication, mature virions bud off and lyse the host helper T cells. The progressive decline in CD4+ T-cell count paralyzes both humoral and cell-mediated arms of adaptive immunity, leaving the patient vulnerable to opportunistic pathogens like _Mycobacterium_, _Pneumocystis_, and toxoplasma.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -505,9 +512,6 @@ Cancer-inducing agents are known as *carcinogens*:
 ))
 #solution(10, [*Rheumatoid arthritis* is an *auto-immune disease*. Under normal physiological conditions, the immune system distinguishes self from non-self antigens. In autoimmune conditions, immunological self-tolerance breaks down, prompting the immune system to produce auto-antibodies (such as rheumatoid factor) that attack and destroy the host's own synovial membranes and cartilage lining the joints.], answer: [C])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -553,7 +557,7 @@ Cancer-inducing agents are known as *carcinogens*:
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Human Health and Disease · 2027 Cycle
   ]
 ]

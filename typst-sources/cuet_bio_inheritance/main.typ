@@ -105,8 +105,14 @@ A *monohybrid cross* analyzes the inheritance of a single gene locus controlling
 A *dihybrid cross* investigates the simultaneous inheritance of two independent gene pairs controlling two distinct phenotypic traits.
 
 #figure(
-  image("assets/bio_cross_grid.png", width: 68%),
-  caption: [Comparative architecture of Mendelian monohybrid/dihybrid crosses, post-Mendelian extensions (incomplete dominance, codominance, pleiotropy), and clinical pedigree decision trees.]
+  placement: auto,
+  image("assets/bio_cross_grid.pdf", width: 100%),
+  caption: [Comparative architecture of Mendelian monohybrid/dihybrid crosses, post-Mendelian extensions (incomplete dominance, codominance, pleiotropy), and clinical pedigree decision trees.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_cross_grid_2.pdf", width: 100%),
+  caption: [Comparative architecture of Mendelian monohybrid/dihybrid crosses, post-Mendelian extensions (incomplete dominance, codominance, pleiotropy), and clinical pedigree decision trees (continued).],
 )
 
 == Dihybrid Cross Architecture ($R R Y Y times r r y y$)
@@ -195,8 +201,14 @@ With advances in microscopy, Walter Sutton and Theodor Boveri observed that the 
 Sutton united Mendelian genetics with chromosomal cytology, formulating the *Chromosomal Theory of Inheritance*.
 
 #figure(
-  image("assets/bio_chromosomal_disorders.png", width: 68%),
-  caption: [Cytogenetic architecture of Morgan's linkage mapping in Drosophila melanogaster, sex-determination mechanisms, and cytopathology of human chromosomal aneuploidies.]
+  placement: auto,
+  image("assets/bio_chromosomal_disorders.pdf", width: 100%),
+  caption: [Cytogenetic architecture of Morgan's linkage mapping in Drosophila melanogaster, sex-determination mechanisms, and cytopathology of human chromosomal aneuploidies.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_chromosomal_disorders_2.pdf", width: 100%),
+  caption: [Cytogenetic architecture of Morgan's linkage mapping in Drosophila melanogaster, sex-determination mechanisms, and cytopathology of human chromosomal aneuploidies (continued).],
 )
 
 == Thomas Hunt Morgan & The Drosophila Experimental Model
@@ -315,8 +327,6 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
 == Pedigree Solving Protocol & Decision Logic
 
 #block(width: 100%)[
-  #set text(size: 8.5pt)
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1fr, 1.4fr, 1.6fr),
     table.header[*Diagnostic Step*][*Pedigree Observation*][*Deduction / Rule*],
@@ -372,13 +382,10 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
     - Cross: $I^A i times I^B i arrow.r 1/4 I^A I^B " (AB)," quad 1/4 I^A i " (A)," quad 1/4 I^B i " (B)," quad 1/4 i i " (O)"$.
     - *Conclusion:* Yes, they can be biological parents, and their future children can possess *any of the four human blood groups* with equal $25%$ probability!
 
-#pagebreak()
 
 = High-Yield Formula & Concept Cheatsheet
 
 #block(width: 100%)[
-  #set text(size: 8.5pt)
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1.1fr, 1.1fr, 1.8fr),
     table.header[*Genetic System*][*Ratio / Formula*][*High-Yield Exam Trigger*],
@@ -396,13 +403,11 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
 ]
 
 #figure(
-  image("assets/bio_inheritance_mindmap.png", width: 66%),
-  caption: [Master synthesis mindmap of Principles of Inheritance & Variation: coordinating classical Mendelian laws, non-allelic deviations, Morgan linkage mapping, and human genetic pathology.]
+  placement: auto,
+  image("assets/bio_inheritance_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap of Principles of Inheritance & Variation: coordinating classical Mendelian laws, non-allelic deviations, Morgan linkage mapping, and human genetic pathology.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -446,7 +451,6 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
 ))
 #solution(5, [Pleiotropy occurs when a single gene mutation influences multiple distinct, seemingly unrelated phenotypic traits. In Phenylketonuria, a single recessive mutation in the phenylalanine hydroxylase gene disrupts tyrosine synthesis, leading to accumulated phenylpyruvate that impairs brain development (mental retardation) and concurrently reduces melanin synthesis (light hair and pale skin).], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -490,7 +494,6 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
 ))
 #solution(10, [In birds, sex determination operates via the $Z Z - Z W$ mechanism displaying *female heterogamety*. Males possess two identical Z-chromosomes ($Z Z$) and are homogametic, producing only Z-bearing sperms. Females possess two different sex chromosomes ($Z W$) and produce 50% Z-bearing ova and 50% W-bearing ova. Thus, the maternal ovum determines offspring sex.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -536,7 +539,7 @@ Mendelian disorders are determined by mutation or alteration in a single gene. T
 
 #v(10pt)
 #align(center)[
-  #text(fill: om-grey, size: 8pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Principles of Inheritance & Variation · 2027 Cycle
   ]
 ]

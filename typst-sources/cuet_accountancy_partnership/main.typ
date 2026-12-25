@@ -43,11 +43,6 @@
   *CUET UG Pattern (NTA 2026–2027 Baseline):* The Accountancy paper (Code 301) carries 50 compulsory MCQs in 60 minutes ($+5$ marks for correct, $-1$ mark for incorrect). Unit I (Partnership Fundamentals) serves as the conceptual bedrock for all reconstitution and company accounting units, typically contributing 6 to 8 direct computation and concept MCQs.
 ]
 
-#pagebreak()
-
-#set text(size: 9.9pt)
-#set par(leading: 0.58em, spacing: 0.78em)
-
 = The Partnership Firm & Statutory Rules
 
 Two entrepreneurs establish a commercial venture together. One contributes greater capital, while the other devotes full-time managerial labor. At the close of the financial year, a decisive question emerges: how should the net surplus be allocated fairly and transparently? Partnership accounting exists to resolve that allocation without ambiguity. The firm's first legal safeguard is a written *Partnership Deed*—the foundational contract executed by all partners.
@@ -200,8 +195,19 @@ Under this system, only *one single account*—the *Partner's Capital Account*�
 ]
 
 #figure(
-  image("assets/acc_partnership_provisions_and_accounts.png", width: 76%),
+  placement: auto,
+  image("assets/acc_partnership_provisions_and_accounts.pdf", width: 100%),
   caption: [Partnership Fundamentals: Statutory default provisions under the Indian Partnership Act 1932, Capital Ledger Architectures, and Charges vs Appropriations.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_partnership_provisions_and_accounts_2.pdf", width: 100%),
+  caption: [Partnership Fundamentals: Statutory default provisions under the Indian Partnership Act 1932, Capital Ledger Architectures, and Charges vs Appropriations (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_partnership_provisions_and_accounts_3.pdf", width: 100%),
+  caption: [Partnership Fundamentals: Statutory default provisions under the Indian Partnership Act 1932, Capital Ledger Architectures, and Charges vs Appropriations (continued).],
 )
 
 = Profit & Loss Appropriation Account
@@ -316,8 +322,19 @@ Drawings represent amounts withdrawn by partners for personal household use. Int
 ]
 
 #figure(
-  image("assets/acc_partnership_appropriation_and_drawings.png", width: 76%),
+  placement: auto,
+  image("assets/acc_partnership_appropriation_and_drawings.pdf", width: 100%),
   caption: [Appropriation Architecture & Drawings Valuation: P&L Appropriation T-Account layout, Average-Period interest matrix, and Guarantee hierarchy.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_partnership_appropriation_and_drawings_2.pdf", width: 100%),
+  caption: [Appropriation Architecture & Drawings Valuation: P&L Appropriation T-Account layout, Average-Period interest matrix, and Guarantee hierarchy (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_partnership_appropriation_and_drawings_3.pdf", width: 100%),
+  caption: [Appropriation Architecture & Drawings Valuation: P&L Appropriation T-Account layout, Average-Period interest matrix, and Guarantee hierarchy (continued).],
 )
 
 = Guarantee of Profit & Past Adjustments
@@ -390,10 +407,10 @@ Instead, a single composite adjustment entry is passed at the beginning of the n
   (Being omission of interest on capital adjusted through partners' current accounts).
 ]
 
-#pagebreak()
 
 #figure(
-  image("assets/acc_partnership_mindmap.png", width: 70%),
+  placement: auto,
+  { image("assets/acc_partnership_mindmap.pdf", width: 100%); v(25pt) },
   caption: [Master Synthesis Architecture: Complete Unit I cognitive roadmap integrating partnership provisions, ledger architectures, interest formulas, and guarantee hierarchies.],
 )
 
@@ -406,7 +423,6 @@ Instead, a single composite adjustment entry is passed at the beginning of the n
   - *Guarantee Deficiency Ordering:* When a partner guarantees a minimum profit to the firm, any deficiency between actual earnings and guaranteed amount is first debited to that partner's capital. Divisible profit is then determined and allocated according to agreed profit-sharing ratios and personal guarantees.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Partnership Fundamentals Revision Cheatsheet")[
   - *Indian Partnership Act 1932 Defaults:* PSR equal ($1:1$) | IOC = 0% | IOD = 0% | Salary = ₹0 | Loan Interest = 6% p.a. (Charge).
@@ -431,7 +447,6 @@ Instead, a single composite adjustment entry is passed at the beginning of the n
   7. *Guarantee Upside Trap:* If guaranteed partner C is promised ₹20,000 and his actual profit share comes to ₹26,000, C receives *₹26,000*! The guarantee only provides a floor, never a ceiling.
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions
 
@@ -526,7 +541,6 @@ Instead, a single composite adjustment entry is passed at the beginning of the n
   answer: [A],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -618,7 +632,6 @@ Instead, a single composite adjustment entry is passed at the beginning of the n
   answer: [C],
 )
 
-#pagebreak()
 
 #mcq(
   11,

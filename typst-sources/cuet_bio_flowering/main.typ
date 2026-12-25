@@ -164,8 +164,14 @@ Megasporogenesis is the formation of haploid megaspores from the diploid Megaspo
 - *Cytokinesis & Cellular Organization:* Cell wall formation is laid down after the 8-nucleate stage, organizing 6 nuclei into individual cells, while the remaining 2 nuclei reside in a shared central chamber.
 
 #figure(
-  image("assets/bio_flowering_gametogenesis.png", width: 75%),
-  caption: [Comparative developmental architecture of microsporogenesis (anther wall stratigraphy and pollen ontogeny) versus megasporogenesis (ovule anatomy, monosporic selection, and mature 7-celled 8-nucleate Polygonum embryo sac).]
+  placement: auto,
+  image("assets/bio_flowering_gametogenesis.pdf", width: 100%),
+  caption: [Comparative developmental architecture of microsporogenesis (anther wall stratigraphy and pollen ontogeny) versus megasporogenesis (ovule anatomy, monosporic selection, and mature 7-celled 8-nucleate Polygonum embryo sac).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_flowering_gametogenesis_2.pdf", width: 100%),
+  caption: [Comparative developmental architecture of microsporogenesis (anther wall stratigraphy and pollen ontogeny) versus megasporogenesis (ovule anatomy, monosporic selection, and mature 7-celled 8-nucleate Polygonum embryo sac) (continued).],
 )
 
 == Internal Blueprint of the Mature 7-Celled, 8-Nucleate Embryo Sac
@@ -260,8 +266,14 @@ Pollen-pistil interaction encompasses all events from the moment pollen lands on
 - *Discharge:* The penetrating pollen tube tip bursts open, simultaneously destroying the receptive synergid and discharging its cytoplasmic contents along with the *two non-motile male gametes*.
 
 #figure(
-  image("assets/bio_double_fert_flow.png", width: 75%),
-  caption: [Sequential pathway of double fertilization in angiosperms: chemotropic tube guidance, micropylar entry via synergid, syngamy ($2n$ zygote), triple fusion ($3n$ PEN), and subsequent endosperm/embryo developmental fate mapping.]
+  placement: auto,
+  image("assets/bio_double_fert_flow.pdf", width: 100%),
+  caption: [Sequential pathway of double fertilization in angiosperms: chemotropic tube guidance, micropylar entry via synergid, syngamy ($2n$ zygote), triple fusion ($3n$ PEN), and subsequent endosperm/embryo developmental fate mapping.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_double_fert_flow_2.pdf", width: 100%),
+  caption: [Sequential pathway of double fertilization in angiosperms: chemotropic tube guidance, micropylar entry via synergid, syngamy ($2n$ zygote), triple fusion ($3n$ PEN), and subsequent endosperm/embryo developmental fate mapping (continued).],
 )
 
 == The Dual Fertilization Phenomenon (Nawaschin, 1898)
@@ -348,8 +360,6 @@ $ "Zygote" space (2n) arrow.r "Proembryo" arrow.r "Globular Stage" arrow.r "Hear
 = High-Yield Formula & Concept Cheatsheet
 
 #block(width: 100%)[
-  #set text(size: 8.8pt)
-  #set table(inset: (x: 4pt, y: 2.2pt))
   #table(
     columns: (1fr, 0.9fr, 2.1fr),
     table.header[*Concept / Structure*][*Formula / Ratio*][*Essential Exam Memory Trigger*],
@@ -365,13 +375,11 @@ $ "Zygote" space (2n) arrow.r "Proembryo" arrow.r "Globular Stage" arrow.r "Hear
 ]
 
 #figure(
-  image("assets/bio_flowering_mindmap.png", width: 70%),
-  caption: [Master synthesis mindmap of Sexual Reproduction in Flowering Plants: coordinating pre-fertilization gametophyte development, pollination dynamics, double fertilization, post-fertilization ontogeny, and apomixis.]
+  placement: auto,
+  image("assets/bio_flowering_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap of Sexual Reproduction in Flowering Plants: coordinating pre-fertilization gametophyte development, pollination dynamics, double fertilization, post-fertilization ontogeny, and apomixis.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -415,7 +423,6 @@ $ "Zygote" space (2n) arrow.r "Proembryo" arrow.r "Globular Stage" arrow.r "Hear
 ))
 #solution(5, [The mature *Polygonum* embryo sac contains 7 cells and 8 nuclei: 3 antipodal cells at the chalazal pole ($3$ nuclei), 1 large central cell with 2 polar nuclei ($2$ nuclei), and an egg apparatus at the micropylar pole containing 2 synergids and 1 egg cell ($3$ nuclei). Total: $3 + 1 + 3 = 7$ cells and $3 + 2 + 3 = 8$ nuclei.], answer: [D])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -459,7 +466,6 @@ $ "Zygote" space (2n) arrow.r "Proembryo" arrow.r "Globular Stage" arrow.r "Hear
 ))
 #solution(10, [In dioecious plants like papaya, male (staminate) and female (pistillate) flowers are borne on completely separate individual plants. Because no individual plant possesses both sexes or multiple flowers of opposite sexes, both autogamy and geitonogamy are completely prevented; only xenogamy can occur.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -505,7 +511,7 @@ $ "Zygote" space (2n) arrow.r "Proembryo" arrow.r "Globular Stage" arrow.r "Hear
 
 #v(10pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Sexual Reproduction in Flowering Plants · 2027 Cycle
   ]
 ]

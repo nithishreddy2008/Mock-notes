@@ -9,8 +9,6 @@
 
 = Syllabus Alignment & Exam Blueprint
 
-#set table(inset: (x: 4pt, y: 2.2pt))
-#set text(size: 8.8pt)
 
 #table(
   columns: (1.1fr, 1.8fr, 1.1fr),
@@ -36,9 +34,6 @@
   *CUET UG Scoring Blueprint:* Biodiversity and Conservation accounts for *3 to 4 questions (15 to 20 marks)* in the CUET UG Biology paper. NTA tests *exact numerical values* ($Z = 1.15$, -196°C, 784 extinctions, 8.1% Indian diversity), *the four components of The Evil Quartet*, *in-situ vs ex-situ classification*, and *locations of sacred groves*.
 ]
 
-#pagebreak()
-#set text(size: 9.5pt)
-#set par(leading: 0.54em, spacing: 0.58em)
 
 = The Concept of Biodiversity & Its Three Levels
 
@@ -125,11 +120,16 @@ Why do the tropics harbor such exceptionally high biodiversity compared to tempe
 2. *Environmental Constancy & Niche Specialization:* Tropical environments are less seasonal, relatively more constant, and highly predictable compared to harsh temperate climates with extreme freezing winters. Such predictable, stable environmental conditions promote *niche specialization*, allowing a large number of co-occurring species to occupy narrow, specialized ecological niches without competitive exclusion.
 3. *Higher Radiant Solar Energy & Productivity:* The tropics receive maximum direct solar insolation throughout the year. Greater solar energy drives *higher primary productivity* ($G P P$ and $N P P$), which provides an abundant energetic foundation supporting complex, species-rich consumer food webs.
 
-#pagebreak()
 
 #figure(
-  image("assets/bio_species_area_latitudinal.png", width: 100%),
-  caption: [Figure 1: High-yield NCERT analytical framework — Humboldt's Species-Area relationship ($S = C A^Z$, logarithmic slope $Z$), global latitudinal diversity gradients (Amazonian rainforest richness), and Paul Ehrlich's Rivet Popper ecosystem stability hypothesis.],
+  placement: auto,
+  image("assets/bio_species_area_latitudinal.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Humboldt's Species-Area relationship ($S = C A^Z$, logarithmic slope $Z$), global latitudinal diversity gradients (Amazonian rainforest richness), and Paul Ehrlich's Rivet Popper ecosystem stability hypothesis.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_species_area_latitudinal_2.pdf", width: 100%),
+  caption: [High-yield NCERT analytical framework — Humboldt's Species-Area relationship ($S = C A^Z$, logarithmic slope $Z$), global latitudinal diversity gradients (Amazonian rainforest richness), and Paul Ehrlich's Rivet Popper ecosystem stability hypothesis (continued).],
 )
 
 *Key Analytical Takeaways from Figure 1:*
@@ -137,7 +137,6 @@ Why do the tropics harbor such exceptionally high biodiversity compared to tempe
 2. *Slope ($Z$) Values:* For small to regional areas, $Z$ remains between *0.1 and 0.2*. For continental areas, $Z$ steepens to *0.6 to 1.2*. For frugivorous birds and mammals in tropical forests across continents, $Z = 1.15$.
 3. *Airplane Analogy:* Popping wing rivets (keystone species) directly threatens flight safety (ecosystem collapse), whereas popping seat rivets causes minor functional impairment.
 
-#pagebreak()
 
 = Species-Area Relationship & Ecosystem Stability
 
@@ -191,11 +190,16 @@ Human colonization and industrial exploitation have accelerated global species e
 3. *Alien Species Invasions:* Introduction of *Nile perch* into Lake Victoria caused extinction of *over 200 endemic cichlid fishes*. Invasive weeds: *_Parthenium_* (carrot grass), *_Lantana camara_*, and *_Eichhornia crassipes_* (water hyacinth). African catfish (*_Clarias gariepinus_*) threatens native Indian catfishes.
 4. *Co-Extinctions:* Obligate dependency: extinction of host fish causes extinction of its *host-specific parasites*; extinction of fig wasp causes extinction of partner fig tree (*_Ficus_*).
 
-#pagebreak()
 
 #figure(
-  image("assets/bio_insitu_exsitu.png", width: 100%),
-  caption: [Figure 2: Systematic comparison matrix — In-situ (on-site) vs Ex-situ (off-site) biodiversity conservation methodologies and the detailed structural breakdown of The Evil Quartet driving global extinctions.],
+  placement: auto,
+  image("assets/bio_insitu_exsitu.pdf", width: 100%),
+  caption: [Systematic comparison matrix — In-situ (on-site) vs Ex-situ (off-site) biodiversity conservation methodologies and the detailed structural breakdown of The Evil Quartet driving global extinctions.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_insitu_exsitu_2.pdf", width: 100%),
+  caption: [Systematic comparison matrix — In-situ (on-site) vs Ex-situ (off-site) biodiversity conservation methodologies and the detailed structural breakdown of The Evil Quartet driving global extinctions (continued).],
 )
 
 *Key Comparative Pointers from Figure 2:*
@@ -203,7 +207,6 @@ Human colonization and industrial exploitation have accelerated global species e
 2. *Ex-situ Strategy:* Protects endangered organisms away from their natural home in specialized facilities. Encompasses Zoological Parks, Botanical Gardens, Safari Parks, Seed Banks, and Cryopreservation (-196°C in liquid $N_2$).
 3. *The Evil Quartet:* Habitat loss & fragmentation (#1 driver), Over-exploitation (need to greed), Alien invasions (Nile perch, _Clarias_), and Co-extinctions (obligate mutualisms).
 
-#pagebreak()
 
 = Why Conserve Biodiversity? Three Utilitarian Arguments
 
@@ -224,7 +227,6 @@ Vital life-support services that cannot be assigned a simple market price tag:
 == 3. Ethical Arguments (Moral Duty of Stewardship)
 Every biological species has an *intrinsic value*. We hold a moral duty to care for their well-being and pass our biological legacy safely to future generations.
 
-#pagebreak()
 
 = In-situ & Ex-situ Conservation Strategies
 
@@ -252,12 +254,9 @@ Endangered organisms taken out of natural habitats into specialized facilities u
 - *The Earth Summit (Rio de Janeiro, 1992):* UN conference calling for biodiversity conservation, sustainable utilization, and fair benefit-sharing.
 - *World Summit on Sustainable Development (Johannesburg, 2002):* *190 countries* pledged to achieve by 2010 a significant reduction in global biodiversity loss rates.
 
-#pagebreak()
 
 = Key Facts & Terms Cheatsheet
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.4pt)
 
 #cheatsheet-box(title: "Master Diagnostic & Conceptual Cheatsheet — Biodiversity and Conservation")[
   #table(
@@ -294,12 +293,9 @@ Endangered organisms taken out of natural habitats into specialized facilities u
   )
 ]
 
-#pagebreak()
 
 = Common Errors and High-Yield CUET Traps
 
-#set table(inset: (x: 4pt, y: 2.1pt))
-#set text(size: 8.5pt)
 
 #exception-box(title: "Common Student Mistakes & Diagnostic Traps — Biodiversity")[
   #table(
@@ -332,18 +328,12 @@ Endangered organisms taken out of natural habitats into specialized facilities u
   )
 ]
 
-#pagebreak()
-
-= The Whole Chapter on One Page
 
 #figure(
-  image("assets/bio_biodiversity_mindmap.png", width: 100%),
-  caption: [Figure 3: Master synthesis mindmap — high-yield integrated architecture of Biodiversity and Conservation covering organizational levels, global patterns, Humboldt's law, The Evil Quartet, and conservation toolkits.],
+  placement: auto,
+  image("assets/bio_biodiversity_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap — high-yield integrated architecture of Biodiversity and Conservation covering organizational levels, global patterns, Humboldt's law, The Evil Quartet, and conservation toolkits.],
 )
-
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -387,9 +377,6 @@ Endangered organisms taken out of natural habitats into specialized facilities u
 ))
 #solution(5, [The progressive decline in species richness from the equator toward the poles (Colombia with 1,400 bird species vs New York with 105 vs Greenland with 56) exemplifies the *Latitudinal Diversity Gradient*. The tropics harbor maximum diversity due to longer evolutionary speciation time without glaciations, predictable stable climates promoting niche specialization, and higher radiant solar energy.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -437,9 +424,6 @@ Option C is the exact NCERT-stipulated value.], answer: [C])
 ))
 #solution(10, [Both *Steller's sea cow* and the *Passenger pigeon* were driven to extinction in the last two centuries purely due to excessive, uncontrolled *human over-exploitation* (hunting for food and commercial trade). In contrast, the cichlid fish extinction in Lake Victoria was caused by an *alien species invasion* (Nile perch), and the decline of indigenous catfishes was caused by the invasive African catfish _Clarias gariepinus_.], answer: [B])
 
-#pagebreak()
-#set text(size: 9.6pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

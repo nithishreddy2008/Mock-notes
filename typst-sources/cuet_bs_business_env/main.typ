@@ -68,7 +68,8 @@ Environmental scanning—the process of continuously monitoring, analyzing, and 
 6. *Improving Organizational Performance:* Empirical business studies confirm that enterprises that systematically track environmental dynamics and adapt their operational models enjoy significantly higher profitability and longevity.
 
 #figure(
-  image("assets/bs_env_dimensions.png", width: 84%),
+  placement: auto,
+  image("assets/bs_env_dimensions.pdf", width: 100%),
   caption: [The Five Macro Dimensions of Business Environment: Conceptual taxonomy, operational scope, and high-frequency CUET contextual touchpoints.],
 )
 
@@ -181,8 +182,19 @@ In July 1991, confronted with an unprecedented balance of payments crisis, deple
   - Harmonizing domestic intellectual property rights and patent regimes with global frameworks.
 
 #figure(
-  image("assets/bs_env_lpg_reforms_and_demonetisation.png", width: 84%),
+  placement: auto,
+  image("assets/bs_env_lpg_reforms_and_demonetisation.pdf", width: 100%),
   caption: [The 1991 LPG Reform Architecture, Corporate Realignments, and the 2016 Demonetisation Formalization Pipeline.],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_env_lpg_reforms_and_demonetisation_2.pdf", width: 100%),
+  caption: [The 1991 LPG Reform Architecture, Corporate Realignments, and the 2016 Demonetisation Formalization Pipeline (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_env_lpg_reforms_and_demonetisation_3.pdf", width: 100%),
+  caption: [The 1991 LPG Reform Architecture, Corporate Realignments, and the 2016 Demonetisation Formalization Pipeline (continued).],
 )
 
 = Impact of Government Policy Changes on Business & Industry
@@ -231,7 +243,6 @@ On November 8, 2016, the Government of India announced a historic monetary inter
   - *Expansion of the Banking Base:* Enormous cash hoards were deposited into bank accounts, significantly bolstering commercial bank liquidity and lowering lending interest rates.
   - *Broadening of the Direct Tax Base:* Tax authorities cross-referenced cash deposits with past income tax returns, detecting massive tax discrepancies, prompting millions of new taxpayers to file returns.
   - *Surge in Digital Transactions:* Catalyzed unprecedented public adoption of the Unified Payments Interface (UPI), debit cards, Point-of-Sale (POS) card terminals, and digital wallets, formalizing the Indian commercial landscape.
-#pagebreak()
 
 
 = In-Depth Case Analysis: Structural Transformation of Key Indian Sectors
@@ -257,7 +268,8 @@ In the contemporary global business environment, enterprises are evaluated not m
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_env_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_env_mindmap.pdf", width: 100%),
   caption: [Cognitive architectural mindmap of Business Environment: Synthesizing concept, features, strategic importance, dimensions, 1991 LPG reforms, and demonetisation.],
 )
 
@@ -272,7 +284,6 @@ In the contemporary global business environment, enterprises are evaluated not m
   - *Demonetisation Metric:* Approximately 86% of currency in circulation was withdrawn overnight; it was a tax administration and formalization measure.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Business Environment")[
   *1. Epistemic Nature:* Totality of external forces outside direct control.
@@ -303,11 +314,6 @@ In the contemporary global business environment, enterprises are evaluated not m
   6. *First Mover vs Early Warning:* First-mover captures *opportunities*; early warning neutralizes *threats*.
   7. *Demonetisation Category:* Demonetisation was a *monetary and tax formalization tool*, not an industrial policy.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -368,7 +374,6 @@ Therefore, this notification belongs to the *Legal Environment* (Option D).], an
 - By recognizing the latent consumer demand for economical, compact family cars ahead of competitors, Maruti captured an unassailable market leadership position.
 Therefore, Maruti obtained *First Mover Advantage* (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 2: Applied Workplace Scenarios & 1991 Economic Reforms (Q6 to Q10)
 
@@ -427,7 +432,6 @@ Therefore, this illustrates *Relativity* (Option A).], answer: [A])
 - The official objectives of the November 8, 2016 demonetisation were to curb black money (unaccounted cash), eliminate Fake Indian Currency Notes (FICN), choke off terror funding networks, and drive financial formalization through digital banking.
 Therefore, the primary objective was *curbing black money and channelizing savings into formal banking* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Real-World Regulatory Cases (Q11 to Q15)
 

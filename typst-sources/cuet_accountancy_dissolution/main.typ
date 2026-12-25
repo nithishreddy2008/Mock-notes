@@ -112,8 +112,14 @@ The assets of the firm, including any sums contributed by partners to make up de
 4. *Fourth Priority: Distribution of Surplus:* The ultimate surplus (residual balance), if any, is divided among the partners strictly in their *profit-sharing ratio* (never their capital ratio!).
 
 #figure(
-  image("assets/acc_dissolution_modes_and_settlement.png", width: 78%),
+  placement: auto,
+  image("assets/acc_dissolution_modes_and_settlement.pdf", width: 100%),
   caption: [Dissolution Framework: Modes of Dissolution, Section 48 Settlement Order, and Section 49 Debt Rules.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_dissolution_modes_and_settlement_2.pdf", width: 100%),
+  caption: [Dissolution Framework: Modes of Dissolution, Section 48 Settlement Order, and Section 49 Debt Rules (continued).],
 )
 
 == Section 49: Firm Debts vs Private Debts
@@ -204,8 +210,14 @@ To close the books of a dissolving firm, a temporary ledger account called the *
    `Realisation A/c Dr.` to `Bank A/c Cr.` (paid directly through Realisation A/c).
 
 #figure(
-  image("assets/acc_dissolution_realisation_and_entries.png", width: 78%),
+  placement: auto,
+  image("assets/acc_dissolution_realisation_and_entries.pdf", width: 100%),
   caption: [Realisation Protocols: Transfer Rules, Asset-Liability Swaps, and Expense Accounting Matrix.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_dissolution_realisation_and_entries_2.pdf", width: 100%),
+  caption: [Realisation Protocols: Transfer Rules, Asset-Liability Swaps, and Expense Accounting Matrix (continued).],
 )
 
 = 4. Special Transactions & Asset-Liability Swaps
@@ -370,7 +382,6 @@ Accounting for dissolution expenses depends on two distinct factors: *who bears 
   2. *Deficit Settlement:* Y brings in ₹15,200 cash, exactly providing funds for X's ₹32,200 final payout.
 ]
 
-#pagebreak()
 
 = 7. Synthesis & Strategic Revision Framework
 
@@ -381,11 +392,11 @@ The complete dissolution workflow operates across a strict sequence of ledger cl
 4. *Step 4 (Bank/Cash A/c):* Final cash receipts and payments automatically clear all balances to zero, leaving no open accounts.
 
 #figure(
-  image("assets/acc_dissolution_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/acc_dissolution_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit III Dissolution of Partnership Firm.],
 )
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Dissolution of Partnership Revision Cheatsheet")[
   - *Sec 48 Loss Order:* 1st out of profits -> 2nd out of capital -> 3rd by partners in PSR.
@@ -410,7 +421,6 @@ The complete dissolution workflow operates across a strict sequence of ledger cl
   7. *Surplus Distribution Ratio:* Residual surplus under Section 48(b)(iv) is divided strictly in *Profit-Sharing Ratio*, never capital ratio!
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions
 
@@ -504,7 +514,6 @@ The complete dissolution workflow operates across a strict sequence of ledger cl
   answer: [C],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -596,7 +605,6 @@ The complete dissolution workflow operates across a strict sequence of ledger cl
   answer: [B],
 )
 
-#pagebreak()
 
 #mcq(
   11,
@@ -689,4 +697,4 @@ The complete dissolution workflow operates across a strict sequence of ledger cl
 )
 
 #v(10pt)
-#align(center)[#text(fill: om-grey, size: 9pt)[© OurMocks · www.ourmocks.com · CUET UG Accountancy · Unit III: Dissolution of a Partnership Firm · 2027 cycle]]
+#align(center)[#text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Accountancy · Unit III: Dissolution of a Partnership Firm · 2027 cycle]]

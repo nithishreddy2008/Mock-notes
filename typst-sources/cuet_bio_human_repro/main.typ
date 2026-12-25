@@ -159,8 +159,14 @@ The female reproductive system generates ova, receives spermatozoa, provides the
 Gametogenesis is the production of haploid gametes (spermatozoa and ova) from diploid primordial germ cells through meiotic reduction:
 
 #figure(
-  image("assets/bio_gametogenesis_human.png", width: 68%),
-  caption: [Comparative cytogenetic architecture, meiotic progression, hormonal feedback axes, and morphological organization of spermatogenesis versus oogenesis.]
+  placement: auto,
+  image("assets/bio_gametogenesis_human.pdf", width: 100%),
+  caption: [Comparative cytogenetic architecture, meiotic progression, hormonal feedback axes, and morphological organization of spermatogenesis versus oogenesis.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_gametogenesis_human_2.pdf", width: 100%),
+  caption: [Comparative cytogenetic architecture, meiotic progression, hormonal feedback axes, and morphological organization of spermatogenesis versus oogenesis (continued).],
 )
 
 == Spermatogenesis Cytogenetics & Hormonal Control
@@ -211,8 +217,14 @@ Oogenesis is initiated during embryonic development, ceases postnatally, resumes
 The reproductive cycle in non-pregnant female primates (humans, apes, Old World monkeys) is termed the *menstrual cycle*. Its average duration is *28 days* (ranging from 25 to 35 days).
 
 #figure(
-  image("assets/bio_menstrual_flow.png", width: 68%),
-  caption: [Synchronized 28-day endocrine orchestration of the human menstrual cycle: pituitary gonadotropins (LH, FSH), ovarian steroids (estrogens, progesterone), and endometrial structural remodeling.]
+  placement: auto,
+  image("assets/bio_menstrual_flow.pdf", width: 100%),
+  caption: [Synchronized 28-day endocrine orchestration of the human menstrual cycle: pituitary gonadotropins (LH, FSH), ovarian steroids (estrogens, progesterone), and endometrial structural remodeling.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_menstrual_flow_2.pdf", width: 100%),
+  caption: [Synchronized 28-day endocrine orchestration of the human menstrual cycle: pituitary gonadotropins (LH, FSH), ovarian steroids (estrogens, progesterone), and endometrial structural remodeling (continued).],
 )
 
 == The Four Phases of the 28-Day Cycle
@@ -299,13 +311,10 @@ Within 24 hours of fertilization, the zygote undergoes rapid mitotic divisions c
 - *Lactation & Colostrum:* Mammary alveoli synthesize milk under anterior pituitary *Prolactin*. Milk letdown (ejection) during suckling is mediated by posterior pituitary *Oxytocin*.
   - *Colostrum:* The yellowish, watery milk secreted during initial days post-birth. Highly rich in proteins, minerals, and maternal *secretory IgA antibodies*, providing critical passive immunity to protect the newborn infant against gastrointestinal infections.
 
-#pagebreak()
 
 = High-Yield Formula & Concept Cheatsheet
 
 #block(width: 100%)[
-  #set text(size: 8.5pt)
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1fr, 0.9fr, 2.1fr),
     table.header[*Concept / Structure*][*Formula / Ratio*][*Essential Exam Memory Trigger*],
@@ -321,13 +330,11 @@ Within 24 hours of fertilization, the zygote undergoes rapid mitotic divisions c
 ]
 
 #figure(
-  image("assets/bio_human_repro_mindmap.png", width: 66%),
-  caption: [Master synthesis mindmap of Human Reproduction: coordinating male/female anatomy, gametogenesis, menstrual hormonal dynamics, fertilization, embryogeny, and parturition.]
+  placement: auto,
+  image("assets/bio_human_repro_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap of Human Reproduction: coordinating male/female anatomy, gametogenesis, menstrual hormonal dynamics, fertilization, embryogeny, and parturition.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -371,7 +378,6 @@ Within 24 hours of fertilization, the zygote undergoes rapid mitotic divisions c
 ))
 #solution(5, [The secondary follicle transforms into a tertiary follicle upon the appearance of a fluid-filled follicular cavity called the *Antrum*. The tertiary follicle is also characterized by the differentiation of the surrounding theca into an inner glandular theca interna and an outer fibrous theca externa.], answer: [D])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -415,7 +421,6 @@ Within 24 hours of fertilization, the zygote undergoes rapid mitotic divisions c
 ))
 #solution(10, [The secondary oocyte is arrested at Metaphase II. Entry of the fertilizing sperm provides the calcium stimulus that degrades Maturation Promoting Factor (MPF), prompting the oocyte to complete Meiosis II. This unequal division extrudes the *Second Polar Body* and yields the haploid female pronucleus (*Ovum*).], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -461,7 +466,7 @@ Within 24 hours of fertilization, the zygote undergoes rapid mitotic divisions c
 
 #v(10pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Human Reproduction · 2027 Cycle
   ]
 ]

@@ -65,7 +65,8 @@ To achieve wealth maximization, the financial manager must realize three operati
 3. *Ensuring Financial Solvency & Safety:* Maintaining adequate liquidity buffers, debt service reserves, and retained surpluses to withstand economic shocks.
 
 #figure(
-  image("assets/bs_finance_decisions.png", width: 84%),
+  placement: auto,
+  image("assets/bs_finance_decisions.pdf", width: 100%),
   caption: [The Tripartite Architecture of Managerial Financial Decisions],
 )
 
@@ -124,8 +125,14 @@ Financial planning is the process of estimating the fund requirements of a busin
 - *Facilitates Operational Control:* Budgets formulated during financial planning provide the objective baseline standards used during managerial controlling.
 
 #figure(
-  image("assets/bs_finance_capital_structure_and_decisions.png", width: 84%),
+  placement: auto,
+  image("assets/bs_finance_capital_structure_and_decisions.pdf", width: 100%),
   caption: [Trading on Equity Mechanics, Capital Structure Determinants & Working Capital Factors],
+)
+#figure(
+  placement: auto,
+  image("assets/bs_finance_capital_structure_and_decisions_2.pdf", width: 100%),
+  caption: [Trading on Equity Mechanics, Capital Structure Determinants & Working Capital Factors (continued).],
 )
 
 = Capital Structure: Theory, Leverage, and Determinants
@@ -335,10 +342,11 @@ Beyond empirical trade-offs, financial economics offers four landmark theoretica
   [Information asymmetry dictates that managers prefer internal equity over debt, and debt over external equity.],
   [Firms issue equity only as a distress measure of last resort; zero target debt-equity ratio exists.]
 )
-#pagebreak()= Chapter Synthesis & Cognitive Mindmap
+= Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/bs_finance_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/bs_finance_mindmap.pdf", width: 100%),
   caption: [Hierarchical Knowledge Architecture: Financial Management Concepts, Decisions, and Capital Structures],
 )
 
@@ -353,7 +361,6 @@ Beyond empirical trade-offs, financial economics offers four landmark theoretica
   - *Working Capital:* Short-term operational liquidity; determined by operating cycle length, credit allowed vs availed, seasonality, and inventory turnover.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Financial Management")[
   *1. Core Financial Objective:*
@@ -386,11 +393,6 @@ Beyond empirical trade-offs, financial economics offers four landmark theoretica
   - *Trap 6: Gross vs Net Working Capital:* Gross WC = Total Current Assets; Net WC = Current Assets minus Current Liabilities. NWC can be negative!
   - *Trap 7: Operating Cycle & WC:* Longer production/operating cycle = HIGHER working capital requirement, not lower!
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -452,7 +454,6 @@ Therefore, Option A is the precise NCERT definition.], answer: [A])
 - Thus, the *Cash Flow Position* is a critical independent determinant of dividend distribution.
 Therefore, this scenario highlights the *Cash Flow Position* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Corporate Finance & Capital Structure Analysis (Q6 to Q10)
 
@@ -524,7 +525,6 @@ Choose the correct matching code:], (
 - Favorable Credit Availed allows company to defer supplier payments $arrow.r$ Decreases WC (D-3).
 Therefore, the correct matching code is A-2, B-1, C-4, D-3 (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Real-World Corporate Vignettes (Q11 to Q15)
 

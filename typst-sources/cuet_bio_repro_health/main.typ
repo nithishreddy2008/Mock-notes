@@ -104,8 +104,14 @@ An ideal contraceptive device must fulfill the following clinical benchmarks:
 Birth control methods prevent unwanted conceptions through five primary physiological axes: preventing gamete contact, suppressing ovulation, altering the uterine environment, blocking sperm transport, or surgical severance.
 
 #figure(
-  image("assets/bio_contraception_matrix.png", width: 68%),
-  caption: [Systematic taxonomy, pharmacological modes of action, clinical indications, and failure profiles across natural, barrier, IUD, hormonal, and permanent contraceptive modalities.]
+  placement: auto,
+  image("assets/bio_contraception_matrix.pdf", width: 100%),
+  caption: [Systematic taxonomy, pharmacological modes of action, clinical indications, and failure profiles across natural, barrier, IUD, hormonal, and permanent contraceptive modalities.],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_contraception_matrix_2.pdf", width: 100%),
+  caption: [Systematic taxonomy, pharmacological modes of action, clinical indications, and failure profiles across natural, barrier, IUD, hormonal, and permanent contraceptive modalities (continued).],
 )
 
 == 1. Natural / Traditional Methods
@@ -262,8 +268,14 @@ Infections or diseases transmitted primarily through sexual intercourse are coll
 Infertility is defined clinically as the *inability of a couple to achieve clinical pregnancy despite 1 to 2 years of regular, cohabitation with unprotected sexual intercourse*. Infertility stems from congenital, hormonal, physical, immunological, drug-induced, or psychological etiologies. While cultural biases in India historically ostracized the female partner, comprehensive reproductive audits show that *in over 50% of infertile couples, the physiological cause resides in the male partner*.
 
 #figure(
-  image("assets/bio_art_methods.png", width: 68%),
-  caption: [Clinical decision tree and technical workflow for Assisted Reproductive Technologies: categorizing in vitro fertilization (IVF: ZIFT vs IUT), in vivo gamete transfer (GIFT), and specialized micromanipulation (ICSI, IUI).]
+  placement: auto,
+  image("assets/bio_art_methods.pdf", width: 100%),
+  caption: [Clinical decision tree and technical workflow for Assisted Reproductive Technologies: categorizing in vitro fertilization (IVF: ZIFT vs IUT), in vivo gamete transfer (GIFT), and specialized micromanipulation (ICSI, IUI).],
+)
+#figure(
+  placement: auto,
+  image("assets/bio_art_methods_2.pdf", width: 100%),
+  caption: [Clinical decision tree and technical workflow for Assisted Reproductive Technologies: categorizing in vitro fertilization (IVF: ZIFT vs IUT), in vivo gamete transfer (GIFT), and specialized micromanipulation (ICSI, IUI) (continued).],
 )
 
 == Specialized Protocols of Assisted Reproductive Technologies (ART)
@@ -296,13 +308,10 @@ Infertility is defined clinically as the *inability of a couple to achieve clini
   - While ART offers biological remedies, the procedures are emotionally exhausting, technologically intensive, and financially demanding, available only in specialized centers.
   - For millions of orphaned, destitute, or abandoned children in India, *legal adoption under the Central Adoption Resource Authority (CARA)* framework represents the most humane, legally established, and socially fulfilling solution for childless couples.
 
-#pagebreak()
 
 = High-Yield Formula & Concept Cheatsheet
 
 #block(width: 100%)[
-  #set text(size: 8.5pt)
-  #set table(inset: (x: 4pt, y: 2pt))
   #table(
     columns: (1.1fr, 1fr, 1.9fr),
     table.header[*Concept / Structure*][*Diagnostic Criterion*][*High-Yield Exam Trigger*],
@@ -319,13 +328,11 @@ Infertility is defined clinically as the *inability of a couple to achieve clini
 ]
 
 #figure(
-  image("assets/bio_repro_health_mindmap.png", width: 66%),
-  caption: [Master synthesis mindmap of Reproductive Health: integrating demographics, contraception spectrum, MTP acts, STI clinical pathology, and assisted reproductive technologies.]
+  placement: auto,
+  image("assets/bio_repro_health_mindmap.pdf", width: 100%),
+  caption: [Master synthesis mindmap of Reproductive Health: integrating demographics, contraception spectrum, MTP acts, STI clinical pathology, and assisted reproductive technologies.],
 )
 
-#pagebreak()
-#set text(size: 9.8pt)
-#set par(leading: 0.55em, spacing: 0.75em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -369,7 +376,6 @@ Infertility is defined clinically as the *inability of a couple to achieve clini
 ))
 #solution(5, [Hormone-releasing IUDs (Progestasert, LNG-20) slowly release progestin locally within the uterus. This induces endometrial glandular atrophy, rendering the endometrium completely unreceptive to blastocyst implantation, and thickens cervical mucus into a tenacious barrier hostile to sperm penetration.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -413,7 +419,6 @@ Infertility is defined clinically as the *inability of a couple to achieve clini
 ))
 #solution(10, [According to NCERT Class 12 Biology, except for *Hepatitis B*, *Genital Herpes*, and *HIV infection*, all other sexually transmitted infections (such as Gonorrhoea, Syphilis, Chlamydiasis, and Trichomoniasis) are completely curable if diagnosed early and treated properly with appropriate antibiotics or antiparasitics.], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
@@ -459,7 +464,7 @@ Infertility is defined clinically as the *inability of a couple to achieve clini
 
 #v(10pt)
 #align(center)[
-  #text(fill: om-grey, size: 8pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Biology · Reproductive Health · 2027 Cycle
   ]
 ]
