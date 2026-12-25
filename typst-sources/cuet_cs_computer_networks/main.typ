@@ -7,8 +7,6 @@
   subtitle: "Network Scales, Transmission Media, Physical Topologies, Connecting Devices, and Client-Server Models",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -57,11 +55,6 @@
   5. *Line-of-Sight Wireless:* Microwaves and Infrared strictly require an unobstructed line-of-sight path. Infrared cannot penetrate walls (high security for short range). Radio waves are omni-directional and penetrate walls.
   6. *Gateway Role:* A Gateway is the only device that operates across Layers 4–7 to translate completely disparate protocol suites (e.g. connecting an SNA mainframe network to a TCP/IP network).
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Network Evolution & Geographic Classification
 
@@ -157,8 +150,14 @@ Optical Fiber transmits data as pulses of light (photons) through flexible silic
 - *Connectors:* SC (Subscriber Connector, push-pull), ST (Straight Tip, bayonet), LC (Lucent Connector, small latch).
 
 #figure(
-  image("assets/cs_network_topologies_media_matrix.png", width: 78%),
-  caption: [Computer Networks Architecture Matrix: Topologies, Guided Media Specifications & Wireless Spectrum Invariants]
+  placement: auto,
+  image("assets/cs_network_topologies_media_matrix.pdf", width: 100%),
+  caption: [Computer Networks Architecture Matrix: Topologies, Guided Media Specifications & Wireless Spectrum Invariants],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_network_topologies_media_matrix_2.pdf", width: 100%),
+  caption: [Computer Networks Architecture Matrix: Topologies, Guided Media Specifications & Wireless Spectrum Invariants (continued).],
 )
 
 == Guided Transmission Media Comparison
@@ -255,12 +254,22 @@ In a *Fully Connected Mesh Topology*, every node possesses a dedicated point-to-
   - *Part 3:* For $n_"new" = 10$, $"New Links" = frac(10 times 9, 2) = 45$. Reclaimed $= 66 - 45 = 21$ cables.
 ]
 
-= Network Connecting Devices: Physical Layer 1
-
 #figure(
-  image("assets/cs_network_devices_osi_layer_lifecycle.png", width: 78%),
-  caption: [Network Connecting Devices Operational Lifecycle: Physical Layer Bits to Application Protocol Gateways]
+  placement: auto,
+  image("assets/cs_network_devices_osi_layer_lifecycle.pdf", width: 100%),
+  caption: [Network Connecting Devices Operational Lifecycle: Physical Layer Bits to Application Protocol Gateways],
 )
+#figure(
+  placement: auto,
+  image("assets/cs_network_devices_osi_layer_lifecycle_2.pdf", width: 100%),
+  caption: [Network Connecting Devices Operational Lifecycle: Physical Layer Bits to Application Protocol Gateways (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_network_devices_osi_layer_lifecycle_3.pdf", width: 100%),
+  caption: [Network Connecting Devices Operational Lifecycle: Physical Layer Bits to Application Protocol Gateways (continued).],
+)
+
 
 == 1. Network Interface Card (NIC) & MAC Addressing
 A hardware expansion board installed inside every computing node providing physical network attachment:
@@ -454,23 +463,17 @@ Developed by the International Organization for Standardization (ISO), the Open 
   5. *WAN & Security Connectivity:* A *Router* connects the campus LAN to the external ISP WAN. A hardware *Firewall* placed between router and internal switches blocks cyber intrusions.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Computer Networks — Architecture & Topologies
 
 #v(10pt)
 
 #figure(
-  image("assets/cs_computer_networks_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Network Scales, Transmission Media, Physical Topologies & Connecting Devices]
+  placement: auto,
+  image("assets/cs_computer_networks_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Network Scales, Transmission Media, Physical Topologies & Connecting Devices],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Computer Networks Architecture & Topologies")[
   - *Network Evolution:* ARPANET (1969, DoD, packet-switching) $arrow.r$ NSFNET (1980s academic backbone) $arrow.r$ Internet (TCP/IP). WWW created by Tim Berners-Lee (1989 at CERN).
@@ -508,11 +511,6 @@ Developed by the International Organization for Standardization (ISO), the Open 
   6. *The UTP Distance Limit Trap:* The maximum standard distance for an Unshielded Twisted Pair (Cat5e/Cat6) cable run without a repeater is strictly *100 meters*. Any campus link exceeding 100 m requires a repeater or fiber optics.
   7. *The MAC vs IP Address Format Trap:* A MAC address is *48 bits (6 bytes)* formatted in hexadecimal. An IPv4 address is *32 bits (4 bytes)* formatted in dotted-decimal (`0` to `255`).
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -608,7 +606,6 @@ Developed by the International Organization for Standardization (ISO), the Open 
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
@@ -702,7 +699,6 @@ Developed by the International Organization for Standardization (ISO), the Open 
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

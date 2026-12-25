@@ -46,11 +46,6 @@
   *CUET UG Exam Architecture:* Unit 3 (Queue) accounts for approximately 8% to 12% of Section B1 in the CUET UG Computer Science paper (4 to 5 MCQs). Frequent question archetypes include computing circular queue pointer values after a sequence of enqueues and dequeues, determining the time complexity of queue implementations, distinguishing between input-restricted and output-restricted deques, and tracing BFS queue operations.
 ]
 
-#pagebreak()
-
-#set text(size: 9.0pt)
-#set par(leading: 0.35em, spacing: 0.36em)
-
 = Concept Module 1: The Queue Abstract Data Type & FIFO Principle
 
 == 1.1 First-In, First-Out (FIFO) Architecture
@@ -87,9 +82,10 @@ The standard Queue ADT contract specifies five core operations:
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_queue_types_complexity_matrix.png", width: 78%),
-    caption: [Figure 1: Queue Types, Operations & Complexity Matrix: Structural taxonomy comparing Linear Queues, Circular Buffers, Deques, and Priority Queues with their time and memory overheads.],
-  )
+  placement: auto,
+  image("assets/cs_queue_types_complexity_matrix.pdf", width: 100%),
+  caption: [Queue Types, Operations & Complexity Matrix: Structural taxonomy comparing Linear Queues, Circular Buffers, Deques, and Priority Queues with their time and memory overheads.],
+)
 ]
 
 == 2.2 Time & Space Complexity Invariants
@@ -134,9 +130,15 @@ A *Double-Ended Queue (Deque)* (pronounced "deck") is a generalized linear data 
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_circular_queue_deque_lifecycle.png", width: 78%),
-    caption: [Figure 2: Circular Queue Modulo Mechanics & Deque Operational Lifecycle: Ring buffer pointer wrap-around tracking, specialized input/output restrictions, and real-world system schedulers.],
-  )
+  placement: auto,
+  image("assets/cs_circular_queue_deque_lifecycle.pdf", width: 100%),
+  caption: [Circular Queue Modulo Mechanics & Deque Operational Lifecycle: Ring buffer pointer wrap-around tracking, specialized input/output restrictions, and real-world system schedulers.],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_circular_queue_deque_lifecycle_2.pdf", width: 100%),
+  caption: [Circular Queue Modulo Mechanics & Deque Operational Lifecycle: Ring buffer pointer wrap-around tracking, specialized input/output restrictions, and real-world system schedulers (continued).],
+)
 ]
 
 == 4.2 Specialized Deque Subtypes (High-Yield CUET Topic)
@@ -241,23 +243,23 @@ Unlike Depth-First Search (which uses a Stack / recursion), Breadth-First Search
   *Step-by-Step Pointer Calculation:*
   - Initial: $"Front" = -1, "Rear" = -1$.
   - Operation 1: First insert sets $"Front" = 0, "Rear" = 0$. Next two inserts advance $"Rear"$:
-    - Enqueue 20 &rarr; $"Rear" = (0 + 1) % 5 = 1$.
-    - Enqueue 30 &rarr; $"Rear" = (1 + 1) % 5 = 2$.
+    - Enqueue 20 → $"Rear" = (0 + 1) % 5 = 1$.
+    - Enqueue 30 → $"Rear" = (1 + 1) % 5 = 2$.
     - State: $"Front" = 0, "Rear" = 2$, Elements: `[10, 20, 30]`.
   - Operation 2: `dequeue()` removes 10. $"Front"$ advances:
     - $"Front" = (0 + 1) % 5 = 1$.
     - State: $"Front" = 1, "Rear" = 2$, Elements: `[_, 20, 30]`.
   - Operation 3: Enqueue 40, 50:
-    - Enqueue 40 &rarr; $"Rear" = (2 + 1) % 5 = 3$.
-    - Enqueue 50 &rarr; $"Rear" = (3 + 1) % 5 = 4$.
+    - Enqueue 40 → $"Rear" = (2 + 1) % 5 = 3$.
+    - Enqueue 50 → $"Rear" = (3 + 1) % 5 = 4$.
     - State: $"Front" = 1, "Rear" = 4$, Elements: `[_, 20, 30, 40, 50]`.
   - Operation 4: `dequeue()` twice removes 20 and 30:
-    - First dequeue &rarr; $"Front" = (1 + 1) % 5 = 2$.
-    - Second dequeue &rarr; $"Front" = (2 + 1) % 5 = 3$.
+    - First dequeue → $"Front" = (1 + 1) % 5 = 2$.
+    - Second dequeue → $"Front" = (2 + 1) % 5 = 3$.
     - State: $"Front" = 3, "Rear" = 4$, Elements: `[_, _, _, 40, 50]`.
   - Operation 5: Enqueue 60, 70:
-    - Enqueue 60 &rarr; $"Rear" = (4 + 1) % 5 = 0$ (Wrapped to slot 0!).
-    - Enqueue 70 &rarr; $"Rear" = (0 + 1) % 5 = 1$ (Wrapped to slot 1!).
+    - Enqueue 60 → $"Rear" = (4 + 1) % 5 = 0$ (Wrapped to slot 0!).
+    - Enqueue 70 → $"Rear" = (0 + 1) % 5 = 1$ (Wrapped to slot 1!).
     - *Final State:* $"Front" = 3, "Rear" = 1$, Elements: `[60, 70, _, 40, 50]`.
 ]
 
@@ -306,13 +308,13 @@ Unlike Depth-First Search (which uses a Stack / recursion), Breadth-First Search
   
   *Execution Trace:*
   - Initial Queue: `["P1:8", "P2:4", "P3:6"]`
-  - *Time 0–3:* Dequeue P1. Runs for 3 ms (remaining: 5). Enqueue P1 &rarr; Queue: `["P2:4", "P3:6", "P1:5"]`
-  - *Time 3–6:* Dequeue P2. Runs for 3 ms (remaining: 1). Enqueue P2 &rarr; Queue: `["P3:6", "P1:5", "P2:1"]`
-  - *Time 6–9:* Dequeue P3. Runs for 3 ms (remaining: 3). Enqueue P3 &rarr; Queue: `["P1:5", "P2:1", "P3:3"]`
-  - *Time 9–12:* Dequeue P1. Runs for 3 ms (remaining: 2). Enqueue P1 &rarr; Queue: `["P2:1", "P3:3", "P1:2"]`
-  - *Time 12–13:* Dequeue P2. Runs for 1 ms &rarr; *P2 Finished!* Queue: `["P3:3", "P1:2"]`
-  - *Time 13–16:* Dequeue P3. Runs for 3 ms &rarr; *P3 Finished!* Queue: `["P1:2"]`
-  - *Time 16–18:* Dequeue P1. Runs for 2 ms &rarr; *P1 Finished!* Queue: `[]`
+  - *Time 0–3:* Dequeue P1. Runs for 3 ms (remaining: 5). Enqueue P1 → Queue: `["P2:4", "P3:6", "P1:5"]`
+  - *Time 3–6:* Dequeue P2. Runs for 3 ms (remaining: 1). Enqueue P2 → Queue: `["P3:6", "P1:5", "P2:1"]`
+  - *Time 6–9:* Dequeue P3. Runs for 3 ms (remaining: 3). Enqueue P3 → Queue: `["P1:5", "P2:1", "P3:3"]`
+  - *Time 9–12:* Dequeue P1. Runs for 3 ms (remaining: 2). Enqueue P1 → Queue: `["P2:1", "P3:3", "P1:2"]`
+  - *Time 12–13:* Dequeue P2. Runs for 1 ms → *P2 Finished!* Queue: `["P3:3", "P1:2"]`
+  - *Time 13–16:* Dequeue P3. Runs for 3 ms → *P3 Finished!* Queue: `["P1:2"]`
+  - *Time 16–18:* Dequeue P1. Runs for 2 ms → *P1 Finished!* Queue: `[]`
   - *Execution Sequence:* `P1 -> P2 -> P3 -> P1 -> P2 -> P3 -> P1`. Total completion time = 18 ms.
 ]
 
@@ -553,22 +555,19 @@ In multi-threaded server systems (such as web servers handling simultaneous clie
   ```
 ]
 
-#pagebreak()
 = Master Mindmap: Queue Data Structure
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/cs_queue_mindmap.png", width: 70%),
-    caption: [Figure 3: Master Synthesis Mindmap: Structural framework of Unit 3 Queue Data Structures & Algorithms.],
-  )
+  placement: auto,
+  image("assets/cs_queue_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 3 Queue Data Structures & Algorithms.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Queue ADT & Deque Revision Cheatsheet")[
   - *FIFO Discipline:* First-In, First-Out. Insertion at $"Rear"$, deletion from $"Front"$.
@@ -594,11 +593,8 @@ In multi-threaded server systems (such as web servers handling simultaneous clie
   7. *Priority Queue Key Direction Trap:* Python's `heapq` is a *Min-Heap* by default (smallest key pops first). To simulate a Max-Priority queue, priority values must be inverted (e.g. multiplied by $-1$).
 ]
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -690,11 +686,8 @@ In multi-threaded server systems (such as web servers handling simultaneous clie
   answer: [A],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 2)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   6,
@@ -793,11 +786,8 @@ In multi-threaded server systems (such as web servers handling simultaneous clie
   answer: [B],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 3)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   11,
@@ -849,12 +839,12 @@ In multi-threaded server systems (such as web servers handling simultaneous clie
   13,
   [
     Tracing state:
-    1. Enqueue A &rarr; `Front=0, Rear=0` `[A, _, _, _]`
-    2. Enqueue B &rarr; `Front=0, Rear=1` `[A, B, _, _]`
-    3. Dequeue() &rarr; removes A, `Front=1, Rear=1` `[_, B, _, _]`
-    4. Enqueue C &rarr; `Front=1, Rear=2` `[_, B, C, _]`
-    5. Enqueue D &rarr; `Front=1, Rear=3` `[_, B, C, D]`
-    6. Enqueue E &rarr; wraps to slot 0, `Rear=(3+1)%4=0`. Queue has 4 items: `[E, B, C, D]`.
+    1. Enqueue A → `Front=0, Rear=0` `[A, _, _, _]`
+    2. Enqueue B → `Front=0, Rear=1` `[A, B, _, _]`
+    3. Dequeue() → removes A, `Front=1, Rear=1` `[_, B, _, _]`
+    4. Enqueue C → `Front=1, Rear=2` `[_, B, C, _]`
+    5. Enqueue D → `Front=1, Rear=3` `[_, B, C, D]`
+    6. Enqueue E → wraps to slot 0, `Rear=(3+1)%4=0`. Queue has 4 items: `[E, B, C, D]`.
     Now the queue is completely full because `(Rear + 1) % 4 = (0 + 1) % 4 = 1 == Front`.
     Attempting `enqueue(F)` triggers `Queue Overflow`!
   ],

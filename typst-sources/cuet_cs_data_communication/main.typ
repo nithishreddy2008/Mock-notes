@@ -7,8 +7,6 @@
   subtitle: "Transmission Impairments, Switching Techniques, OSI & TCP/IP Protocol Stacks, and Web & Mail Protocols",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -58,12 +56,6 @@
   6. *Address Resolution Protocol (ARP):* ARP dynamically resolves a known logical Layer 3 IP address to an unknown physical Layer 2 MAC address on the local broadcast link. Reverse ARP (RARP) does the exact opposite.
 ]
 
-#pagebreak()
-
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = Data Communication Fundamentals & Transmission Impairments
 
 *Data Communication* refers to the exchange of digitized information between two computing nodes across a physical transmission channel. A comprehensive data communication system comprises five essential components: (1) *Sender* (transmitter), (2) *Receiver* (sink), (3) *Transmission Medium* (channel), (4) *Message* (payload data), and (5) *Protocol* (governing set of communication rules).
@@ -108,8 +100,6 @@ As electrical, optical, or radio signals travel across physical communication ch
     $ d_"prop" = frac(d, v) = frac(10^6 "m", 2 times 10^8 "m/s") = 0.005 "seconds" = 5 "ms" $
   - *Part 3:* Total link latency $= d_"trans" + d_"prop" = 160 + 5 = 165$ milliseconds.
 ]
-
-
 
 = Network Switching Techniques: Circuit, Message & Packet Switching
 
@@ -159,8 +149,6 @@ In *Message Switching*, no dedicated physical path is established. Instead, the 
   [*Primary Example*], [Traditional PSTN landline telephone], [Legacy Telegram, Telex networks], [The Global Internet (IP network)]
 )
 
-
-
 = Network Protocol Stacks: OSI 7-Layer vs TCP/IP 4-Layer Models
 
 A *Network Protocol* is a formal, standardized set of algorithmic rules and syntactic conventions governing how computing devices format, transmit, verify, and receive data across communication channels.
@@ -176,8 +164,9 @@ Promulgated by the International Organization for Standardization (ISO), the Ope
 7. *Layer 1 — Physical Layer:* Transmits raw, unstructured electrical voltages, light pulses, or radio bitstreams over physical transmission channels. Governs pinouts, cable specifications, and signal voltages. Protocol Data Unit: *Bit*.
 
 #figure(
-  image("assets/cs_network_protocols_stack_matrix.png", width: 78%),
-  caption: [Computer Network Protocols Architecture Matrix: Layer Mapping, Standard Port Numbers & Transport Invariants]
+  placement: auto,
+  image("assets/cs_network_protocols_stack_matrix.pdf", width: 100%),
+  caption: [Computer Network Protocols Architecture Matrix: Layer Mapping, Standard Port Numbers & Transport Invariants],
 )
 
 == 2. Encapsulation & Decapsulation Principles
@@ -190,8 +179,6 @@ While the OSI model is a theoretical architectural reference, the *TCP/IP Model*
 - *Transport Layer (Host-to-Host):* Corresponds directly to OSI Layer 4. Implements TCP and UDP.
 - *Internet Layer:* Corresponds directly to OSI Layer 3. Implements IP, ARP, ICMP, and IGMP.
 - *Network Access Layer (Link Layer):* Consolidates OSI Layers 1 and 2 into a single physical interface layer (Ethernet, Wi-Fi, PPP).
-
-
 
 = Transport Layer Protocols: Transmission Control Protocol (TCP) vs UDP
 
@@ -246,8 +233,6 @@ UDP is a lightweight, connectionless transport protocol providing minimal best-e
   [*Transmission Speed*], [Slower due to handshake, ACKs, and ordering], [Significantly faster; ultra-low latency],
   [*Typical Applications*], [Web (HTTP/HTTPS), File transfer (FTP), Email (SMTP/IMAP)], [Streaming video, VoIP, Online gaming, DNS queries]
 )
-
-
 
 = Network Layer Protocols: IP Addressing, ARP & ICMP
 
@@ -305,8 +290,6 @@ Operates at Layer 3 to deliver error-reporting, diagnostics, and operational tel
 - *Error Messages:* Generates Destination Unreachable, Time Exceeded (TTL expired in transit), and Parameter Problem alerts.
 - *Diagnostic Utilities:* Powers the *`ping`* command (sends ICMP Echo Request and listens for ICMP Echo Reply to test connectivity and RTT latency) and *`traceroute`* (uses incrementing TTL values to map every router hop along a path).
 
-
-
 = Application Layer Protocols: Web, Domain Resolution & End-to-End Lifecycle
 
 The Application Layer (OSI Layer 7 / TCP-IP Layer 4) provides standardized network interfaces directly to user software.
@@ -327,8 +310,9 @@ HTTP is the foundational client-server protocol of the World Wide Web, operating
   - Encrypts all subsequent request-response web traffic using high-speed symmetric AES-256 encryption, preventing packet sniffing and man-in-the-middle tampering.
 
 #figure(
-  image("assets/cs_tcp_handshake_dns_http_lifecycle.png", width: 78%),
-  caption: [End-to-End Web Transaction Lifecycle: DNS Resolution, TCP 3-Way Handshake, HTTPS Exchange & Socket Teardown]
+  placement: auto,
+  image("assets/cs_tcp_handshake_dns_http_lifecycle.pdf", width: 100%),
+  caption: [End-to-End Web Transaction Lifecycle: DNS Resolution, TCP 3-Way Handshake, HTTPS Exchange & Socket Teardown],
 )
 
 == 2. Domain Name System (DNS — Port 53)
@@ -344,8 +328,6 @@ DNS is the global distributed hierarchical database that translates human-friend
   - The TLD Server returns a referral to the domain's Authoritative DNS Server.
   - The Authoritative Server returns the resolved IP address, which is cached locally and returned to the browser.
 - *Transport Binding Invariant:* Standard DNS queries and replies use *UDP Port 53* for high speed and minimal overhead. When a response payload exceeds 512 bytes or during primary-to-secondary server *Zone Transfers*, DNS automatically switches to *TCP Port 53*.
-
-
 
 = Application Layer Protocols: File Transfer, Electronic Mail & Remote Access
 
@@ -400,26 +382,16 @@ Email architecture relies on an asynchronous, store-and-forward framework partit
   [*DNS*], [Port 53], [UDP (Queries) / TCP (Zones)], [Translates domain names to IP; UDP standard, TCP $> 512$ bytes]
 )
 
-
-
-
-#pagebreak()
-
-= Master Synthesis Mindmap: Data Communication & Network Protocols
-
 #v(10pt)
 
 #figure(
-  image("assets/cs_data_communication_protocols_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Data Transmission, OSI/TCP-IP Stacks, Transport Layer Invariants & Application Protocols]
+  placement: auto,
+  image("assets/cs_data_communication_protocols_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Data Transmission, OSI/TCP-IP Stacks, Transport Layer Invariants & Application Protocols],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Data Communication & Network Protocols")[
   - *Data Transmission Modes:* Simplex (strictly 1-way, keyboard), Half-Duplex (2-way alternating, walkie-talkie), Full-Duplex (2-way simultaneous, phone/switched Ethernet).
@@ -458,11 +430,6 @@ Email architecture relies on an asynchronous, store-and-forward framework partit
   6. *The Usable Hosts Formula Trap:* For an IPv4 network with $h$ host bits, the maximum number of assignable computers is strictly $2^h - 2$, *never* $2^h$. Two addresses are reserved: all 0s is the Network Address, and all 1s is the Directed Broadcast Address!
   7. *The ARP vs RARP Directionality Trap:* ARP maps a *known logical IP* to an *unknown physical MAC*. RARP does the exact opposite, mapping a *known physical MAC* to an *unknown logical IP*.
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -556,7 +523,6 @@ Email architecture relies on an asynchronous, store-and-forward framework partit
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
@@ -650,7 +616,6 @@ Email architecture relies on an asynchronous, store-and-forward framework partit
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

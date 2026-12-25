@@ -46,10 +46,7 @@
   3. *Analytical Traps:* Disguised unemployment ($M P_L = 0$); Carrying vs Absorptive capacity; Tapas Majumdar / Kothari Commission 6% education benchmark.
 ]
 
----
 
-#set text(size: 9.9pt)
-#set par(leading: 0.58em, spacing: 0.76em)
 
 = Poverty in India: Dimensions, Measurement & Policy Response
 
@@ -104,7 +101,6 @@ The government's anti-poverty strategy has historically followed a three-dimensi
      - *MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act, 2005):* Enacts a statutory legal guarantee of at least *100 days of unskilled wage employment* per financial year to every rural household whose adult members volunteer to do manual work. At least *one-third (33%) of beneficiary jobs are legally reserved for women*.
 3. *Provision of Basic Minimum Services:* Public Distribution System (PDS) for subsidized foodgrains, *Mid-Day Meal Scheme (PM POSHAN)* in schools, *National Social Assistance Programme (NSAP)* for elderly pensions, and *Pradhan Mantri Jan Dhan Yojana (PMJDY)* for universal banking inclusion.
 
----
 
 = Human Capital Formation (HCF): People as Resource
 
@@ -164,7 +160,6 @@ A vital philosophical distinction:
   - *NCERT (National Council of Educational Research and Training):* Formulates school curriculum frameworks and textbooks.
   - *ICMR (Indian Council of Medical Research):* Guides medical research and standards.
 
----
 
 = Rural Development: Credit, Marketing & Diversification
 
@@ -200,14 +195,18 @@ Agricultural production features long gestation lags between planting crops and 
   ],
 )
 
----
 
 #figure(
-  image("assets/econ_challenges_human_capital_rural.png", width: 78%),
-  caption: [Figure 1: Human Capital Formation & Rural Development Architecture — Five Sources of HCF, Institutional Rural Credit Systems, Marketing Interventions, and Agricultural Diversification.],
+  placement: auto,
+  image("assets/econ_challenges_human_capital_rural.pdf", width: 100%),
+  caption: [Human Capital Formation & Rural Development Architecture — Five Sources of HCF, Institutional Rural Credit Systems, Marketing Interventions, and Agricultural Diversification.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_challenges_human_capital_rural_2.pdf", width: 100%),
+  caption: [Human Capital Formation & Rural Development Architecture — Five Sources of HCF, Institutional Rural Credit Systems, Marketing Interventions, and Agricultural Diversification (continued).],
 )
 
----
 
 == 2. Agricultural Marketing System & Reforms
 Agricultural marketing encompasses all processes involved in assembling, storing, processing, grading, packaging, transporting, and distributing agricultural commodities across the country:
@@ -238,7 +237,6 @@ Organic farming is a holistic agricultural production system that completely avo
 - *Limitations:* Yields in initial transition years are lower than chemical farming; organic produce has a shorter shelf life; certification systems are expensive.
 - *Historic Benchmark:* In 2016, *Sikkim* became India's (and the world's) *first 100% certified organic farming state*.
 
----
 
 = Employment: Growth, Informalisation & Other Issues
 
@@ -262,14 +260,18 @@ India's workforce is divided into three distinct operational categories:
   Over past decades, India has witnessed *Casualisation of Labour*—a steady drift of workers away from self-employment and secure regular jobs towards precarious, daily-wage casual labour in construction, transport, and informal service sectors.
 ]
 
----
 
 #figure(
-  image("assets/econ_challenges_employment_informalisation.png", width: 78%),
-  caption: [Figure 2: Employment, Labour Force & Informalisation Dynamics — Worker categories, Disguised Unemployment mechanics ($M P_L = 0$), and the Formal vs Informal Sector divide.],
+  placement: auto,
+  image("assets/econ_challenges_employment_informalisation.pdf", width: 100%),
+  caption: [Employment, Labour Force & Informalisation Dynamics — Worker categories, Disguised Unemployment mechanics ($M P_L = 0$), and the Formal vs Informal Sector divide.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_challenges_employment_informalisation_2.pdf", width: 100%),
+  caption: [Employment, Labour Force & Informalisation Dynamics — Worker categories, Disguised Unemployment mechanics ($M P_L = 0$), and the Formal vs Informal Sector divide (continued).],
 )
 
----
 
 == 3. Types of Unemployment
 Unemployment is a state wherein an individual who is willing and legally able to work at the prevailing wage rate actively seeks employment but fails to find it:
@@ -310,7 +312,6 @@ In Indian economic analysis, the economy is strictly bifurcated based on the *10
   *Informalisation* describes the process whereby the proportion of informal workers in the total workforce increases over time. Alarmingly, even within formal sector corporations, permanent regular jobs have been replaced by outsourced contract workers, who are denied formal social security, accelerating the informalisation of the organized economy.
 ]
 
----
 
 = Environment and Sustainable Development
 
@@ -335,11 +336,7 @@ An *Environmental Crisis* occurs when human economic demands overwhelm natural e
   - *Global Warming:* Atmospheric trapping of heat caused by greenhouse gas emissions ($C O_2$, methane, $N_2 O$), leading to polar ice melt, rising sea levels, and extreme climate events.
   - *Ozone Depletion:* Destruction of the stratospheric ozone layer by chlorofluorocarbons (CFCs), exposing humanity to harmful ultraviolet rays. Regulated globally by the historic *Montreal Protocol (1987)*.
 
----
 
-
-
----
 
 == 3. State of India's Environment: The Dual Pressure
 India's environment faces a unique dual challenge: *Poverty-induced environmental degradation* (deforestation from firewood collection, open defecation) existing alongside *Affluence-induced environmental degradation* (vehicular emissions, electronic waste, toxic industrial effluents from consumerist expansion).
@@ -363,7 +360,6 @@ India's environment faces a unique dual challenge: *Poverty-induced environmenta
   5. *Traditional Knowledge & Practices:* Reviving traditional building materials, Ayurvedic healthcare, and local natural remedies that work in harmony with nature.
   6. *Biopesticides & Biofertilizers:* Replacing chemical poisons with neem-based pesticides, compost, and introducing biological predator insects to manage agricultural pests sustainably.
 
-#pagebreak()
 = Synthesis & Sustainable Development Framework
 
 The multi-dimensional challenges confronting the Indian economy demand a holistic policy synthesis:
@@ -374,13 +370,16 @@ The multi-dimensional challenges confronting the Indian economy demand a holisti
 5. *Ecological Stewardship:* Safeguarding environmental carrying capacity through rapid transition to renewable energy and sustainable agricultural practices.
 
 #figure(
-  image("assets/econ_challenges_environment_sustainability.png", width: 70%),
-  caption: [Figure 3: Environment & Sustainable Development Framework — The four environmental functions, ecological thresholds, India's environmental pressures, and sustainable development strategies.],
+  placement: auto,
+  image("assets/econ_challenges_environment_sustainability.pdf", width: 100%),
+  caption: [Environment & Sustainable Development Framework — The four environmental functions, ecological thresholds, India's environmental pressures, and sustainable development strategies.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_challenges_environment_sustainability_2.pdf", width: 100%),
+  caption: [Environment & Sustainable Development Framework — The four environmental functions, ecological thresholds, India's environmental pressures, and sustainable development strategies (continued).],
 )
 
-#pagebreak()
-#set text(size: 7.0pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 = Master Revision Cheatsheet & 7 Lethal CUET Traps
 
 #cheatsheet-box(title: "Current Challenges Facing the Indian Economy — High-Yield Revision Matrix")[
@@ -417,11 +416,7 @@ The multi-dimensional challenges confronting the Indian economy demand a holisti
   )
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -465,11 +460,7 @@ The multi-dimensional challenges confronting the Indian economy demand a holisti
 ))
 #solution(5, [NABARD was established on 12 July 1982 by an Act of Parliament to serve as the apex refinancing agency for all financial institutions (Commercial Banks, RRBs, Cooperative Banks) operating in the agricultural and rural credit sector.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -513,11 +504,7 @@ The multi-dimensional challenges confronting the Indian economy demand a holisti
 ))
 #solution(10, [A vast proportion of Indian women are actively engaged in demanding household activities (cooking, fetching water, caring for children, assisting on family farms). Because these activities do not yield direct market wages, conventional national income accounting excludes them from the definition of "economic activity".], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

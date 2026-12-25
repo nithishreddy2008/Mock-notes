@@ -7,8 +7,6 @@
   subtitle: "Digital Footprints, IPR, Open Source Licensing, Cyber Crimes, IT Act 2000, E-Waste & Assistive Tech",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Digital Footprint & Netiquette*],
   [Active vs Passive digital footprints; online reputation; digital citizenship; Netiquette across emails, social media, and academic forums; cyber ethics; data tracking and cookies.],
   [Moderate (1-2 Questions); clear distinction between intentional disclosures and background logging.],
@@ -47,11 +45,6 @@
   4. *Active vs Passive Footprint:* An *active* digital footprint is created when the user intentionally shares data (posting on Instagram, sending an email). A *passive* footprint is created unconsciously without active input (server IP logs, cookies, geo-location tracking).
   5. *EPR Legal Invariant:* Under Indian E-Waste Management Rules, Extended Producer Responsibility (EPR) mandates that the *manufacturers/producers* of electronic goods bear financial and logistical responsibility for end-of-life take-back and recycling!
 ]
-
-#pagebreak()
-
-#set text(size: 8.35pt)
-#set par(leading: 0.38em, spacing: 0.38em)
 
 = Digital Footprints, Online Identity & Digital Citizenship
 
@@ -92,8 +85,9 @@ A digital footprint is remarkably permanent. Once information is published onlin
 Intellectual Property Rights (IPR) refer to the exclusive legal rights granted to creators over their original intellectual creations, inventions, and artistic expressions.
 
 #figure(
-  image("assets/cs_ipr_licensing_cybercrime_matrix.png", width: 78%),
-  caption: [Fig 1: Comparative Legal Framework — IPR Classifications, Software Licensing Models, and IT Act Offenses.],
+  placement: auto,
+  image("assets/cs_ipr_licensing_cybercrime_matrix.pdf", width: 100%),
+  caption: [Comparative Legal Framework — IPR Classifications, Software Licensing Models, and IT Act Offenses.],
 )
 
 == 1. The IPR Legal Triad: Copyright, Patent, and Trademark
@@ -183,8 +177,9 @@ Enacted on October 17, 2000, the *Information Technology Act, 2000* is the prima
 Established under Section 70B of the IT Act, CERT-In is the nodal national agency tasked with responding to computer security incidents, issuing security alerts, analyzing vulnerability vectors, and coordinating national cybersecurity defense.
 
 #figure(
-  image("assets/cs_ewaste_hazard_recycling_lifecycle.png", width: 78%),
-  caption: [Fig 2: E-Waste Processing Pipeline & Toxicological Heavy Metal Containment.],
+  placement: auto,
+  image("assets/cs_ewaste_hazard_recycling_lifecycle.pdf", width: 100%),
+  caption: [E-Waste Processing Pipeline & Toxicological Heavy Metal Containment.],
 )
 
 = Electronic Waste (E-Waste) Management & Environmental Health
@@ -255,7 +250,6 @@ To ensure universal inclusion for individuals with visual, auditory, motor, or c
     - *Section 66D:* Penalizes *Cheating by Personation* using a computer resource.
 ]
 
-#pagebreak()
 
 = Deep-Dive Malware Taxonomy, Threat Vectors & Defensive Engineering
 
@@ -394,7 +388,6 @@ Web Content Accessibility Guidelines (WCAG 2.1) are established around four card
     $ "Total Lead" = 168 "kg" $
 ]
 
-#pagebreak()
 
 = Project-Based Learning, Open Collaboration & Algorithmic Ethics
 
@@ -437,21 +430,15 @@ As automated algorithms increasingly govern credit scoring, university admission
   - *Part 2:* Developers must manually open the conflicting files, reconcile the differences, remove the conflict markers, stage the resolved files via `git add`, and finalize the merge with a resolution commit (`git commit`).
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Societal Impacts, Cyber Law & Digital Ethics
 
 #figure(
-  image("assets/cs_societal_impacts_cyberlaw_mindmap.png", width: 70%),
-  caption: [Fig 3: Synthesizer Mindmap — Societal Impacts, Cyber Law, IPR, E-Waste Management, and Assistive Computing.],
+  placement: auto,
+  image("assets/cs_societal_impacts_cyberlaw_mindmap.pdf", width: 100%),
+  caption: [Synthesizer Mindmap — Societal Impacts, Cyber Law, IPR, E-Waste Management, and Assistive Computing.],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Societal Impacts & Cyber Law Reference Cheatsheet")[
   - *Digital Footprint Classification:*
@@ -489,11 +476,6 @@ As automated algorithms increasingly govern credit scoring, university admission
   6. *Trap 6: Active vs Passive Footprint:* Cookies and IP logs are *passive* footprints because users generate them automatically without conscious intent!
   7. *Trap 7: EPR Legal Obligation:* Under E-Waste rules, the consumer is NOT primarily legally liable for e-waste disposal; the *producer* is legally bound under Extended Producer Responsibility (EPR)!
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -587,11 +569,6 @@ As automated algorithms increasingly govern credit scoring, university admission
   answer: [A],
 )
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -683,11 +660,6 @@ As automated algorithms increasingly govern credit scoring, university admission
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

@@ -7,8 +7,6 @@
   subtitle: "Line Charts, Bar Charts, Histograms, Scatter Plots, Customization & Anatomy of a Figure",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Purpose of Plotting*],
   [Role of data visualization; visual perception principles; exploratory data analysis (EDA); Matplotlib architecture; state-based Pyplot interface (`plt`) vs Object-Oriented (`fig, ax = plt.subplots()`).],
   [Moderate (1-2 Questions); foundational conceptual questions on graphical rendering and interface models.],
@@ -47,11 +45,6 @@
   4. *Legend Activation Invariant:* Executing `plt.legend()` without having specified `label='...'` inside the plotting functions (`plt.plot`, `plt.bar`) displays an empty legend box or raises a `UserWarning: No artists with labels found to put in legend`.
   5. *Bar Chart vs Histogram Distinction:* A Bar Chart compares categorical data with discrete, separated bars. A Histogram displays continuous numerical distributions grouped into contiguous bins with no gaps between bars (unless data is absent in that bin).
 ]
-
-#pagebreak()
-
-#set text(size: 8.35pt)
-#set par(leading: 0.38em, spacing: 0.38em)
 
 = Foundations of Data Visualization & Matplotlib Architecture
 
@@ -85,8 +78,6 @@ While beginner scripts frequently rely on the procedural `plt` interface, produc
   - *Figure (`fig`)*: The top-level bounding canvas or page upon which everything is drawn. It can contain one or multiple subplots (Axes), overall suptitles, and legends.
   - *Axes (`ax`)*: The actual plotting area or coordinate system where data is rendered. An Axes contains coordinate spines, X and Y Axis objects, tick marks, labels, and the rendered visual geometry (lines, bars, points).
 ]
-
-
 
 = Line Plots: Construction, Shorthand Notation & Styling
 
@@ -142,8 +133,9 @@ plt.plot(x, y, 'gs')   # Green color, square markers, NO connecting line
 ```
 
 #figure(
-  image("assets/cs_matplotlib_chart_types_parameters_matrix.png", width: 78%),
-  caption: [Fig 1: Comparative Matrix — Pyplot Chart Typologies, Calling Signatures, Parameter Semantics, and CUET Traps.],
+  placement: auto,
+  image("assets/cs_matplotlib_chart_types_parameters_matrix.pdf", width: 100%),
+  caption: [Comparative Matrix — Pyplot Chart Typologies, Calling Signatures, Parameter Semantics, and CUET Traps.],
 )
 
 = Categorical Comparisons: Vertical & Horizontal Bar Charts
@@ -211,8 +203,6 @@ plt.bar(colleges, sem1_pass, label='Sem 1', color='royalblue')
 plt.bar(colleges, sem2_pass, bottom=sem1_pass, label='Sem 2', color='orange')
 plt.legend()
 ```
-
-
 
 = Continuous Frequency Distributions: Histograms
 
@@ -290,8 +280,9 @@ plt.scatter(study_hours, exam_marks, color='crimson', marker='^', s=80, alpha=0.
 ```
 
 #figure(
-  image("assets/cs_matplotlib_figure_anatomy_lifecycle.png", width: 78%),
-  caption: [Fig 2: Pyplot Visual Canvas Architecture — Anatomy of a Figure, Component Hierarchy, and Generation Lifecycle.],
+  placement: auto,
+  image("assets/cs_matplotlib_figure_anatomy_lifecycle.pdf", width: 100%),
+  caption: [Pyplot Visual Canvas Architecture — Anatomy of a Figure, Component Hierarchy, and Generation Lifecycle.],
 )
 
 = Plot Decorators, Canvas Customization & Axis Controls
@@ -403,7 +394,6 @@ plt.savefig(fname, dpi=None, format=None, bbox_inches=None, pad_inches=0.1, tran
     $ "Final entry" = 10.0 $
 ]
 
-#pagebreak()
 
 = Multi-Plot Canvas Architectures: Subplots & Grid Layouts
 
@@ -594,21 +584,15 @@ df.plot(
   - *Part 3:* The first offset in `explode` ($0.1$) corresponds to the first element in `counts`, which is `'Android'`.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Data Visualization with Pyplot
 
 #figure(
-  image("assets/cs_matplotlib_visualization_mindmap.png", width: 70%),
-  caption: [Fig 3: Synthesizer Mindmap — Matplotlib Architecture, Chart Typologies, Styling Properties, and Canvas Annotations.],
+  placement: auto,
+  image("assets/cs_matplotlib_visualization_mindmap.pdf", width: 100%),
+  caption: [Synthesizer Mindmap — Matplotlib Architecture, Chart Typologies, Styling Properties, and Canvas Annotations.],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Matplotlib Pyplot Core Functions & Parameters Cheatsheet")[
   - *Chart Plotting Primitives:*
@@ -641,11 +625,6 @@ df.plot(
   6. *Trap 6: Scatter Plot Marker Size Parameter:* In `plt.scatter()`, marker size is specified by parameter `s` (points squared), NOT `size` or `ms`! Passing `size=50` causes a `TypeError`.
   7. *Trap 7: `plt.barh()` Argument Inversion:* In `plt.barh(y, width)`, the first argument is vertical Y position; the second is horizontal width. Misordering them flips the axes!
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -738,11 +717,6 @@ df.plot(
   ],
   answer: [A],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
@@ -842,11 +816,6 @@ What is the outcome of the saved image file `'my_plot.png'`?],
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

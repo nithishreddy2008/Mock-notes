@@ -46,11 +46,6 @@
   *CUET UG Exam Architecture:* Unit 2 (Stack) accounts for approximately 10% to 14% of Section B1 in the CUET UG Computer Science paper (4 to 6 MCQs). High-frequency question archetypes include tracing stack states during infix-to-postfix conversion, calculating numeric values from postfix expressions, identifying stack overflow/underflow boundary invariants, and analyzing algorithmic time complexity of list vs deque stack implementations.
 ]
 
-#pagebreak()
-
-#set text(size: 9.0pt)
-#set par(leading: 0.35em, spacing: 0.36em)
-
 = Concept Module 1: Stack as an Abstract Data Type (ADT)
 
 == 1.1 The LIFO Principle & Architectural Definition
@@ -79,9 +74,15 @@ The complete canonical stack ADT interface comprises five fundamental methods:
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_stack_operations_complexity_matrix.png", width: 78%),
-    caption: [Figure 1: Stack Operations, Implementations & Complexity Matrix: Comparative analysis of primitive operations, Python internal data structures, and operational boundary invariants.],
-  )
+  placement: auto,
+  image("assets/cs_stack_operations_complexity_matrix.pdf", width: 100%),
+  caption: [Stack Operations, Implementations & Complexity Matrix: Comparative analysis of primitive operations, Python internal data structures, and operational boundary invariants.],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_stack_operations_complexity_matrix_2.pdf", width: 100%),
+  caption: [Stack Operations, Implementations & Complexity Matrix: Comparative analysis of primitive operations, Python internal data structures, and operational boundary invariants (continued).],
+)
 ]
 
 == 2.2 Time & Space Complexity Analysis
@@ -168,9 +169,20 @@ A stack can also be implemented using dynamic pointer-based node objects. In a l
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_stack_infix_postfix_evaluation_lifecycle.png", width: 78%),
-    caption: [Figure 2: Stack Expression Conversion & Evaluation Lifecycle: Algorithmic trace of Shunting-Yard Infix-to-Postfix transformation and Postfix operand stack evaluation.],
-  )
+  placement: auto,
+  image("assets/cs_stack_infix_postfix_evaluation_lifecycle.pdf", width: 100%),
+  caption: [Stack Expression Conversion & Evaluation Lifecycle: Algorithmic trace of Shunting-Yard Infix-to-Postfix transformation and Postfix operand stack evaluation.],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_stack_infix_postfix_evaluation_lifecycle_2.pdf", width: 100%),
+  caption: [Stack Expression Conversion & Evaluation Lifecycle: Algorithmic trace of Shunting-Yard Infix-to-Postfix transformation and Postfix operand stack evaluation (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_stack_infix_postfix_evaluation_lifecycle_3.pdf", width: 100%),
+  caption: [Stack Expression Conversion & Evaluation Lifecycle: Algorithmic trace of Shunting-Yard Infix-to-Postfix transformation and Postfix operand stack evaluation (continued).],
+)
 ]
 
 = Concept Module 5: Shunting-Yard Infix to Postfix Algorithm
@@ -252,8 +264,8 @@ Prefix expressions are evaluated similarly, but with a crucial directional disti
 1. Scan the prefix token stream from *Right to Left* (reverse scan).
 2. *If Token is an Operand:* Push onto the operand stack.
 3. *If Token is an Operator `op`:*
-   - Pop the first operand from the stack &rarr; this is $"op"_1$ (*Left Operand*).
-   - Pop the second operand from the stack &rarr; this is $"op"_2$ (*Right Operand*).
+   - Pop the first operand from the stack → this is $"op"_1$ (*Left Operand*).
+   - Pop the second operand from the stack → this is $"op"_2$ (*Right Operand*).
    - Compute $"res" = "op"_1 space "op" space "op"_2$ and push $"res"$ back onto the stack.
 4. When scan terminates, the single remaining value on the stack is the final result.
 
@@ -290,21 +302,21 @@ Every running program relies on the hardware-mediated *Call Stack*:
   Convert the infix expression `P + Q * (R - S) ** T / U` to postfix notation using the standard operator stack algorithm.
   
   *Step-by-Step Conversion Trace:*
-  1. `P` &rarr; Output: `P` | Stack: `[]`
-  2. `+` &rarr; Output: `P` | Stack: `[+]`
-  3. `Q` &rarr; Output: `P Q` | Stack: `[+]`
-  4. `*` &rarr; Output: `P Q` | Stack: `[+, *]`
-  5. `(` &rarr; Output: `P Q` | Stack: `[+, *, (]`
-  6. `R` &rarr; Output: `P Q R` | Stack: `[+, *, (]`
-  7. `-` &rarr; Output: `P Q R` | Stack: `[+, *, (, -]`
-  8. `S` &rarr; Output: `P Q R S` | Stack: `[+, *, (, -]`
-  9. `)` &rarr; Pop until `(`: Output: `P Q R S -` | Stack: `[+, *]`
-  10. `**` &rarr; Has higher precedence than `*`, push: Output: `P Q R S -` | Stack: `[+, *, **]`
-  11. `T` &rarr; Output: `P Q R S - T` | Stack: `[+, *, **]`
-  12. `/` &rarr; Top is `**` (precedence 3 > 2), pop `**`; next top is `*` (precedence 2 == 2, left-assoc), pop `*`. Push `/`:
+  1. `P` → Output: `P` | Stack: `[]`
+  2. `+` → Output: `P` | Stack: `[+]`
+  3. `Q` → Output: `P Q` | Stack: `[+]`
+  4. `*` → Output: `P Q` | Stack: `[+, *]`
+  5. `(` → Output: `P Q` | Stack: `[+, *, (]`
+  6. `R` → Output: `P Q R` | Stack: `[+, *, (]`
+  7. `-` → Output: `P Q R` | Stack: `[+, *, (, -]`
+  8. `S` → Output: `P Q R S` | Stack: `[+, *, (, -]`
+  9. `)` → Pop until `(`: Output: `P Q R S -` | Stack: `[+, *]`
+  10. `**` → Has higher precedence than `*`, push: Output: `P Q R S -` | Stack: `[+, *, **]`
+  11. `T` → Output: `P Q R S - T` | Stack: `[+, *, **]`
+  12. `/` → Top is `**` (precedence 3 > 2), pop `**`; next top is `*` (precedence 2 == 2, left-assoc), pop `*`. Push `/`:
       Output: `P Q R S - T ** *` | Stack: `[+, /]`
-  13. `U` &rarr; Output: `P Q R S - T ** * U` | Stack: `[+, /]`
-  14. End of stream &rarr; Pop `/`, pop `+`:
+  13. `U` → Output: `P Q R S - T ** * U` | Stack: `[+, /]`
+  14. End of stream → Pop `/`, pop `+`:
       *Final Postfix:* `P Q R S - T ** * U / +`
 ]
 
@@ -312,14 +324,14 @@ Every running program relies on the hardware-mediated *Call Stack*:
   Evaluate the postfix expression: `12 4 2 / + 5 3 * - 2 **` showing stack contents at every operator.
   
   *Step-by-Step Evaluation Trace:*
-  - Push operands `12`, `4`, `2` &rarr; Stack: `[12, 4, 2]`
-  - Token `/`: Pop `op2 = 2`, `op1 = 4`. Compute `4 / 2 = 2.0`. Push `2.0` &rarr; Stack: `[12, 2.0]`
-  - Token `+`: Pop `op2 = 2.0`, `op1 = 12`. Compute `12 + 2.0 = 14.0`. Push `14.0` &rarr; Stack: `[14.0]`
-  - Push operands `5`, `3` &rarr; Stack: `[14.0, 5, 3]`
-  - Token `*`: Pop `op2 = 3`, `op1 = 5`. Compute `5 * 3 = 15.0`. Push `15.0` &rarr; Stack: `[14.0, 15.0]`
-  - Token `-`: Pop `op2 = 15.0`, `op1 = 14.0`. Compute `14.0 - 15.0 = -1.0`. Push `-1.0` &rarr; Stack: `[-1.0]`
-  - Push operand `2` &rarr; Stack: `[-1.0, 2]`
-  - Token `**`: Pop `op2 = 2`, `op1 = -1.0`. Compute `(-1.0) ** 2 = 1.0`. Push `1.0` &rarr; Stack: `[1.0]`
+  - Push operands `12`, `4`, `2` → Stack: `[12, 4, 2]`
+  - Token `/`: Pop `op2 = 2`, `op1 = 4`. Compute `4 / 2 = 2.0`. Push `2.0` → Stack: `[12, 2.0]`
+  - Token `+`: Pop `op2 = 2.0`, `op1 = 12`. Compute `12 + 2.0 = 14.0`. Push `14.0` → Stack: `[14.0]`
+  - Push operands `5`, `3` → Stack: `[14.0, 5, 3]`
+  - Token `*`: Pop `op2 = 3`, `op1 = 5`. Compute `5 * 3 = 15.0`. Push `15.0` → Stack: `[14.0, 15.0]`
+  - Token `-`: Pop `op2 = 15.0`, `op1 = 14.0`. Compute `14.0 - 15.0 = -1.0`. Push `-1.0` → Stack: `[-1.0]`
+  - Push operand `2` → Stack: `[-1.0, 2]`
+  - Token `**`: Pop `op2 = 2`, `op1 = -1.0`. Compute `(-1.0) ** 2 = 1.0`. Push `1.0` → Stack: `[1.0]`
   - *Final Result:* `1.0`
 ]
 
@@ -498,31 +510,28 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   
   *Trace:*
   1. Scan tokens from right to left: `7`, `4`, `16`, `/`, `5`, `4`, `*`, `+`, `-`
-  2. Push `7`, `4`, `16` &rarr; Stack: `[7, 4, 16]`
-  3. Operator `/`: Pop `op1 = 16`, `op2 = 4`. Compute $16 / 4 = 4.0$. Push `4.0` &rarr; Stack: `[7, 4.0]`
-  4. Push `5`, `4` &rarr; Stack: `[7, 4.0, 5, 4]`
-  5. Operator `*`: Pop `op1 = 4`, `op2 = 5`. Compute $4 times 5 = 20.0$. Push `20.0` &rarr; Stack: `[7, 4.0, 20.0]`
-  6. Operator `+`: Pop `op1 = 20.0`, `op2 = 4.0`. Compute $20.0 + 4.0 = 24.0$. Push `24.0` &rarr; Stack: `[7, 24.0]`
-  7. Operator `-`: Pop `op1 = 24.0`, `op2 = 7`. Compute $24.0 - 7 = 17.0$. Push `17.0` &rarr; Stack: `[17.0]`
+  2. Push `7`, `4`, `16` → Stack: `[7, 4, 16]`
+  3. Operator `/`: Pop `op1 = 16`, `op2 = 4`. Compute $16 / 4 = 4.0$. Push `4.0` → Stack: `[7, 4.0]`
+  4. Push `5`, `4` → Stack: `[7, 4.0, 5, 4]`
+  5. Operator `*`: Pop `op1 = 4`, `op2 = 5`. Compute $4 times 5 = 20.0$. Push `20.0` → Stack: `[7, 4.0, 20.0]`
+  6. Operator `+`: Pop `op1 = 20.0`, `op2 = 4.0`. Compute $20.0 + 4.0 = 24.0$. Push `24.0` → Stack: `[7, 24.0]`
+  7. Operator `-`: Pop `op1 = 24.0`, `op2 = 7`. Compute $24.0 - 7 = 17.0$. Push `17.0` → Stack: `[17.0]`
   *Final Result:* `17.0`
 ]
 
-#pagebreak()
 = Master Mindmap: Stack Data Structure
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/cs_stack_mindmap.png", width: 70%),
-    caption: [Figure 3: Master Synthesis Mindmap: Structural framework of Unit 2 Stack Data Structure & Algorithms.],
-  )
+  placement: auto,
+  image("assets/cs_stack_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 2 Stack Data Structure & Algorithms.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Stack ADT & Expressions Revision Cheatsheet")[
   - *LIFO Discipline:* Elements enter and depart strictly via a single logical endpoint ($"Top"$). Base elements remain inaccessible until all overlying elements are popped.
@@ -547,11 +556,8 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   7. *Recursion Depth Limit Trap:* Assuming recursive stack traversal can run infinitely. Unbounded recursion raises `RecursionError` at frame 1000 by default; production algorithms require iterative stack loops for large inputs.
 ]
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -603,10 +609,10 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   3,
   [
     Step-by-step Shunting-Yard conversion:
-    1. `*` has highest precedence: `B * C` &rarr; `B C *`.
-    2. `+` precedes `-` due to left-associativity: `A + (B C *)` &rarr; `A B C * +`.
-    3. `/` evaluated next: `D / E` &rarr; `D E /`.
-    4. Subtraction evaluated: `(A B C * +) - (D E /)` &rarr; `A B C * + D E / -`.
+    1. `*` has highest precedence: `B * C` → `B C *`.
+    2. `+` precedes `-` due to left-associativity: `A + (B C *)` → `A B C * +`.
+    3. `/` evaluated next: `D / E` → `D E /`.
+    4. Subtraction evaluated: `(A B C * +) - (D E /)` → `A B C * + D E / -`.
   ],
   answer: [C],
 )
@@ -625,12 +631,12 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   4,
   [
     Tracing operand stack:
-    1. Push `10`, `5`, `2` &rarr; Stack: `[10, 5, 2]`.
-    2. Token `*`: pop `2`, pop `5` &rarr; $5 times 2 = 10$. Push `10` &rarr; Stack: `[10, 10]`.
-    3. Token `+`: pop `10`, pop `10` &rarr; $10 + 10 = 20$. Push `20` &rarr; Stack: `[20]`.
-    4. Push `8`, `4` &rarr; Stack: `[20, 8, 4]`.
-    5. Token `/`: pop `4`, pop `8` &rarr; $8 / 4 = 2$. Push `2` &rarr; Stack: `[20, 2]`.
-    6. Token `-`: pop `2`, pop `20` &rarr; $20 - 2 = 18$. Push `18`. Final Result: $18$.
+    1. Push `10`, `5`, `2` → Stack: `[10, 5, 2]`.
+    2. Token `*`: pop `2`, pop `5` → $5 times 2 = 10$. Push `10` → Stack: `[10, 10]`.
+    3. Token `+`: pop `10`, pop `10` → $10 + 10 = 20$. Push `20` → Stack: `[20]`.
+    4. Push `8`, `4` → Stack: `[20, 8, 4]`.
+    5. Token `/`: pop `4`, pop `8` → $8 / 4 = 2$. Push `2` → Stack: `[20, 2]`.
+    6. Token `-`: pop `2`, pop `20` → $20 - 2 = 18$. Push `18`. Final Result: $18$.
   ],
   answer: [D],
 )
@@ -653,11 +659,8 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   answer: [A],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 2)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   6,
@@ -749,11 +752,8 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   answer: [B],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 3)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   11,
@@ -769,13 +769,13 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   11,
   [
     Tracing state:
-    1. `push(10)` &rarr; `[10]`
-    2. `push(20)` &rarr; `[10, 20]`
-    3. `pop()` returns `20` &rarr; `[10]`
-    4. `push(30)` &rarr; `[10, 30]`
-    5. `push(40)` &rarr; `[10, 30, 40]`
-    6. `peek()` returns `40` (stack unchanged) &rarr; `[10, 30, 40]`
-    7. `push(50)` &rarr; `[10, 30, 40, 50]`.
+    1. `push(10)` → `[10]`
+    2. `push(20)` → `[10, 20]`
+    3. `pop()` returns `20` → `[10]`
+    4. `push(30)` → `[10, 30]`
+    5. `push(40)` → `[10, 30, 40]`
+    6. `peek()` returns `40` (stack unchanged) → `[10, 30, 40]`
+    7. `push(50)` → `[10, 30, 40, 50]`.
     Top element is `50`, and total size is `4`.
   ],
   answer: [C],
@@ -813,11 +813,11 @@ This expands the buffer by roughly $12.5\%$ (a geometric expansion factor of app
   13,
   [
     Scanning prefix from right to left:
-    1. Operands `4`, `8` &rarr; Stack: `[4, 8]`
-    2. Operator `-`: pop `op1 = 8`, `op2 = 4` &rarr; $8 - 4 = 4$. Push `4` &rarr; Stack: `[4]`
-    3. Operands `3`, `2` &rarr; Stack: `[4, 3, 2]`
-    4. Operator `*`: pop `op1 = 2`, `op2 = 3` &rarr; $2 times 3 = 6$. Push `6` &rarr; Stack: `[4, 6]`
-    5. Operator `+`: pop `op1 = 6`, `op2 = 4` &rarr; $6 + 4 = 10$. Push `10`. Final Result: $10$.
+    1. Operands `4`, `8` → Stack: `[4, 8]`
+    2. Operator `-`: pop `op1 = 8`, `op2 = 4` → $8 - 4 = 4$. Push `4` → Stack: `[4]`
+    3. Operands `3`, `2` → Stack: `[4, 3, 2]`
+    4. Operator `*`: pop `op1 = 2`, `op2 = 3` → $2 times 3 = 6$. Push `6` → Stack: `[4, 6]`
+    5. Operator `+`: pop `op1 = 6`, `op2 = 4` → $6 + 4 = 10$. Push `10`. Final Result: $10$.
   ],
   answer: [A],
 )

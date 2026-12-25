@@ -52,11 +52,6 @@
   6. *WHERE vs HAVING:* `WHERE` cannot contain aggregate functions (`COUNT`, `AVG`). Column aliases defined in `SELECT` cannot be referenced in `WHERE`.
 ]
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = Introduction to Structured Query Language (SQL)
 
 *Structured Query Language (SQL)* is the standard declarative, set-oriented computer language utilized to define, access, manipulate, and administer relational databases. Developed initially by IBM researchers Donald Chamberlin and Raymond Boyce in the early 1970s (originally named SEQUEL for *Structured English Query Language*), SQL is standardized by ANSI (American National Standards Institute) and ISO (International Organization for Standardization):
@@ -181,8 +176,14 @@ SQL provides two distinct syntactic mechanisms to declare integrity constraints:
 ]
 
 #figure(
-  image("assets/cs_sql_command_classification_matrix.png", width: 78%),
-  caption: [SQL Command Architecture: DDL vs DML, Integrity Constraints, and Transaction Reversibility Matrix]
+  placement: auto,
+  image("assets/cs_sql_command_classification_matrix.pdf", width: 100%),
+  caption: [SQL Command Architecture: DDL vs DML, Integrity Constraints, and Transaction Reversibility Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_sql_command_classification_matrix_2.pdf", width: 100%),
+  caption: [SQL Command Architecture: DDL vs DML, Integrity Constraints, and Transaction Reversibility Matrix (continued).],
 )
 
 == 3. Modifying Schemas with ALTER TABLE
@@ -296,8 +297,14 @@ The `WHERE` clause performs horizontal selection ($sigma$) based on boolean expr
 )
 
 #figure(
-  image("assets/cs_sql_query_execution_lifecycle.png", width: 78%),
-  caption: [SQL Logical Query Execution Lifecycle: 8-Stage Clause Processing Pipeline & Scalar Evaluation]
+  placement: auto,
+  image("assets/cs_sql_query_execution_lifecycle.pdf", width: 100%),
+  caption: [SQL Logical Query Execution Lifecycle: 8-Stage Clause Processing Pipeline & Scalar Evaluation],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_sql_query_execution_lifecycle_2.pdf", width: 100%),
+  caption: [SQL Logical Query Execution Lifecycle: 8-Stage Clause Processing Pipeline & Scalar Evaluation (continued).],
 )
 
 == 4. Three-Valued Logic and NULL Semantics
@@ -566,21 +573,15 @@ In enterprise RDBMS environments and CUET examination problems, scalar functions
     - *Output:* `0`
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Structured Query Language (SQL) Basics
 
 #figure(
-  image("assets/cs_sql_basics_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: SQL Commands, DDL & DML Architecture, Integrity Constraints & Scalar Functions]
+  placement: auto,
+  { image("assets/cs_sql_basics_mindmap.pdf", width: 100%); v(17pt) },
+  caption: [Master Synthesis Mindmap: SQL Commands, DDL & DML Architecture, Integrity Constraints & Scalar Functions],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Structured Query Language (SQL) Basics")[
   - *SQL Sublanguages:* DDL (Schema, auto-commit, `CREATE/ALTER/DROP/TRUNCATE`), DML (Data, rollback supported, `INSERT/UPDATE/DELETE`), DCL (`GRANT/REVOKE`), TCL (`COMMIT/ROLLBACK/SAVEPOINT`).
@@ -605,11 +606,6 @@ In enterprise RDBMS environments and CUET examination problems, scalar functions
   6. *The WHERE Clause Alias Trap:* Column aliases defined in `SELECT` (e.g., `SELECT Salary * 12 AS AnnualPay`) *cannot* be referenced in the `WHERE` clause (`WHERE AnnualPay > 500000` causes an error) because `WHERE` executes *before* `SELECT`!
   7. *The UNIQUE Constraint Multiple NULLs Trap:* A `UNIQUE` constraint permits multiple `NULL` values under ANSI standard SQL because two `NULL`s are not considered equal to each other.
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -703,11 +699,6 @@ In enterprise RDBMS environments and CUET examination problems, scalar functions
   answer: [A],
 )
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -799,11 +790,6 @@ In enterprise RDBMS environments and CUET examination problems, scalar functions
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

@@ -48,7 +48,6 @@
   5. *Liberty Indicators:* Questions testing why standard HDI fails to capture civic, political, and democratic rights.
 ]
 
----
 
 = The Comparative Framework & Shared Historical Foundations
 
@@ -81,7 +80,6 @@ India, China, and Pakistan provide the ideal comparative development model in ec
   ],
 )
 
----
 
 = Historical Development Trajectories & Strategies
 
@@ -118,14 +116,18 @@ Introduced in *1979* to curb rapid population expansion, the policy strictly res
 - *Outcomes:* Drastically reduced annual population growth rate from over 2% to under 0.5%, easing demographic pressure on resources.
 - *Unintended Consequences:* Skewed gender sex ratios (severe deficit of female babies due to son preference), an rapidly aging demographic pyramid, and a shrinking working-age labor force. (Consequently, China replaced it with a Two-Child Policy in 2016 and a Three-Child Policy in 2021).
 
----
 
 #figure(
-  image("assets/econ_compare_three_nations_strategies.png", width: 100%),
-  caption: [Figure 1: Comparative Development Strategies & Timelines — China (GLF 1958, Communes, 1978 Reforms, SEZs, Dual Pricing), Pakistan (1956 Plan, 1970s Nationalisation, 1988 Reforms), and India (1951 Plan, 1991 LPG).],
+  placement: auto,
+  image("assets/econ_compare_three_nations_strategies.pdf", width: 100%),
+  caption: [Comparative Development Strategies & Timelines — China (GLF 1958, Communes, 1978 Reforms, SEZs, Dual Pricing), Pakistan (1956 Plan, 1970s Nationalisation, 1988 Reforms), and India (1951 Plan, 1991 LPG).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_compare_three_nations_strategies_2.pdf", width: 100%),
+  caption: [Comparative Development Strategies & Timelines — China (GLF 1958, Communes, 1978 Reforms, SEZs, Dual Pricing), Pakistan (1956 Plan, 1970s Nationalisation, 1988 Reforms), and India (1951 Plan, 1991 LPG) (continued).],
 )
 
----
 
 == 2. Pakistan: Mixed Economy, Policy Swings & Structural Fragility
 Pakistan established a *Mixed Economic System* similar to India, but its developmental trajectory was characterized by erratic policy swings and political instability:
@@ -150,7 +152,6 @@ India maintained a multi-party democratic constitutional order:
   3. *India:* Launched economic reforms in *1991* (under P.V. Narasimha Rao and Dr. Manmohan Singh).
 ]
 
----
 
 = Demographic Indicators: Comparative Analysis
 
@@ -173,7 +174,6 @@ Demographic structures provide vital insights into population pressure, dependen
 3. *Sex Ratio Distortions:* In all three nations, the sex ratio is deeply unfavorable to women (below 950 females per 1,000 males), driven by patriarchal son preference, female feticide, and higher maternal mortality. China displays the most acute skew (*926*), directly exacerbated by the One-Child Policy, which led to widespread female feticide.
 4. *Urbanisation Trajectory:* China is predominantly urbanized (*65%*), fueled by massive rural-to-urban labor migration into coastal industrial manufacturing centers. India (*35%*) and Pakistan (*37%*) remain predominantly rural nations.
 
----
 
 = Sectoral Structural Transformation: GDP & Employment
 
@@ -192,14 +192,18 @@ Economic development is historically defined by a *structural transition*: labor
   [*Services: % of Employment*], [32%], [*47%*], [39%],
 )
 
----
 
 #figure(
-  image("assets/econ_compare_sectoral_demographic_matrix.png", width: 100%),
-  caption: [Figure 2: Demographic & Sectoral Structural Transformation Matrix — Population metrics, growth rates, sex ratios, and sectoral shares in GDP and employment across India, China, and Pakistan.],
+  placement: auto,
+  image("assets/econ_compare_sectoral_demographic_matrix.pdf", width: 100%),
+  caption: [Demographic & Sectoral Structural Transformation Matrix — Population metrics, growth rates, sex ratios, and sectoral shares in GDP and employment across India, China, and Pakistan.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_compare_sectoral_demographic_matrix_2.pdf", width: 100%),
+  caption: [Demographic & Sectoral Structural Transformation Matrix — Population metrics, growth rates, sex ratios, and sectoral shares in GDP and employment across India, China, and Pakistan (continued).],
 )
 
----
 
 == 2. Contrasting Paths of Structural Transformation:
 - *China (Classical Industrial Transformation):* China followed the textbook historical path of modern industrialization. After agricultural communes were reformed in 1978, surplus farm labor was systematically channeled into manufacturing industries located in Special Economic Zones. Industry accounts for *38% of Chinese GDP* (compared to 28% in India and 19% in Pakistan), making China the unquestioned *"Factory of the World"*.
@@ -207,7 +211,6 @@ Economic development is historically defined by a *structural transition*: labor
 - *The Indian Agricultural Distortion:* Despite contributing only 16% to national GDP, agriculture in India continues to absorb *over 43% of the total national workforce*. This vast discrepancy is the primary driver of pervasive *disguised unemployment* and depressed rural per capita incomes in India.
 - *Pakistan (Premature Stagnation):* Pakistan exhibits high dependence on agriculture for both GDP (24%) and jobs (37%), alongside an anemic manufacturing sector (19% of GDP). Growth has been sustained predominantly by informal commerce, tertiary services, and overseas remittances.
 
----
 
 = Human Development Indicators (HDI) & Comparative Scorecard
 
@@ -235,14 +238,13 @@ Economic growth is merely an instrument; the ultimate objective of development i
 2. *India's Middle Standing:* India sits solidly in the *Medium Human Development* tier (ranked ~134th). While India has made immense progress in life expectancy, literacy, and extreme poverty reduction since 1991, it continues to trail behind China in public health access, child undernutrition, and mean years of schooling.
 3. *Pakistan's Lagging Performance:* Pakistan is categorized in the *Low Human Development* tier (ranked ~161st), hobbled by low schooling (mean of 4.5 years), high maternal mortality, and persistent rural poverty.
 
----
 
 #figure(
-  image("assets/econ_compare_hdi_synthesis_mindmap.png", width: 100%),
-  caption: [Figure 3: Human Development Index (HDI) & Comparative Scorecard Mindmap — Core HDI dimensions, health indicators, Liberty vs Economic indicators, and strategic lessons for India.],
+  placement: auto,
+  image("assets/econ_compare_hdi_synthesis_mindmap.pdf", width: 100%),
+  caption: [Human Development Index (HDI) & Comparative Scorecard Mindmap — Core HDI dimensions, health indicators, Liberty vs Economic indicators, and strategic lessons for India.],
 )
 
----
 
 = Liberty Indicators vs Economic Indicators
 
@@ -264,7 +266,6 @@ Conventional Human Development indices (such as the UNDP's HDI) measure exclusiv
 - *The Indian Strength:* In contrast, *India* boasts an unbroken record of robust multi-party constitutional democracy, vibrant public discourse, universal adult franchise, free press, and judicial independence. Even when India's per capita income was low, its citizens enjoyed comprehensive political and civic liberties.
 - *CUET Takeaway:* *A high HDI rank does not equate to human liberty!* A complete assessment of national development must evaluate both material human development (health, education, income) *and* democratic liberty indicators.
 
----
 
 = Strategic Development Retrospect & Lessons for India
 
@@ -284,7 +285,6 @@ To match and exceed China's developmental achievements while safeguarding its vi
 2. *Revitalize Labour-Intensive Manufacturing:* Overcome the "jobless growth" trap by expanding manufacturing in textiles, electronics assembly, and food processing to shift millions of workers out of disguised agricultural unemployment.
 3. *Empower Female Workforce Participation:* Overcome low female labor participation by improving workplace safety, childcare, and equal pay.
 
----
 
 = Master Revision Cheatsheet & 7 Lethal CUET Traps
 
@@ -320,11 +320,7 @@ To match and exceed China's developmental achievements while safeguarding its vi
   )
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -368,11 +364,7 @@ To match and exceed China's developmental achievements while safeguarding its vi
 ))
 #solution(5, [Population density measures population per square kilometer ($"Density" = "Total Population" / "Total Land Area"$). While their populations are roughly comparable, China's geographical land territory is nearly three times larger than India's, giving China a far lower population density.], answer: "A")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -416,11 +408,7 @@ To match and exceed China's developmental achievements while safeguarding its vi
 ))
 #solution(10, [Standard HDI focuses strictly on quantitative material capabilities (longevity, educational attainment, and income), completely omitting political freedoms, democratic rights, and rule of law. Economists propose "Liberty Indicators" (measuring free speech, democratic elections, independent judiciary) to capture these vital democratic dimensions.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

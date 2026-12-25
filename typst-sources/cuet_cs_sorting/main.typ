@@ -46,11 +46,6 @@
   *CUET Examination Directives:* Questions on sorting algorithms frequently evaluate pass-by-pass array state tracing, total comparison counts versus total swap counts, algorithmic invariants, and worst-case triggers. Be prepared for direct questions identifying the algorithm from an intermediate pass state or calculating comparisons in Selection Sort (which *always* requires $n(n - 1) / 2$ comparisons regardless of input ordering).
 ]
 
-#pagebreak()
-
-#set text(size: 9.1pt)
-#set par(leading: 0.48em, spacing: 0.50em)
-
 = Taxonomy & Foundations of Sorting Algorithms
 
 Sorting is the algorithmic process of rearranging an arbitrary collection of items into a monotonic sequence defined by a strict total ordering relation (commonly non-decreasing order: $A[0] <= A[1] <= dots <= A[n-1]$). In computer science and competitive examinations like CUET, sorting algorithms are systematically classified according to multiple formal dimensions:
@@ -149,12 +144,12 @@ def adaptive_bubble_sort(arr):
   - *Pass 2:* Compare $(34, 25) arrow.r [25, 34, 12, 22, 64]$; $(34, 12) arrow.r [25, 12, 34, 22, 64]$; $(34, 22) arrow.r [25, 12, 22, 34, 64]$. Second largest ($34$) locked at index 3.
 ]
 
-= Comparative Asymptotic Matrix & Selection Sort
-
 #figure(
-  image("assets/cs_sorting_algorithms_complexity_matrix.png", width: 78%),
-  caption: [Comparative Asymptotic Matrix & Algorithmic Attributes across Standard Sorting Paradigms]
+  placement: auto,
+  image("assets/cs_sorting_algorithms_complexity_matrix.pdf", width: 100%),
+  caption: [Comparative Asymptotic Matrix & Algorithmic Attributes across Standard Sorting Paradigms],
 )
+
 
 == Selection Sort: Mechanics & Philosophy
 Selection Sort divides the array into a sorted left prefix and an unsorted right suffix. In each pass $i$ (from $0$ to $n - 2$), it linear-scans the unsorted subarray $A[i dots n-1]$ to locate the index of the minimum element, and executes a single swap placing that minimum at index $i$.
@@ -245,12 +240,17 @@ An *inversion* in an array $A$ is a pair $(i, j)$ such that $i < j$ and $A[i] > 
   - *Pass 3 ($i = 3$, key = 4):* Compare with $9$ (shift), compare with $5$ (shift), compare with $1$ ($1 < 4$, stop). Insert $4$ at index 2 $arrow.r [1, 4, 5, 9, 3]$. Prefix $[1, 4, 5, 9]$ sorted.
 ]
 
-= Sorting Pass Tracing & Partition Lifecycle
-
 #figure(
-  image("assets/cs_sorting_pass_tracing_partition_lifecycle.png", width: 78%),
-  caption: [Pass Tracing Mechanics, Invariant Guarantees & Divide-and-Conquer Partitioning Lifecycles]
+  placement: auto,
+  image("assets/cs_sorting_pass_tracing_partition_lifecycle.pdf", width: 100%),
+  caption: [Pass Tracing Mechanics, Invariant Guarantees & Divide-and-Conquer Partitioning Lifecycles],
 )
+#figure(
+  placement: auto,
+  image("assets/cs_sorting_pass_tracing_partition_lifecycle_2.pdf", width: 100%),
+  caption: [Pass Tracing Mechanics, Invariant Guarantees & Divide-and-Conquer Partitioning Lifecycles (continued).],
+)
+
 
 == Comprehensive Invariant Comparison Table
 
@@ -461,21 +461,15 @@ Both Python's `list.sort()` and built-in `sorted()` employ *Timsort*, an ultra-o
   - *Case 2 ($n = 5$):* Total permutations $L = 5! = 120$. Since $2^6 = 64 < 120$ and $2^7 = 128 >= 120$, minimum height $h >= ceil(log_2 120) = 7$. Hence, at least $7$ comparisons are required in the worst case to sort 5 distinct elements.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Sorting Algorithms
 
 #figure(
-  image("assets/cs_sorting_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Elementary vs Advanced Sorting, Invariants, Stability & Lower Bounds]
+  placement: auto,
+  image("assets/cs_sorting_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Elementary vs Advanced Sorting, Invariants, Stability & Lower Bounds],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Sorting Algorithms & Complexities")[
   - *Bubble Sort:* Adjacent swaps. Pass $k$ locks $k$ largest items at right. Best: $O(n)$ (adaptive with flag), Worst: $O(n^2)$. Max comparisons: $n(n - 1) / 2$. Stable. In-place.
@@ -497,12 +491,9 @@ Both Python's `list.sort()` and built-in `sorted()` employ *Timsort*, an ultra-o
   7. *Merge Sort Space Complexity:* Believing Merge Sort is in-place. Standard Merge Sort strictly requires $O(n)$ auxiliary array buffer space to merge two sorted subarrays.
 ]
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -596,12 +587,9 @@ Both Python's `list.sort()` and built-in `sorted()` employ *Timsort*, an ultra-o
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   6,
@@ -698,12 +686,9 @@ print(result, nums)
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   11,

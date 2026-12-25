@@ -7,8 +7,6 @@
   subtitle: "Reshaping, Pivoting, GroupBy Split-Apply-Combine, Relational Merging, Joining, Concatenation & Imputation",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -18,7 +16,7 @@
   fill: (col, row) => if row == 0 { om-navy-soft } else if calc.odd(row) { om-blue-soft.transparentize(70%) } else { white },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
   inset: 4.5pt,
-  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Weightage & Exam Focus*], [*Question Typologies*]),
+  table.header([*Syllabus Section*], [*Core Theoretical & Practical Concepts*], [*CUET Exam Focus*], [*Question Typologies*]),
   [*Reshaping & Pivoting*],
   [Pivoting data using `df.pivot()` vs `df.pivot_table()`; handling duplicate index-column combinations; aggregation functions (`aggfunc='mean'`, `'sum'`); subtotal margins (`margins=True`); missing value replacement (`fill_value`).],
   [High (2-3 Questions); critical distinction between uniqueness constraint of `pivot()` and aggregation in `pivot_table()`.],
@@ -47,11 +45,6 @@
   4. *The In-Place Invariant:* By default, `sort_values()`, `dropna()`, `fillna()`, and `drop_duplicates()` return a *new modified copy* and leave the original DataFrame unaltered. Only passing `inplace=True` alters the original object (returning `None`).
   5. *GroupBy Laziness:* Calling `df.groupby('col')` returns a lazy `DataFrameGroupBy` object; no numerical computation occurs until an aggregation method (`.mean()`, `.sum()`, etc.) is explicitly invoked!
 ]
-
-#pagebreak()
-
-#set text(size: 8.35pt)
-#set par(leading: 0.38em, spacing: 0.38em)
 
 = Advanced Sorting & Multi-Level Ordering Mechanics
 
@@ -186,8 +179,9 @@ In the resulting pivot table:
 Combining disparate datasets into a unified analytical view is accomplished via three primary functions, each engineered with distinct alignment invariants and operational semantics.
 
 #figure(
-  image("assets/cs_pandas_merging_joining_concatenation_matrix.png", width: 78%),
-  caption: [Fig 1: Comparative Architecture — Relational Matrix contrasting pd.merge(), df.join(), and pd.concat() protocols.],
+  placement: auto,
+  image("assets/cs_pandas_merging_joining_concatenation_matrix.pdf", width: 100%),
+  caption: [Comparative Architecture — Relational Matrix contrasting pd.merge(), df.join(), and pd.concat() protocols.],
 )
 
 == 1. Database-Style Joins: `pd.merge()`
@@ -290,8 +284,9 @@ print(df_horiz.shape)  # Output: (2, 2)
 In data analysis, computing group-wise summaries (such as the average grade per class, or total revenue per department) follows Hadley Wickham's renowned *Split-Apply-Combine* paradigm.
 
 #figure(
-  image("assets/cs_pandas_groupby_split_apply_combine_lifecycle.png", width: 78%),
-  caption: [Fig 2: The GroupBy Lifecycle — Split-Apply-Combine Pipeline, Aggregation Vectors, and Index Flattening.],
+  placement: auto,
+  image("assets/cs_pandas_groupby_split_apply_combine_lifecycle.pdf", width: 100%),
+  caption: [The GroupBy Lifecycle — Split-Apply-Combine Pipeline, Aggregation Vectors, and Index Flattening.],
 )
 
 == 1. Stage 1: The SPLIT Phase
@@ -631,22 +626,14 @@ df_large_dept = df_exp.groupby('Dept').filter(lambda grp: len(grp) > 2)
     $ "res['Blue']" = 3 + 6 + 2 = 11 $
 ]
 
-
-#pagebreak()
-
-= Master Synthesis Mindmap: Advanced Pandas & Relational Data Operations
-
 #figure(
-  image("assets/cs_pandas_advanced_operations_mindmap.png", width: 70%),
-  caption: [Fig 3: Synthesizer Mindmap — Advanced Pandas Taxonomy, GroupBy Aggregations, Relational Joins, and Pivoting Operations.],
+  placement: auto,
+  image("assets/cs_pandas_advanced_operations_mindmap.pdf", width: 100%),
+  caption: [Synthesizer Mindmap — Advanced Pandas Taxonomy, GroupBy Aggregations, Relational Joins, and Pivoting Operations.],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 8.2pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 #cheatsheet-box(title: "Advanced Pandas Syntax & Function Signatures Cheatsheet")[
   - *Sorting Operations:*
@@ -679,11 +666,6 @@ df_large_dept = df_exp.groupby('Dept').filter(lambda grp: len(grp) > 2)
   6. *Trap 6: `pd.concat` Axis 0 vs Axis 1:* `axis=0` stacks rows (vertical growth); `axis=1` stacks columns (horizontal growth). Forgetting `ignore_index=True` on `axis=0` produces repeating row indices (`0, 1, 0, 1`).
   7. *Trap 7: `dropna()` Default Behavior:* `df.dropna()` without arguments defaults to `axis=0` and `how='any'`, meaning *any* row with even a single `NaN` anywhere is completely removed!
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -789,11 +771,6 @@ What is the resulting order of the `'Salary'` column in `df_res`?],
   answer: [A],
 )
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -889,11 +866,6 @@ What is the purpose of the `fill_value=0` parameter?],
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

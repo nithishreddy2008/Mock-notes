@@ -7,8 +7,6 @@
   subtitle: "Data Structures, Creation Patterns, Core Attributes, Index Alignment, Vectorized Math & Slicing Invariants",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -57,11 +55,6 @@
   5. *Single vs Double Bracket Column Selection:* `df['Score']` returns a 1D Pandas *Series*. `df[['Score']]` returns a 2D Pandas *DataFrame* containing a single column!
   6. *Shape Tuple Formatting:* For a Series with 5 elements, `s.shape` returns strictly `(5,)` (a 1-tuple), *never* `(5, 1)`! For a DataFrame with 5 rows and 3 columns, `df.shape` returns `(5, 3)`.
 ]
-
-#pagebreak()
-
-#set text(size: 8.3pt)
-#set par(leading: 0.38em, spacing: 0.38em)
 
 = Python Data Analysis Ecosystem & Pandas Architecture
 
@@ -179,8 +172,9 @@ s_scalar = pd.Series(100, index=['A', 'B', 'C', 'D'])
 ]
 
 #figure(
-  image("assets/cs_pandas_series_dataframe_attributes_matrix.png", width: 78%),
-  caption: [Pandas Data Structures Architecture Matrix: Series vs DataFrame Dimensionality, Attributes & Slicing Invariants]
+  placement: auto,
+  image("assets/cs_pandas_series_dataframe_attributes_matrix.pdf", width: 100%),
+  caption: [Pandas Data Structures Architecture Matrix: Series vs DataFrame Dimensionality, Attributes & Slicing Invariants],
 )
 
 = Pandas Series Attributes & Vectorized Operations
@@ -312,8 +306,9 @@ df_people = pd.DataFrame(rows)
 ```
 
 #figure(
-  image("assets/cs_pandas_dataframe_creation_alignment_lifecycle.png", width: 78%),
-  caption: [Pandas Data Pipeline: Constructor Dispatch, Automatic Index Union, Vectorization & Slicing Rules]
+  placement: auto,
+  image("assets/cs_pandas_dataframe_creation_alignment_lifecycle.pdf", width: 100%),
+  caption: [Pandas Data Pipeline: Constructor Dispatch, Automatic Index Union, Vectorization & Slicing Rules],
 )
 
 = DataFrame Core Attributes & Inspection Methods
@@ -531,7 +526,6 @@ df.to_csv('output.csv', index=False)
     $ 0 + 25 = 25.0 $
 ]
 
-#pagebreak()
 
 = Comprehensive CUET Code Traces & Analytical Walkthroughs
 
@@ -597,22 +591,18 @@ Solving numerical and code-tracing problems in CUET Computer Science requires sy
     $ "res_filled['Tennis']" = 30.0, quad "res_filled['Football']" = 115.0 $
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Pandas Series & DataFrames Foundations
 
 #v(10pt)
 
 #figure(
-  image("assets/cs_pandas_foundations_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Pandas Data Structures, Constructor Alignment, Attributes & Slicing Rules]
+  placement: auto,
+  image("assets/cs_pandas_foundations_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Pandas Data Structures, Constructor Alignment, Attributes & Slicing Rules],
 )
 
-#pagebreak()
+
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Pandas Series & DataFrames Foundations")[
   - *Data Structures:*
@@ -650,9 +640,6 @@ Solving numerical and code-tracing problems in CUET Computer Science requires sy
   7. *The Size Mutability Trap:* A Series is *Size Immutable* (elements cannot be appended or dropped in-place without creating a new object). A DataFrame is *Size Mutable* (`df['New'] = val` inserts a column in-place).
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -752,7 +739,6 @@ What is the resulting output of `s['D']` and the `s.dtype`?],
   answer: [A],
 )
 
-#pagebreak()
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -851,7 +837,6 @@ What is the resulting output of `res`?],
   answer: [B],
 )
 
-#pagebreak()
 = CUET Focused Multiple Choice Questions (Part 3)
 
 #mcq(

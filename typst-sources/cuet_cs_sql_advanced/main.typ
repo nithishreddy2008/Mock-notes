@@ -52,11 +52,6 @@
   6. *UNION vs UNION ALL:* `UNION` sorts and eliminates duplicate rows; `UNION ALL` simply concatenates result sets, preserving duplicates.
 ]
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = Aggregate Functions in SQL
 
 *Aggregate Functions* (also termed *Multiple-Row* or *Group Functions*) take an entire collection of values across a column or partition as input and return a single summary value. They represent the foundation of business intelligence, reporting, and statistical analytics in relational databases:
@@ -241,8 +236,14 @@ The distinction between `WHERE` and `HAVING` is one of the most critical topics 
 )
 
 #figure(
-  image("assets/cs_sql_joins_set_operations_matrix.png", width: 78%),
-  caption: [Relational Joins & Set Operations Architecture Matrix: Inner vs Outer Joins, Natural Join Degree Rules & Set Compatibility]
+  placement: auto,
+  image("assets/cs_sql_joins_set_operations_matrix.pdf", width: 100%),
+  caption: [Relational Joins & Set Operations Architecture Matrix: Inner vs Outer Joins, Natural Join Degree Rules & Set Compatibility],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_sql_joins_set_operations_matrix_2.pdf", width: 100%),
+  caption: [Relational Joins & Set Operations Architecture Matrix: Inner vs Outer Joins, Natural Join Degree Rules & Set Compatibility (continued).],
 )
 
 == Combining WHERE, GROUP BY, and HAVING
@@ -343,8 +344,9 @@ JOIN EMPLOYEE M ON E.ManagerId = M.EmpId;
   ```
 
 #figure(
-  image("assets/cs_sql_aggregate_grouping_lifecycle.png", width: 78%),
-  caption: [SQL Aggregation & Grouping Execution Lifecycle: Row Filtering, Partitioning, and Group Filtering Stages]
+  placement: auto,
+  image("assets/cs_sql_aggregate_grouping_lifecycle.pdf", width: 100%),
+  caption: [SQL Aggregation & Grouping Execution Lifecycle: Row Filtering, Partitioning, and Group Filtering Stages],
 )
 
 = Outer Joins in SQL
@@ -579,21 +581,15 @@ A view is considered *updatable* (allowing `INSERT`, `UPDATE`, `DELETE` operatio
   - *Part 2:* Because `WITH CHECK OPTION` is declared, the database evaluates the view predicate before executing the insert. Since `Salary = 45000` violates the condition `Salary > 50000`, the insert statement is rejected with a check option violation error!
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Advanced SQL — Grouping, Joins & Set Operations
 
 #figure(
-  image("assets/cs_sql_advanced_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Aggregate Functions, Grouping Mechanics, Joins Hierarchy & Set Operations]
+  placement: auto,
+  image("assets/cs_sql_advanced_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Aggregate Functions, Grouping Mechanics, Joins Hierarchy & Set Operations],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Advanced SQL Commands & Operations")[
   - *Aggregate Functions:* `COUNT(*)`, `COUNT(col)`, `SUM(col)`, `AVG(col)`, `MIN(col)`, `MAX(col)`.
@@ -620,11 +616,6 @@ A view is considered *updatable* (allowing `INSERT`, `UPDATE`, `DELETE` operatio
   6. *The NOT IN with Subquery NULL Trap:* If a subquery used with `NOT IN` returns even a single `NULL` value, the condition `x NOT IN (..., NULL)` evaluates to `UNKNOWN` for all rows, resulting in *zero rows returned*!
   7. *The UNION ALL Duplication Trap:* `UNION ALL` does not eliminate duplicate rows between queries or within individual queries. If Query 1 returns 5 rows and Query 2 returns 5 rows, `UNION ALL` unconditionally returns exactly 10 rows.
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -719,11 +710,6 @@ A view is considered *updatable* (allowing `INSERT`, `UPDATE`, `DELETE` operatio
   answer: [A],
 )
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = CUET Focused Multiple Choice Questions (Part 2)
 
 #mcq(
@@ -817,11 +803,6 @@ A view is considered *updatable* (allowing `INSERT`, `UPDATE`, `DELETE` operatio
   ],
   answer: [B],
 )
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

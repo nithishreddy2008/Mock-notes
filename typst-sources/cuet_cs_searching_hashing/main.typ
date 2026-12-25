@@ -46,11 +46,6 @@
   *CUET UG Exam Architecture:* Unit 4 (Searching & Hashing) accounts for approximately 8% to 12% of Section B1 in the CUET UG Computer Science paper (4 to 5 MCQs). Core question archetypes include tracing binary search midpoint comparisons on sorted arrays, computing hash table slot allocations under linear probing, calculating load factors after insertions, and evaluating the worst-case complexity of separate chaining vs open addressing.
 ]
 
-#pagebreak()
-
-#set text(size: 9.0pt)
-#set par(leading: 0.35em, spacing: 0.36em)
-
 = Concept Module 1: Linear Search (Sequential Search)
 
 == 1.1 Algorithmic Mechanics & Characteristics
@@ -89,9 +84,10 @@ def linear_search(arr, target):
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_searching_hashing_comparison_matrix.png", width: 78%),
-    caption: [Figure 1: Searching & Hashing Comparison Matrix: Comprehensive analysis of preconditions, algorithmic strategies, best/worst time complexities, and memory requirements.],
-  )
+  placement: auto,
+  image("assets/cs_searching_hashing_comparison_matrix.pdf", width: 100%),
+  caption: [Searching & Hashing Comparison Matrix: Comprehensive analysis of preconditions, algorithmic strategies, best/worst time complexities, and memory requirements.],
+)
 ]
 
 == 2.2 Mathematical Complexity & Safe Midpoint Calculation
@@ -136,9 +132,10 @@ Direct addressing allocates an array index for every conceivable key. However, i
 #v(0.6em)
 #align(center)[
   #figure(
-    image("assets/cs_binary_search_collision_resolution_lifecycle.png", width: 78%),
-    caption: [Figure 2: Binary Search Halving & Hash Collision Resolution Lifecycle: Logarithmic midpoint reduction and collision handling via Separate Chaining and Linear Probing.],
-  )
+  placement: auto,
+  image("assets/cs_binary_search_collision_resolution_lifecycle.pdf", width: 100%),
+  caption: [Binary Search Halving & Hash Collision Resolution Lifecycle: Logarithmic midpoint reduction and collision handling via Separate Chaining and Linear Probing.],
+)
 ]
 
 = Concept Module 4: Collision Resolution Strategies
@@ -242,11 +239,11 @@ To defend against *Hash-DoS attacks* (where malicious web clients submit special
   Given a hash table of size $m = 7$ and hash function $h(k) = k mod 7$. Insert keys `[12, 19, 26, 33, 40]` using Open Addressing with Linear Probing. Show the final slot occupancy of the table.
   
   *Step-by-Step Insertion:*
-  1. Key `12`: $h(12) = 12 mod 7 = 5$. Slot 5 is empty &rarr; `table[5] = 12`.
-  2. Key `19`: $h(19) = 19 mod 7 = 5$. Slot 5 is occupied &rarr; probe slot $(5 + 1) mod 7 = 6$. Empty &rarr; `table[6] = 19`.
-  3. Key `26`: $h(26) = 26 mod 7 = 5$. Slot 5 occupied &rarr; probe 6 (occupied) &rarr; probe $(6 + 1) mod 7 = 0$. Empty &rarr; `table[0] = 26`.
-  4. Key `33`: $h(33) = 33 mod 7 = 5$. Probes 5, 6, 0 (all occupied) &rarr; probe 1. Empty &rarr; `table[1] = 33`.
-  5. Key `40`: $h(40) = 40 mod 7 = 5$. Probes 5, 6, 0, 1 (occupied) &rarr; probe 2. Empty &rarr; `table[2] = 40`.
+  1. Key `12`: $h(12) = 12 mod 7 = 5$. Slot 5 is empty → `table[5] = 12`.
+  2. Key `19`: $h(19) = 19 mod 7 = 5$. Slot 5 is occupied → probe slot $(5 + 1) mod 7 = 6$. Empty → `table[6] = 19`.
+  3. Key `26`: $h(26) = 26 mod 7 = 5$. Slot 5 occupied → probe 6 (occupied) → probe $(6 + 1) mod 7 = 0$. Empty → `table[0] = 26`.
+  4. Key `33`: $h(33) = 33 mod 7 = 5$. Probes 5, 6, 0 (all occupied) → probe 1. Empty → `table[1] = 33`.
+  5. Key `40`: $h(40) = 40 mod 7 = 5$. Probes 5, 6, 0, 1 (occupied) → probe 2. Empty → `table[2] = 40`.
   
   *Final Hash Table:*
   - Slot 0: `26`, Slot 1: `33`, Slot 2: `40`, Slot 3: `None`, Slot 4: `None`, Slot 5: `12`, Slot 6: `19`.
@@ -269,12 +266,12 @@ To defend against *Hash-DoS attacks* (where malicious web clients submit special
   
   *Trace:*
   1. Key `58`:
-     - $h_1(58) = 58 mod 11 = 3$. Slot 3 is empty &rarr; `table[3] = 58`.
+     - $h_1(58) = 58 mod 11 = 3$. Slot 3 is empty → `table[3] = 58`.
   2. Key `80`:
      - $h_1(80) = 80 mod 11 = 3$. Collision at slot 3!
      - Step size: $h_2(80) = 1 + (80 mod 7) = 1 + 3 = 4$.
      - First probe: $h(80, 1) = (3 + 1 dot 4) mod 11 = 7 mod 11 = 7$.
-     - Slot 7 is empty &rarr; `table[7] = 80`.
+     - Slot 7 is empty → `table[7] = 80`.
   *Comparison:* Linear probing would have probed slot 4; Double Hashing jumped directly to slot 7, completely bypassing adjacent cluster slots.
 ]
 
@@ -473,31 +470,28 @@ Developed by Fredman, Komlós, and Szemerédi (1984), Perfect Hashing achieves *
   Given a hash table of size $m = 11$, primary hash function $h(k) = k mod 11$, and quadratic probe formula:
   $ h(k, i) = (h(k) + i^2) mod 11 $
   Insert keys `[22, 33, 44]` into an initially empty table:
-  - Key `22`: $h(22) = 22 mod 11 = 0$. Slot 0 is empty &rarr; `table[0] = 22`.
+  - Key `22`: $h(22) = 22 mod 11 = 0$. Slot 0 is empty → `table[0] = 22`.
   - Key `33`: $h(33) = 33 mod 11 = 0$. Collision at slot 0!
-    - Probe $i = 1$: $(0 + 1^2) mod 11 = 1$. Slot 1 is empty &rarr; `table[1] = 33`.
+    - Probe $i = 1$: $(0 + 1^2) mod 11 = 1$. Slot 1 is empty → `table[1] = 33`.
   - Key `44`: $h(44) = 44 mod 11 = 0$. Collision at slot 0!
     - Probe $i = 1$: $(0 + 1^2) mod 11 = 1$ (Occupied by 33).
-    - Probe $i = 2$: $(0 + 2^2) mod 11 = 4$. Slot 4 is empty &rarr; `table[4] = 44`.
+    - Probe $i = 2$: $(0 + 2^2) mod 11 = 4$. Slot 4 is empty → `table[4] = 44`.
   *Final Slots:* Slot 0: `22`, Slot 1: `33`, Slot 4: `44`. Notice that slot 2 and slot 3 were skipped, preventing contiguous primary clustering.
 ]
 
-#pagebreak()
 = Master Mindmap: Searching & Hashing
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/cs_searching_hashing_mindmap.png", width: 70%),
-    caption: [Figure 3: Master Synthesis Mindmap: Structural framework of Unit 4 Searching & Hashing Techniques.],
-  )
+  placement: auto,
+  image("assets/cs_searching_hashing_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 4 Searching & Hashing Techniques.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Searching & Hashing Revision Cheatsheet")[
   - *Linear Search:* Operates on unsorted or sorted data; sequentially checks every index; Best: $O(1)$, Worst: $O(N)$, Average: $O(N)$.
@@ -524,11 +518,8 @@ Developed by Fredman, Komlós, and Szemerédi (1984), Perfect Hashing achieves *
   7. *Hash Collision Worst-Case Complexity Trap:* Assuming hash tables guarantee $O(1)$ search time. In the worst case (where all $N$ keys collide), both Chaining and Linear Probing degrade to $O(N)$ linear time!
 ]
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -598,9 +589,9 @@ Developed by Fredman, Komlós, and Szemerédi (1984), Perfect Hashing achieves *
   4,
   [
     Tracing insertions:
-    1. Key `42`: $h(42) = 42 mod 10 = 2$. Slot 2 is empty &rarr; stored in Slot 2.
-    2. Key `52`: $h(52) = 52 mod 10 = 2$. Collision at slot 2! Probe $(2 + 1) mod 7 = 3$. Empty &rarr; stored in Slot 3.
-    3. Key `62`: $h(62) = 62 mod 10 = 2$. Collision at 2 (occupied) &rarr; probe 3 (occupied) &rarr; probe $(3 + 1) mod 10 = 4$. Empty &rarr; stored in Slot 4.
+    1. Key `42`: $h(42) = 42 mod 10 = 2$. Slot 2 is empty → stored in Slot 2.
+    2. Key `52`: $h(52) = 52 mod 10 = 2$. Collision at slot 2! Probe $(2 + 1) mod 7 = 3$. Empty → stored in Slot 3.
+    3. Key `62`: $h(62) = 62 mod 10 = 2$. Collision at 2 (occupied) → probe 3 (occupied) → probe $(3 + 1) mod 10 = 4$. Empty → stored in Slot 4.
   ],
   answer: [D],
 )
@@ -623,11 +614,8 @@ Developed by Fredman, Komlós, and Szemerédi (1984), Perfect Hashing achieves *
   answer: [A],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 2)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   6,
@@ -719,11 +707,8 @@ Developed by Fredman, Komlós, and Szemerédi (1984), Perfect Hashing achieves *
   answer: [B],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 3)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   11,

@@ -7,8 +7,6 @@
   subtitle: "Malware Taxonomy, Attack Vectors, Firewalls, Cryptography, Digital Certificates & Cyber Law Frameworks",
 )
 
-#set text(size: 8pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Syllabus Alignment
 
@@ -58,11 +56,6 @@
   6. *IT Act 2000 Provisions:* Grants legal validity to electronic documents and digital signatures. Section 66 penalizes computer-related offenses and hacking with imprisonment up to 3 years and fines up to ₹5 lakh.
 ]
 
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 = Cyber Security Fundamentals & The CIA Triad
 
 *Cyber Security* comprises the technologies, processes, and defensive controls designed to protect computer systems, communication networks, digital devices, and sensitive data from malicious attacks, unauthorized access, electronic espionage, and service disruption.
@@ -108,8 +101,9 @@ A *Trojan Horse* is malicious software concealed within an apparently useful, at
 - *Adware:* Software that aggressively generates unwanted, intrusive pop-up advertisements, banner overlays, or alters browser homepage and search engine defaults without user consent.
 
 #figure(
-  image("assets/cs_cyber_threats_defense_matrix.png", width: 78%),
-  caption: [Cyber Threats & Defense Taxonomy Matrix: Propagation Vectors, User Action Requirements & Defensive Countermeasures]
+  placement: auto,
+  image("assets/cs_cyber_threats_defense_matrix.pdf", width: 100%),
+  caption: [Cyber Threats & Defense Taxonomy Matrix: Propagation Vectors, User Action Requirements & Defensive Countermeasures],
 )
 
 = Cyber Attack Vectors & Exploitation Techniques
@@ -197,8 +191,9 @@ A *Cryptographic Hash Function* ($H$) is a one-way mathematical algorithm that t
 ]
 
 #figure(
-  image("assets/cs_pki_digital_signature_lifecycle.png", width: 78%),
-  caption: [Public Key Infrastructure (PKI) & Digital Signature Lifecycle: Hash Generation, Signing, Transit & Verification]
+  placement: auto,
+  image("assets/cs_pki_digital_signature_lifecycle.pdf", width: 100%),
+  caption: [Public Key Infrastructure (PKI) & Digital Signature Lifecycle: Hash Generation, Signing, Transit & Verification],
 )
 
 = Public Key Infrastructure (PKI) & Digital Signatures
@@ -392,23 +387,17 @@ Intellectual Property refers to creations of the human mind: inventions, literar
   - *Black Hat Hackers (Crackers):* Criminal actors who illegally penetrate networks without authorization to steal sensitive data, deploy ransomware, or vandalize infrastructure.
   - *Grey Hat Hackers:* Individuals who breach systems without authorization, but without malicious intent, often demanding a bounty or publicly disclosing the flaw.
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Network Security, Cyber Threats & Defenses
 
 #v(10pt)
 
 #figure(
-  image("assets/cs_network_security_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Malware Taxonomy, Attack Vectors, PKI Cryptography, Firewalls & Cyber Law]
+  placement: auto,
+  image("assets/cs_network_security_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Malware Taxonomy, Attack Vectors, PKI Cryptography, Firewalls & Cyber Law],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Network Security, Cyber Threats & Defenses")[
   - *The CIA Triad:* Confidentiality (encryption, privacy), Integrity (hashing, unaltered data), Availability (uninterrupted access). Extended: Authenticity & Non-Repudiation (Digital Signatures).
@@ -453,11 +442,6 @@ Intellectual Property refers to creations of the human mind: inventions, literar
   6. *The Symmetric vs Asymmetric Key Count Trap:* For $n$ mutual users, Symmetric encryption requires $frac(n(n - 1), 2)$ secret keys. Asymmetric encryption requires strictly $2n$ total keys (each user has 1 public and 1 private key).
   7. *The Software Copyright vs Patent Trap:* Computer software source code and programs are legally protected under *Copyright law* (as literary works), while hardware inventions and novel algorithmic processes are protected under *Patents*.
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
@@ -551,7 +535,6 @@ Intellectual Property refers to creations of the human mind: inventions, literar
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
@@ -647,7 +630,6 @@ Intellectual Property refers to creations of the human mind: inventions, literar
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 

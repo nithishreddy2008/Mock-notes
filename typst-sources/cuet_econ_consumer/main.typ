@@ -7,7 +7,7 @@
   subtitle: "Central Problems, PPC, Cardinal Utility, Indifference Curve Analysis, Demand & Price Elasticity",
 )
 
-= Syllabus & Exam Weightage
+= Syllabus & Exam Marks Share
 
 In the NTA CUET (UG) Economics examination, *Introduction to Microeconomics and the Theory of Consumer Behaviour* constitutes the cornerstone of the Microeconomics domain (Units 1 & 2). Typically contributing *6 to 8 questions* (30 to 40 marks out of 200), this foundational module evaluates a candidate's mastery over resource allocation trade-offs, axiomatic utility maximization models, disequilibrium adjustment protocols, and elasticity measurement techniques.
 
@@ -27,10 +27,7 @@ In the NTA CUET (UG) Economics examination, *Introduction to Microeconomics and 
   CUET test designers frequently construct questions around *disequilibrium adjustment mechanisms*. When $M U_x / P_x > M U_y / P_y$ or $M R S_(x y) > P_x / P_y$, always trace the behavioral reaction: the consumer *increases consumption of Good X*, which causes its marginal utility to fall via the Law of Diminishing Marginal Utility, steadily driving the ratios back into equality.
 ]
 
----
 
-#set text(size: 10.2pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = 1. Introduction to Microeconomics & The Economic Problem
 
@@ -69,7 +66,6 @@ Because human wants are virtually limitless while productive resources (Land, La
    - *Personal Distribution:* Distribution of income across individual households.
    - *Functional Distribution:* Distribution of total product among the factors of production as wages (labor), rent (land), interest (capital), and profit (entrepreneurship).
 
----
 
 = 2. The Production Possibility Curve (PPC / PPF)
 
@@ -118,7 +114,6 @@ The *Production Possibility Curve (PPC)*, also known as the *Production Possibil
 - *Leftward Shift of PPC:* Caused by destruction of productive capital (wars, natural disasters, epidemics) or depletion of natural resources.
 - *Rotational Pivot of PPC:* Caused by technological advancement or resource growth *restricted exclusively to one commodity* (e.g., green revolution improving wheat productivity while cloth technology remains unchanged).
 
----
 
 = 3. The Cardinal Utility Approach (Marshallian Analysis)
 
@@ -144,8 +139,14 @@ The *Cardinal Utility Approach*, formulated by Alfred Marshall, posits that cons
 )
 
 #figure(
-  image("assets/econ_consumer_utility_indifference.png", width: 78%),
-  caption: [Figure 1: Cardinal Utility vs Ordinal Indifference Curve Analysis, Equi-Marginal Rule, and Tangency Equilibrium],
+  placement: auto,
+  image("assets/econ_consumer_utility_indifference.pdf", width: 100%),
+  caption: [Cardinal Utility vs Ordinal Indifference Curve Analysis, Equi-Marginal Rule, and Tangency Equilibrium],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_consumer_utility_indifference_2.pdf", width: 100%),
+  caption: [Cardinal Utility vs Ordinal Indifference Curve Analysis, Equi-Marginal Rule, and Tangency Equilibrium (continued).],
 )
 
 == The Law of Diminishing Marginal Utility (Gossen's First Law)
@@ -187,7 +188,6 @@ When a consumer spends a fixed budget $M$ on two commodities $X$ and $Y$ with pr
 *Disequilibrium Adjustment Engine:*
 - *If $M U_x / P_x > M U_y / P_y$:* The consumer receives higher utility per rupee from Good X than from Good Y. The rational consumer reallocates budget by purchasing *more of Good X and less of Good Y*. As $X$ increases, $M U_x$ decreases; as $Y$ decreases, $M U_y$ increases. This reallocation proceeds until parity $M U_x / P_x = M U_y / P_y$ is restored.
 
----
 
 = 4. The Ordinal Utility Approach (Indifference Curve Analysis)
 
@@ -212,12 +212,11 @@ The *Marginal Rate of Substitution of Good X for Good Y ($M R S_(x y)$)* measure
 
 1. *Indifference Curves Slope Downward from Left to Right:* To maintain a constant level of satisfaction, an increase in the consumption of Good X must be accompanied by a reduction in Good Y (monotonic preferences). A horizontal, vertical, or upward-sloping curve would violate equal satisfaction.
 2. *Indifference Curves are Strictly Convex to the Origin:* This geometric curvature is a direct mathematical consequence of the *Law of Diminishing Marginal Rate of Substitution ($M R S_(x y)$)*.
-3. *Higher Indifference Curves Represent Higher Levels of Satisfaction:* By the assumption of *monotonic preferences*, a rational consumer always strictly prefers a bundle with more of at least one good and no less of the other. Higher curves contain bundles strictly superior to those on lower curves.
+3. *Higher Indifference Curves Represent Higher Levels of Satisfaction:* By the assumption of *monotonic preferences*, a rational consumer always strictly favours a bundle with more of at least one good and no less of the other. Higher curves contain bundles strictly superior to those on lower curves.
 4. *Two Indifference Curves Can Never Intersect:* If two curves $I C_1$ and $I C_2$ intersect at point $A$, and point $B$ lies on $I C_1$ while point $C$ lies on $I C_2$:
    $ A tilde B quad "and" quad A tilde C quad ==> quad B tilde C quad "(by transitivity)" $
    However, visually point $C$ contains strictly more goods than $B$, making indifference impossible. Hence, intersection violates the fundamental axiom of transitivity!
 
----
 
 = 5. The Budget Line & Consumer Equilibrium
 
@@ -265,7 +264,6 @@ A consumer attains optimal satisfaction at the point where the highest attainabl
 - *If $M R S_(x y) > P_x / P_y$:* The consumer's subjective willingness to pay for an additional unit of $X$ exceeds the market price ratio. The consumer consumes more $X$ and less $Y$. Moving downward along the IC, $M R S_(x y)$ diminishes until $M R S_(x y) = P_x / P_y$.
 - *If $M R S_(x y) < P_x / P_y$:* The market price ratio exceeds the consumer's subjective valuation. The consumer reduces consumption of $X$ and buys more $Y$. Moving upward along the IC, $M R S_(x y)$ increases until equality is restored.
 
----
 
 = 6. Theory of Demand
 
@@ -305,11 +303,16 @@ A consumer attains optimal satisfaction at the point where the highest attainabl
 )
 
 #figure(
-  image("assets/econ_demand_elasticity_engine.png", width: 78%),
-  caption: [Figure 2: Demand Theory, Determinants, Movement vs Shift, and the Three Measurement Protocols for Elasticity],
+  placement: auto,
+  image("assets/econ_demand_elasticity_engine.pdf", width: 100%),
+  caption: [Demand Theory, Determinants, Movement vs Shift, and the Three Measurement Protocols for Elasticity],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_demand_elasticity_engine_2.pdf", width: 100%),
+  caption: [Demand Theory, Determinants, Movement vs Shift, and the Three Measurement Protocols for Elasticity (continued).],
 )
 
----
 
 = 7. Price Elasticity of Demand ($e_d$)
 
@@ -354,22 +357,12 @@ Measures elasticity by observing how Total Expenditure ($T E = P times Q$) behav
   - *Inelastic ($e_d < 1$):* Price and Total Outlay move in the *SAME direction* ($P arrow.t ==> T E arrow.t$ or $P arrow.b ==> T E arrow.b$).
 ]
 
-#pagebreak()
-
-= 8. Conceptual Synthesis & Mindmap
 
 #figure(
-  image("assets/econ_consumer_mindmap.png", width: 70%),
-  caption: [Figure 3: Microeconomics Master Synthesis Mindmap covering PPC, Cardinal Utility, Indifference Analysis, and Demand Elasticity],
+  placement: auto,
+  { image("assets/econ_consumer_mindmap.pdf", width: 100%); v(46pt) },
+  caption: [Microeconomics Master Synthesis Mindmap covering PPC, Cardinal Utility, Indifference Analysis, and Demand Elasticity],
 )
-
-#v(1fr)
-
-
-#pagebreak()
-
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 = 9. High-Yield Formula Cheatsheet & Diagnostic Traps
 
@@ -405,11 +398,6 @@ Measures elasticity by observing how Total Expenditure ($T E = P times Q$) behav
   6. *Convexity Condition Omission:* Stating only $M R S_(x y) = P_x / P_y$ for consumer equilibrium. If the IC is concave at the tangency point, it represents a point of *minimum satisfaction*, not maximum! The second-order convexity condition is mandatory.
   7. *Substitute Price Inversion:* If price of tea rises, demand for coffee *increases* (shifts rightward). If price of petrol rises, demand for cars *decreases* (shifts leftward).
 ]
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -456,7 +444,6 @@ When price and total expenditure move in *opposite directions* (Price falls whil
 ))
 #solution(5, [Complementary goods must be consumed together in fixed proportions. Having more of left shoes without extra right shoes yields zero additional utility. The consumer can neither substitute left shoes for right shoes nor vice versa ($M R S$ is infinite along the vertical arm and zero along the horizontal arm). This creates an *L-shaped (right-angled)* indifference curve with the corner point representing the fixed consumption ratio.], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -516,11 +503,6 @@ Since the equation is mathematically identical, the budget line *remains complet
 #solution(10, [Marginal Utility is the mathematical first derivative of Total Utility with respect to quantity ($M U = d(T U) / d Q$).
 By calculus, a continuous function achieves its local maximum when its first derivative equals zero ($d(T U) / d Q = 0$).
 Therefore, when $T U$ reaches its peak (*Point of Satiety*), $M U$ is *strictly equal to zero*. Any consumption beyond this point results in negative $M U$ and falling $T U$.], answer: [B])
-
-#pagebreak()
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

@@ -46,11 +46,6 @@
   *CUET Examination Directives:* Direct numerical questions regularly ask for the Degree and Cardinality of a Cartesian Product ($R times S$) or Natural Join ($R bowtie S$). Conceptual questions heavily test Foreign Key constraints (whether FK can be NULL), Candidate Key vs Alternate Key definitions, and the difference between Selection ($sigma$ horizontal slice) and Projection ($pi$ vertical slice with duplicate elimination).
 ]
 
-#pagebreak()
-
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
-
 = Database Concepts & DBMS Architecture
 
 Before modern database management systems, data was stored in decentralized operating system files managed by distinct application programs. This *Traditional File Processing System* suffered from critical structural vulnerabilities that led directly to the development of modern Database Management Systems (DBMS):
@@ -141,12 +136,17 @@ A tuple $t in R$ is an ordered list of $n$ atomic values: $t = (v_1, v_2, dots, 
 3. *Unordered Attributes:* The physical order of columns is completely irrelevant to the relational schema.
 4. *Atomic Values (First Normal Form - 1NF):* Every attribute value in every tuple must be strictly atomic (indivisible). Multi-valued sets or composite arrays within a single attribute cell are prohibited in relational theory.
 
-= Relational Data Model & Keys Architecture
-
 #figure(
-  image("assets/cs_database_concepts_relational_model_matrix.png", width: 78%),
-  caption: [Relational Architecture Matrix: File System vs DBMS, Model Terminology, and Keys Hierarchy]
+  placement: auto,
+  image("assets/cs_database_concepts_relational_model_matrix.pdf", width: 100%),
+  caption: [Relational Architecture Matrix: File System vs DBMS, Model Terminology, and Keys Hierarchy],
 )
+#figure(
+  placement: auto,
+  image("assets/cs_database_concepts_relational_model_matrix_2.pdf", width: 100%),
+  caption: [Relational Architecture Matrix: File System vs DBMS, Model Terminology, and Keys Hierarchy (continued).],
+)
+
 
 == The Relational Keys Hierarchy
 Keys are attribute combinations that enforce tuple uniqueness and model relationships across entities:
@@ -287,12 +287,12 @@ Allows renaming a relation or its attributes without altering its data or cardin
     - Result has Degree $= 2$ and Cardinality $= 3$ (strictly $< 4$ due to duplicate removal).
 ]
 
-= Relational Algebra Operators Lifecycle
-
 #figure(
-  image("assets/cs_relational_algebra_operators_lifecycle.png", width: 78%),
-  caption: [Relational Algebra Operator Invariants: Unary Filtering, Set Preconditions, and Join Lifecycles]
+  placement: auto,
+  image("assets/cs_relational_algebra_operators_lifecycle.pdf", width: 100%),
+  caption: [Relational Algebra Operator Invariants: Unary Filtering, Set Preconditions, and Join Lifecycles],
 )
+
 
 == Union Compatibility (Type Compatibility)
 Before binary set operators (Union, Intersection, Set Difference) can be applied between two relations $R$ and $S$, they must satisfy the strict condition of *Union Compatibility*:
@@ -487,21 +487,15 @@ Relational DBMS query optimizers transform user queries into mathematically equi
   *Solution:* Plan 1 computes the entire join $R bowtie S$ first (generating thousands of tuples) before filtering. Plan 2 pushes selection down, filtering $R$ to 5 tuples *before* joining with $S$. Pushing selections down reduces intermediate join memory and I/O by orders of magnitude, serving as the core heuristic in relational optimizers.
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Database Concepts & Relational Algebra
 
 #figure(
-  image("assets/cs_database_concepts_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Database Concepts, Relational Data Model, Keys & Relational Algebra]
+  placement: auto,
+  image("assets/cs_database_concepts_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Database Concepts, Relational Data Model, Keys & Relational Algebra],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Database Concepts & Relational Algebra")[
   - *File System Drawbacks:* Redundancy, Inconsistency, Concurrent access conflicts, Data isolation, Lack of Atomicity.
@@ -530,12 +524,9 @@ Relational DBMS query optimizers transform user queries into mathematically equi
   7. *Set Difference Non-Commutativity:* Writing $R - S = S - R$. Set difference is *non-commutative*! $R - S$ contains tuples in $R$ not in $S$, whereas $S - R$ contains tuples in $S$ not in $R$.
 ]
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 #mcq(
   1,
@@ -630,12 +621,9 @@ Relational DBMS query optimizers transform user queries into mathematically equi
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 #mcq(
   6,
@@ -731,12 +719,9 @@ Relational DBMS query optimizers transform user queries into mathematically equi
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 
-#set text(size: 8.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 #mcq(
   11,

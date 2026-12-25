@@ -90,9 +90,9 @@ All monetary inflows into the government's Consolidated Fund of India bifurcate 
   #v(2pt)
   *Test 2 (Asset Test): Does the receipt cause a REDUCTION in the existing assets of the government?*
   #v(4pt)
-  • If the answer to *EITHER* Test 1 OR Test 2 is *YES* $==>$ *CAPITAL RECEIPT*.
+  - If the answer to *EITHER* Test 1 OR Test 2 is *YES* $==>$ *CAPITAL RECEIPT*.
   #v(2pt)
-  • If the answer to *BOTH* Test 1 AND Test 2 is *NO* $==>$ *REVENUE RECEIPT*.
+  - If the answer to *BOTH* Test 1 AND Test 2 is *NO* $==>$ *REVENUE RECEIPT*.
 ]
 
 == 1. Revenue Receipts
@@ -175,9 +175,9 @@ All public expenditures executed by the government divide into *Revenue Expendit
   #v(2pt)
   *Test 2 (Liability Test): Does the expenditure cause a REDUCTION in the existing liabilities of the government?*
   #v(4pt)
-  • If the answer to *EITHER* Test 1 OR Test 2 is *YES* $==>$ *CAPITAL EXPENDITURE*.
+  - If the answer to *EITHER* Test 1 OR Test 2 is *YES* $==>$ *CAPITAL EXPENDITURE*.
   #v(2pt)
-  • If the answer to *BOTH* Test 1 AND Test 2 is *NO* $==>$ *REVENUE EXPENDITURE*.
+  - If the answer to *BOTH* Test 1 AND Test 2 is *NO* $==>$ *REVENUE EXPENDITURE*.
 ]
 
 == 1. Revenue Expenditure
@@ -201,12 +201,17 @@ Capital expenditure represents long-term investments that *either create physica
 - *Plan vs Non-Plan Expenditure:* Formulated during the Five-Year Plan era. *Plan expenditure* related to schemes outlined in the Five-Year Plan; *Non-Plan expenditure* covered routine administration, defense, and debt servicing. *This distinction was officially abolished starting with the Union Budget 2017-18*, replacing it with the standard *Revenue vs Capital expenditure* bifurcation.
 - *Developmental vs Non-Developmental Expenditure:* *Developmental expenditure* directly promotes economic and social growth (agriculture, transport, education, industry); *Non-developmental expenditure* covers essential sovereign state machinery (internal defense, police, justice administration, tax collection).
 
-= Figure 1: Complete Government Budget Architecture
-
 #figure(
-  image("assets/econ_budget_complete_structure.png", width: 100%),
-  caption: [Figure 1: Government Budget Architecture. Illustrating the complete classification of Receipts (Revenue vs Capital) and Expenditure (Revenue vs Capital) governed by the Twin Diagnostic Tests (Liability and Asset impacts).],
+  placement: auto,
+  image("assets/econ_budget_complete_structure.pdf", width: 100%),
+  caption: [Government Budget Architecture. Illustrating the complete classification of Receipts (Revenue vs Capital) and Expenditure (Revenue vs Capital) governed by the Twin Diagnostic Tests (Liability and Asset impacts).],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_budget_complete_structure_2.pdf", width: 100%),
+  caption: [Government Budget Architecture (continued).],
+)
+
 
 = Budgetary Balances & The Three Measures of Government Deficit
 
@@ -298,12 +303,17 @@ $ R D = R E - R R = 1900 - 1500 = ₹400  " crore" $
 $ P D = F D - "Interest Payments" = 1000 - 400 = ₹600  " crore" $.
 ]
 
-= Figure 2: The Three Government Deficits Mechanics
-
 #figure(
-  image("assets/econ_budget_three_deficits_mechanics.png", width: 100%),
-  caption: [Figure 2: The Three Government Deficits. Contrasting Revenue Deficit (dissaving shortfall), Fiscal Deficit (total gross borrowing requirement), and Primary Deficit (current-year overspending excluding interest).],
+  placement: auto,
+  image("assets/econ_budget_three_deficits_mechanics.pdf", width: 100%),
+  caption: [The Three Government Deficits. Contrasting Revenue Deficit (dissaving shortfall), Fiscal Deficit (total gross borrowing requirement), and Primary Deficit (current-year overspending excluding interest).],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_budget_three_deficits_mechanics_2.pdf", width: 100%),
+  caption: [The Three Government Deficits (continued).],
+)
+
 
 = The Fiscal Responsibility and Budget Management (FRBM) Act, 2003
 
@@ -314,12 +324,12 @@ To legally discipline chronic deficits, the Indian Parliament enacted the *FRBM 
   - Recommended maintaining a *Fiscal Deficit target of 3.0% of GDP*.
   - Introduced statutory *Escape Clauses* allowing temporary deviations (up to 0.5% of GDP) during national emergencies, war, agricultural collapse, and structural reforms.
 
-= Figure 3: Master Budget Synthesis Mindmap
-
 #figure(
-  image("assets/econ_budget_synthesis_mindmap.png", width: 100%),
-  caption: [Figure 3: Master Synthesis Mindmap. Unifying the 4 pillars: Constitutional Basis & 6 Objectives, Revenue Budget (Receipts & Exp), Capital Budget (Receipts & Exp), and Deficits (RD, FD, PD) with FRBM Guidelines.],
+  placement: auto,
+  image("assets/econ_budget_synthesis_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap. Unifying the 4 pillars: Constitutional Basis & 6 Objectives, Revenue Budget (Receipts & Exp), Capital Budget (Receipts & Exp), and Deficits (RD, FD, PD) with FRBM Guidelines.],
 )
+
 
 = Key Formulas & The Seven Fatal CUET Exam Traps
 
@@ -348,11 +358,7 @@ To legally discipline chronic deficits, the Indian Parliament enacted the *FRBM 
   7. *Zero Primary Deficit Meaning Trap:* $P D = 0$ does *not* mean the government is not borrowing. It means the government is *borrowing an amount equal to its interest liabilities on past loans*.
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -396,11 +402,7 @@ To legally discipline chronic deficits, the Indian Parliament enacted the *FRBM 
 ))
 #solution(5, [A direct tax (e.g., personal income tax) has its legal impact and ultimate monetary incidence on the exact same person; the burden cannot be shifted. An indirect tax (e.g., GST) is legally paid by the producer/seller but the ultimate monetary burden is shifted onto the final consumer via retail prices.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -450,11 +452,7 @@ The government's current-year fiscal decisions account for ₹50,000 crore of fr
 ))
 #solution(10, [Since $P D = F D - "Interest Payments"$, when $P D = 0$, it follows that $F D = "Interest Payments"$. This implies that the government's entire borrowing during the year is dedicated strictly to servicing the interest liabilities on past accumulated debts, with zero fresh borrowing for current non-interest expenses.], answer: "D")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

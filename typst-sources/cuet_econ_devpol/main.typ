@@ -7,7 +7,6 @@
   subtitle: "Official Syllabus · Course III: Indian Economic Development · Class 12 · CUET UG 2027 Cycle Notes",
 )
 
-#set text(size: 8.5pt)
 = Syllabus Alignment & Exam Blueprint
 
 #table(
@@ -48,12 +47,8 @@
   4. *1991 NEP Reforms:* The 5-6 industries retaining licensing, Maharatna/Navratna status, and WTO founding (1 Jan 1995).
 ]
 
-#pagebreak()
 
----
 
-#set text(size: 9.6pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 = Indian Economy on the Eve of Independence (1947)
 
 When India attained independence on 15 August 1947, the new nation inherited an economy that had endured two centuries of systematic colonial exploitation under British rule. The sole objective of British colonial economic policy was to reduce India to a mere supplier of raw materials to feed Britain's rapidly expanding industrial base and a captive market for British manufactured consumer goods.
@@ -108,7 +103,6 @@ Basic infrastructure—railways, ports, water transport, posts, and telegraphs�
 - *Railways (Introduced in 1850):* The first passenger train ran from *Bombay to Thane in 1853*. Railways broke geographical and cultural barriers and enabled commercial integration. However, railways also facilitated the rapid extraction and export of agricultural produce to ports, accelerating the destruction of self-sufficient village economies.
 - *Telegraph & Postal System:* The electric telegraph was introduced to maintain law, order, and military command, while postal services remained basic and inadequate.
 
----
 
 = Planning Architecture & The Four Common Goals (1950–1990)
 
@@ -151,7 +145,6 @@ While individual five-year plans emphasized specific priorities (e.g., agricultu
   Growth alone does not guarantee development. An economy can record rapid GDP growth while the vast majority of its population remains impoverished. Therefore, Indian planners explicitly coupled *Growth with Equity* ("Growth with Social Justice") as the ultimate benchmark of plan success.
 ]
 
----
 
 = Sectoral Policies (1950–1990): Agriculture, Industry & Trade
 
@@ -178,14 +171,18 @@ By the mid-1960s, consecutive droughts and dependence on food imports under the 
 - *Buffer Stocks:* The Food Corporation of India (FCI) procured marketed surplus at Minimum Support Prices (MSP) to build massive national buffer stocks, ending India's chronic food deficits and achieving national food security.
 - *Debate Over Agricultural Subsidies:* Economists debate the role of fertilizer and power subsidies: proponents argue subsidies are essential to protect resource-poor small farmers from high input costs, while critics argue subsidies disproportionately enrich fertilizer corporations and wealthy farmers while ballooning the government's fiscal deficit.
 
----
 
 #figure(
-  image("assets/econ_devpol_eve_and_planning_1950_90.png", width: 75%),
-  caption: [Figure 1: Colonial Inheritance & Planning Framework (1947–1990) — Eve of Independence stagnation, the Four Planning Goals, Land Reforms & Green Revolution, and IPR 1956 industrial strategy.],
+  placement: auto,
+  image("assets/econ_devpol_eve_and_planning_1950_90.pdf", width: 100%),
+  caption: [Colonial Inheritance & Planning Framework (1947–1990) — Eve of Independence stagnation, the Four Planning Goals, Land Reforms & Green Revolution, and IPR 1956 industrial strategy.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_devpol_eve_and_planning_1950_90_2.pdf", width: 100%),
+  caption: [Colonial Inheritance & Planning Framework (1947–1990) — Eve of Independence stagnation, the Four Planning Goals, Land Reforms & Green Revolution, and IPR 1956 industrial strategy (continued).],
 )
 
----
 
 == 2. Industry: Industrial Policy Resolution 1956 & Small-Scale Industries
 
@@ -238,7 +235,6 @@ During the first seven Five Year Plans (1950–1990), India's foreign trade poli
   - Monopolistic market structures deprived Indian consumers of choice and access to modern technologies.
   - Neglect of export promotion resulted in persistent foreign exchange shortages.
 
----
 
 = The 1991 Economic Crisis & Background to NEP
 
@@ -256,7 +252,6 @@ By early 1991, India's inward-looking, debt-fueled state capitalist model encoun
 - *IMF-World Bank Bailout:* The Indian government approached the International Monetary Fund (IMF) and the World Bank, negotiating a *USD 7 billion emergency structural adjustment loan*.
 - *Conditionality:* The bailout loan was contingent upon India fundamentally dismantling state controls, opening its economy to foreign trade and investment, and undertaking deep structural market reforms.
 
----
 
 = The New Economic Policy (NEP) — The Three LPG Pillars
 
@@ -266,14 +261,18 @@ In *July 1991*, the new government led by Prime Minister P.V. Narasimha Rao, wit
 1. *Stabilisation Measures (Short-Term):* Immediate macroeconomic measures designed to contain runaway inflation, correct the acute balance of payments deficit, and restore foreign exchange reserves.
 2. *Structural Reform Measures (Long-Term):* Deep, market-oriented reforms designed to eliminate bureaucratic rigidities, promote competitive private enterprise, and enhance the global competitiveness of the Indian economy.
 
----
 
 #figure(
-  image("assets/econ_devpol_1991_lpg_reforms.png", width: 75%),
-  caption: [Figure 2: The 1991 Economic Reforms (NEP) — Crisis triggers, the Three LPG Pillars (Liberalisation, Privatisation, Globalisation), WTO accession, and post-1991 structural evaluation.],
+  placement: auto,
+  image("assets/econ_devpol_1991_lpg_reforms.pdf", width: 100%),
+  caption: [The 1991 Economic Reforms (NEP) — Crisis triggers, the Three LPG Pillars (Liberalisation, Privatisation, Globalisation), WTO accession, and post-1991 structural evaluation.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_devpol_1991_lpg_reforms_2.pdf", width: 100%),
+  caption: [The 1991 Economic Reforms (NEP) — Crisis triggers, the Three LPG Pillars (Liberalisation, Privatisation, Globalisation), WTO accession, and post-1991 structural evaluation (continued).],
 )
 
----
 
 == 1. Pillar 1: Liberalisation (Freeing the Market)
 Liberalisation aimed at putting an end to discretionary government restrictions, licenses, and permits across multiple key economic sectors:
@@ -307,7 +306,6 @@ The financial sector (commercial banks, investment banks, stock exchanges, and n
 - *Dismantling of Quantitative Import Restrictions (Quotas):* All quantitative restrictions and import quotas on manufactured consumer goods and agricultural products were completely abolished by *April 2001*.
 - *Tariff Reduction:* Peak import tariff rates were slashed from over 300% in 1991 to below 15–20%, making raw materials and machinery globally competitive.
 
----
 
 == 2. Pillar 2: Privatisation (Transfer of Ownership & Control)
 Privatisation involves shedding government ownership and managerial control of Public Sector Enterprises (PSEs) in favour of private enterprise:
@@ -321,7 +319,6 @@ Privatisation involves shedding government ownership and managerial control of P
 To improve the operational efficiency and global competitiveness of high-performing public sector enterprises, the government conferred special autonomous status:
 - *Navratnas & Maharatnas:* Highly profitable central public sector enterprises (e.g., ONGC, IOCL, BHEL, SAIL, NTPC, Coal India) were granted extensive financial and managerial autonomy. Their boards were empowered to make major capital investment decisions (up to ₹5,000 crore for Maharatnas) without seeking bureaucratic ministry approvals.
 
----
 
 == 3. Pillar 3: Globalisation & The WTO
 
@@ -341,7 +338,6 @@ One of the most profound outcomes of globalisation for India was the explosion o
 - *Mandate:* To establish a rule-based multilateral trading system, reduce tariff and non-tariff barriers, eliminate discriminatory trade practices, and cover trade in services (*GATS*) and intellectual property rights (*TRIPS*).
 - *India as a Founding Member:* India is a founding member of both GATT and the WTO. While WTO membership provided India access to global export markets, India has consistently defended the interests of developing countries regarding agricultural food security, public stockholding programs, and access to affordable generic medicines.
 
----
 
 = Critical Appraisal of Economic Reforms & Modern Policy Evolution
 
@@ -364,7 +360,6 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
 - *Disinvestment Underpricing:* Critics argue that prime public assets were undervalued and sold at distressed prices to private corporate buyers simply to plug annual government budget deficits.
 - *Widening Economic Inequalities:* Wealth and income concentration increased dramatically, with the fruits of growth heavily skewed towards urban corporate elites and skilled technical professionals, widening the rural-urban divide.
 
----
 
 == 3. Modern Policy Milestones: Demonetisation, GST & NITI Aayog
 
@@ -395,12 +390,11 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
   ],
 )
 
----
 
-#pagebreak()
 #figure(
-  image("assets/econ_devpol_synthesis_mindmap.png", width: 78%),
-  caption: [Figure 3: Indian Economic Development (1947–Present) Master Synthesis Mindmap — Colonial baseline, 1950–1990 planning and sectoral strategies, 1991 LPG transformation, and modern structural milestones.],
+  placement: auto,
+  image("assets/econ_devpol_synthesis_mindmap.pdf", width: 100%),
+  caption: [Indian Economic Development (1947–Present) Master Synthesis Mindmap — Colonial baseline, 1950–1990 planning and sectoral strategies, 1991 LPG transformation, and modern structural milestones.],
 )
 
 #v(2pt)
@@ -412,11 +406,7 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
   - *Contemporary Reforms:* Replacement of the Planning Commission by NITI Aayog (2015), GST implementation (2017), and Demonetisation (2016).
 ]
 
----
 
-#pagebreak()
-#set text(size: 6.5pt)
-#set par(leading: 0.32em, spacing: 0.34em)
 = Chronological Timeline & 7 Lethal CUET Traps
 
 #cheatsheet-box(title: "Chronological Milestones of Indian Economic Development")[
@@ -456,11 +446,7 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
   )
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -504,11 +490,7 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
 ))
 #solution(5, [In 1955, the Planning Commission constituted the Village and Small-Scale Industries Committee, famously known as the Karve Committee, which advocated protecting and reserving goods for small-scale industries due to their high labour-intensity and capital-saving nature.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -552,11 +534,7 @@ Three decades of economic reforms have profoundly reshaped the Indian economic l
 ))
 #solution(10, [The WTO was established on 1 January 1995 as the permanent successor to the General Agreement on Tariffs and Trade (GATT) of 1948 following the Uruguay Round of multilateral trade negotiations. India was one of its founding members.], answer: "C")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

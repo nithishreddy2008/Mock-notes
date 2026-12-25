@@ -46,11 +46,6 @@
   *CUET UG Exam Architecture:* Unit 1 accounts for approximately 8% to 12% of Section B1 in the CUET UG Computer Science paper (4 to 5 MCQs). Common high-yield question archetypes include tracing `try-except-else-finally` code blocks with return statements, calculating exact character/byte counts from `read(n)`, predicting pointer offsets after multiple `seek()` and `tell()` operations, and parsing dictionary records stored via `pickle.dump()`.
 ]
 
-#pagebreak()
-
-#set text(size: 9.0pt)
-#set par(leading: 0.35em, spacing: 0.36em)
-
 = Concept Module 1: Errors, Exceptions & Built-in Hierarchy
 
 == 1.1 Compilation Phase vs Runtime Interpretation Phase
@@ -116,9 +111,15 @@ finally:
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/cs_exception_hierarchy_modes_matrix.png", width: 78%),
-    caption: [Figure 1: Python Built-in Exception Hierarchy & Comprehensive File Access Modes Matrix.],
-  )
+  placement: auto,
+  image("assets/cs_exception_hierarchy_modes_matrix.pdf", width: 100%),
+  caption: [Python Built-in Exception Hierarchy & Comprehensive File Access Modes Matrix.],
+)
+#figure(
+  placement: auto,
+  image("assets/cs_exception_hierarchy_modes_matrix_2.pdf", width: 100%),
+  caption: [Python Built-in Exception Hierarchy & Comprehensive File Access Modes Matrix (continued).],
+)
 ]
 
 == 2.2 Execution Protocol & Path Tracing
@@ -273,9 +274,10 @@ The `seek()` method moves the file pointer to a designated location:
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/cs_file_stream_pointer_pickle_lifecycle.png", width: 78%),
-    caption: [Figure 2: File Stream Pointer Mechanics & Pickle Binary Object Lifecycle.],
-  )
+  placement: auto,
+  image("assets/cs_file_stream_pointer_pickle_lifecycle.pdf", width: 100%),
+  caption: [File Stream Pointer Mechanics & Pickle Binary Object Lifecycle.],
+)
 ]
 
 == 4.4 Python 3 Text Mode Seek Restrictions
@@ -397,11 +399,11 @@ The standard industrial algorithm uses the *Two-File Staging Pattern*:
       print("P4:", f.tell())
   ```
   *Solution Step-by-Step:*
-  - Initial open: pointer at byte 0 &rarr; `P1: 0`.
-  - `read(6)` reads 6 characters (`"PYTHON"`), advancing cursor by 6 &rarr; `C1: PYTHON`, `P2: 6`.
-  - `seek(7)` jumps cursor to byte 7 (character index 7 is `'C'`) &rarr; `P3: 7`.
-  - `read(4)` reads 4 characters (`"CUET"`), advancing cursor to byte 11 &rarr; `C2: CUET`.
-  - `seek(0)` rewinds cursor back to the start &rarr; `P4: 0`.
+  - Initial open: pointer at byte 0 → `P1: 0`.
+  - `read(6)` reads 6 characters (`"PYTHON"`), advancing cursor by 6 → `C1: PYTHON`, `P2: 6`.
+  - `seek(7)` jumps cursor to byte 7 (character index 7 is `'C'`) → `P3: 7`.
+  - `read(4)` reads 4 characters (`"CUET"`), advancing cursor to byte 11 → `C2: CUET`.
+  - `seek(0)` rewinds cursor back to the start → `P4: 0`.
 ]
 
 #worked-example("Worked Example 3: Binary Database Record Filter")[
@@ -561,22 +563,19 @@ When encoding or decoding encounters unmapped byte sequences, the `errors` param
   ```
 ]
 
-#pagebreak()
 = Master Mindmap: Python Exception & File Handling
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/cs_exception_file_handling_mindmap.png", width: 70%),
-    caption: [Master Synthesis Mindmap: Structural framework of Unit 1 Python Exception & File Handling.],
-  )
+  placement: auto,
+  image("assets/cs_exception_file_handling_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 1 Python Exception & File Handling.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Python Exception & File Handling Revision Cheatsheet")[
   - *Syntax Errors vs Exceptions:* Syntax errors caught at parsing (zero code runs); exceptions caught at runtime during execution.
@@ -608,11 +607,8 @@ When encoding or decoding encounters unmapped byte sequences, the `errors` param
   7. *The Binary File Pickle String Mode Trap:* Attempting `pickle.dump(obj, f)` on a file opened with mode `'w'` (text mode) raises `TypeError: write() argument must be bytes, not str`. Binary modes (`'wb'`, `'rb'`) are mandatory.
 ]
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -733,7 +729,6 @@ What is printed to the console?],
   answer: [A],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 2)
 
 #mcq(
@@ -834,7 +829,6 @@ What is the exact output displayed?],
   answer: [B],
 )
 
-#pagebreak()
 = CUET UG Exam-Style Practice Questions (Part 3)
 
 #mcq(

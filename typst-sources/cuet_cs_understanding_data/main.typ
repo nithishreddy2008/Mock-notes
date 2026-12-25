@@ -46,11 +46,6 @@
   *CUET Examination Directives:* Numerical problems in Unit 4/Topic 4 predominantly test exact calculations of Mean, Median, Variance, Standard Deviation, and Quartiles ($Q_1, Q_3, "IQR"$). Conceptual questions focus on identifying the most appropriate measure of central tendency for skewed distributions (Median), calculating outlier boundary fences ($Q_1 - 1.5 times "IQR"$ and $Q_3 + 1.5 times "IQR"$), and determining the percentage of data falling within standard deviation intervals of a normal curve.
 ]
 
-#pagebreak()
-
-#set text(size: 9.3pt)
-#set par(leading: 0.50em, spacing: 0.52em)
-
 = Taxonomy & Foundations of Data
 
 In computer science and data analytics, *data* comprises raw, unorganized, and unprocessed facts, figures, observations, and symbols that lack contextual meaning. When processed, structured, organized, and contextualized, data transforms into *information*, which enables informed decision-making and algorithmic intelligence.
@@ -121,12 +116,17 @@ The end-to-end data processing lifecycle defines the sequential transformation s
   - *Column-Family Stores:* Optimized for analytical queries across billions of rows (e.g., Apache Cassandra).
   - *Graph Databases:* Model entities and relationships as nodes and edges (e.g., Neo4j).
 
-= Data Taxonomy & Lifecycle Matrix
-
 #figure(
-  image("assets/cs_data_types_lifecycle_matrix.png", width: 78%),
-  caption: [Comparative Matrix of Data Structural Types, End-to-End Processing Lifecycle, and Missing Data Strategies]
+  placement: auto,
+  image("assets/cs_data_types_lifecycle_matrix.pdf", width: 100%),
+  caption: [Comparative Matrix of Data Structural Types, End-to-End Processing Lifecycle, and Missing Data Strategies],
 )
+#figure(
+  placement: auto,
+  image("assets/cs_data_types_lifecycle_matrix_2.pdf", width: 100%),
+  caption: [Comparative Matrix of Data Structural Types, End-to-End Processing Lifecycle, and Missing Data Strategies (continued).],
+)
+
 
 == Missing Data Mechanisms & Imputation Strategies
 Real-world datasets frequently contain missing values (`NaN`, `None`, `null`). Understanding the mechanism of missingness dictates the correct remediation strategy:
@@ -254,12 +254,17 @@ Let $Y_i = a X_i + b$, where $a$ and $b$ are arbitrary constants:
   - *Step 5: Compute Standard Deviation ($sigma$):* $sigma = sqrt(2.0) approx 1.414$.
 ]
 
-= Statistical Dispersion & Normal Curve Lifecycle
-
 #figure(
-  image("assets/cs_dispersion_outlier_normal_curve_lifecycle.png", width: 78%),
-  caption: [Five-Number Boxplot Anatomy, Outlier Boundary Fences, Normal Distribution Empirical Rule, and Skewness]
+  placement: auto,
+  image("assets/cs_dispersion_outlier_normal_curve_lifecycle.pdf", width: 100%),
+  caption: [Five-Number Boxplot Anatomy, Outlier Boundary Fences, Normal Distribution Empirical Rule, and Skewness],
 )
+#figure(
+  placement: auto,
+  image("assets/cs_dispersion_outlier_normal_curve_lifecycle_2.pdf", width: 100%),
+  caption: [Five-Number Boxplot Anatomy, Outlier Boundary Fences, Normal Distribution Empirical Rule, and Skewness (continued).],
+)
+
 
 == Tukey's 1.5 IQR Outlier Detection Rule
 In exploratory data analysis (EDA), John Tukey established the standard non-parametric method for identifying outliers via the Five-Number Summary ($[X_("min"), Q_1, Q_2, Q_3, X_("max")]]$):
@@ -468,21 +473,15 @@ df['Score'] = df['Score'].fillna(median_score)
   - Roll 105: David, Score: 88.5 (Outlier cleaned & imputed)
 ]
 
-#pagebreak()
-
-= Master Synthesis Mindmap: Understanding Data & Statistics
 
 #figure(
-  image("assets/cs_understanding_data_mindmap.png", width: 70%),
-  caption: [Master Synthesis Mindmap: Data Taxonomy, Lifecycle, Dispersion Metrics, Normal Distribution & Outliers]
+  placement: auto,
+  image("assets/cs_understanding_data_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Data Taxonomy, Lifecycle, Dispersion Metrics, Normal Distribution & Outliers],
 )
-
-#pagebreak()
 
 = Cheatsheet & The Seven Fatal CUET Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Rapid Revision Cheatsheet: Data Concepts & Descriptive Statistics")[
   - *Data Taxonomy:* Structured (rigid tables, RDBMS, CSV), Semi-Structured (JSON, XML, self-describing tags), Unstructured (images, video, text, 80%+ of real-world data).
@@ -511,12 +510,9 @@ df['Score'] = df['Score'].fillna(median_score)
   7. *The Empirical Rule Applicability Trap:* Applying the 68-95-99.7 rule to non-normal distributions. The rule is valid *only* for symmetric, bell-shaped Gaussian normal curves! For arbitrary distributions, Chebyshev's inequality must be used.
 ]
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 1)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   1,
@@ -611,12 +607,9 @@ df['Score'] = df['Score'].fillna(median_score)
   answer: [A],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 2)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   6,
@@ -715,12 +708,9 @@ df['Score'] = df['Score'].fillna(median_score)
   answer: [B],
 )
 
-#pagebreak()
 
 = CUET Focused Multiple Choice Questions (Part 3)
 
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 #mcq(
   11,

@@ -43,11 +43,6 @@
   *CUET UG Exam Pattern & Strategy:* The NTA CUET UG Chemistry paper contains *50 compulsory questions* to be solved in *60 minutes* (+5 for correct, -1 for incorrect). Physical chemistry opens with Unit I Solutions, delivering 4–5 numerical and conceptual questions focusing on concentration conversions, Henry's law, azeotropic deviations, and colligative equations corrected with the van 't Hoff factor $i$.
 ]
 
-#pagebreak()
-
-#set text(size: 10.1pt)
-#set par(leading: 0.60em, spacing: 0.82em)
-
 = Concept Module 1: Types of Solutions & Concentration Metrics
 
 A *solution* is a homogeneous mixture of two or more chemically non-reacting substances whose composition can be varied within certain limits.
@@ -171,8 +166,19 @@ The solubility of any gas in a liquid increases with increase in pressure. Willi
 Vapour pressure is the equilibrium pressure exerted by the vapour phase above a liquid surface at a constant temperature.
 
 #figure(
-  image("assets/chem_deviation_curves.png", width: 76%),
+  placement: auto,
+  image("assets/chem_deviation_curves.pdf", width: 100%),
   caption: [Raoult's Law on Vapour Pressure: Linear ideal behaviour vs positive deviation (minimum-boiling azeotrope) and negative deviation (maximum-boiling azeotrope).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_deviation_curves_2.pdf", width: 100%),
+  caption: [Raoult's Law on Vapour Pressure: Linear ideal behaviour vs positive deviation (minimum-boiling azeotrope) and negative deviation (maximum-boiling azeotrope) (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_deviation_curves_3.pdf", width: 100%),
+  caption: [Raoult's Law on Vapour Pressure: Linear ideal behaviour vs positive deviation (minimum-boiling azeotrope) and negative deviation (maximum-boiling azeotrope) (continued).],
 )
 
 == Raoult's Law for Liquid-Liquid Volatile Mixtures
@@ -251,8 +257,14 @@ An *azeotrope* is a binary liquid mixture having identical composition in both l
 *Colligative properties* are physical properties of dilute solutions that depend solely on the *number of solute particles* (molecules or ions) present in solution and are completely *independent of their chemical nature or identity*.
 
 #figure(
-  image("assets/chem_colligative_properties.png", width: 76%),
+  placement: auto,
+  image("assets/chem_colligative_properties.pdf", width: 100%),
   caption: [The Four Colligative Properties & Van 't Hoff Factor Matrix: Mathematical equations, molar mass determinations, and dissociation/association equilibria.],
+)
+#figure(
+  placement: auto,
+  image("assets/chem_colligative_properties_2.pdf", width: 100%),
+  caption: [The Four Colligative Properties & Van 't Hoff Factor Matrix: Mathematical equations, molar mass determinations, and dissociation/association equilibria (continued).],
 )
 
 == 1. Relative Lowering of Vapour Pressure (RLVP)
@@ -362,10 +374,10 @@ $ 2 C_6 H_5 C O O H arrow.r.l (C_6 H_5 C O O H)_2 $
 Because particle count is halved, the observed molar mass is approximately double the normal molar mass:
 $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0.5 $
 
-#pagebreak()
 
 #figure(
-  image("assets/chem_solutions_mindmap.png", width: 70%),
+  placement: auto,
+  { image("assets/chem_solutions_mindmap.pdf", width: 100%); v(19pt) },
   caption: [Master Synthesis Architecture: Complete Unit I cognitive roadmap integrating solution classifications, Raoult's law deviations, colligative mechanics, and van 't Hoff factor calculations.],
 )
 
@@ -378,10 +390,8 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
   - *Abnormal Molecular Mass Diagnostics:* Solute association (e.g. benzoic acid in benzene) reduces total particles ($i < 1$), doubling apparent molar mass, whereas ionic dissociation (e.g. $K C l$ in water) multiplies particles ($i > 1$), halving apparent molar mass.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Unit I Master Formula & High-Yield Cheatsheet")[
-  #set text(size: 7.8pt)
   #table(
     columns: (1.2fr, 1.8fr, 2fr),
     inset: 2.2pt,
@@ -402,7 +412,6 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
 #v(2pt)
 
 #exception-box(title: "Top 7 High-Frequency CUET Traps & Pitfalls")[
-  #set text(size: 7.8pt)
   1. *Temperature Dependence of Concentration:* Molarity ($M$) and Normality ($N$) change with temperature because liquid volume expands with heating ($d V / d T > 0$). In contrast, Molality ($m$), Mole Fraction ($x$), and Mass Percentage ($% "w/w"$) are based purely on mass and are *strictly temperature-independent*.
   2. *Henry's Constant ($K_H$) vs Solubility Paradox:* Henry's law states $p = K_H x$. Therefore, at constant gas pressure $p$, a *higher $K_H$ corresponds to lower gas solubility*. Because $K_H$ increases with rising temperature, aquatic species prefer cold water where dissolved oxygen is substantially higher!
   3. *Azeotropic Distillation Failure:* Azeotropes cannot be separated into pure components by fractional distillation because the liquid and vapour phases have identical compositions ($y_1 = x_1$). Pure $100%$ ethanol cannot be obtained by distilling beer/wine; distillation terminates at the azeotropic composition ($95.4%$ ethanol).
@@ -412,12 +421,9 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
   7. *Dimerization of Carboxylic Acids in Benzene:* Benzoic acid or acetic acid dissolved in non-polar solvents like benzene undergoes near-complete dimerization via two intermolecular hydrogen bonds ($2 C_6 H_5 C O O H arrow.r (C_6 H_5 C O O H)_2$). The particle count halves ($i approx 0.5$), doubling observed molar mass!
 ]
 
-#pagebreak()
-#set text(size: 8.8pt)
-#set par(leading: 0.52em, spacing: 0.60em)
 
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 1 (Q1 to Q5)]
 ]
 
 #mcq(
@@ -500,9 +506,8 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
   answer: [A],
 )
 
-#pagebreak()
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 2 (Q6 to Q10)]
 ]
 
 #mcq(
@@ -585,9 +590,8 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
   answer: [C],
 )
 
-#pagebreak()
 #block(width: 100%, inset: (y: 6pt, x: 10pt), fill: om-navy, radius: 4pt)[
-  #text(fill: white, font: om-display-font, size: 13pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
+  #text(fill: white, font: om-display-font, size: 14pt, weight: 800)[Practice Questions (Exam Pattern) — Part 3 (Q11 to Q15)]
 ]
 
 #mcq(
@@ -672,7 +676,7 @@ $ M_("normal") = 122" g/mol", quad M_("obs") approx 244" g/mol", quad i approx 0
 
 #v(8pt)
 #align(center)[
-  #text(fill: om-grey, size: 8.5pt)[
+  #text(fill: om-grey, size: 11pt)[
     © OurMocks · www.ourmocks.com · CUET UG Chemistry · Solutions · 2027 Cycle
   ]
 ]
