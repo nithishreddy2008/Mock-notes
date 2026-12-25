@@ -78,8 +78,19 @@ Western observers and domestic conservatives ridiculed the idea of universal adu
 - *The Resounding Triumph:* Polling took place peacefully with high voter turnout, defying all skeptics and proving that democracy could take deep, organic roots in a non-Western, developing society.
 
 #figure(
-  image("assets/pol_opposition_parties_ideology_matrix.png", width: 84%),
-  caption: [Figure 1 — Congress System & Opposition Ideology Matrix: First three general election tallies, Rajni Kothari's umbrella framework, and ideological spectrum from CPI to Swatantra.],
+  placement: auto,
+  image("assets/pol_opposition_parties_ideology_matrix.pdf", width: 100%),
+  caption: [Congress System & Opposition Ideology Matrix: First three general election tallies, Rajni Kothari's umbrella framework, and ideological spectrum from CPI to Swatantra.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_opposition_parties_ideology_matrix_2.pdf", width: 100%),
+  caption: [Congress System & Opposition Ideology Matrix: First three general election tallies, Rajni Kothari's umbrella framework, and ideological spectrum from CPI to Swatantra (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_opposition_parties_ideology_matrix_3.pdf", width: 100%),
+  caption: [Congress System & Opposition Ideology Matrix: First three general election tallies, Rajni Kothari's umbrella framework, and ideological spectrum from CPI to Swatantra (continued).],
 )
 
 = 2. The Era of Congress Dominance: First Three General Elections
@@ -103,8 +114,14 @@ While Congress dominated national politics and ruled almost every state, signifi
 - *Dismissal under Article 356 (1959):* The Congress-led opposition, supported by the Catholic Church and the Nair Service Society, launched a massive protest movement (*Vimochana Samaram* / Liberation Struggle). In *July 1959*, the central government under Prime Minister Nehru invoked *Article 356* to dismiss the Namboodiripad government, establishing a controversial precedent of central intervention against an elected state government.
 
 #figure(
-  image("assets/pol_era_elections_map.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Electoral Geography Architecture: Seat tallies, voter turnout trajectories, the 1957 Kerala landmark, and opposition party emergence timelines.],
+  placement: auto,
+  image("assets/pol_era_elections_map.pdf", width: 100%),
+  caption: [Thematic Chronology & Electoral Geography Architecture: Seat tallies, voter turnout trajectories, the 1957 Kerala landmark, and opposition party emergence timelines.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_era_elections_map_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Electoral Geography Architecture: Seat tallies, voter turnout trajectories, the 1957 Kerala landmark, and opposition party emergence timelines (continued).],
 )
 
 = 3. The Nature of Congress Dominance: The "Congress System"
@@ -230,13 +247,13 @@ The procedural mechanics of Indian elections underwent progressive refinement ac
 The stability of the Congress system was anchored in a sophisticated architecture of social co-optation:
 - *The Intermediary Class:* In rural India, Congress relied on dominant agrarian landowning castes (such as the Patidars in Gujarat, Marathas in Maharashtra, Reddys and Kammas in Andhra, Jats in western UP, and Lingayats and Vokkaligas in Karnataka) who acted as traditional vote brokers.
 - *The Rainbow Coalition:* By combining the support of dominant rural caste elites with the solid electoral allegiance of marginalized Dalits, Adivasis, and religious minorities (particularly Muslims), Congress maintained an invincible multi-tiered social coalition that neutralized opposition challenges for over two decades.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_era_mindmap.png", width: 80%),
-  caption: [Figure 3 — Era of One-Party Dominance Summary Mindmap: Complete structural map of the first three elections, Rajni Kothari's Congress system, the 1957 Kerala communist victory, and opposition ideological formations.],
+  placement: auto,
+  image("assets/pol_era_mindmap.pdf", width: 100%),
+  caption: [Era of One-Party Dominance Summary Mindmap: Complete structural map of the first three elections, Rajni Kothari's Congress system, the 1957 Kerala communist victory, and opposition ideological formations.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -252,17 +269,16 @@ The stability of the Congress system was anchored in a sophisticated architectur
   - *Swatantra Party (1959):* Founded by *C. Rajagopalachari (Rajaji)*; opposed planning, land ceilings, and License-Permit Raj.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — ERA OF ONE-PARTY DOMINANCE")[
-  ▸*1st General Election (1951–52):* EC set up Jan 1950 $arrow.r$ 1st CEC Sukumar Sen $arrow.r$ 17.32 cr voters (85% illiterate) $arrow.r$ Hailed as "biggest gamble in history" $arrow.r$ Proved adult suffrage successful.
-  ▸*First 3 Lok Sabha Tallies:*
+  - *1st General Election (1951–52):* EC set up Jan 1950 $arrow.r$ 1st CEC Sukumar Sen $arrow.r$ 17.32 cr voters (85% illiterate) $arrow.r$ Hailed as "biggest gamble in history" $arrow.r$ Proved adult suffrage successful.
+  - *First 3 Lok Sabha Tallies:*
     - 1952: Congress 364/489 (45% vote) $arrow.r$ CPI 16.
     - 1957: Congress 371/494 (47.8% vote) $arrow.r$ CPI 27.
     - 1962: Congress 361/494 (44.7% vote) $arrow.r$ CPI 29 $arrow.r$ Swatantra 18.
-  ▸*Kerala 1957 Milestone:* CPI wins 60/126 seats $arrow.r$ EMS Namboodiripad CM $arrow.r$ World's 1st elected communist govt $arrow.r$ Dismissed July 1959 under Article 356 ("Vimochana Samaram").
-  ▸*The Congress System (Rajni Kothari):* Umbrella coalition (social + ideological) $arrow.r$ Internal factions maintain balance $arrow.r$ Democratic dominance within a competitive multi-party system.
-  ▸*Major Opposition Ideological Formations:*
+  - *Kerala 1957 Milestone:* CPI wins 60/126 seats $arrow.r$ EMS Namboodiripad CM $arrow.r$ World's 1st elected communist govt $arrow.r$ Dismissed July 1959 under Article 356 ("Vimochana Samaram").
+  - *The Congress System (Rajni Kothari):* Umbrella coalition (social + ideological) $arrow.r$ Internal factions maintain balance $arrow.r$ Democratic dominance within a competitive multi-party system.
+  - *Major Opposition Ideological Formations:*
     - *Socialist Party (1948):* Narendra Deva, JP, Lohia, Asoka Mehta $arrow.r$ PSP (1952) $arrow.r$ SSP.
     - *CPI (1920s/1951):* Telangana armed revolt (1948–51) $arrow.r$ 1951 election turn $arrow.r$ 1964 split: CPI vs CPI(M).
     - *Bharatiya Jana Sangh (Oct 1951):* Shyama Prasad Mukherjee $arrow.r$ Akhand Bharat $arrow.r$ Deendayal Upadhyaya (Integral Humanism).
@@ -280,9 +296,6 @@ The stability of the Congress system was anchored in a sophisticated architectur
   7. *Trap 7 (Integral Humanism Philosopher):* Integral Humanism was propounded by *Pandit Deendayal Upadhyaya*, NOT Shyama Prasad Mukherjee or Veer Savarkar.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -338,7 +351,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - In *July 1959*, following the opposition "Liberation Struggle", the central government invoked *Article 356 (President's Rule)* to dismiss the elected communist government in Kerala.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Congress System, Socialists, Jana Sangh & Swatantra (Q6 to Q10)
 
@@ -392,7 +404,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The *Swatantra Party* was founded in *August 1959* under the leadership of *C. Rajagopalachari (Rajaji)* in response to the Congress's socialist Nagpur resolution on land ceilings.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: 1957 Tally, CPI Split, Ambedkar & Democratic Dominance (Q11 to Q15)
 

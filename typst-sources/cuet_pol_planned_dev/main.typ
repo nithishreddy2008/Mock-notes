@@ -81,8 +81,14 @@ A prevalent historical myth assumes that private capitalists always oppose state
 - On *1 January 2015*, Prime Minister Narendra Modi's administration dissolved the 65-year-old Planning Commission, replacing it with the *NITI Aayog* (National Institution for Transforming India) to foster "cooperative federalism."
 
 #figure(
-  image("assets/pol_first_vs_second_fyps.png", width: 84%),
-  caption: [Figure 1 — Planned Development Architectural Matrix: Bombay Plan, First vs Second Five-Year Plans comparison, key developmental debates, and agricultural revolutions.],
+  placement: auto,
+  image("assets/pol_first_vs_second_fyps.pdf", width: 100%),
+  caption: [Planned Development Architectural Matrix: Bombay Plan, First vs Second Five-Year Plans comparison, key developmental debates, and agricultural revolutions.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_first_vs_second_fyps_2.pdf", width: 100%),
+  caption: [Planned Development Architectural Matrix: Bombay Plan, First vs Second Five-Year Plans comparison, key developmental debates, and agricultural revolutions (continued).],
 )
 
 = 2. The Early Five-Year Plans: Agrarian Caution vs Heavy Industry
@@ -106,8 +112,14 @@ Independent India adopted the Soviet-inspired mechanism of Five-Year Plans (FYPs
 - *The Third Plan & Plan Holidays:* The Third Plan (1961–1966) attempted to balance agriculture and heavy industry, but was severely disrupted by the 1962 Sino-Indian War, the 1965 Indo-Pakistani War, and consecutive catastrophic monsoon failures. This triggered acute foreign exchange exhaustion, forcing the government to declare three annual *"Plan Holidays" (1966–1969)* before resuming the Fourth Plan in 1969.
 
 #figure(
-  image("assets/pol_planned_dev_engine.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Planning Engine Architecture: GDP trajectories, public vs private sectoral shares, food grain production trends, and the Green Revolution arc.],
+  placement: auto,
+  image("assets/pol_planned_dev_engine.pdf", width: 100%),
+  caption: [Thematic Chronology & Planning Engine Architecture: GDP trajectories, public vs private sectoral shares, food grain production trends, and the Green Revolution arc.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_planned_dev_engine_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Planning Engine Architecture: GDP trajectories, public vs private sectoral shares, food grain production trends, and the Green Revolution arc (continued).],
 )
 
 = 3. Major Controversies: Ideological and Structural Cleavages
@@ -233,13 +245,13 @@ The legal architecture governing the division of economic spheres between the pu
 Prime Minister Jawaharlal Nehru famously referred to massive hydroelectric dams, power stations, and public steel plants as the *"Temples of Modern India"*:
 - *Symbolism of National Rebirth:* Nehru believed that large engineering works—such as the Bhakra Nangal Dam, the Trombay atomic reactor, and the Bhilai steel complex—embodied the secular, scientific triumph of human reason and national unity over medieval religious superstition.
 - *The Public Sector Undertakings (PSUs):* Enterprises such as the Steel Authority of India (SAIL), Bharat Heavy Electricals Limited (BHEL), and Oil and Natural Gas Corporation (ONGC) were conceived not merely as commercial corporations, but as engines of regional development, employment creation, and strategic self-reliance.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_planned_mindmap.png", width: 80%),
-  caption: [Figure 3 — Politics of Planned Development Summary Mindmap: Complete structural map of the Bombay Plan, First vs Second FYP, public vs private debates, land reforms, Green Revolution, and Operation Flood.],
+  placement: auto,
+  image("assets/pol_planned_mindmap.pdf", width: 100%),
+  caption: [Politics of Planned Development Summary Mindmap: Complete structural map of the Bombay Plan, First vs Second FYP, public vs private debates, land reforms, Green Revolution, and Operation Flood.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -255,19 +267,18 @@ Prime Minister Jawaharlal Nehru famously referred to massive hydroelectric dams,
   - *White Revolution (Operation Flood, 1970):* *Dr. Verghese Kurien*; NDDB; Amul cooperative dairy model in Anand, Gujarat.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — POLITICS OF PLANNED DEVELOPMENT")[
-  ▸*Planning Evolution:* Bombay Plan (1944) $arrow.r$ Planning Commission (March 1950, extra-constitutional) $arrow.r$ NITI Aayog (1 Jan 2015).
-  ▸*First vs Second FYP:*
+  - *Planning Evolution:* Bombay Plan (1944) $arrow.r$ Planning Commission (March 1950, extra-constitutional) $arrow.r$ NITI Aayog (1 Jan 2015).
+  - *First vs Second FYP:*
     - First (1951–56): K.N. Raj $arrow.r$ Agriculture & Irrigation (Bhakra Nangal) $arrow.r$ "Hasten slowly".
     - Second (1956–61): P.C. Mahalanobis $arrow.r$ Heavy Industry (Bhilai, Rourkela, Durgapur steel) $arrow.r$ High tariffs.
     - Plan Holidays: 1966–1969 (3 annual plans).
-  ▸*Major Developmental Controversies:*
+  - *Major Developmental Controversies:*
     - *Agri vs Industry:* Charan Singh (peasant advocacy) vs Mahalanobis; J.C. Kumarappa (Economy of Permanence, Gandhian cottage industry).
     - *Public vs Private:* Mixed economy; Left critiqued corporate subsidies; Right (Swatantra) critiqued License-Permit Raj.
-  ▸*Land Reforms Fate:* Zamindari Abolition = Successful $arrow.r$ Land Ceilings & Tenancy Security = Subverted by benami transfers.
-  ▸*Agricultural Revolutions:*
+  - *Land Reforms Fate:* Zamindari Abolition = Successful $arrow.r$ Land Ceilings & Tenancy Security = Subverted by benami transfers.
+  - *Agricultural Revolutions:*
     - *Green Revolution:* 1960s Bihar famine & PL-480 $arrow.r$ M.S. Swaminathan $arrow.r$ HYV seeds, fertilizers, tubewells, MSP $arrow.r$ Concentrated in Punjab, Haryana, Western UP $arrow.r$ Created 'kulak' middle-peasant lobby.
     - *White Revolution (1970):* Operation Flood $arrow.r$ Dr. Verghese Kurien $arrow.r$ NDDB $arrow.r$ Amul cooperative model in Anand.
 ]
@@ -282,9 +293,6 @@ Prime Minister Jawaharlal Nehru famously referred to massive hydroelectric dams,
   7. *Trap 7 (Operation Flood Commodity):* Operation Flood is the code name for the *White Revolution (Dairy/Milk)*, NOT water irrigation or flood management!
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -340,7 +348,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - *Prof. P.C. Mahalanobis*, founder of the Indian Statistical Institute, authored the Second Five-Year Plan, championing heavy industrialization and domestic capital-goods production.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Gandhian Economics, Agrarian Debates & Food Crisis (Q6 to Q10)
 
@@ -394,7 +401,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The Green Revolution was heavily concentrated in *Punjab, Haryana, and Western Uttar Pradesh*, where tube-well irrigation and fertile canal networks were readily available.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Operation Flood, Bhakra Dam, Plan Holidays & Kulaks (Q11 to Q15)
 

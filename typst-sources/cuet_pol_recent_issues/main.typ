@@ -81,8 +81,19 @@ The structural economic shift encountered widespread ideological, labor, and gra
 - *Cultural & Swadeshi Resistance:* Intellectuals, left-wing cultural forums, and right-wing nationalist groups (such as the *Swadeshi Jagran Manch*) protested against the uninhibited influx of Western consumerism, commercialization of electronic mass media, and vulgarization of public culture, manifesting in protests against international beauty pageants and corporate branding.
 
 #figure(
-  image("assets/pol_nda_vs_upa_coalitions_matrix.png", width: 84%),
-  caption: [Figure 1 — Contemporary Challenges, Coalitions & Secularism Debates: 1991 LPG reforms, subaltern Dalit assertion, the Ayodhya dispute timeline, and the Indian model of principled distance secularism.],
+  placement: auto,
+  image("assets/pol_nda_vs_upa_coalitions_matrix.pdf", width: 100%),
+  caption: [Contemporary Challenges, Coalitions & Secularism Debates: 1991 LPG reforms, subaltern Dalit assertion, the Ayodhya dispute timeline, and the Indian model of principled distance secularism.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_nda_vs_upa_coalitions_matrix_2.pdf", width: 100%),
+  caption: [Contemporary Challenges, Coalitions & Secularism Debates: 1991 LPG reforms, subaltern Dalit assertion, the Ayodhya dispute timeline, and the Indian model of principled distance secularism (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_nda_vs_upa_coalitions_matrix_3.pdf", width: 100%),
+  caption: [Contemporary Challenges, Coalitions & Secularism Debates: 1991 LPG reforms, subaltern Dalit assertion, the Ayodhya dispute timeline, and the Indian model of principled distance secularism (continued).],
 )
 
 = 2. Rise of OBCs in North Indian Politics
@@ -139,8 +150,19 @@ While Kanshi Ram pursued electoral power, radical Dalit youth in western India o
 - *Factional Fragmentation:* Despite its immense cultural and social impact, the Dalit Panthers fractured in the late 1970s due to ideological debates between Marxist-oriented leaders (like Dhasal) and Ambedkarite Buddhist purists (like Pawar), splintering into multiple factions of the Republican Party of India (RPI).
 
 #figure(
-  image("assets/pol_recent_issues_board.png", width: 84%),
-  caption: [Figure 2 — Contemporary Challenges & Resistance Matrix: The four pillars (Globalisation, OBC rise, Dalit politics, Communalism), Kanshi Ram's organizations, and secularism debates.],
+  placement: auto,
+  image("assets/pol_recent_issues_board.pdf", width: 100%),
+  caption: [Contemporary Challenges & Resistance Matrix: The four pillars (Globalisation, OBC rise, Dalit politics, Communalism), Kanshi Ram's organizations, and secularism debates.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_recent_issues_board_2.pdf", width: 100%),
+  caption: [Contemporary Challenges & Resistance Matrix: The four pillars (Globalisation, OBC rise, Dalit politics, Communalism), Kanshi Ram's organizations, and secularism debates (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_recent_issues_board_3.pdf", width: 100%),
+  caption: [Contemporary Challenges & Resistance Matrix: The four pillars (Globalisation, OBC rise, Dalit politics, Communalism), Kanshi Ram's organizations, and secularism debates (continued).],
 )
 
 = 5. Challenge of Communalism & The Ayodhya Dispute
@@ -232,14 +254,12 @@ Despite intense rhetorical electoral competition and deep partisan rivalries, po
 3. *Acceptance of the Central Role of State-Level Parties:* The historical suspicion of regional parties as 'parochial' or 'anti-national' dissolved. Regional parties (DMK, AIADMK, TDP, SP, RJD, BJD, Trinamool Congress) established themselves as indispensable power brokers and national coalition partners, deepening federal democracy.
 4. *Pragmatic Alliances over Ideological Dogmatism:* Coalition governance replaced rigid ideological exclusivity with pragmatic governance based on common minimum agendas, power-sharing pacts, and post-poll realpolitik.
 
-
-#pagebreak()
-
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_recent_issues_mindmap.png", width: 70%),
-  caption: [Figure 3 — Recent Issues and Challenges Mindmap: Complete structural map of 1991 LPG reforms, intermediate caste rise, Kanshi Ram and Dalit Panthers, Ayodhya dispute, Gujarat riots, and Indian secularism.],
+  placement: auto,
+  image("assets/pol_recent_issues_mindmap.pdf", width: 100%),
+  caption: [Recent Issues and Challenges Mindmap: Complete structural map of 1991 LPG reforms, intermediate caste rise, Kanshi Ram and Dalit Panthers, Ayodhya dispute, Gujarat riots, and Indian secularism.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -255,18 +275,17 @@ Despite intense rhetorical electoral competition and deep partisan rivalries, po
   - *Indian Secularism:* Based on *Principled Distance* and equal respect (*Sarva Dharma Sambhava*), contrasting with Western "wall of separation".
 ]
 
-#pagebreak()
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — RECENT ISSUES & CHALLENGES")[
-  ▸*Globalisation & 1991 LPG Reforms:* Balance of Payments crisis (USD 1.2 billion reserves, 2 wks imports) $arrow.r$ Structural adjustments (LPG) $arrow.r$ Resistance: Trade unions (CITU/AITUC), Farmers (KRRS & Nanjundaswamy against TRIPS), Swadeshi platforms.
-  ▸*Subaltern Assertiveness:*
+  - *Globalisation & 1991 LPG Reforms:* Balance of Payments crisis (USD 1.2 billion reserves, 2 wks imports) $arrow.r$ Structural adjustments (LPG) $arrow.r$ Resistance: Trade unions (CITU/AITUC), Farmers (KRRS & Nanjundaswamy against TRIPS), Swadeshi platforms.
+  - *Subaltern Assertiveness:*
     - *OBC Mobilisation:* Post-Mandal rise of intermediate agrarian castes $arrow.r$ Regional parties: SP (Mulayam), RJD (Lalu), JD(U) (Nitish).
     - *Dalit Electoral Resurgence:* Kanshi Ram creates BAMCEF (1978), DS-4 (1981), BSP (1984) $arrow.r$ 85% Bahujan coalition $arrow.r$ Mayawati becomes UP CM in 1995.
     - *Dalit Panthers (1972, Maharashtra):* Namdeo Dhasal (*Golpitha*) & J.V. Pawar $arrow.r$ Militant struggle $arrow.r$ SC/ST (Prevention of Atrocities) Act 1989.
-  ▸*Communalism & The Ayodhya Dispute:*
+  - *Communalism & The Ayodhya Dispute:*
     - Dec 1949 (idols placed) $arrow.r$ Feb 1986 (locks opened) $arrow.r$ 1990 Advani Rath Yatra $arrow.r$ 6 Dec 1992 Demolition $arrow.r$ Kalyan Singh resigns $arrow.r$ Art 356 in 4 states $arrow.r$ Liberhan Commission.
     - *S.R. Bommai (1994):* Secularism is Basic Structure; Art 356 dismissals validated.
-  ▸*Gujarat Violence (2002):* Godhra Sabarmati Express coach S-6 (27 Feb 2002) $arrow.r$ NHRC intervention $arrow.r$ SC transfers Best Bakery case to Maharashtra.
-  ▸*Secularism Debates:* Western "strict wall of separation" vs Indian "principled distance" (Rajeev Bhargava) & *Sarva Dharma Sambhava* $arrow.r$ Shah Bano case (1985).
+  - *Gujarat Violence (2002):* Godhra Sabarmati Express coach S-6 (27 Feb 2002) $arrow.r$ NHRC intervention $arrow.r$ SC transfers Best Bakery case to Maharashtra.
+  - *Secularism Debates:* Western "strict wall of separation" vs Indian "principled distance" (Rajeev Bhargava) & *Sarva Dharma Sambhava* $arrow.r$ Shah Bano case (1985).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -279,9 +298,6 @@ Despite intense rhetorical electoral competition and deep partisan rivalries, po
   7. *Nature of Indian Secularism:* It is NOT passive or strictly separated; it practices *principled distance*, permitting state social reform while safeguarding minority rights.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -319,7 +335,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(5, [Namdeo Dhasal, a pathbreaking Marathi poet who wrote 'Golpitha', co-founded the Dalit Panthers alongside J.V. Pawar and Arjun Dangle in 1972.], answer: [A])
 
-#pagebreak()
 == Part 2: Ayodhya Dispute, Judicial Rulings & Communalism
 
 #mcq(6, [In which year did the Faizabad District Court order the opening of the locks of the disputed Babri structure in Ayodhya to allow Hindu devotees to offer worship?], (
@@ -352,7 +367,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(10, [In the Best Bakery Case (Vadodara), the Supreme Court ordered a retrial outside Gujarat in Maharashtra to ensure fair, uninfluenced proceedings for victim-witness Zahira Sheikh.], answer: [A])
 
-#pagebreak()
 == Part 3: Secularism Models, Legal Cases & Contemporary Challenges
 
 #mcq(11, [How does the Indian constitutional model of secularism fundamentally differ from the classic Western (American/French) model of secularism?], (
@@ -386,5 +400,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [The burning of coach S-6 of the Sabarmati Express on 27 February 2002 at Godhra, which killed 59 people including Karsevaks, ignited retaliatory communal violence across Gujarat.], answer: [D])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Recent Issues and Challenges · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Recent Issues and Challenges · 2027 cycle])
 ]

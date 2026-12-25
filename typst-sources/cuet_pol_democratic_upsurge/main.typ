@@ -53,8 +53,19 @@ The year 1989 marks the decisive end of the single-party "Congress System" at th
 5. *The Assassination of Rajiv Gandhi (May 1991):* During an election rally in Sriperumbudur, Tamil Nadu, former Prime Minister Rajiv Gandhi was assassinated by a suicide bomber of the Liberation Tigers of Tamil Eelam (LTTE). This shifted national sympathy towards Congress, enabling P.V. Narasimha Rao to lead a minority government that governed for a full five years (1991–1996).
 
 #figure(
-  image("assets/pol_mandal_commission_and_backward_castes.png", width: 84%),
-  caption: [Figure 1 — Mandal Commission, OBC Assertion & Coalition Era: Constitutional mandate, 27% reservation, the Indra Sawhney ruling, and the four coalition regimes from 1989 to 2024.],
+  placement: auto,
+  image("assets/pol_mandal_commission_and_backward_castes.pdf", width: 100%),
+  caption: [Mandal Commission, OBC Assertion & Coalition Era: Constitutional mandate, 27% reservation, the Indra Sawhney ruling, and the four coalition regimes from 1989 to 2024.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_mandal_commission_and_backward_castes_2.pdf", width: 100%),
+  caption: [Mandal Commission, OBC Assertion & Coalition Era: Constitutional mandate, 27% reservation, the Indra Sawhney ruling, and the four coalition regimes from 1989 to 2024 (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_mandal_commission_and_backward_castes_3.pdf", width: 100%),
+  caption: [Mandal Commission, OBC Assertion & Coalition Era: Constitutional mandate, 27% reservation, the Indra Sawhney ruling, and the four coalition regimes from 1989 to 2024 (continued).],
 )
 
 = 2. The Rise of Janata Dal and the National Front (1989–1990)
@@ -111,8 +122,19 @@ V.P. Singh's decision ignited furious upper-caste student protests, violent demo
 - *Subsequent Educational Extensions:* In 2006, the UPA government enacted the Central Educational Institutions (Reservation in Admission) Act, extending the 27% OBC quota to central universities, IITs, and IIMs, which was upheld by the Supreme Court in *Ashoka Kumar Thakur v. Union of India (2008)*. In 2017, the Union appointed the *Justice G. Rohini Commission* under Article 340 to examine the sub-categorization of OBCs.
 
 #figure(
-  image("assets/pol_coalition_era_board.png", width: 84%),
-  caption: [Figure 2 — Coalition Architecture & Transition Matrix: The four historic coalition regimes, Mandal jurisprudence, Prime Ministerial transitions (1989–2024), and Yogendra Yadav's upsurges.],
+  placement: auto,
+  image("assets/pol_coalition_era_board.pdf", width: 100%),
+  caption: [Coalition Architecture & Transition Matrix: The four historic coalition regimes, Mandal jurisprudence, Prime Ministerial transitions (1989–2024), and Yogendra Yadav's upsurges.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_coalition_era_board_2.pdf", width: 100%),
+  caption: [Coalition Architecture & Transition Matrix: The four historic coalition regimes, Mandal jurisprudence, Prime Ministerial transitions (1989–2024), and Yogendra Yadav's upsurges (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_coalition_era_board_3.pdf", width: 100%),
+  caption: [Coalition Architecture & Transition Matrix: The four historic coalition regimes, Mandal jurisprudence, Prime Ministerial transitions (1989–2024), and Yogendra Yadav's upsurges (continued).],
 )
 
 = 4. Bahujan Resurgence and the Rise of Caste-Based Regional Parties
@@ -216,13 +238,13 @@ Despite fierce partisan competition, the quarter-century of coalition governance
   [*NDA III & IV (2014–24)*], [Narendra Modi], [None (Standalone majority)], [Single-party majorities (282 & 303 seats); dominant coalition; direct benefit transfers.],
 )
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_coalition_upsurge_mindmap.png", width: 70%),
-  caption: [Figure 3 — Democratic Upsurge and Coalition Politics Mindmap: Complete structural map of the 1989 transition, Mandal assertion, four coalition regimes, Yogendra Yadav's upsurges, and the new political consensus.],
+  placement: auto,
+  image("assets/pol_coalition_upsurge_mindmap.pdf", width: 100%),
+  caption: [Democratic Upsurge and Coalition Politics Mindmap: Complete structural map of the 1989 transition, Mandal assertion, four coalition regimes, Yogendra Yadav's upsurges, and the new political consensus.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -238,21 +260,20 @@ Despite fierce partisan competition, the quarter-century of coalition governance
   - *Yogendra Yadav's 3 Upsurges:* 1st (Adult Franchise 1950s), 2nd (Mandal/OBC 1980s–90s), 3rd (Aspirational Welfare 2014+).
 ]
 
-#pagebreak()
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — DEMOCRATIC UPSURGE & COALITIONS")[
-  ▸*The 1990s Turning Point:* 1989 Congress collapse $arrow.r$ Mandal mobilisation $arrow.r$ 1991 LPG reforms $arrow.r$ Ayodhya dispute $arrow.r$ Rajiv Gandhi assassination.
-  ▸*Mandal Jurisprudence & OBC Resurgence:*
+  - *The 1990s Turning Point:* 1989 Congress collapse $arrow.r$ Mandal mobilisation $arrow.r$ 1991 LPG reforms $arrow.r$ Ayodhya dispute $arrow.r$ Rajiv Gandhi assassination.
+  - *Mandal Jurisprudence & OBC Resurgence:*
     - Article 340 $arrow.r$ 1st Commission (1953, Kaka Kalelkar) $arrow.r$ 2nd Commission (1978, B.P. Mandal, 11 indicators).
     - 27% OBC reservation implemented *7 August 1990* by V.P. Singh.
     - *Indra Sawhney (1992):* 27% upheld $arrow.r$ 50% quota ceiling $arrow.r$ Creamy layer exclusion $arrow.r$ No promotion quotas.
-  ▸*Subaltern Assertiveness:* Kanshi Ram creates BAMCEF (1978), DS-4 (1981), BSP (1984) $arrow.r$ Rise of SP (Mulayam), RJD (Lalu), JD(U) (Nitish).
-  ▸*Four Historic Coalition Regimes (1989–2024):*
+  - *Subaltern Assertiveness:* Kanshi Ram creates BAMCEF (1978), DS-4 (1981), BSP (1984) $arrow.r$ Rise of SP (Mulayam), RJD (Lalu), JD(U) (Nitish).
+  - *Four Historic Coalition Regimes (1989–2024):*
     - *National Front (1989–90):* V.P. Singh; supported outside by BJP & Left Front. Chandra Shekhar (1990–91) backed by Congress.
     - *United Front (1996–98):* Deve Gowda & Gujral; supported outside by Congress; Gujral Doctrine.
     - *NDA (1998–2004):* Atal Bihari Vajpayee; Pokhran-II, Kargil; first non-Congress full 5-year term.
     - *UPA (2004–2014):* Dr. Manmohan Singh; rights-based era: RTI (2005), MGNREGA (2005), RTE (2009), Food Security (2013).
     - *NDA III & IV (2014–24):* Narendra Modi; single-party majority leading dominant coalition (282 in 2014, 303 in 2019).
-  ▸*Yadav's 3 Upsurges:* 1st (Franchise/Peasantry), 2nd (Mandal/OBCs), 3rd (Aspirational/Governance).
+  - *Yadav's 3 Upsurges:* 1st (Franchise/Peasantry), 2nd (Mandal/OBCs), 3rd (Aspirational/Governance).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -265,9 +286,6 @@ Despite fierce partisan competition, the quarter-century of coalition governance
   7. *Single-Party Majority Year:* 2014 was the first single-party majority (BJP 282) *since 1984*, ending 30 years of hung parliaments.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -305,7 +323,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(5, [Inder Kumar Gujral authored the Gujral Doctrine, advocating unilateral, non-reciprocal goodwill and concessions by India towards smaller South Asian neighbors.], answer: [A])
 
-#pagebreak()
 == Part 2: Coalition Tenures, Rights Acts & Bahujan Resurgence
 
 #mcq(6, [Which was the first non-Congress coalition government in post-independence India to complete a full five-year term in office?], (
@@ -338,7 +355,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(10, [In the 2014 Lok Sabha elections, the BJP won 282 seats on its own (while the NDA won 336 seats), crossing the 272-seat majority mark for the first single-party majority since 1984.], answer: [A])
 
-#pagebreak()
 == Part 3: Subaltern Mobilisation, Electoral Crises & Political Consensus
 
 #mcq(11, [The Bahujan Samaj Party (BSP), established in 1984 to represent the interests of Bahujans (SC, ST, OBC, and religious minorities), was founded under the leadership of:], (
@@ -372,5 +388,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [Coalitions such as the United Front, NDA, and UPA routinely navigated disparate ideological platforms by drafting and adhering to a formal Common Minimum Programme (CMP).], answer: [D])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Democratic Upsurge and Coalition Politics · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Democratic Upsurge and Coalition Politics · 2027 cycle])
 ]

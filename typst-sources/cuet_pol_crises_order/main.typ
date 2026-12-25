@@ -80,8 +80,19 @@ Simultaneously, a bitter ideological war erupted between the Union government an
 - *The Ideology of Commitment:* Senior cabinet ministers, notably Mohan Kumaramangalam and H.R. Gokhale, openly justified the action by arguing that the judiciary and the civil service must not be politically neutral referees, but must be *"committed"* to the socialist philosophy and developmental agenda of the ruling party.
 
 #figure(
-  image("assets/pol_emergency_causes_and_shah_commission.png", width: 84%),
-  caption: [Figure 1 — The Crisis of Constitutional Order & The Emergency: Gathering economic storms, Navnirman and Bihar agitations, the midnight proclamation, 42nd Amendment, and democratic restoration under the Shah Commission.],
+  placement: auto,
+  image("assets/pol_emergency_causes_and_shah_commission.pdf", width: 100%),
+  caption: [The Crisis of Constitutional Order & The Emergency: Gathering economic storms, Navnirman and Bihar agitations, the midnight proclamation, 42nd Amendment, and democratic restoration under the Shah Commission.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_emergency_causes_and_shah_commission_2.pdf", width: 100%),
+  caption: [The Crisis of Constitutional Order & The Emergency: Gathering economic storms, Navnirman and Bihar agitations, the midnight proclamation, 42nd Amendment, and democratic restoration under the Shah Commission (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_emergency_causes_and_shah_commission_3.pdf", width: 100%),
+  caption: [The Crisis of Constitutional Order & The Emergency: Gathering economic storms, Navnirman and Bihar agitations, the midnight proclamation, 42nd Amendment, and democratic restoration under the Shah Commission (continued).],
 )
 
 = Student Protests: Gujarat and Bihar
@@ -134,8 +145,14 @@ The conditional stay galvanized the opposition:
 - *Cabinet Bypassed:* In total violation of democratic procedures, the Union Cabinet was never informed or consulted before the proclamation was signed by the President late on the night of 25 June. Indira Gandhi summoned a hurried cabinet meeting at 6:00 AM on 26 June 1975 solely to present the ministers with a *fait accompli*.
 
 #figure(
-  image("assets/pol_emergency_chronology_board.png", width: 84%),
-  caption: [Figure 2 — The Emergency Engine (1973–1977): From economic distress, judicial confrontation, and the Allahabad HC verdict to the 21-month Emergency, Sanjay Gandhi's excesses, and the Janata Party's democratic restoration in 1977.],
+  placement: auto,
+  image("assets/pol_emergency_chronology_board.pdf", width: 100%),
+  caption: [The Emergency Engine (1973–1977): From economic distress, judicial confrontation, and the Allahabad HC verdict to the 21-month Emergency, Sanjay Gandhi's excesses, and the Janata Party's democratic restoration in 1977.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_emergency_chronology_board_2.pdf", width: 100%),
+  caption: [The Emergency Engine (1973–1977): From economic distress, judicial confrontation, and the Allahabad HC verdict to the 21-month Emergency, Sanjay Gandhi's excesses, and the Janata Party's democratic restoration in 1977 (continued).],
 )
 
 = The Emergency Regime (1975–1977): Dimensions and Excesses
@@ -249,13 +266,13 @@ The state terror of the Emergency catalyzed India's modern civil liberties movem
 
 Furthermore, to regain the public trust lost during the ADM Jabalpur ruling, the Supreme Court in the late 1970s and 1980s under *Justices P.N. Bhagwati* and *V.R. Krishna Iyer* pioneered *Public Interest Litigation (PIL)* and relaxed the traditional rules of *locus standi*, transforming the higher judiciary into a champion of the disadvantaged and marginalized.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_crises_order_mindmap.png", width: 70%),
-  caption: [Figure 3 — Crises of the Constitutional Order Mindmap: Comprehensive structural overview of economic strain, student movements, the Allahabad verdict, Emergency excesses, 1977 rout, and permanent safeguards.],
+  placement: auto,
+  image("assets/pol_crises_order_mindmap.pdf", width: 100%),
+  caption: [Crises of the Constitutional Order Mindmap: Comprehensive structural overview of economic strain, student movements, the Allahabad verdict, Emergency excesses, 1977 rout, and permanent safeguards.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -271,13 +288,12 @@ Furthermore, to regain the public trust lost during the ADM Jabalpur ruling, the
   - *1977 Elections & Restoration:* Janata Party won *295 seats* (330 with allies); Congress won *0 seats* in UP, Bihar, Punjab, Haryana; *Morarji Desai* became PM.
 ]
 
-#pagebreak()
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — CRISES OF CONSTITUTIONAL ORDER")[
-  ▸*Economic & Labor Shocks (1973–75):* US aid freeze + 1973 OPEC oil shock $arrow.r$ 30% inflation in 1974 $arrow.r$ May 1974 Railway Strike (20 days, George Fernandes, crushed by executive).
-  ▸*Student Movements & Total Revolution:* Gujarat Navnirman (Jan 1974, mess fees $arrow.r$ Morarji Desai fast $arrow.r$ assembly dissolved) $arrow.r$ Bihar Movement (March 1974, JP invited $arrow.r$ non-violence + national scope $arrow.r$ "Sampoorna Kranti" call $arrow.r$ 25 June 1975 Ramlila Maidan rally).
-  ▸*The Constitutional Clash & Midnight Emergency:* April 1973 supersession of judges (Shelat, Hegde, Grover bypassed for A.N. Ray) $arrow.r$ 12 June 1975 Allahabad HC verdict (Justice J.L. Sinha disbars Indira on Raj Narain petition) $arrow.r$ 24 June 1975 Justice V.R. Krishna Iyer conditional stay $arrow.r$ Midnight 25 June 1975 Article 352 declared on "internal disturbance" $arrow.r$ Cabinet informed 6 AM 26 June.
-  ▸*Authoritarian Regimes & 1977 Landslide Rout:* 1.1 lakh MISA arrests $arrow.r$ Press pre-censorship (blank editorials in *Indian Express* & *Statesman*) $arrow.r$ Sanjay Gandhi 5-point plan (vasectomy quotas, Turkman Gate demolitions) $arrow.r$ 42nd Amendment 1976 (6-yr term, Mini-Constitution) $arrow.r$ March 1977 Elections: Janata Party wins 295 seats, Congress wiped out in North India (0 in UP, Bihar, Punjab, Haryana) $arrow.r$ Morarji Desai sworn in as first non-Congress PM.
-  ▸*Safeguards & Inquiries:* Shah Commission (May 1977, Justice J.C. Shah) $arrow.r$ 44th Amendment 1978: "internal disturbance" replaced by "armed rebellion", Cabinet written advice mandatory, Art 20 & 21 non-suspendable, 5-year term restored $arrow.r$ Rise of PUCL, PUDR, and PIL revolution under Justice P.N. Bhagwati.
+  - *Economic & Labor Shocks (1973–75):* US aid freeze + 1973 OPEC oil shock $arrow.r$ 30% inflation in 1974 $arrow.r$ May 1974 Railway Strike (20 days, George Fernandes, crushed by executive).
+  - *Student Movements & Total Revolution:* Gujarat Navnirman (Jan 1974, mess fees $arrow.r$ Morarji Desai fast $arrow.r$ assembly dissolved) $arrow.r$ Bihar Movement (March 1974, JP invited $arrow.r$ non-violence + national scope $arrow.r$ "Sampoorna Kranti" call $arrow.r$ 25 June 1975 Ramlila Maidan rally).
+  - *The Constitutional Clash & Midnight Emergency:* April 1973 supersession of judges (Shelat, Hegde, Grover bypassed for A.N. Ray) $arrow.r$ 12 June 1975 Allahabad HC verdict (Justice J.L. Sinha disbars Indira on Raj Narain petition) $arrow.r$ 24 June 1975 Justice V.R. Krishna Iyer conditional stay $arrow.r$ Midnight 25 June 1975 Article 352 declared on "internal disturbance" $arrow.r$ Cabinet informed 6 AM 26 June.
+  - *Authoritarian Regimes & 1977 Landslide Rout:* 1.1 lakh MISA arrests $arrow.r$ Press pre-censorship (blank editorials in *Indian Express* & *Statesman*) $arrow.r$ Sanjay Gandhi 5-point plan (vasectomy quotas, Turkman Gate demolitions) $arrow.r$ 42nd Amendment 1976 (6-yr term, Mini-Constitution) $arrow.r$ March 1977 Elections: Janata Party wins 295 seats, Congress wiped out in North India (0 in UP, Bihar, Punjab, Haryana) $arrow.r$ Morarji Desai sworn in as first non-Congress PM.
+  - *Safeguards & Inquiries:* Shah Commission (May 1977, Justice J.C. Shah) $arrow.r$ 44th Amendment 1978: "internal disturbance" replaced by "armed rebellion", Cabinet written advice mandatory, Art 20 & 21 non-suspendable, 5-year term restored $arrow.r$ Rise of PUCL, PUDR, and PIL revolution under Justice P.N. Bhagwati.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -290,9 +306,6 @@ Furthermore, to regain the public trust lost during the ADM Jabalpur ruling, the
   7. *First Non-Congress PM:* *Morarji Desai* (March 1977), NOT Charan Singh or Atal Bihari Vajpayee.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -330,7 +343,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(5, [Justice Jagmohan Lal Sinha of the Allahabad High Court delivered the landmark verdict on 12 June 1975 in the election petition filed by socialist leader Raj Narain.], answer: [A])
 
-#pagebreak()
 == Part 2: Emergency Dimensions, Excesses & 42nd Amendment
 
 #mcq(6, [The National Emergency on the night of 25 June 1975 was proclaimed by President Fakhruddin Ali Ahmed under which constitutional provision?], (
@@ -363,7 +375,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(10, [The 44th Constitutional Amendment Act of 1978 enacted by the Janata government introduced vital safeguards, including substituting "armed rebellion" for "internal disturbance" and making Article 20 and 21 inviolable.], answer: [A])
 
-#pagebreak()
 == Part 3: Inquiries, Jurisprudence & Electoral Geography
 
 #mcq(11, [Which Commission of Inquiry was appointed by the Janata Party government in May 1977 to investigate allegations of abuse of authority, excesses, and malpractices committed during the Emergency?], (
@@ -397,5 +408,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [Congress was completely wiped out in the Hindi heartland, winning zero seats in UP (0/85), Bihar (0/54), Punjab (0/13), and Haryana (0/10), with both Indira and Sanjay Gandhi suffering personal electoral defeats.], answer: [D])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Crises of the Constitutional Order · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Crises of the Constitutional Order · 2027 cycle])
 ]

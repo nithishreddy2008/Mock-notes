@@ -67,8 +67,19 @@ The second succession within two years presented a direct electoral contest rath
 - *Syndicate's Strategic Calculation:* The senior party bosses backing Indira—principally K. Kamaraj, S. Nijalingappa, S.K. Patil, and Atulya Ghosh—assumed that her relative youth and lack of administrative experience would compel her to remain dependent on their political guidance and organizational machinery. The socialist leader Rammanohar Lohia famously termed her a *"Gungi Gudiya"* (mute doll), believing she would function as a docile front for the Syndicate.
 
 #figure(
-  image("assets/pol_syndicate_vs_indira_split_1969.png", width: 84%),
-  caption: [Figure 1 — The Syndicate vs. Indira Gandhi & The 1969 Congress Split: Organisational bosses, ideological polarisation, 1967 electoral shock, conscience vote duel, and the structural transformation of Indian democracy.],
+  placement: auto,
+  image("assets/pol_syndicate_vs_indira_split_1969.pdf", width: 100%),
+  caption: [The Syndicate vs. Indira Gandhi & The 1969 Congress Split: Organisational bosses, ideological polarisation, 1967 electoral shock, conscience vote duel, and the structural transformation of Indian democracy.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_syndicate_vs_indira_split_1969_2.pdf", width: 100%),
+  caption: [The Syndicate vs (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_syndicate_vs_indira_split_1969_3.pdf", width: 100%),
+  caption: [The Syndicate vs (continued).],
 )
 
 = The Fourth General Elections (1967): The "Political Earthquake"
@@ -125,8 +136,14 @@ The post-1967 landscape was severely corrupted by the unchecked practice of poli
 - *Constitutional Vulnerability:* Defections directly brought down stable governments in Haryana, Uttar Pradesh, and Madhya Pradesh. It was not until the 52nd Constitutional Amendment Act of 1985 that the Tenth Schedule (Anti-Defection Law) was enacted to curb this systemic subversion.
 
 #figure(
-  image("assets/pol_congress_crisis_board.png", width: 84%),
-  caption: [Figure 2 — The Congress Crisis & Restoration Engine (1964–1971): Dual succession, the 1967 electoral upset, the 1969 factional split, and the transformation from Nehru's umbrella party to Indira's centralized socialist command structure.],
+  placement: auto,
+  image("assets/pol_congress_crisis_board.pdf", width: 100%),
+  caption: [The Congress Crisis & Restoration Engine (1964–1971): Dual succession, the 1967 electoral upset, the 1969 factional split, and the transformation from Nehru's umbrella party to Indira's centralized socialist command structure.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_congress_crisis_board_2.pdf", width: 100%),
+  caption: [The Congress Crisis & Restoration Engine (1964–1971): Dual succession, the 1967 electoral upset, the 1969 factional split, and the transformation from Nehru's umbrella party to Indira's centralized socialist command structure (continued).],
 )
 
 = The Split in the Congress (1969)
@@ -243,13 +260,13 @@ While Indira Gandhi dramatically restored the electoral supremacy of the Congres
 4. *Erosion of Federal Autonomy:* State governments became increasingly subordinate to directives from the Prime Minister's Secretariat (PMO). Governors were routinely employed to dismiss recalcitrant state ministries under Article 356.
 5. *The Paradox of Populism:* The rhetoric of *Garibi Hatao* aroused massive socioeconomic expectations among marginalized classes. When structural poverty, land reforms, and job creation stalled due to administrative inertia and economic inflation, public frustration boiled over into mass street protests across Gujarat and Bihar.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_restoration_mindmap.png", width: 68%),
-  caption: [Figure 3 — Challenge to and Restoration of the Congress System Mindmap: Complete structural map of the succession trials, 1967 electoral shock, 1969 factional split, and 1971 Garibi Hatao restoration.],
+  placement: auto,
+  { image("assets/pol_restoration_mindmap.pdf", width: 100%); v(32pt) },
+  caption: [Challenge to and Restoration of the Congress System Mindmap: Complete structural map of the succession trials, 1967 electoral shock, 1969 factional split, and 1971 Garibi Hatao restoration.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -265,12 +282,11 @@ While Indira Gandhi dramatically restored the electoral supremacy of the Congres
   - *1971 Landslide:* Congress (R) won *352 seats* (375 with CPI ally); Congress (O) reduced to *16 seats*.
 ]
 
-#pagebreak()
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — CONGRESS CRISIS & RESTORATION")[
-  ▸*Succession Trials:* 1964 (Nehru death $arrow.r$ Kamaraj consensus $arrow.r$ Shastri sworn in $arrow.r$ 1965 War & "Jai Jawan Jai Kisan" $arrow.r$ Tashkent 10 Jan 1966) $arrow.r$ 1966 (Morarji contest $arrow.r$ Secret ballot 355–169 $arrow.r$ Indira PM $arrow.r$ "Gungi Gudiya" miscalculation).
-  ▸*1967 Political Earthquake:* Rupee devalued June 1966 (4.76 to 7.50/USD) $arrow.r$ Dr. Rammanohar Lohia's "Non-Congressism" $arrow.r$ Congress LS tally slashed to 283 $arrow.r$ Lost power in 8 states $arrow.r$ SVD coalitions in north India $arrow.r$ "Aaya Ram, Gaya Ram" (Gaya Lal, Haryana) $arrow.r$ Charan Singh forms BKD in UP.
-  ▸*Radical Socialist Turn & 1969 Split:* May 1967 10-Point Programme $arrow.r$ July 1969 Bangalore AICC & "Stray Thoughts" $arrow.r$ 14 Commercial Banks nationalised $arrow.r$ Morarji resigns $arrow.r$ President Zakir Husain dies (May 1969) $arrow.r$ Syndicate nominates Sanjiva Reddy $arrow.r$ Indira backs V.V. Giri $arrow.r$ "Conscience Vote" broadcast $arrow.r$ V.V. Giri wins $arrow.r$ Nijalingappa expels Indira $arrow.r$ Congress(O) vs Congress(R) $arrow.r$ Minority govt survives with CPI & DMK floor support.
-  ▸*1971 Landslide & Restoration:* Dec 1970 LS dissolution $arrow.r$ Grand Alliance (Cong(O) + Swatantra + Jana Sangh + SSP) slogan: "Indira Hatao" $arrow.r$ Indira counters with "Garibi Hatao" $arrow.r$ 26th Amendment (1971) abolishes Privy Purses $arrow.r$ Congress(R) wins 352 seats (375 with CPI) $arrow.r$ Bangladesh War (Dec 1971) $arrow.r$ 1972 Assembly sweep $arrow.r$ Transformation into centralized command structure.
+  - *Succession Trials:* 1964 (Nehru death $arrow.r$ Kamaraj consensus $arrow.r$ Shastri sworn in $arrow.r$ 1965 War & "Jai Jawan Jai Kisan" $arrow.r$ Tashkent 10 Jan 1966) $arrow.r$ 1966 (Morarji contest $arrow.r$ Secret ballot 355–169 $arrow.r$ Indira PM $arrow.r$ "Gungi Gudiya" miscalculation).
+  - *1967 Political Earthquake:* Rupee devalued June 1966 (4.76 to 7.50/USD) $arrow.r$ Dr. Rammanohar Lohia's "Non-Congressism" $arrow.r$ Congress LS tally slashed to 283 $arrow.r$ Lost power in 8 states $arrow.r$ SVD coalitions in north India $arrow.r$ "Aaya Ram, Gaya Ram" (Gaya Lal, Haryana) $arrow.r$ Charan Singh forms BKD in UP.
+  - *Radical Socialist Turn & 1969 Split:* May 1967 10-Point Programme $arrow.r$ July 1969 Bangalore AICC & "Stray Thoughts" $arrow.r$ 14 Commercial Banks nationalised $arrow.r$ Morarji resigns $arrow.r$ President Zakir Husain dies (May 1969) $arrow.r$ Syndicate nominates Sanjiva Reddy $arrow.r$ Indira backs V.V. Giri $arrow.r$ "Conscience Vote" broadcast $arrow.r$ V.V. Giri wins $arrow.r$ Nijalingappa expels Indira $arrow.r$ Congress(O) vs Congress(R) $arrow.r$ Minority govt survives with CPI & DMK floor support.
+  - *1971 Landslide & Restoration:* Dec 1970 LS dissolution $arrow.r$ Grand Alliance (Cong(O) + Swatantra + Jana Sangh + SSP) slogan: "Indira Hatao" $arrow.r$ Indira counters with "Garibi Hatao" $arrow.r$ 26th Amendment (1971) abolishes Privy Purses $arrow.r$ Congress(R) wins 352 seats (375 with CPI) $arrow.r$ Bangladesh War (Dec 1971) $arrow.r$ 1972 Assembly sweep $arrow.r$ Transformation into centralized command structure.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -283,9 +299,6 @@ While Indira Gandhi dramatically restored the electoral supremacy of the Congres
   7. *Restored vs Original System:* Indira restored Congress *electoral dominance*, but NOT the inclusive internal-consensus umbrella described by Rajni Kothari.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -323,7 +336,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(5, [Gaya Lal was an MLA from Hassanpur in Haryana who defected three times within a fortnight in 1967, prompting Rao Birender Singh's famous press quip "Gaya Ram is now Aaya Ram".], answer: [B])
 
-#pagebreak()
 == Part 2: The Great Split of 1969 & Minority Governance
 
 #mcq(6, [In July 1969, Prime Minister Indira Gandhi initiated a dramatic leftward policy shift by promulgating an ordinance that nationalised how many major commercial banks?], (
@@ -356,7 +368,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(10, [Congress (R) secured a staggering 352 seats on its own (and 375 together with ally CPI), completely destroying the Grand Alliance and proving that Indira's party was the real Congress.], answer: [C])
 
-#pagebreak()
 == Part 3: Institutional Transformation & Core Analysis
 
 #mcq(11, [Which constitutional amendment abolished the Privy Purses and privileges guaranteed to the former rulers of princely states in 1971?], (
@@ -390,5 +401,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [While Rajni Kothari's original Congress System functioned as an inclusive umbrella accommodating diverse internal factions and regional satraps, Indira's restored Congress transformed into a highly centralized, personalized command structure reliant on her direct plebiscitary appeal.], answer: [D])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Challenge to and Restoration of Congress System · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Challenge to and Restoration of Congress System · 2027 cycle])
 ]

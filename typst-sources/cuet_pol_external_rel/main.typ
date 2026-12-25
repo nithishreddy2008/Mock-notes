@@ -89,8 +89,14 @@ Nehru envisioned India as an organic bridge uniting newly liberated Asian and Af
   - *Not Neutrality:* Neutrality implies a passive policy of not taking a moral stand during wars. India evaluated every international issue independently on its merits, condemning aggression while maintaining strategic independence.
 
 #figure(
-  image("assets/pol_nonalignment_and_wars_timeline.png", width: 84%),
-  caption: [Figure 1 — External Relations Architectural Matrix: Foundations of NAM, Panchsheel principles, Sino-Indian border conflicts, Indo-Pak war timelines, and the nuclear deterrence triad.],
+  placement: auto,
+  image("assets/pol_nonalignment_and_wars_timeline.pdf", width: 100%),
+  caption: [External Relations Architectural Matrix: Foundations of NAM, Panchsheel principles, Sino-Indian border conflicts, Indo-Pak war timelines, and the nuclear deterrence triad.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_nonalignment_and_wars_timeline_2.pdf", width: 100%),
+  caption: [External Relations Architectural Matrix: Foundations of NAM, Panchsheel principles, Sino-Indian border conflicts, Indo-Pak war timelines, and the nuclear deterrence triad (continued).],
 )
 
 = 2. Peace and Conflict with China: From Panchsheel to the 1962 Debacle
@@ -130,8 +136,14 @@ The 1962 war fundamentally transformed Indian politics, defense planning, and in
 - *Restoration of Ties:* Normal diplomatic relations were frozen for over a decade. Full ambassadorial ties were restored in *1976*. Foreign Minister Atal Bihari Vajpayee visited China in *1979*, and Prime Minister *Rajiv Gandhi's landmark visit in December 1988* established Joint Working Groups to resolve the boundary dispute while expanding bilateral trade.
 
 #figure(
-  image("assets/pol_external_relations.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Bilateral External Relations Architecture: Key treaties, wars with Pakistan, China border conflicts, and nuclear milestones from 1947 to 1999.],
+  placement: auto,
+  image("assets/pol_external_relations.pdf", width: 100%),
+  caption: [Thematic Chronology & Bilateral External Relations Architecture: Key treaties, wars with Pakistan, China border conflicts, and nuclear milestones from 1947 to 1999.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_external_relations_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Bilateral External Relations Architecture: Key treaties, wars with Pakistan, China border conflicts, and nuclear milestones from 1947 to 1999 (continued).],
 )
 
 = 3. Wars and Peace with Pakistan: Kashmir, Tashkent and Shimla
@@ -225,13 +237,13 @@ India's regional diplomacy evolved progressively to anchor economic integration 
 == Confidence-Building Measures on the Line of Actual Control (LAC)
 - *The 1993 and 1996 Agreements:* In September 1993, India and China signed the landmark *Agreement on the Maintenance of Peace and Tranquility along the Line of Actual Control*. This was reinforced in 1996 by an agreement on military Confidence-Building Measures (CBMs), prohibiting the use of firearms, artillery, and combat aircraft within two kilometers of the LAC.
 - *The Galwan Valley Flashpoint (June 2020):* Decades of delicate border tranquility collapsed on 15 June 2020 when Chinese troops attempted to alter the status quo in eastern Ladakh, resulting in violent physical clashes in the Galwan Valley that caused the loss of 20 brave Indian soldiers and unconfirmed Chinese casualties—the first fatal military combat on the Sino-Indian border in 45 years.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_external_mindmap.png", width: 80%),
-  caption: [Figure 3 — India's External Relations Summary Mindmap: Complete structural map of Nehruvian non-alignment, Panchsheel, the 1962 China war, Indo-Pak wars of 1965/1971, and nuclear doctrine.],
+  placement: auto,
+  image("assets/pol_external_mindmap.pdf", width: 100%),
+  caption: [India's External Relations Summary Mindmap: Complete structural map of Nehruvian non-alignment, Panchsheel, the 1962 China war, Indo-Pak wars of 1965/1971, and nuclear doctrine.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -249,18 +261,17 @@ India's regional diplomacy evolved progressively to anchor economic integration 
   - *Nuclear Milestones:* Pokhran-I in *May 1974*; Pokhran-II in *May 1998*; *No First Use (NFU)* doctrine.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — INDIA'S EXTERNAL RELATIONS")[
-  ▸*Foreign Policy Foundations:* Article 51 (DPSP) $arrow.r$ Nehru's Triad: Sovereignty, Territorial Integrity, Economic Growth $arrow.r$ Asian Relations Conference (1947) $arrow.r$ Bandung (1955) $arrow.r$ 1st NAM Summit (Belgrade 1961, 5 Titans).
-  ▸*Sino-Indian Timeline:* 1949 (Early recognition) $arrow.r$ Panchsheel (29 April 1954, 5 principles) $arrow.r$ 1959 Tibet Crisis & Dalai Lama asylum $arrow.r$ Aksai Chin & McMahon Line disputes $arrow.r$ 1962 War (Oct–Nov) $arrow.r$ Krishna Menon resigns $arrow.r$ Rajiv Gandhi visit (Dec 1988).
-  ▸*Indo-Pak Conflicts & Treaties:*
+  - *Foreign Policy Foundations:* Article 51 (DPSP) $arrow.r$ Nehru's Triad: Sovereignty, Territorial Integrity, Economic Growth $arrow.r$ Asian Relations Conference (1947) $arrow.r$ Bandung (1955) $arrow.r$ 1st NAM Summit (Belgrade 1961, 5 Titans).
+  - *Sino-Indian Timeline:* 1949 (Early recognition) $arrow.r$ Panchsheel (29 April 1954, 5 principles) $arrow.r$ 1959 Tibet Crisis & Dalai Lama asylum $arrow.r$ Aksai Chin & McMahon Line disputes $arrow.r$ 1962 War (Oct–Nov) $arrow.r$ Krishna Menon resigns $arrow.r$ Rajiv Gandhi visit (Dec 1988).
+  - *Indo-Pak Conflicts & Treaties:*
     - 1947–48 Kashmir Conflict $arrow.r$ 1949 UN Ceasefire Line.
     - Indus Waters Treaty (1960, World Bank).
     - 1965 War $arrow.r$ Shastri's "Jai Jawan, Jai Kisan" $arrow.r$ Tashkent Agreement (Jan 1966, Alexei Kosygin) $arrow.r$ Shastri's death.
     - 1971 Bangladesh War $arrow.r$ Indo-Soviet 20-yr Treaty (Aug 1971) $arrow.r$ 16 Dec 1971 Niazi surrender (93,000 troops) $arrow.r$ Shimla Agreement (July 1972, LoC, bilateralism).
     - 1999 Kargil War (Operation Vijay).
-  ▸*Nuclear Trajectory:* Dr. Homi J. Bhabha $arrow.r$ Pokhran-I (May 1974, PNE) $arrow.r$ Rejection of NPT (1968) & CTBT (1996) as discriminatory $arrow.r$ Pokhran-II (May 1998, Operation Shakti) $arrow.r$ Credible Minimum Deterrence & No First Use (NFU).
+  - *Nuclear Trajectory:* Dr. Homi J. Bhabha $arrow.r$ Pokhran-I (May 1974, PNE) $arrow.r$ Rejection of NPT (1968) & CTBT (1996) as discriminatory $arrow.r$ Pokhran-II (May 1998, Operation Shakti) $arrow.r$ Credible Minimum Deterrence & No First Use (NFU).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -273,9 +284,6 @@ India's regional diplomacy evolved progressively to anchor economic integration 
   7. *Trap 7 (Pokhran-I vs Pokhran-II):* Pokhran-I took place in *May 1974* (Indira Gandhi); Pokhran-II took place in *May 1998* (Atal Bihari Vajpayee).
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -331,7 +339,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - In *March 1959*, the *14th Dalai Lama* fled Chinese military suppression in Lhasa and was granted political asylum by Prime Minister Nehru in Dharamsala, India.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: 1962 War Fallouts, Tashkent Accord & 1971 Surrender (Q6 to Q10)
 
@@ -385,7 +392,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The *Shimla Agreement (1972)* established the cardinal principle that India-Pakistan disputes must be resolved strictly through *peaceful, bilateral negotiations* without third-party mediation.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Nuclear Program, Pokhran Tests, McMahon Line & NFU (Q11 to Q15)
 

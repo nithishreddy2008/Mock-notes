@@ -15,22 +15,22 @@
   [*Biot-Savart Law & Circular Loops*], [
     Concept of magnetic field, Oersted's experiment. Biot-Savart law and its application to the current carrying circular loop.
   ], [
-    Vector cross product $d vec(B) prop I d vec(l) times hat(r)$, axial field $B_x prop R^2 / (R^2+x^2)^(3/2)$, center field $(mu_0 N I)/(2 R)$, right-hand thumb rule.
+    Vector cross product $d arrow(B) prop I d arrow(l) times hat(r)$, axial field $B_x prop R^2 / (R^2+x^2)^(3/2)$, center field $(mu_0 N I)/(2 R)$, right-hand thumb rule.
   ],
   [*Ampere's Law & Solenoids*], [
     Ampere's law and its applications to infinitely long straight wire. The solenoid.
   ], [
-    Line integral $integral.cont vec(B) dot d vec(l) = mu_0 I_("enc")$, long wire $(mu_0 I)/(2 pi r)$, solenoid core $mu_0 n I$ vs end $1/2 mu_0 n I$.
+    Line integral $integral.cont arrow(B) dot d arrow(l) = mu_0 I_("enc")$, long wire $(mu_0 I)/(2 pi r)$, solenoid core $mu_0 n I$ vs end $1/2 mu_0 n I$.
   ],
   [*Lorentz Force & Particle Dynamics*], [
     Force on a moving charge in uniform magnetic and electric fields.
   ], [
-    $vec(F) = q(vec(E) + vec(v) times vec(B))$, zero magnetic work ($Delta K = 0$), gyroradius $r = (m v)/(q B)$, helical pitch, velocity selector $v = E/B$.
+    $arrow(F) = q(arrow(E) + arrow(v) times arrow(B))$, zero magnetic work ($Delta K = 0$), gyroradius $r = (m v)/(q B)$, helical pitch, velocity selector $v = E/B$.
   ],
   [*Force on Conductors & Dipoles*], [
     Force on a current-carrying conductor in a uniform magnetic field, force between two parallel current-carrying conductors - definition of ampere, current loop as a magnetic dipole and its magnetic dipole moment, torque experienced by a current loop in uniform magnetic field.
   ], [
-    $vec(F) = I vec(L) times vec(B)$, parallel wires force per unit length $(mu_0 I_1 I_2)/(2 pi d)$ (like attract, unlike repel), dipole moment $vec(M) = N I vec(A)$, torque $vec(tau) = vec(M) times vec(B)$.
+    $arrow(F) = I arrow(L) times arrow(B)$, parallel wires force per unit length $(mu_0 I_1 I_2)/(2 pi d)$ (like attract, unlike repel), dipole moment $arrow(M) = N I arrow(A)$, torque $arrow(tau) = arrow(M) times arrow(B)$.
   ],
   [*Moving Coil Galvanometer*], [
     Moving coil galvanometer - its current sensitivity and conversion to ammeter and voltmeter.
@@ -40,7 +40,7 @@
   [*Bar Magnet & Magnetic Materials*], [
     Bar magnet, bar magnet as an equivalent solenoid, magnetic field lines, magnetic field intensity due to a magnetic dipole along its axis and perpendicular to its axis, torque on a magnetic dipole in a uniform magnetic field; Magnetic properties of materials - Para-, dia- and ferro-magnetic substances with examples, magnetization of materials, effect of temperature on magnetic properties.
   ], [
-    Axial ($2 k_m M/r^3$) vs equatorial ($k_m M/r^3$), Gauss's law for magnetism ($integral.cont vec(B) dot d vec(A) = 0$), susceptibility $chi_m$, Curie's law $chi prop 1/T$, hysteresis loop retentivity & coercivity.
+    Axial ($2 k_m M/r^3$) vs equatorial ($k_m M/r^3$), Gauss's law for magnetism ($integral.cont arrow(B) dot d arrow(A) = 0$), susceptibility $chi_m$, Curie's law $chi prop 1/T$, hysteresis loop retentivity & coercivity.
   ],
 )
 
@@ -53,19 +53,19 @@
 == Oersted's Discovery & Magnetic Field Concept
 
 In 1820, Hans Christian Oersted demonstrated that an electric current deflects a nearby magnetic needle, establishing that moving electric charges generate a magnetic field.
-- A static electric charge produces only an electrostatic field $vec(E)$.
-- A steadily moving electric charge produces both an electric field $vec(E)$ and a magnetic field $vec(B)$.
+- A static electric charge produces only an electrostatic field $arrow(E)$.
+- A steadily moving electric charge produces both an electric field $arrow(E)$ and a magnetic field $arrow(B)$.
 - An accelerated charge emits electromagnetic radiation.
 
 == Biot-Savart Law (Differential Field Element)
 
-Jean-Baptiste Biot and Félix Savart quantitatively formulated the magnetic field $d vec(B)$ produced at a point $P$ with position vector $vec(r)$ by an infinitesimal current element $I d vec(l)$:
+Jean-Baptiste Biot and Félix Savart quantitatively formulated the magnetic field $d arrow(B)$ produced at a point $P$ with position vector $arrow(r)$ by an infinitesimal current element $I d arrow(l)$:
 
 #formula-box(title: "Biot-Savart Law (Vector Formulation)")[
-  $ d vec(B) = (mu_0 / (4 pi)) (I d vec(l) times hat(r)) / r^2 = (mu_0 / (4 pi)) (I d vec(l) times vec(r)) / r^3 $
+  $ d arrow(B) = (mu_0 / (4 pi)) (I d arrow(l) times hat(r)) / r^2 = (mu_0 / (4 pi)) (I d arrow(l) times arrow(r)) / r^3 $
   In scalar magnitude form:
   $ d B = (mu_0 / (4 pi)) (I d l sin theta) / r^2 quad ["SI unit: Tesla (T) or Wb/m"^2] $
-  where $theta$ is the angle between the current element $d vec(l)$ and the displacement vector $vec(r)$.
+  where $theta$ is the angle between the current element $d arrow(l)$ and the displacement vector $arrow(r)$.
 ]
 
 *Constants & Permittivity-Permeability Relation:*
@@ -78,7 +78,7 @@ Jean-Baptiste Biot and Félix Savart quantitatively formulated the magnetic fiel
 
 Consider a circular loop of radius $R$ carrying a steady current $I$.
 + *Magnetic Field on the Axis (distance $x$ from center):*
-  By resolving $d vec(B)$ into axial and transverse components, the transverse components cancel due to circular symmetry, leaving the net axial field:
+  By resolving $d arrow(B)$ into axial and transverse components, the transverse components cancel due to circular symmetry, leaving the net axial field:
   $ B_("axial") = (mu_0 N I R^2) / (2 (R^2 + x^2)^(3/2)) $
 + *At the Center of the Circular Loop ($x = 0$):*
   $ B_("center") = (mu_0 N I) / (2 R) $
@@ -87,8 +87,19 @@ Consider a circular loop of radius $R$ carrying a steady current $I$.
   where $M = N I A = N I (pi R^2)$ is the magnetic dipole moment of the circular loop.
 
 #figure(
-  image("assets/physics_magnetism_biot_ampere_lorentz.png", width: 84%),
+  placement: auto,
+  image("assets/physics_magnetism_biot_ampere_lorentz.pdf", width: 100%),
   caption: [Electromagnetic Dynamics: Biot-Savart axial field, Ampere's circuital solenoid core, and Lorentz gyration.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_magnetism_biot_ampere_lorentz_2.pdf", width: 100%),
+  caption: [Electromagnetic Dynamics: Biot-Savart axial field, Ampere's circuital solenoid core, and Lorentz gyration (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_magnetism_biot_ampere_lorentz_3.pdf", width: 100%),
+  caption: [Electromagnetic Dynamics: Biot-Savart axial field, Ampere's circuital solenoid core, and Lorentz gyration (continued).],
 )
 
 #worked-example("Worked Example 1: Circular Loop Axial vs Center Ratio")[
@@ -109,10 +120,10 @@ Consider a circular loop of radius $R$ carrying a steady current $I$.
 
 == Ampere's Circuital Law (Integral Form)
 
-Ampere's Circuital Law states that the line integral of the magnetic field $vec(B)$ around any closed imaginary loop (Amperian loop) equals $mu_0$ times the total steady electric current enclosed by the loop:
+Ampere's Circuital Law states that the line integral of the magnetic field $arrow(B)$ around any closed imaginary loop (Amperian loop) equals $mu_0$ times the total steady electric current enclosed by the loop:
 
 #formula-box(title: "Ampere's Circuital Law")[
-  $ integral.cont vec(B) dot d vec(l) = mu_0 I_("enclosed") = mu_0 sum I_("in") $
+  $ integral.cont arrow(B) dot d arrow(l) = mu_0 I_("enclosed") = mu_0 sum I_("in") $
   Sign convention: Curl fingers of right hand along the direction of Amperian loop integration; current flowing in direction of thumb is taken as positive.
 ]
 
@@ -120,7 +131,7 @@ Ampere's Circuital Law states that the line integral of the magnetic field $vec(
 
 + *Infinitely Long Straight Current-Carrying Conductor:*
   By choosing a circular Amperian loop of radius $r$ centered on the wire:
-  $ integral.cont vec(B) dot d vec(l) = B (2 pi r) = mu_0 I ==> B = (mu_0 I) / (2 pi r) $
+  $ integral.cont arrow(B) dot d arrow(l) = B (2 pi r) = mu_0 I ==> B = (mu_0 I) / (2 pi r) $
 + *Inside a Long Solid Cylindrical Wire of Radius $a$ carrying uniform current $I$:*
   - For $r >= a$ (outside): $B = (mu_0 I) / (2 pi r) prop 1/r$.
   - For $r <= a$ (inside): Enclosed current $I_("enc") = I (pi r^2)/(pi a^2) = I (r^2 / a^2)$.
@@ -151,29 +162,29 @@ Ampere's Circuital Law states that the line integral of the magnetic field $vec(
 
 == Lorentz Force Equation
 
-When a particle carrying electric charge $q$ moves with velocity $vec(v)$ in a region with both an electric field $vec(E)$ and a magnetic field $vec(B)$, the net electromagnetic force (Lorentz force) is:
-$ vec(F) = vec(F)_e + vec(F)_m = q vec(E) + q (vec(v) times vec(B)) $
+When a particle carrying electric charge $q$ moves with velocity $arrow(v)$ in a region with both an electric field $arrow(E)$ and a magnetic field $arrow(B)$, the net electromagnetic force (Lorentz force) is:
+$ arrow(F) = arrow(F)_e + arrow(F)_m = q arrow(E) + q (arrow(v) times arrow(B)) $
 
 #definition-box(title: "Characteristics of Magnetic Lorentz Force")[
-  - *Magnitude:* $F_m = q v B sin theta$, where $theta$ is the angle between $vec(v)$ and $vec(B)$.
+  - *Magnitude:* $F_m = q v B sin theta$, where $theta$ is the angle between $arrow(v)$ and $arrow(B)$.
   - *Direction:* Given by right-hand screw rule for positive $q$ (reversed for negative $q$).
-  - *Zero Force Conditions:* $F_m = 0$ if $q = 0$ (neutral particle), $v = 0$ (stationary charge), or $vec(v) parallel vec(B)$ ($theta = 0 degree "or" 180 degree$).
-  - *No Work Theorem:* Because $vec(F)_m bot vec(v)$ at every instant:
-    $ P = vec(F)_m dot vec(v) = q (vec(v) times vec(B)) dot vec(v) = 0 quad ==> quad W = integral P d t = 0 $
+  - *Zero Force Conditions:* $F_m = 0$ if $q = 0$ (neutral particle), $v = 0$ (stationary charge), or $arrow(v) parallel arrow(B)$ ($theta = 0 degree "or" 180 degree$).
+  - *No Work Theorem:* Because $arrow(F)_m bot arrow(v)$ at every instant:
+    $ P = arrow(F)_m dot arrow(v) = q (arrow(v) times arrow(B)) dot arrow(v) = 0 quad ==> quad W = integral P d t = 0 $
     A magnetic field can change the direction of motion of a charged particle, but it can *never change its speed or kinetic energy*.
 ]
 
 == Motion of a Charged Particle in a Uniform Magnetic Field
 
-+ *Case 1: Velocity Perpendicular to Field ($vec(v) bot vec(B)$, $theta = 90 degree$):*
++ *Case 1: Velocity Perpendicular to Field ($arrow(v) bot arrow(B)$, $theta = 90 degree$):*
   The constant normal force $F_m = q v B$ provides centripetal acceleration, executing uniform circular motion:
   $ (m v^2) / r = q v B ==> r = (m v) / (q B) = p / (q B) = sqrt(2 m K) / (q B) $
   - *Time Period & Cyclotron Frequency:*
     $ T = (2 pi r) / v = (2 pi m) / (q B) quad "and" quad f_c = 1/T = (q B) / (2 pi m) $
     Crucially, $T$ and $f_c$ are *independent of the speed $v$ and radius $r$* of the particle.
-+ *Case 2: Velocity at an Arbitrary Angle $theta$ to $vec(B)$:*
++ *Case 2: Velocity at an Arbitrary Angle $theta$ to $arrow(B)$:*
   Resolve velocity into components:
-  - Parallel component: $v_parallel = v cos theta$ (unaffected by $vec(B)$, provides uniform axial translation).
+  - Parallel component: $v_parallel = v cos theta$ (unaffected by $arrow(B)$, provides uniform axial translation).
   - Perpendicular component: $v_bot = v sin theta$ (generates circular gyration).
   The resultant trajectory is a *helix*:
   - Radius: $r = (m v_bot) / (q B) = (m v sin theta) / (q B)$.
@@ -182,7 +193,7 @@ $ vec(F) = vec(F)_e + vec(F)_m = q vec(E) + q (vec(v) times vec(B)) $
 
 == Velocity Selector (Crossed Fields)
 
-When mutually perpendicular uniform electric and magnetic fields are arranged ($vec(E) bot vec(B)$), a charged particle projected perpendicular to both experiences opposing electrostatic and magnetic forces:
+When mutually perpendicular uniform electric and magnetic fields are arranged ($arrow(E) bot arrow(B)$), a charged particle projected perpendicular to both experiences opposing electrostatic and magnetic forces:
 $ F_e = q E quad "and" quad F_m = q v B $
 When balanced ($q E = q v B$), the particle traverses undeviated with velocity:
 $ v = E / B $
@@ -204,9 +215,9 @@ Particles with $v = E/B$ emerge through the exit slit regardless of their charge
 
 == Magnetic Force on a Current-Carrying Conductor
 
-A conductor of length $vec(L)$ carrying current $I$ in a uniform magnetic field $vec(B)$ experiences a net force equal to the vector sum of Lorentz forces on all conduction electrons:
-$ vec(F) = I (vec(L) times vec(B)) quad ==> quad F = I L B sin theta $
-The direction of $vec(F)$ is given by Fleming's Left-Hand Rule or the right-hand vector cross product.
+A conductor of length $arrow(L)$ carrying current $I$ in a uniform magnetic field $arrow(B)$ experiences a net force equal to the vector sum of Lorentz forces on all conduction electrons:
+$ arrow(F) = I (arrow(L) times arrow(B)) quad ==> quad F = I L B sin theta $
+The direction of $arrow(F)$ is given by Fleming's Left-Hand Rule or the right-hand vector cross product.
 
 == Force Between Two Parallel Current-Carrying Conductors
 
@@ -224,9 +235,9 @@ Consider two long, parallel straight wires separated by distance $d$ in vacuum c
 
 == Current Loop as a Magnetic Dipole
 
-A planar loop of area $A$ carrying current $I$ acts as a magnetic dipole with magnetic dipole moment $vec(M)$:
-$ vec(M) = N I vec(A) quad ["SI unit: A"dot"m"^2 = "J/T"] $
-The direction of $vec(A)$ is defined by the right-hand grip rule (fingers curl along current, thumb points along $vec(M)$).
+A planar loop of area $A$ carrying current $I$ acts as a magnetic dipole with magnetic dipole moment $arrow(M)$:
+$ arrow(M) = N I arrow(A) quad ["SI unit: A"dot"m"^2 = "J/T"] $
+The direction of $arrow(A)$ is defined by the right-hand grip rule (fingers curl along current, thumb points along $arrow(M)$).
 - *Magnetic Moment of an Orbiting Electron (Bohr Magneton):*
   For an electron revolving in an atom with radius $r$ and speed $v$, orbital magnetic moment is:
   $ mu_l = 1/2 e v r = e / (2 m_e) L_z $
@@ -235,10 +246,10 @@ The direction of $vec(A)$ is defined by the right-hand grip rule (fingers curl a
 
 == Torque on a Current Loop in a Uniform Field
 
-When a planar coil of area $vec(A)$ carrying current $I$ is placed in a uniform magnetic field $vec(B)$:
-$ vec(tau) = vec(M) times vec(B) quad ==> quad tau = M B sin theta = N I A B sin theta $
-where $theta$ is the angle between magnetic moment $vec(M)$ (normal to loop) and field $vec(B)$.
-- Potential energy of dipole: $U = - vec(M) dot vec(B) = - M B cos theta$.
+When a planar coil of area $arrow(A)$ carrying current $I$ is placed in a uniform magnetic field $arrow(B)$:
+$ arrow(tau) = arrow(M) times arrow(B) quad ==> quad tau = M B sin theta = N I A B sin theta $
+where $theta$ is the angle between magnetic moment $arrow(M)$ (normal to loop) and field $arrow(B)$.
+- Potential energy of dipole: $U = - arrow(M) dot arrow(B) = - M B cos theta$.
 - Stable equilibrium at $theta = 0 degree$ ($tau = 0, U_("min") = -M B$).
 - Unstable equilibrium at $theta = 180 degree$ ($tau = 0, U_("max") = +M B$).
 
@@ -277,8 +288,19 @@ where $C$ is the restoring torque per unit twist (torsional stiffness).
   $ V_s = theta / V = theta / (I G) = (N A B) / (C G) = I_s / G quad ["SI unit: div/V or rad/V"] $
 
 #figure(
-  image("assets/physics_magnetism_galvanometer_materials.png", width: 84%),
+  placement: auto,
+  image("assets/physics_magnetism_galvanometer_materials.pdf", width: 100%),
   caption: [Moving Coil Galvanometer Architecture: Radial field torque, conversion to ammeter/voltmeter, and material hysteresis loop.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_magnetism_galvanometer_materials_2.pdf", width: 100%),
+  caption: [Moving Coil Galvanometer Architecture: Radial field torque, conversion to ammeter/voltmeter, and material hysteresis loop (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_magnetism_galvanometer_materials_3.pdf", width: 100%),
+  caption: [Moving Coil Galvanometer Architecture: Radial field torque, conversion to ammeter/voltmeter, and material hysteresis loop (continued).],
 )
 
 #note-box(title: "Crucial MCQ Trap: Increasing Current Sensitivity vs Voltage Sensitivity")[
@@ -334,7 +356,7 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
 
 #formula-box(title: "Gauss's Law for Magnetism")[
   The net magnetic flux emerging through any arbitrary closed Gaussian surface is identically zero:
-  $ Phi_B = integral.cont vec(B) dot d vec(A) = 0 $
+  $ Phi_B = integral.cont arrow(B) dot d arrow(A) = 0 $
   *Physical Meaning:* Isolated magnetic monopoles do *not exist* in nature; magnetic field lines are continuous closed loops with neither beginning nor end.
 ]
 
@@ -364,21 +386,21 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
   - *Permanent Magnets (e.g., Steel, Alnico):* Require *high retentivity and high coercivity* to resist demagnetization from stray fields and mechanical shocks.
 
 #figure(
-  image("assets/physics_magnetism_mindmap.png", width: 84%),
+  placement: auto,
+  image("assets/physics_magnetism_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Complete structural architecture of Unit 3 Magnetic Effects of Current and Magnetism.],
 )
 
 #cheatsheet-box(title: "Master Magnetic Effects & Magnetism Revision Cheatsheet")[
-  - *Biot-Savart Law:* $d vec(B) = (mu_0 / 4 pi) (I d vec(l) times hat(r))/r^2$ | Loop center: $B = (mu_0 N I)/(2 R)$ | Axial: $B = (mu_0 N I R^2)/(2(R^2+x^2)^(3/2))$
-  - *Ampere's Law:* $integral.cont vec(B) dot d vec(l) = mu_0 I_("enc")$ | Wire: $B = (mu_0 I)/(2 pi r)$ | Solenoid core: $B = mu_0 n I$, End: $1/2 mu_0 n I$
-  - *Lorentz Force:* $vec(F) = q(vec(E) + vec(v) times vec(B))$ | No work: $Delta K = 0$ | Orbit: $r = (m v)/(q B)$ | Period: $T = (2 pi m)/(q B)$
-  - *Forces on Currents:* $vec(F) = I(vec(L) times vec(B))$ | Parallel wires: $f = (mu_0 I_1 I_2)/(2 pi d)$ (like attract, unlike repel)
-  - *Dipole & Torque:* $vec(M) = N I vec(A)$ | $vec(tau) = vec(M) times vec(B)$ | $U = -vec(M) dot vec(B)$ | Bohr magneton: $mu_B = (e h/(2 pi))/(2 m_e) approx 9.27 times 10^(-24)" A"dot"m"^2$
+  - *Biot-Savart Law:* $d arrow(B) = (mu_0 / 4 pi) (I d arrow(l) times hat(r))/r^2$ | Loop center: $B = (mu_0 N I)/(2 R)$ | Axial: $B = (mu_0 N I R^2)/(2(R^2+x^2)^(3/2))$
+  - *Ampere's Law:* $integral.cont arrow(B) dot d arrow(l) = mu_0 I_("enc")$ | Wire: $B = (mu_0 I)/(2 pi r)$ | Solenoid core: $B = mu_0 n I$, End: $1/2 mu_0 n I$
+  - *Lorentz Force:* $arrow(F) = q(arrow(E) + arrow(v) times arrow(B))$ | No work: $Delta K = 0$ | Orbit: $r = (m v)/(q B)$ | Period: $T = (2 pi m)/(q B)$
+  - *Forces on Currents:* $arrow(F) = I(arrow(L) times arrow(B))$ | Parallel wires: $f = (mu_0 I_1 I_2)/(2 pi d)$ (like attract, unlike repel)
+  - *Dipole & Torque:* $arrow(M) = N I arrow(A)$ | $arrow(tau) = arrow(M) times arrow(B)$ | $U = -arrow(M) dot arrow(B)$ | Bohr magneton: $mu_B = (e h/(2 pi))/(2 m_e) approx 9.27 times 10^(-24)" A"dot"m"^2$
   - *Galvanometer:* $theta = (N A B / C) I$ | Shunt: $S = (I_g G)/(I - I_g)$ | Multiplier: $R_s = V/I_g - G$
   - *Magnetic Materials:* $B = mu_0 (H + M)$ | $mu_r = 1 + chi_m$ | Dia: $chi < 0$ | Para: $chi = C/T$ | Ferro: $chi = C'/(T - T_c)$
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions
 
@@ -402,18 +424,18 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
 
 #mcq(
   2,
-  [A charged particle moves with velocity $vec(v)$ through a region containing crossed electric and magnetic fields $vec(E)$ and $vec(B)$. The particle will pass undeflected if:],
+  [A charged particle moves with velocity $arrow(v)$ through a region containing crossed electric and magnetic fields $arrow(E)$ and $arrow(B)$. The particle will pass undeflected if:],
   (
-    [$vec(v) = vec(E) times vec(B)$],
-    [$vec(v) = (vec(E) times vec(B)) / B^2$ and $v = E/B$],
-    [$vec(v) = (vec(B) times vec(E)) / E^2$],
+    [$arrow(v) = arrow(E) times arrow(B)$],
+    [$arrow(v) = (arrow(E) times arrow(B)) / B^2$ and $v = E/B$],
+    [$arrow(v) = (arrow(B) times arrow(E)) / E^2$],
     [$v = B / E$],
   ),
 )
 #solution(
   2,
   [
-    Undeviated condition requires net Lorentz force to be zero: $q vec(E) + q (vec(v) times vec(B)) = 0 ==> vec(E) = -(vec(v) times vec(B)) = vec(B) times vec(v)$. Taking cross product with $vec(B)$ gives $vec(v) = (vec(E) times vec(B))/B^2$ with magnitude $v = E/B$.
+    Undeviated condition requires net Lorentz force to be zero: $q arrow(E) + q (arrow(v) times arrow(B)) = 0 ==> arrow(E) = -(arrow(v) times arrow(B)) = arrow(B) times arrow(v)$. Taking cross product with $arrow(B)$ gives $arrow(v) = (arrow(E) times arrow(B))/B^2$ with magnitude $v = E/B$.
   ],
   answer: [B],
 )
@@ -472,7 +494,6 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
   answer: [A],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -494,7 +515,7 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
 
 #mcq(
   7,
-  [A magnetic dipole of magnetic moment $vec(M)$ is rotated from stable equilibrium ($theta = 0 degree$) to unstable equilibrium ($theta = 180 degree$) in a uniform field $vec(B)$. Work done is:],
+  [A magnetic dipole of magnetic moment $arrow(M)$ is rotated from stable equilibrium ($theta = 0 degree$) to unstable equilibrium ($theta = 180 degree$) in a uniform field $arrow(B)$. Work done is:],
   (
     [$M B$],
     [$0$],
@@ -564,7 +585,6 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
   answer: [A],
 )
 
-#pagebreak()
 
 #mcq(
   11,
@@ -597,14 +617,14 @@ A bar magnet of length $2 l$ and pole strength $m$ has magnetic dipole moment $M
 #solution(
   12,
   [
-    $v_parallel = v cos 30 degree$ produces linear translation along $vec(B)$, while $v_bot = v sin 30 degree$ produces transverse circular motion. Superposition yields a helix.
+    $v_parallel = v cos 30 degree$ produces linear translation along $arrow(B)$, while $v_bot = v sin 30 degree$ produces transverse circular motion. Superposition yields a helix.
   ],
   answer: [C],
 )
 
 #mcq(
   13,
-  [According to Gauss's Law for magnetism ($integral.cont vec(B) dot d vec(A) = 0$), which statement must be true?],
+  [According to Gauss's Law for magnetism ($integral.cont arrow(B) dot d arrow(A) = 0$), which statement must be true?],
   (
     [Magnetic fields cannot penetrate closed surfaces],
     [Isolated magnetic monopoles do not exist],

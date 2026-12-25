@@ -86,8 +86,14 @@ Why has democracy failed to institutionalize in Pakistan?
 - *Foreign Geopolitical Complicity:* Western powers—primarily the United States—have historically propped up Pakistani military dictatorships to serve Cold War and post-9/11 counter-terrorism objectives, fearing that a civilian breakdown might allow Pakistan's nuclear arsenal to fall into extremist hands.
 
 #figure(
-  image("assets/pol_south_asia_democratisation_and_bilateral_matrix.png", width: 84%),
-  caption: [Figure 1 — South Asian Democratisation & Bilateral Architecture: Comparative matrix of civilian vs military regimes, Himalayan transitions, and Indo-neighbor bilateral frameworks.],
+  placement: auto,
+  image("assets/pol_south_asia_democratisation_and_bilateral_matrix.pdf", width: 100%),
+  caption: [South Asian Democratisation & Bilateral Architecture: Comparative matrix of civilian vs military regimes, Himalayan transitions, and Indo-neighbor bilateral frameworks.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_south_asia_democratisation_and_bilateral_matrix_2.pdf", width: 100%),
+  caption: [South Asian Democratisation & Bilateral Architecture: Comparative matrix of civilian vs military regimes, Himalayan transitions, and Indo-neighbor bilateral frameworks (continued).],
 )
 
 = 3. Bangladesh: The Struggle from Liberation to Multi-Party Democracy
@@ -122,8 +128,19 @@ For centuries, Nepal was a traditional, landlocked Hindu monarchy. In modern tim
 - *Abolition of the Monarchy (2008):* The restored parliament stripped the king of all state powers and military command. In *2008*, the newly elected Constituent Assembly formally *abolished the 240-year-old Hindu monarchy*, declaring Nepal a federal, secular, democratic republic. In 2015, Nepal adopted a comprehensive new secular democratic constitution.
 
 #figure(
-  image("assets/pol_south_asia_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Regional Accords Architecture: Major diplomatic milestones, water-sharing treaties, nuclear milestones, and SAARC/SAFTA regional frameworks.],
+  placement: auto,
+  image("assets/pol_south_asia_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Accords Architecture: Major diplomatic milestones, water-sharing treaties, nuclear milestones, and SAARC/SAFTA regional frameworks.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_south_asia_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Accords Architecture: Major diplomatic milestones, water-sharing treaties, nuclear milestones, and SAARC/SAFTA regional frameworks (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_south_asia_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Accords Architecture: Major diplomatic milestones, water-sharing treaties, nuclear milestones, and SAARC/SAFTA regional frameworks (continued).],
 )
 
 = 5. Sri Lanka: Ethnic Conflict, Majoritarianism and Economic Resilience
@@ -214,13 +231,13 @@ The nuclear tests of May 1998 fundamentally transformed South Asia from a conven
 == Geo-Strategic Balancing: External Powers in South Asia
 - *The Role of the United States:* The United States remains deeply engaged in South Asia, maintaining strategic defense and economic partnerships with India while historically maintaining military assistance ties with Pakistan. Since 2000, US-India bilateral trade and strategic alignment (such as the 2008 Civil Nuclear Agreement) have expanded dramatically.
 - *The Chinese Dimension:* Although China is geographically an East Asian power, its burgeoning economic and military presence across South Asia—through infrastructure loans and port developments under the Belt and Road Initiative (BRI) in Gwadar (Pakistan), Hambantota (Sri Lanka), and Chittagong (Bangladesh)—remains a key structural factor influencing regional balance of power calculations.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_south_asia_mindmap.png", width: 88%),
-  caption: [Figure 3 — Contemporary South Asia Summary Mindmap: Complete structural map of democratisation in Pakistan and Bangladesh, Nepal's republic transition, Sri Lanka's ethnic conflict, bilateral ties, and SAARC/SAFTA integration.],
+  placement: auto,
+  image("assets/pol_south_asia_mindmap.pdf", width: 100%),
+  caption: [Contemporary South Asia Summary Mindmap: Complete structural map of democratisation in Pakistan and Bangladesh, Nepal's republic transition, Sri Lanka's ethnic conflict, bilateral ties, and SAARC/SAFTA integration.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -234,15 +251,14 @@ The nuclear tests of May 1998 fundamentally transformed South Asia from a conven
   - *Operation Cactus (1988):* Indian military intervention to crush mercenary coup in the Maldives.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — CONTEMPORARY SOUTH ASIA")[
-  ▸*South Asia Scope:* 8 nations (India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, Afghanistan). China is NOT part of South Asia.
-  ▸*Pakistan's Coups:* Ayub Khan (1958) $arrow.r$ Yahya Khan (1969) $arrow.r$ Zia-ul-Haq (1977) $arrow.r$ Pervez Musharraf (1999).
-  ▸*Bangladesh Trajectory:* 1952 Language Movement $arrow.r$ 1970 Elections (Awami League) $arrow.r$ 1971 Liberation War $arrow.r$ 1975 BAKSAL & Mujib assassination $arrow.r$ 1991 Multi-party democracy restored.
-  ▸*Nepal Republic Milestones:* 1990 Constitutional Monarchy $arrow.r$ 1996–2006 Maoist Insurgency $arrow.r$ 2001 Palace Massacre $arrow.r$ 2005 Gyanendra Coup $arrow.r$ 2006 April Democracy Uprising $arrow.r$ 2008 Monarchy Abolished.
-  ▸*Sri Lanka Conflict:* Sinhala Only Act (1956) $arrow.r$ LTTE founded 1976 by Prabhakaran $arrow.r$ IPKF (1987–1990) $arrow.r$ Rajiv Gandhi assassinated (1991) $arrow.r$ Military defeat of LTTE (May 2009).
-  ▸*Regional Treaties:* Indus Treaty (1960); Farakka Ganga Accord (1996); SAFTA (2004/2006); Gujral Doctrine (1996); Operation Cactus (1988).
+  - *South Asia Scope:* 8 nations (India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives, Afghanistan). China is NOT part of South Asia.
+  - *Pakistan's Coups:* Ayub Khan (1958) $arrow.r$ Yahya Khan (1969) $arrow.r$ Zia-ul-Haq (1977) $arrow.r$ Pervez Musharraf (1999).
+  - *Bangladesh Trajectory:* 1952 Language Movement $arrow.r$ 1970 Elections (Awami League) $arrow.r$ 1971 Liberation War $arrow.r$ 1975 BAKSAL & Mujib assassination $arrow.r$ 1991 Multi-party democracy restored.
+  - *Nepal Republic Milestones:* 1990 Constitutional Monarchy $arrow.r$ 1996–2006 Maoist Insurgency $arrow.r$ 2001 Palace Massacre $arrow.r$ 2005 Gyanendra Coup $arrow.r$ 2006 April Democracy Uprising $arrow.r$ 2008 Monarchy Abolished.
+  - *Sri Lanka Conflict:* Sinhala Only Act (1956) $arrow.r$ LTTE founded 1976 by Prabhakaran $arrow.r$ IPKF (1987–1990) $arrow.r$ Rajiv Gandhi assassinated (1991) $arrow.r$ Military defeat of LTTE (May 2009).
+  - *Regional Treaties:* Indus Treaty (1960); Farakka Ganga Accord (1996); SAFTA (2004/2006); Gujral Doctrine (1996); Operation Cactus (1988).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -255,9 +271,6 @@ The nuclear tests of May 1998 fundamentally transformed South Asia from a conven
   7. *Trap 7 (IPKF Departure Year):* Indian Peace Keeping Force was sent in *1987* by Rajiv Gandhi and completely withdrawn in *1990* by Prime Minister V.P. Singh.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -313,7 +326,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - In *December 1996*, Prime Ministers H.D. Deve Gowda and Sheikh Hasina signed the historic *30-year Ganga Water Sharing Treaty* at Farakka.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Nepal Republic, Military Regimes & Peace Accords (Q6 to Q10)
 
@@ -367,7 +379,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - Formulated by I.K. Gujral, the *Gujral Doctrine* emphasized that India must grant non-reciprocal concessions and economic assistance to its smaller neighbors in good faith.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Island Transitions, Nuclear Tests & LTTE Defeat (Q11 to Q15)
 

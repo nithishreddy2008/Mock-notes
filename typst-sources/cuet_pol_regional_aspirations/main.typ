@@ -62,8 +62,19 @@ The Constitution of India does not treat every state with rigid, mechanical unif
 - *Fifth and Sixth Schedules:* Establish Autonomous District Councils (ADCs) in tribal areas of Assam, Meghalaya, Tripura, and Mizoram, granting indigenous tribal communities sweeping legislative, judicial, and executive powers over land, forests, and customary law.
 
 #figure(
-  image("assets/pol_punjab_kashmir_northeast_accords.png", width: 84%),
-  caption: [Figure 1 — Regional Aspirations, Conflicts & Peace Accords: The Jammu & Kashmir trajectory, the Punjab crisis and Rajiv-Longowal Accord, and the North-East tribal reorganisations and peace settlements.],
+  placement: auto,
+  image("assets/pol_punjab_kashmir_northeast_accords.pdf", width: 100%),
+  caption: [Regional Aspirations, Conflicts & Peace Accords: The Jammu & Kashmir trajectory, the Punjab crisis and Rajiv-Longowal Accord, and the North-East tribal reorganisations and peace settlements.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_punjab_kashmir_northeast_accords_2.pdf", width: 100%),
+  caption: [Regional Aspirations, Conflicts & Peace Accords: The Jammu & Kashmir trajectory, the Punjab crisis and Rajiv-Longowal Accord, and the North-East tribal reorganisations and peace settlements (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_punjab_kashmir_northeast_accords_3.pdf", width: 100%),
+  caption: [Regional Aspirations, Conflicts & Peace Accords: The Jammu & Kashmir trajectory, the Punjab crisis and Rajiv-Longowal Accord, and the North-East tribal reorganisations and peace settlements (continued).],
 )
 
 = Jammu and Kashmir: The Politics of Autonomy & Insurgency
@@ -117,8 +128,14 @@ The state of Punjab, India's granary and the cradle of the Green Revolution, exp
 - *The 1984 Aftermath:* On 31 October 1984, Prime Minister Indira Gandhi was assassinated at her official residence by two of her Sikh bodyguards. Over the next three days, orchestrated anti-Sikh violence erupted across Delhi, Kanpur, and northern India, resulting in the brutal murder of over 3,000 Sikhs. Later judicial inquiries, most notably the *Justice G.T. Nanavati Commission* (2000–2005), indicted senior politicians and police officials for complicity.
 
 #figure(
-  image("assets/pol_regional_accords_board.png", width: 84%),
-  caption: [Figure 2 — Regional Aspirations & Accommodation Matrix: Comparing the four theatres (Kashmir, Punjab, Mizoram, Assam), the three Rajiv Gandhi peace accords of 1985–86, and the core democratic lessons of Indian federalism.],
+  placement: auto,
+  image("assets/pol_regional_accords_board.pdf", width: 100%),
+  caption: [Regional Aspirations & Accommodation Matrix: Comparing the four theatres (Kashmir, Punjab, Mizoram, Assam), the three Rajiv Gandhi peace accords of 1985–86, and the core democratic lessons of Indian federalism.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_regional_accords_board_2.pdf", width: 100%),
+  caption: [Regional Aspirations & Accommodation Matrix: Comparing the four theatres (Kashmir, Punjab, Mizoram, Assam), the three Rajiv Gandhi peace accords of 1985–86, and the core democratic lessons of Indian federalism (continued).],
 )
 
 == The Rajiv-Longowal Punjab Accord (July 1985) & Return to Peace
@@ -208,13 +225,13 @@ Reflecting on five decades of regional conflict and resolution yields vital demo
 
 The trajectory of these peace accords proves that Indian federalism possesses immense elasticity. While European nation-states often fragmented when confronting assertive regional nationalism, the Indian democratic state converted armed militants into democratic Chief Ministers, institutionalising the eternal democratic truth that diversity and national unity are mutually reinforcing pillars of the Republic.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_regional_aspirations_mindmap.png", width: 70%),
-  caption: [Figure 3 — Regional Aspirations and Conflicts Mindmap: Complete structural map of accommodation vs assimilation, Kashmir autonomy, Punjab crisis, North-East reorganisation, and regional parties.],
+  placement: auto,
+  image("assets/pol_regional_aspirations_mindmap.pdf", width: 100%),
+  caption: [Regional Aspirations and Conflicts Mindmap: Complete structural map of accommodation vs assimilation, Kashmir autonomy, Punjab crisis, North-East reorganisation, and regional parties.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -230,16 +247,15 @@ The trajectory of these peace accords proves that Indian federalism possesses im
   - *Philosophical Principle:* India practices *democratic accommodation* via asymmetrical federalism, rejecting melting-pot *cultural assimilation*.
 ]
 
-#pagebreak()
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — REGIONAL ASPIRATIONS & ACCORDS")[
-  ▸*Indian Federal Philosophy:* Pluralist accommodation vs Western assimilation $arrow.r$ Asymmetrical federalism (Art 370, Art 371A–J, 5th & 6th Schedules).
-  ▸*Jammu & Kashmir:* Hari Singh signs Instrument of Accession (26 Oct 1947) $arrow.r$ Sheikh Abdullah land reforms $arrow.r$ 1953 dismissal $arrow.r$ 1974 Indira-Sheikh Accord (drops plebiscite) $arrow.r$ 1987 disputed elections $arrow.r$ 1989 cross-border militancy & Pandit exodus.
-  ▸*The Punjab Crisis:* Punjabi Suba 1966 $arrow.r$ Anandpur Sahib Resolution 1973 (federal autonomy, river waters) $arrow.r$ Bhindranwale extremism $arrow.r$ Operation Blue Star (June 1984) $arrow.r$ Indira Gandhi assassination (31 Oct 1984) $arrow.r$ Anti-Sikh riots (Nanavati Commission) $arrow.r$ Rajiv-Longowal Punjab Accord (July 1985) $arrow.r$ Normalcy restored in 1990s.
-  ▸*North-East Theatres & Rajiv Accords:*
+  - *Indian Federal Philosophy:* Pluralist accommodation vs Western assimilation $arrow.r$ Asymmetrical federalism (Art 370, Art 371A–J, 5th & 6th Schedules).
+  - *Jammu & Kashmir:* Hari Singh signs Instrument of Accession (26 Oct 1947) $arrow.r$ Sheikh Abdullah land reforms $arrow.r$ 1953 dismissal $arrow.r$ 1974 Indira-Sheikh Accord (drops plebiscite) $arrow.r$ 1987 disputed elections $arrow.r$ 1989 cross-border militancy & Pandit exodus.
+  - *The Punjab Crisis:* Punjabi Suba 1966 $arrow.r$ Anandpur Sahib Resolution 1973 (federal autonomy, river waters) $arrow.r$ Bhindranwale extremism $arrow.r$ Operation Blue Star (June 1984) $arrow.r$ Indira Gandhi assassination (31 Oct 1984) $arrow.r$ Anti-Sikh riots (Nanavati Commission) $arrow.r$ Rajiv-Longowal Punjab Accord (July 1985) $arrow.r$ Normalcy restored in 1990s.
+  - *North-East Theatres & Rajiv Accords:*
     - *Nagaland:* 1963 statehood $arrow.r$ Angami Zapu Phizo (Naga National Council) $arrow.r$ 1975 Shillong Accord $arrow.r$ NSCN (1980).
     - *Mizoram:* 1959 Mautam famine $arrow.r$ Laldenga (Mizo National Front) 1966 insurgency $arrow.r$ 1986 Mizo Peace Accord $arrow.r$ Full statehood (Art 371G) & democratic integration.
     - *Assam:* AASU anti-foreigner agitation (1979–85) $arrow.r$ 15 Aug 1985 Assam Accord $arrow.r$ Strict cutoff: *24 March 1971* $arrow.r$ Birth of Asom Gana Parishad (AGP) in 1985.
-  ▸*Regional Parties:* DMK (1967, Annadurai), AIADMK (1972, MGR), TDP (1982, NTR, Telugu Atma Gauravam) $arrow.r$ Sarkaria Commission (1988) & S.R. Bommai (1994) $arrow.r$ Key kingmakers in coalition era (1989–2014).
+  - *Regional Parties:* DMK (1967, Annadurai), AIADMK (1972, MGR), TDP (1982, NTR, Telugu Atma Gauravam) $arrow.r$ Sarkaria Commission (1988) & S.R. Bommai (1994) $arrow.r$ Key kingmakers in coalition era (1989–2014).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -252,9 +268,6 @@ The trajectory of these peace accords proves that Indian federalism possesses im
   7. *Accommodation vs Assimilation:* India rejected *cultural assimilation* (melting pot); it adopted *democratic accommodation* (mosaic).
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Practice Questions (Exam Pattern)
 
@@ -292,7 +305,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(5, [Laldenga founded the Mizo National Front (MNF) following the 1959 Mautam famine and led the armed rebellion before signing the 1986 Mizo Peace Accord to become Chief Minister.], answer: [B])
 
-#pagebreak()
 == Part 2: North-East Accords, Cutoff Dates & Regional Parties
 
 #mcq(6, [Under the Assam Accord signed on 15 August 1985 between the Central Government and AASU leaders, what was the cutoff date for the detection and deportation of illegal immigrants?], (
@@ -325,7 +337,6 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 
 #solution(10, [The Justice G.T. Nanavati Commission of Inquiry was appointed in 2000 by the NDA government to probe the 1984 anti-Sikh riots, indicting several influential figures.], answer: [D])
 
-#pagebreak()
 == Part 3: Accords, Leaders & Constitutional Federalism
 
 #mcq(11, [Under the historic 1974 Indira-Sheikh Accord, Sheikh Abdullah agreed to drop the demand for a plebiscite in Jammu and Kashmir in exchange for:], (
@@ -359,5 +370,5 @@ Fifteen authentic CUET UG examination-standard multiple-choice questions testing
 #solution(15, [India rejected the European assimilationist nation-state model, instead pioneering democratic accommodation, asymmetrical federalism (Articles 370, 371), and autonomous councils to protect regional diversities.], answer: [D])
 
 #block(width: 100%, inset: (top: 4pt), above: 4pt)[
-  #align(center, text(fill: om-grey, size: 8pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Regional Aspiration and Conflicts · 2027 cycle])
+  #align(center, text(fill: om-grey, size: 11pt)[© OurMocks · www.ourmocks.com · CUET UG Political Science · Regional Aspiration and Conflicts · 2027 cycle])
 ]

@@ -94,8 +94,14 @@ Gorbachev sought to reform socialism, not to destroy it. However, his reforms un
   - *Romania:* The brutal dictatorship of Nicolae Ceausescu was overthrown in a violent popular revolution in December 1989.
 
 #figure(
-  image("assets/pol_soviet_system_vs_shock_therapy_matrix.png", width: 84%),
-  caption: [Figure 1 — Structural Evolution & Economic Transition Matrix: Synthesis of the classic Soviet socialist framework, Gorbachev's dual reforms, and the IMF-sponsored Shock Therapy market transition.],
+  placement: auto,
+  image("assets/pol_soviet_system_vs_shock_therapy_matrix.pdf", width: 100%),
+  caption: [Structural Evolution & Economic Transition Matrix: Synthesis of the classic Soviet socialist framework, Gorbachev's dual reforms, and the IMF-sponsored Shock Therapy market transition.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_soviet_system_vs_shock_therapy_matrix_2.pdf", width: 100%),
+  caption: [Structural Evolution & Economic Transition Matrix: Synthesis of the classic Soviet socialist framework, Gorbachev's dual reforms, and the IMF-sponsored Shock Therapy market transition (continued).],
 )
 
 = 3. The Collapse of the Soviet Union (1991)
@@ -132,8 +138,19 @@ Far from producing instant capitalist prosperity, Shock Therapy plunged the regi
 5. *The Rise of the Oligarchs and Mafia:* A tiny class of well-connected financial speculators (*oligarchs*) amassed astronomical personal fortunes by securing state loans in exchange for shares in lucrative natural resource monopolies (oil, natural gas, nickel, aluminum), creating grotesque social inequality.
 
 #figure(
-  image("assets/pol_bipolarity_collapse_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Regional Conflict Architecture: Historical trajectory of post-Soviet restructuring, flashpoints across the Caucasus and Central Asia, and India-Russia strategic convergence.],
+  placement: auto,
+  image("assets/pol_bipolarity_collapse_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Conflict Architecture: Historical trajectory of post-Soviet restructuring, flashpoints across the Caucasus and Central Asia, and India-Russia strategic convergence.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_bipolarity_collapse_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Conflict Architecture: Historical trajectory of post-Soviet restructuring, flashpoints across the Caucasus and Central Asia, and India-Russia strategic convergence (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_bipolarity_collapse_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Conflict Architecture: Historical trajectory of post-Soviet restructuring, flashpoints across the Caucasus and Central Asia, and India-Russia strategic convergence (continued).],
 )
 
 = 5. Post-Communist Conflicts and Regional Flashpoints
@@ -209,13 +226,13 @@ The disintegration of the USSR and Yugoslavia redrew the map of Europe and Euras
 - *Fifteen New Sovereignties:* The fifteen former Soviet republics entered the United Nations as independent sovereign states, each seeking new security and economic partnerships.
 - *NATO's Eastward Expansion:* Former Warsaw Pact members (Poland, Hungary, the Czech Republic) and the three Baltic states eagerly joined NATO and the European Union, transforming the geopolitical frontier of Europe and igniting long-term Russian security anxieties.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_second_world_mindmap.png", width: 88%),
-  caption: [Figure 3 — The End of Bipolarity Synthesizer Mindmap: Complete structural map of Soviet socialism, Gorbachev's reforms, the 1991 collapse, Shock Therapy fallouts, regional conflicts, and India-Russia strategic ties.],
+  placement: auto,
+  image("assets/pol_second_world_mindmap.pdf", width: 100%),
+  caption: [The End of Bipolarity Synthesizer Mindmap: Complete structural map of Soviet socialism, Gorbachev's reforms, the 1991 collapse, Shock Therapy fallouts, regional conflicts, and India-Russia strategic ties.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -228,15 +245,14 @@ The disintegration of the USSR and Yugoslavia redrew the map of Europe and Euras
   - *India-Russia Strategic Accord:* Signed in *October 2000* under Vajpayee and Putin; established annual summits and joint projects like BrahMos and Kudankulam.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — THE END OF BIPOLARITY")[
-  ▸*The Soviet System:* Established 1917 under Lenin; state ownership of production; Gosplan central planning; guaranteed employment and basic subsidies; single-party CPSU monopoly; bureaucratic corruption and arms race exhaustion.
-  ▸*Gorbachev's Reforms (1985–91):* *Perestroika* (economic restructuring) and *Glasnost* (political openness); Sinatra Doctrine in Eastern Europe; fall of Berlin Wall (9 Nov 1989); German reunification (Oct 1990).
-  ▸*Dissolution Timeline:* Lithuania declared independence (March 1990); failed hardline coup (August 1991); Belavezha Accords dissolved USSR (8 Dec 1991); Gorbachev resigned (25 Dec 1991); CIS created.
-  ▸*Shock Therapy Fallouts:* IMF/World Bank neoliberal model; 90% industry privatized at throwaway prices; ruble collapsed; hyperinflation; GDP fell 40%; oligarchs and mafia captured wealth.
-  ▸*Post-Soviet Conflicts:* Chechnya and Dagestan wars in Russia; Tajikistan civil war (1991–2001); Nagorno-Karabakh in Azerbaijan; Velvet Divorce in Czechoslovakia; ethnic cleansing in Yugoslavia.
-  ▸*India-Russia Relations:* 1971 Indo-Soviet Treaty; 2000 Strategic Partnership; commitment to multipolar world order; military hardware co-development (BrahMos); civil nuclear reactors at Kudankulam.
+  - *The Soviet System:* Established 1917 under Lenin; state ownership of production; Gosplan central planning; guaranteed employment and basic subsidies; single-party CPSU monopoly; bureaucratic corruption and arms race exhaustion.
+  - *Gorbachev's Reforms (1985–91):* *Perestroika* (economic restructuring) and *Glasnost* (political openness); Sinatra Doctrine in Eastern Europe; fall of Berlin Wall (9 Nov 1989); German reunification (Oct 1990).
+  - *Dissolution Timeline:* Lithuania declared independence (March 1990); failed hardline coup (August 1991); Belavezha Accords dissolved USSR (8 Dec 1991); Gorbachev resigned (25 Dec 1991); CIS created.
+  - *Shock Therapy Fallouts:* IMF/World Bank neoliberal model; 90% industry privatized at throwaway prices; ruble collapsed; hyperinflation; GDP fell 40%; oligarchs and mafia captured wealth.
+  - *Post-Soviet Conflicts:* Chechnya and Dagestan wars in Russia; Tajikistan civil war (1991–2001); Nagorno-Karabakh in Azerbaijan; Velvet Divorce in Czechoslovakia; ethnic cleansing in Yugoslavia.
+  - *India-Russia Relations:* 1971 Indo-Soviet Treaty; 2000 Strategic Partnership; commitment to multipolar world order; military hardware co-development (BrahMos); civil nuclear reactors at Kudankulam.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -249,9 +265,6 @@ The disintegration of the USSR and Yugoslavia redrew the map of Europe and Euras
   7. *Trap 7 (Gorbachev's Intention):* Believing Gorbachev wanted to destroy the USSR. He intended to reform and revitalize socialism; the collapse was an unintended consequence of democratization and nationalist awakenings.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -312,7 +325,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - Having been forcibly annexed in 1940, they aligned with the West and joined both NATO and the EU in *2004*.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Shock Therapy, Post-Communist Crises & State Succession (Q6 to Q10)
 
@@ -371,7 +383,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - In contrast to the violent bloodbath in Yugoslavia, this partition was achieved through amicable political consensus.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Regional Flashpoints, India-Russia Ties & Strategic Vision (Q11 to Q15)
 

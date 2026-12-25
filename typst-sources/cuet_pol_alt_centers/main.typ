@@ -93,8 +93,14 @@ Unlike European integration, ASEAN pioneered a unique model of regional diplomac
 - *Non-Confrontational Conflict Resolution:* Rather than dragging disputes to formal courts, ASEAN leaders prefer quiet, behind-the-scenes bilateral discussions, preserving regional harmony.
 
 #figure(
-  image("assets/pol_eu_asean_china_comparative_architecture.png", width: 84%),
-  caption: [Figure 1 — Comparative Regional Architectures: Structural contrast between European supranationalism, ASEAN consensus diplomacy, and China's state-guided market socialism.],
+  placement: auto,
+  image("assets/pol_eu_asean_china_comparative_architecture.pdf", width: 100%),
+  caption: [Comparative Regional Architectures: Structural contrast between European supranationalism, ASEAN consensus diplomacy, and China's state-guided market socialism.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_eu_asean_china_comparative_architecture_2.pdf", width: 100%),
+  caption: [Comparative Regional Architectures: Structural contrast between European supranationalism, ASEAN consensus diplomacy, and China's state-guided market socialism (continued).],
 )
 
 == The Three Pillars of the ASEAN Community (2003)
@@ -130,8 +136,19 @@ Following Mao's death, visionary leader *Deng Xiaoping* abandoned ideological do
   4. *Accession to the WTO (December 2001):* China entered the World Trade Organization, integrating its manufacturing powerhouse directly into global supply chains.
 
 #figure(
-  image("assets/pol_alt_centers_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Regional Integration Architecture: Historical sequence of treaties, ASEAN community pillars, Chinese economic milestones, and East Asian power balances.],
+  placement: auto,
+  image("assets/pol_alt_centers_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Integration Architecture: Historical sequence of treaties, ASEAN community pillars, Chinese economic milestones, and East Asian power balances.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_alt_centers_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Integration Architecture: Historical sequence of treaties, ASEAN community pillars, Chinese economic milestones, and East Asian power balances (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_alt_centers_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Regional Integration Architecture: Historical sequence of treaties, ASEAN community pillars, Chinese economic milestones, and East Asian power balances (continued).],
 )
 
 == Economic Achievements and Continuing Challenges
@@ -221,13 +238,13 @@ To prevent military skirmishes from jeopardizing economic growth, New Delhi and 
 - *Reopening of Nathu La (2006):* In July 2006, forty-four years after the 1962 border war, the historic *Nathu La* mountain pass connecting Sikkim with Tibet was officially reopened for border trade, symbolizing the potential for peaceful commercial exchange across the Himalayas.
 - *Multilateral Cooperation vs Regional Rivalry:* India and China actively collaborate in multilateral economic groupings—including *BRICS*, the *Shanghai Cooperation Organisation (SCO)*, and the G20—coordinating negotiating positions in WTO agricultural trade disputes and global climate change conferences, even while competing fiercely for strategic influence in the Indian Ocean and South Asia.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_alt_centers_mindmap.png", width: 88%),
-  caption: [Figure 3 — Alternative Centres of Power Summary Mindmap: Complete structural synthesis of the European Union, ASEAN Community pillars, Chinese gradual market modernization, and East Asian economic powerhouses.],
+  placement: auto,
+  { image("assets/pol_alt_centers_mindmap.pdf", width: 100%); v(18pt) },
+  caption: [Alternative Centres of Power Summary Mindmap: Complete structural synthesis of the European Union, ASEAN Community pillars, Chinese gradual market modernization, and East Asian economic powerhouses.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -241,14 +258,13 @@ To prevent military skirmishes from jeopardizing economic growth, New Delhi and 
   - *Euro Physical Circulation:* Banknotes and coins entered public circulation on *1 January 2002*.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — ALTERNATIVE CENTRES OF POWER")[
-  ▸*European Union Evolution:* OEEC (1948) $arrow.r$ Council of Europe (1949) $arrow.r$ Treaty of Rome / EEC (1957) $arrow.r$ Single European Act (1986) $arrow.r$ Maastricht Treaty / EU (1992) $arrow.r$ Euro currency (1999/2002) $arrow.r$ Brexit (2020).
-  ▸*ASEAN Evolution:* Bangkok Declaration (1967) by 5 founding states; expansion to 10; ASEAN Regional Forum (ARF, 1994); Three Community Pillars (Security, Economic, Socio-Cultural, 2003); India-ASEAN FTA on goods (2009).
-  ▸*Chinese Economic Modernization:* Four Modernizations (Zhou Enlai, 1973); Open Door Policy (Deng Xiaoping, 1978); Agriculture privatized (1982); Industry privatized (1998); SEZs created; WTO accession (Dec 2001); projected to surpass US by 2040.
-  ▸*India-China Chronology:* Panchsheel (1954); Dalai Lama asylum (1959); Border War (1962); Rajiv Gandhi breakthrough (1988); LAC Peace & Tranquility (1993); Doklam (2017); Galwan clash (2020).
-  ▸*East Asian Powerhouses:* Japan (G7, 1% defense ceiling, Toyota, Sony); South Korea (Han River miracle, OECD member, Samsung, Hyundai, LG).
+  - *European Union Evolution:* OEEC (1948) $arrow.r$ Council of Europe (1949) $arrow.r$ Treaty of Rome / EEC (1957) $arrow.r$ Single European Act (1986) $arrow.r$ Maastricht Treaty / EU (1992) $arrow.r$ Euro currency (1999/2002) $arrow.r$ Brexit (2020).
+  - *ASEAN Evolution:* Bangkok Declaration (1967) by 5 founding states; expansion to 10; ASEAN Regional Forum (ARF, 1994); Three Community Pillars (Security, Economic, Socio-Cultural, 2003); India-ASEAN FTA on goods (2009).
+  - *Chinese Economic Modernization:* Four Modernizations (Zhou Enlai, 1973); Open Door Policy (Deng Xiaoping, 1978); Agriculture privatized (1982); Industry privatized (1998); SEZs created; WTO accession (Dec 2001); projected to surpass US by 2040.
+  - *India-China Chronology:* Panchsheel (1954); Dalai Lama asylum (1959); Border War (1962); Rajiv Gandhi breakthrough (1988); LAC Peace & Tranquility (1993); Doklam (2017); Galwan clash (2020).
+  - *East Asian Powerhouses:* Japan (G7, 1% defense ceiling, Toyota, Sony); South Korea (Han River miracle, OECD member, Samsung, Hyundai, LG).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -261,9 +277,6 @@ To prevent military skirmishes from jeopardizing economic growth, New Delhi and 
   7. *Trap 7 (Look East vs Act East):* 'Look East' was launched in *1991* by P.V. Narasimha Rao; 'Act East' was launched in *2014* by Narendra Modi.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -320,7 +333,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The *'ASEAN Way'* refers to the informal, non-confrontational, and consensus-based diplomacy practiced by Southeast Asian nations, respecting absolute sovereignty.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: ASEAN Pillars, Chinese Reforms & Regional Security (Q6 to Q10)
 
@@ -376,7 +388,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - *Industry was privatized later in 1998*, avoiding the disastrous economic collapse seen under Soviet Shock Therapy.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: India-China Dynamics, Euro & East Asian Powers (Q11 to Q15)
 

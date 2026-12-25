@@ -76,8 +76,19 @@ Independent India was born under circumstances of unprecedented crisis and traum
   - The monumental challenge was to design economic policies that generated rapid industrial and agricultural growth while safeguarding the dignity of the poorest citizens.
 
 #figure(
-  image("assets/pol_princely_states_and_reorganisation.png", width: 84%),
-  caption: [Figure 1 — Nation-Building Architectural Matrix: The three foundational challenges, partition trauma, Sardar Patel's princely integration diplomacy, and linguistic state reorganisation.],
+  placement: auto,
+  image("assets/pol_princely_states_and_reorganisation.pdf", width: 100%),
+  caption: [Nation-Building Architectural Matrix: The three foundational challenges, partition trauma, Sardar Patel's princely integration diplomacy, and linguistic state reorganisation.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_princely_states_and_reorganisation_2.pdf", width: 100%),
+  caption: [Nation-Building Architectural Matrix: The three foundational challenges, partition trauma, Sardar Patel's princely integration diplomacy, and linguistic state reorganisation (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_princely_states_and_reorganisation_3.pdf", width: 100%),
+  caption: [Nation-Building Architectural Matrix: The three foundational challenges, partition trauma, Sardar Patel's princely integration diplomacy, and linguistic state reorganisation (continued).],
 )
 
 = 2. Partition of the Subcontinent: Displacement, Trauma and Rehabilitation
@@ -108,8 +119,14 @@ Partition unleashed the largest and most abrupt forced population displacement i
 - *The Aftermath:* Gandhi's supreme sacrifice produced a profound moral shock across the subcontinent, halting communal pogroms. Prime Minister Nehru declared over All India Radio: *"The light has gone out of our lives, and there is darkness everywhere."* The Government of India clamped down on communal organizations, banning the *Rashtriya Swayamsevak Sangh (RSS)* for eighteen months.
 
 #figure(
-  image("assets/pol_nationbuilding_challenges.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Princely Integration Architecture: Timelines of accession, police operations, linguistic movements, and state reorganization milestones from 1947 to 2014.],
+  placement: auto,
+  image("assets/pol_nationbuilding_challenges.pdf", width: 100%),
+  caption: [Thematic Chronology & Princely Integration Architecture: Timelines of accession, police operations, linguistic movements, and state reorganization milestones from 1947 to 2014.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_nationbuilding_challenges_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Princely Integration Architecture: Timelines of accession, police operations, linguistic movements, and state reorganization milestones from 1947 to 2014 (continued).],
 )
 
 = 3. Integration of Princely States: The Iron Resolve of Sardar Patel
@@ -219,13 +236,13 @@ Language emerged as the most explosive domestic cultural faultline in the early 
 To induce princely rulers to surrender their sovereignty in 1947–48, the Government of India had granted them hereditary titles and tax-free annual state pensions known as *Privy Purses*:
 - *The Ideological Conflict:* By the late 1960s, Prime Minister Indira Gandhi and socialist leaders argued that hereditary privy purses and special legal exemptions were feudal relics fundamentally incompatible with an egalitarian democratic republic.
 - *The 26th Constitutional Amendment (1971):* Following an overwhelming electoral mandate in the 1971 elections, Parliament enacted the *26th Amendment Act, 1971*, formally abolishing all privy purses, royal titles, and feudal privileges, concluding the final chapter in the democratic integration of princely India.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_nation_mindmap.png", width: 80%),
-  caption: [Figure 3 — Nation-Building Summary Mindmap: Complete structural map of the three challenges, partition trauma, Gandhi's martyrdom, Patel's princely integration diplomacy, and the linguistic reorganisation of states.],
+  placement: auto,
+  image("assets/pol_nation_mindmap.pdf", width: 100%),
+  caption: [Nation-Building Summary Mindmap: Complete structural map of the three challenges, partition trauma, Gandhi's martyrdom, Patel's princely integration diplomacy, and the linguistic reorganisation of states.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -243,19 +260,18 @@ To induce princely rulers to surrender their sovereignty in 1947–48, the Gover
   - *Trifurcation of Punjab (1966):* Created *Punjab, Haryana*, and *Himachal Pradesh UT* (elevated to statehood in 1971).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — NATION-BUILDING & ITS PROBLEMS")[
-  ▸*Three Foundational Challenges:* 1. Shape a united nation accommodating diversity $arrow.r$ 2. Establish representative parliamentary democracy $arrow.r$ 3. Ensure egalitarian economic development (Directive Principles).
-  ▸*Partition Dynamics:* Mountbatten Plan (3 June 1947) $arrow.r$ Radcliffe Line demarcates Punjab & Bengal $arrow.r$ 80 lakh refugees displaced, 5–10 lakh killed $arrow.r$ Gandhi's martyrdom on 30 Jan 1948 $arrow.r$ RSS banned.
-  ▸*Princely States Integration (565 States):* Led by Sardar Patel & V.P. Menon $arrow.r$ Instrument of Accession (Defense, External Affairs, Communications).
-  ▸*Four Key Integration Accords:*
+  - *Three Foundational Challenges:* 1. Shape a united nation accommodating diversity $arrow.r$ 2. Establish representative parliamentary democracy $arrow.r$ 3. Ensure egalitarian economic development (Directive Principles).
+  - *Partition Dynamics:* Mountbatten Plan (3 June 1947) $arrow.r$ Radcliffe Line demarcates Punjab & Bengal $arrow.r$ 80 lakh refugees displaced, 5–10 lakh killed $arrow.r$ Gandhi's martyrdom on 30 Jan 1948 $arrow.r$ RSS banned.
+  - *Princely States Integration (565 States):* Led by Sardar Patel & V.P. Menon $arrow.r$ Instrument of Accession (Defense, External Affairs, Communications).
+  - *Four Key Integration Accords:*
     - *Hyderabad:* Operation Polo (Sept 1948) against Nizam & Razakars.
     - *Junagadh:* Plebiscite (Feb 1948) confirms Indian merger.
     - *Kashmir:* Instrument of Accession signed 26 Oct 1947 (Article 370).
     - *Manipur:* First adult franchise election in June 1948; merged Sept 1949.
-  ▸*Linguistic Reorganisation Chronology:* Nagpur Congress (1920) $arrow.r$ Potti Sriramulu martyrdom (15 Dec 1952) $arrow.r$ Andhra State formed (Dec 1952/Oct 1953) $arrow.r$ SRC appointed Dec 1953 (Fazal Ali Commission) $arrow.r$ States Reorganisation Act (Nov 1956: 14 States, 6 UTs).
-  ▸*Subsequent Statehoods:* 1960 (Maharashtra & Gujarat) $arrow.r$ 1963 (Nagaland) $arrow.r$ 1966 (Punjab & Haryana) $arrow.r$ 1972 (Meghalaya, Manipur, Tripura) $arrow.r$ 1987 (Mizoram, Arunachal, Goa) $arrow.r$ 2000 (Chhattisgarh, Uttarakhand, Jharkhand) $arrow.r$ 2014 (Telangana).
+  - *Linguistic Reorganisation Chronology:* Nagpur Congress (1920) $arrow.r$ Potti Sriramulu martyrdom (15 Dec 1952) $arrow.r$ Andhra State formed (Dec 1952/Oct 1953) $arrow.r$ SRC appointed Dec 1953 (Fazal Ali Commission) $arrow.r$ States Reorganisation Act (Nov 1956: 14 States, 6 UTs).
+  - *Subsequent Statehoods:* 1960 (Maharashtra & Gujarat) $arrow.r$ 1963 (Nagaland) $arrow.r$ 1966 (Punjab & Haryana) $arrow.r$ 1972 (Meghalaya, Manipur, Tripura) $arrow.r$ 1987 (Mizoram, Arunachal, Goa) $arrow.r$ 2000 (Chhattisgarh, Uttarakhand, Jharkhand) $arrow.r$ 2014 (Telangana).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -268,9 +284,6 @@ To induce princely rulers to surrender their sovereignty in 1947–48, the Gover
   7. *Trap 7 (1956 Act State Count):* The States Reorganisation Act of 1956 created exactly *14 States and 6 Union Territories*, NOT 28 states!
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -326,7 +339,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The Nizam deployed his brutal communal militia, the *Razakars* (commanded by Kasim Razvi), to terrorize and murder Hindu and secular pro-democracy activists in Hyderabad.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Manipur Franchise, Kashmir Accession & Linguistic Andhra (Q6 to Q10)
 
@@ -380,7 +392,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The States Reorganisation Commission (1953) was chaired by retired Supreme Court judge *Justice Fazal Ali*, alongside members *K.M. Panikkar* and *Hriday Nath Kunzru*.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: 1956 Reorganisation, Bombay Split & Statehood Milestones (Q11 to Q15)
 

@@ -45,11 +45,9 @@
 )
 
 #exam-pointer[
-  *CUET UG Exam Architecture:* Unit 6 (Optics) carries the highest weightage in CUET UG Physics (approx 12% to 15%, 7 to 8 MCQs). Wave Optics contributes 3 to 4 direct conceptual and numerical questions, particularly focused on YDSE fringe width scaling in liquids, central diffraction maximum width, ratio of $I_"max" / I_"min"$, and Brewster's angle relations.
+  *CUET UG Exam Architecture:* Unit 6 (Optics) carries the highest share of marks in CUET UG Physics (approx 12% to 15%, 7 to 8 MCQs). Wave Optics contributes 3 to 4 direct conceptual and numerical questions, particularly focused on YDSE fringe width scaling in liquids, central diffraction maximum width, ratio of $I_"max" / I_"min"$, and Brewster's angle relations.
 ]
 
-#set text(size: 9.8pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Wavefronts & Huygens' Principle
 
@@ -59,7 +57,7 @@ In wave theory, light travels through space in the form of continuous disturbanc
 > *Definition:* A *wavefront* is defined as the continuous locus of all points in a medium that vibrate in the exact same phase at any given instant.
 
 - *Rays of Light:* A ray is an arrow drawn perpendicular to the wavefront pointing in the direction of wave propagation:
-  $ vec(k) bot "Wavefront" $
+  $ arrow(k) bot "Wavefront" $
 
 #table(
   columns: (1fr, 1.2fr, 1fr, 1fr),
@@ -119,8 +117,19 @@ Consider a plane wavefront $A B$ incident at an angle $i$ on a plane reflecting 
 ]
 
 #figure(
-  image("assets/physics_wave_optics_huygens_reflection_refraction.png", width: 78%),
+  placement: auto,
+  image("assets/physics_wave_optics_huygens_reflection_refraction.pdf", width: 100%),
   caption: [Huygens' Principle in Action: Wavefront topologies, RHS triangle congruence reflection proof, and Snell's refraction law derivation.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_wave_optics_huygens_reflection_refraction_2.pdf", width: 100%),
+  caption: [Huygens' Principle in Action: Wavefront topologies, RHS triangle congruence reflection proof, and Snell's refraction law derivation (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_wave_optics_huygens_reflection_refraction_3.pdf", width: 100%),
+  caption: [Huygens' Principle in Action: Wavefront topologies, RHS triangle congruence reflection proof, and Snell's refraction law derivation (continued).],
 )
 
 == Proof of Snell's Law of Refraction by Huygens' Principle
@@ -163,8 +172,8 @@ Consider a plane wavefront $A B$ incident at angle $i$ on a planar interface $X 
 
 == Principle of Superposition
 
-When two or more light waves propagate simultaneously through a medium, the resultant displacement $vec(y)$ at any point is the vector sum of individual displacements:
-$ vec(y) = vec(y)_1 + vec(y)_2 + dots.c + vec(y)_n $
+When two or more light waves propagate simultaneously through a medium, the resultant displacement $arrow(y)$ at any point is the vector sum of individual displacements:
+$ arrow(y) = arrow(y)_1 + arrow(y)_2 + dots.c + arrow(y)_n $
 
 == Coherent Sources
 
@@ -243,8 +252,19 @@ Thomas Young (1801) demonstrated the wave nature of light using two narrow paral
 ]
 
 #figure(
-  image("assets/physics_wave_optics_ydse_diffraction.png", width: 78%),
+  placement: auto,
+  image("assets/physics_wave_optics_ydse_diffraction.pdf", width: 100%),
   caption: [Interference and Diffraction Architecture: YDSE geometry, Fraunhofer single-slit central maximum width ($2 beta$), and Brewster's polarization angle.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_wave_optics_ydse_diffraction_2.pdf", width: 100%),
+  caption: [Interference and Diffraction Architecture: YDSE geometry, Fraunhofer single-slit central maximum width ($2 beta$), and Brewster's polarization angle (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_wave_optics_ydse_diffraction_3.pdf", width: 100%),
+  caption: [Interference and Diffraction Architecture: YDSE geometry, Fraunhofer single-slit central maximum width ($2 beta$), and Brewster's polarization angle (continued).],
 )
 
 == Crucial Parametric Scalings in YDSE
@@ -335,7 +355,7 @@ A monochromatic parallel beam of wavelength $lambda$ is incident normally on a s
 
 == Transverse Nature & Polarization
 
-Light waves are transverse electromagnetic waves where the electric field vector $vec(E)$ vibrates in all possible directions perpendicular to the direction of propagation. Such light is termed *unpolarized light*.
+Light waves are transverse electromagnetic waves where the electric field vector $arrow(E)$ vibrates in all possible directions perpendicular to the direction of propagation. Such light is termed *unpolarized light*.
 - *Linearly (Plane) Polarized Light:* Light in which electric field vibrations are confined strictly to a single plane perpendicular to the direction of propagation.
 - *Proof of Transverse Nature:* Longitudinal waves (like sound in air) cannot be polarized because their vibrations are along the direction of propagation. Hence, the occurrence of polarization is the *definitive proof* that light is a transverse wave!
 
@@ -369,22 +389,19 @@ At Brewster's polarizing angle of incidence $i_p$, the reflected ray is $100\%$ 
   Transmitted intensity is *$I_0 / 8$*. (Without $P_3$, transmitted intensity is zero).
 ]
 
-#pagebreak()
 = Master Mindmap: Wave Optics
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/physics_wave_optics_mindmap.png", width: 70%),
-    caption: [Master Synthesis Mindmap: Structural framework of Unit 6 Wave Optics.],
-  )
+  placement: auto,
+  image("assets/physics_wave_optics_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 6 Wave Optics.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Wave Optics Revision Cheatsheet")[
   - *Wavefront Types:* Point source: Spherical ($I prop 1/r^2$) | Slit source: Cylindrical ($I prop 1/r$) | Distant: Plane ($I = "const"$).
@@ -407,13 +424,8 @@ At Brewster's polarizing angle of incidence $i_p$, the reflected ray is $100\%$ 
   6. *Brewster's Law Reflection Angle:* At Brewster's angle $i_p = arctan(mu)$, the reflected and refracted rays are strictly mutually perpendicular ($i_p + r_p = 90 degree$). The angle of refraction is $r_p = 90 degree - i_p$, NOT $i_p$!
   7. *Coherence Requirement:* Two independent monochromatic light bulbs or torches can *never* produce sustained interference fringes because phase fluctuations between independent atom emissions occur in $\~10^(-10)" s"$.
 ]
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions (15 MCQs)
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 
 #mcq(
   1,
@@ -508,7 +520,6 @@ At Brewster's polarizing angle of incidence $i_p$, the reflected ray is $100\%$ 
   answer: [A],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -601,7 +612,6 @@ At Brewster's polarizing angle of incidence $i_p$, the reflected ray is $100\%$ 
   answer: [D],
 )
 
-#pagebreak()
 
 #mcq(
   11,

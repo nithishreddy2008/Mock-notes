@@ -76,8 +76,14 @@ In *June 1992*, heads of state and delegates from over 170 nations assembled in 
 - *The Rio Declaration on Environment and Development:* Enshrined 27 guiding principles of international environmental law, most notably Principle 7 articulating the doctrine of *Common But Differentiated Responsibilities (CBDR)*.
 
 #figure(
-  image("assets/pol_global_commons_and_indigenous_rights.png", width: 84%),
-  caption: [Figure 1 — Global Commons & Environmental Geopolitics Matrix: Architecture of the four global commons, North-South CBDR doctrine, resource conflicts, and indigenous rights frameworks.],
+  placement: auto,
+  image("assets/pol_global_commons_and_indigenous_rights.pdf", width: 100%),
+  caption: [Global Commons & Environmental Geopolitics Matrix: Architecture of the four global commons, North-South CBDR doctrine, resource conflicts, and indigenous rights frameworks.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_global_commons_and_indigenous_rights_2.pdf", width: 100%),
+  caption: [Global Commons & Environmental Geopolitics Matrix: Architecture of the four global commons, North-South CBDR doctrine, resource conflicts, and indigenous rights frameworks (continued).],
 )
 
 = 2. Protecting the Global Commons: Legal Regimes & Challenges
@@ -102,8 +108,19 @@ In international law, *Global Commons* are ecological domains and resource space
   - Hailed as the single most successful multilateral environmental treaty in history, demonstrating that international consensus can effectively reverse atmospheric harm.
 
 #figure(
-  image("assets/pol_environmental_norms_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Environmental Accords Architecture: Evolution of global climate treaties, Kyoto vs Paris architecture, oil reserves distribution, and India's NAPCC missions.],
+  placement: auto,
+  image("assets/pol_environmental_norms_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Environmental Accords Architecture: Evolution of global climate treaties, Kyoto vs Paris architecture, oil reserves distribution, and India's NAPCC missions.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_environmental_norms_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Environmental Accords Architecture: Evolution of global climate treaties, Kyoto vs Paris architecture, oil reserves distribution, and India's NAPCC missions (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_environmental_norms_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Environmental Accords Architecture: Evolution of global climate treaties, Kyoto vs Paris architecture, oil reserves distribution, and India's NAPCC missions (continued).],
 )
 
 = 3. Common But Differentiated Responsibilities (CBDR)
@@ -245,13 +262,13 @@ Within South Asia, the interaction between geographic river systems and sovereig
 - *The Indus Basin:* Governed stably since 1960 under the World Bank-brokered Indus Waters Treaty, yet periodically stressed by geopolitical disputes over Indian run-of-the-river hydroelectric projects (such as Kishanganga and Ratle on the Western Rivers).
 - *The Ganga and Teesta Basins:* While the 1996 Farakka Treaty resolved dry-season allocations of the Ganga river for 30 years, sharing the Teesta river runoff remains an urgent priority for millions of farmers in northern West Bengal and northwestern Bangladesh.
 - *The Brahmaputra / Yarlung Tsangpo:* Originating in the Tibetan Plateau as the Yarlung Tsangpo before flowing into Arunachal Pradesh and Assam as the Brahmaputra, Chinese construction of mega-dams in upper Tibet has generated concerns in India and Bangladesh regarding seasonal river discharge variations and flash flood risks.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_environment_mindmap.png", width: 80%),
-  caption: [Figure 3 — Environment and Natural Resources Summary Mindmap: Complete structural map of global commons, Club of Rome, Rio Summit, CBDR doctrine, Kyoto/Paris treaties, resource geopolitics, and indigenous rights.],
+  placement: auto,
+  image("assets/pol_environment_mindmap.pdf", width: 100%),
+  caption: [Environment and Natural Resources Summary Mindmap: Complete structural map of global commons, Club of Rome, Rio Summit, CBDR doctrine, Kyoto/Paris treaties, resource geopolitics, and indigenous rights.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -269,17 +286,16 @@ Within South Asia, the interaction between geographic river systems and sovereig
   - *NAPCC (2008):* 8 National Missions; *ISA (2015):* Headquartered in *Gurugram, India*.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — ENVIRONMENT & NATURAL RESOURCES")[
-  ▸*Intellectual Chronology:* Limits to Growth (Club of Rome, 1972) $arrow.r$ Brundtland Report (Our Common Future, 1987) $arrow.r$ Rio Earth Summit (1992) $arrow.r$ Kyoto Protocol (1997) $arrow.r$ Paris Agreement (2015).
-  ▸*Four Global Commons:* Atmosphere $arrow.r$ Antarctica $arrow.r$ Ocean Floor (High Seas) $arrow.r$ Outer Space. Governed by res communis.
-  ▸*Polar & Ozone Accords:* Antarctic Treaty (1959, demilitarized) $arrow.r$ Montreal Protocol (1987, CFC ban) $arrow.r$ Madrid Protocol (1991, mining ban in Antarctica).
-  ▸*CBDR Doctrine:* Enshrined in Principle 7 of Rio Declaration (1992). North has historical liability and technology; South has immediate developmental imperatives.
-  ▸*Kyoto vs Paris Mechanics:* Kyoto (1997) = Top-down binding targets for Annex-I developed nations (India ratified August 2002); Paris (2015) = Bottom-up voluntary NDCs aiming for 1.5°C / 2°C limits.
-  ▸*Resource Geopolitics:* Persian Gulf (64% oil reserves, Gulf War 1990–91, Iraq 2003) $arrow.r$ Water Wars (Jordan, Euphrates-Tigris, Nile GERD).
-  ▸*Indigenous Rights Framework:* UN Definition (pre-colonial inhabitants) $arrow.r$ WCIP (1975) $arrow.r$ India's stance: Scheduled Tribes (Adivasis, 8.6%), Fifth/Sixth Schedules, FRA 2006.
-  ▸*India's Clean Action:* NAPCC (2008, 8 Missions) $arrow.r$ International Solar Alliance (ISA, 2015, Gurugram headquarters).
+  - *Intellectual Chronology:* Limits to Growth (Club of Rome, 1972) $arrow.r$ Brundtland Report (Our Common Future, 1987) $arrow.r$ Rio Earth Summit (1992) $arrow.r$ Kyoto Protocol (1997) $arrow.r$ Paris Agreement (2015).
+  - *Four Global Commons:* Atmosphere $arrow.r$ Antarctica $arrow.r$ Ocean Floor (High Seas) $arrow.r$ Outer Space. Governed by res communis.
+  - *Polar & Ozone Accords:* Antarctic Treaty (1959, demilitarized) $arrow.r$ Montreal Protocol (1987, CFC ban) $arrow.r$ Madrid Protocol (1991, mining ban in Antarctica).
+  - *CBDR Doctrine:* Enshrined in Principle 7 of Rio Declaration (1992). North has historical liability and technology; South has immediate developmental imperatives.
+  - *Kyoto vs Paris Mechanics:* Kyoto (1997) = Top-down binding targets for Annex-I developed nations (India ratified August 2002); Paris (2015) = Bottom-up voluntary NDCs aiming for 1.5°C / 2°C limits.
+  - *Resource Geopolitics:* Persian Gulf (64% oil reserves, Gulf War 1990–91, Iraq 2003) $arrow.r$ Water Wars (Jordan, Euphrates-Tigris, Nile GERD).
+  - *Indigenous Rights Framework:* UN Definition (pre-colonial inhabitants) $arrow.r$ WCIP (1975) $arrow.r$ India's stance: Scheduled Tribes (Adivasis, 8.6%), Fifth/Sixth Schedules, FRA 2006.
+  - *India's Clean Action:* NAPCC (2008, 8 Missions) $arrow.r$ International Solar Alliance (ISA, 2015, Gurugram headquarters).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -292,9 +308,6 @@ Within South Asia, the interaction between geographic river systems and sovereig
   7. *Trap 7 (ISA Headquarters):* The International Solar Alliance is headquartered in *Gurugram, Haryana, India*, NOT in Paris, Geneva, or New York.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -350,7 +363,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - In international law, the four Global Commons are the *Earth's Atmosphere, Antarctica, the Ocean Floor, and Outer Space*. The Amazon Rainforest lies within the sovereign jurisdiction of sovereign South American nations.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Polar Treaties, Montreal Protocol & CBDR Principle (Q6 to Q10)
 
@@ -404,7 +416,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The Persian Gulf littoral holds approximately *64% of global known oil reserves*, making the region the preeminent geopolitical pivot of international energy security.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Indigenous Rights, NAPCC Missions & Solar Alliance (Q11 to Q15)
 

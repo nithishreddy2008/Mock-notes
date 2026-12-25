@@ -86,8 +86,19 @@ The United Nations was forged during the Second World War as the successor to th
 - *Universal Membership:* The UN expanded from its original 51 members to 193 sovereign states, with *South Sudan* admitted as the 193rd member state in *July 2011*.
 
 #figure(
-  image("assets/pol_un_principal_organs_and_agencies.png", width: 84%),
-  caption: [Figure 1 — United Nations Architectural Matrix: Principal organs, judicial bodies, Bretton Woods financial institutions, specialized agencies, and 2005 reform mechanisms.],
+  placement: auto,
+  image("assets/pol_un_principal_organs_and_agencies.pdf", width: 100%),
+  caption: [United Nations Architectural Matrix: Principal organs, judicial bodies, Bretton Woods financial institutions, specialized agencies, and 2005 reform mechanisms.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_un_principal_organs_and_agencies_2.pdf", width: 100%),
+  caption: [United Nations Architectural Matrix: Principal organs, judicial bodies, Bretton Woods financial institutions, specialized agencies, and 2005 reform mechanisms (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_un_principal_organs_and_agencies_3.pdf", width: 100%),
+  caption: [United Nations Architectural Matrix: Principal organs, judicial bodies, Bretton Woods financial institutions, specialized agencies, and 2005 reform mechanisms (continued).],
 )
 
 == The Six Principal Organs of the UN Architecture
@@ -117,8 +128,19 @@ The United Nations was forged during the Second World War as the successor to th
    - With the independence of *Palau* (the last remaining trust territory) on 1 October 1994, the Trusteeship Council formally *suspended its operations on 1 November 1994*, agreeing to meet only as occasion required.
 
 #figure(
-  image("assets/pol_un_reforms_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Security Council Reform Architecture: Evolution of the UN, Kofi Annan's 1997 permanent seat criteria, G4 coalition strategy, and post-Cold War institutional milestones.],
+  placement: auto,
+  image("assets/pol_un_reforms_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Council Reform Architecture: Evolution of the UN, Kofi Annan's 1997 permanent seat criteria, G4 coalition strategy, and post-Cold War institutional milestones.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_un_reforms_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Council Reform Architecture: Evolution of the UN, Kofi Annan's 1997 permanent seat criteria, G4 coalition strategy, and post-Cold War institutional milestones (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_un_reforms_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Council Reform Architecture: Evolution of the UN, Kofi Annan's 1997 permanent seat criteria, G4 coalition strategy, and post-Cold War institutional milestones (continued).],
 )
 
 = 3. Reforming the United Nations: Structure, Processes and Jurisdiction
@@ -227,13 +249,13 @@ Despite its structural limitations, the United Nations remains an indispensable 
 - *The Sole Universal Arena:* It is the only universal international forum where all 193 sovereign nation-states assemble on terms of sovereign equality to deliberate on war, peace, and human development.
 - *Legitimacy & Platform for the Developing World:* It provides smaller, vulnerable nations and the Global South with an institutional megaphone to challenge great-power hegemony, advance decolonization, and coordinate humanitarian assistance that saves millions of lives annually.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_intl_orgs_mindmap.png", width: 88%),
-  caption: [Figure 3 — International Organisations Summary Mindmap: Complete structural map of UN organs, Kofi Annan's reform criteria, India's UNSC claim, Bretton Woods bodies, specialized agencies, and global NGOs.],
+  placement: auto,
+  image("assets/pol_intl_orgs_mindmap.pdf", width: 100%),
+  caption: [International Organisations Summary Mindmap: Complete structural map of UN organs, Kofi Annan's reform criteria, India's UNSC claim, Bretton Woods bodies, specialized agencies, and global NGOs.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -249,15 +271,14 @@ Despite its structural limitations, the United Nations remains an indispensable 
   - *IAEA:* Founded in *1957* in *Vienna, Austria*, following Eisenhower's "Atoms for Peace" address (1953).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — INTERNATIONAL ORGANISATIONS")[
-  ▸*UN Charter Chronology:* Atlantic Charter (1941) $arrow.r$ Declaration by UN (1942) $arrow.r$ Yalta (Feb 1945) $arrow.r$ San Francisco (June 1945) $arrow.r$ Official Inception (24 Oct 1945) $arrow.r$ India joins (30 Oct 1945).
-  ▸*Six Principal Organs:* UNGA (193 members, 1 state = 1 vote); UNSC (P5 with veto + 10 non-permanent with 2-yr terms); ECOSOC (54 members, 3-yr terms); ICJ (15 judges, 9-yr terms, The Hague); Secretariat (Secretary-General, 5-yr term); Trusteeship Council (suspended 1994).
-  ▸*Secretaries-General Milestones:* Trygve Lie (1st SG) $arrow.r$ Dag Hammarskjöld (Peacekeeping pioneer, 1961 crash, Nobel) $arrow.r$ U Thant (Cuban missile crisis) $arrow.r$ Kofi Annan (1997 reform criteria, MDGs) $arrow.r$ Ban Ki-moon (Paris Agreement, SDGs) $arrow.r$ António Guterres (Current).
-  ▸*2005/2006 Reform Milestones:* Peacebuilding Commission (2005); UN Human Rights Council (2006); Responsibility to Protect (R2P, 2005); Democracy Fund (2005).
-  ▸*Economic & Specialized Bodies:* IMF (Bretton Woods 1944, US ~16.5% veto); World Bank (IBRD/IDA, Washington); WTO (1995, Geneva, TRIPS); IAEA (1957, Vienna, Atoms for Peace); UNHCR (1950, Geneva); UNICEF (1946, New York).
-  ▸*Global Civil Society NGOs:* Amnesty International (London 1961, Peter Benenson, Nobel 1977); Human Rights Watch (1978, Helsinki Watch).
+  - *UN Charter Chronology:* Atlantic Charter (1941) $arrow.r$ Declaration by UN (1942) $arrow.r$ Yalta (Feb 1945) $arrow.r$ San Francisco (June 1945) $arrow.r$ Official Inception (24 Oct 1945) $arrow.r$ India joins (30 Oct 1945).
+  - *Six Principal Organs:* UNGA (193 members, 1 state = 1 vote); UNSC (P5 with veto + 10 non-permanent with 2-yr terms); ECOSOC (54 members, 3-yr terms); ICJ (15 judges, 9-yr terms, The Hague); Secretariat (Secretary-General, 5-yr term); Trusteeship Council (suspended 1994).
+  - *Secretaries-General Milestones:* Trygve Lie (1st SG) $arrow.r$ Dag Hammarskjöld (Peacekeeping pioneer, 1961 crash, Nobel) $arrow.r$ U Thant (Cuban missile crisis) $arrow.r$ Kofi Annan (1997 reform criteria, MDGs) $arrow.r$ Ban Ki-moon (Paris Agreement, SDGs) $arrow.r$ António Guterres (Current).
+  - *2005/2006 Reform Milestones:* Peacebuilding Commission (2005); UN Human Rights Council (2006); Responsibility to Protect (R2P, 2005); Democracy Fund (2005).
+  - *Economic & Specialized Bodies:* IMF (Bretton Woods 1944, US ~16.5% veto); World Bank (IBRD/IDA, Washington); WTO (1995, Geneva, TRIPS); IAEA (1957, Vienna, Atoms for Peace); UNHCR (1950, Geneva); UNICEF (1946, New York).
+  - *Global Civil Society NGOs:* Amnesty International (London 1961, Peter Benenson, Nobel 1977); Human Rights Watch (1978, Helsinki Watch).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -270,9 +291,6 @@ Despite its structural limitations, the United Nations remains an indispensable 
   7. *Trap 7 (IMF Voting Power):* The IMF does NOT follow "one nation, one vote"; voting is quota-based, giving the US an effective unilateral veto (~16.5%).
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -328,7 +346,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The *Trusteeship Council* formally suspended its operations on *1 November 1994* after Palau, the last remaining United Nations trust territory, achieved sovereignty.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Judicial Seat, Leadership, Trade & Coffee Club (Q6 to Q10)
 
@@ -382,7 +399,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The *Uniting for Consensus* coalition (popularly known as the *Coffee Club*), led by Italy, Pakistan, Mexico, and Argentina, opposes permanent seat expansion for the G4 nations.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: IMF Veto, Reform Criteria & Global Civil Society (Q11 to Q15)
 

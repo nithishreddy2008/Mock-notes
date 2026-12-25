@@ -29,7 +29,7 @@
 #let om-site = "www.ourmocks.com"
 
 // ---------------- Fonts ----------------
-#let om-display-font = ("Helvetica Neue", "Arial") // cover + headings (modern sans)
+#let om-display-font = "Carlito"          // cover + headings (modern sans)
 #let om-body-font = "New Computer Modern" // body + math
 
 // ---------------- Logo ----------------
@@ -42,10 +42,10 @@
     grid(
       columns: (1fr, auto),
       align: (left, right),
-      text(fill: om-grey, size: 7.5pt, weight: 600, tracking: 0.05em)[
+      text(fill: om-grey, size: 9pt, weight: 600, tracking: 0.05em)[
         OURMOCKS · #upper(exam-name) · 2027 NOTES
       ],
-      text(fill: om-blue, size: 7.5pt, weight: 800)[#om-site],
+      text(fill: om-blue, size: 9pt, weight: 800)[#om-site],
     )
     v(-2pt)
     line(length: 100%, stroke: 0.6pt + om-navy.lighten(60%))
@@ -57,8 +57,8 @@
   let i = counter(page).at(here()).first()
   if i > 1 {
     grid(columns: (1fr, auto), align: (left, right),
-      text(fill: om-grey, size: 7.5pt)[OurMocks · #exam-name #h(6pt) #subject-name],
-      text(fill: om-navy, size: 8pt, weight: 700)[#i],
+      text(fill: om-grey, size: 9pt)[OurMocks · #exam-name #h(6pt) #subject-name],
+      text(fill: om-navy, size: 10pt, weight: 700)[#i],
     )
   }
 }
@@ -106,7 +106,7 @@
             #text(fill: om-navy, font: om-display-font, size: 13.5pt, weight: 800)[#exam]
           ],
           box(stroke: 1pt + white.transparentize(55%), radius: 5pt, inset: (x: 11pt, y: 6pt))[
-            #text(fill: white, font: om-display-font, size: 11pt, weight: 700)[#subject]
+            #text(fill: white, font: om-display-font, size: 11.5pt, weight: 700)[#subject]
           ],
         )
         #v(26pt)
@@ -114,7 +114,7 @@
         #v(12pt)
         #block(width: 24%, height: 3.5pt, fill: om-lime, radius: 2pt)
         #v(13pt)
-        #text(fill: white.transparentize(28%), font: om-display-font, size: 11pt)[#subtitle]
+        #text(fill: white.transparentize(28%), font: om-display-font, size: 11.5pt)[#subtitle]
         #v(30pt)
         #grid(columns: (auto, auto, auto), column-gutter: 9pt,
           box(fill: white.transparentize(93%), stroke: (bottom: 2pt + om-lime), radius: 4pt, inset: (x: 11pt, y: 8pt))[
@@ -139,7 +139,7 @@
           text(fill: white.transparentize(40%), font: om-display-font, size: 8.5pt)[
             Aligned to the latest official syllabus · Concept-first explanations
           ],
-          text(fill: om-lime, font: om-display-font, size: 11pt, weight: 800)[#om-site],
+          text(fill: om-lime, font: om-display-font, size: 11.5pt, weight: 800)[#om-site],
         )
       ],
     )
@@ -155,10 +155,9 @@
   fill: om-blue-soft,
   radius: 6pt,
   stroke: (left: 2.5pt + om-blue),
-  breakable: true,
+  breakable: false,
 )[
-  #text(fill: om-blue, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-blue, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -171,10 +170,9 @@
   stroke: (left: 2.5pt + rgb("#D2481F")),
   breakable: true,
 )[
-  #text(fill: rgb("#B4380F"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B4380F"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
@@ -187,10 +185,9 @@
   stroke: (left: 2.5pt + rgb("#C9A20C")),
   breakable: true,
 )[
-  #text(fill: rgb("#9A7B07"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#9A7B07"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
@@ -203,15 +200,86 @@
   stroke: (left: 2.5pt + rgb("#7FB800")),
   breakable: true,
 )[
-  #text(fill: rgb("#4E7A00"), weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#4E7A00"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[
     #upper(title)
-  ]
-  #v(4pt)
+  ]]
   #body
 ]
 
-#let concept-box(body, title: "Key Concept") = formula-box(body, title: title)
-#let tip-box(body, title: "Exam Tip") = analogy-box(body, title: title)
+// Standard callout boxes for humanities and general subjects
+#let note-box(body, title: "Note") = block(
+  width: 100%,
+  inset: 12pt,
+  fill: rgb("#F0F9FF"),
+  radius: 6pt,
+  stroke: (left: 2.5pt + rgb("#0284C7")),
+  breakable: true,
+)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#0369A1"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
+  #body
+]
+
+#let tip-box(body, title: "Exam Tip") = block(
+  width: 100%,
+  inset: 12pt,
+  fill: rgb("#F0FDF4"),
+  radius: 6pt,
+  stroke: (left: 2.5pt + rgb("#16A34A")),
+  breakable: true,
+)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#15803D"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
+  #body
+]
+
+#let caution-box(body, title: "Caution / Warning") = block(
+  width: 100%,
+  inset: 12pt,
+  fill: rgb("#FEF2F2"),
+  radius: 6pt,
+  stroke: (left: 2.5pt + rgb("#DC2626")),
+  breakable: true,
+)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B91C1C"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
+  #body
+]
+
+#let important-box(body, title: "Important Concept") = block(
+  width: 100%,
+  inset: 12pt,
+  fill: rgb("#FFFBEB"),
+  radius: 6pt,
+  stroke: (left: 2.5pt + rgb("#D97706")),
+  breakable: true,
+)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#B45309"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
+  #body
+]
+
+#let definition-box(body, title: "Definition") = block(
+  width: 100%,
+  inset: 12pt,
+  fill: rgb("#F8FAFC"),
+  radius: 6pt,
+  stroke: (left: 2.5pt + rgb("#475569")),
+  breakable: true,
+)[
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: rgb("#334155"), weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
+  #body
+]
+
+#let table-box(body, title: "") = block(
+  width: 100%,
+  breakable: true,
+)[
+  #if title != "" [
+    #text(fill: om-navy, weight: 800, size: 14pt, font: om-display-font)[#title]
+    #v(3pt)
+  ]
+  #body
+  #v(6pt)
+]
+
+// Real-world analogy / everyday example (lime) — replaces memory hook
 
 // Exam-pattern pointer (navy) — marking scheme / pattern facts only
 #let exam-pointer(body, title: "Exam Pattern") = block(
@@ -222,8 +290,7 @@
   stroke: (left: 2.5pt + om-navy),
   breakable: true,
 )[
-  #text(fill: om-navy, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-navy, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
@@ -238,93 +305,131 @@
   above: 8pt,
   below: 8pt,
 )[
-  #text(fill: om-blue, weight: 800, size: 9.5pt, tracking: 0.08em, font: om-display-font)[#upper(title)]
-  #v(4pt)
+  #block(sticky: true, above: 0pt, below: 11pt)[#text(fill: om-blue, weight: 800, size: 12pt, tracking: 0.08em, font: om-display-font)[#upper(title)]]
   #body
 ]
 
 // MCQ block — exam pattern question
-#let mcq(number, question, options, marks-note: none) = block(
+// NOTE: option content must be fetched with .at(1); plain `.1` renders the
+// array dump (the bug seen in the v1 PDFs).
+#let mcq(number, question, options, marks-note: none) = layout(size => { let make(brk) = block(
   width: 100%,
-  inset: (x: 6pt, y: 1.8pt),
-  radius: 4pt,
-  stroke: 0.6pt + om-navy.lighten(55%),
-  breakable: false,
-  above: 1.5pt,
-  below: 1.5pt,
+  inset: (x: 10pt, y: 8pt),
+  radius: 5pt,
+  stroke: 0.7pt + om-navy.lighten(55%),
+  breakable: brk,
+  above: 10pt,
+  below: 6pt,
 )[
+  #set par(justify: false)
   #text(weight: 800, fill: om-navy)[Q#number.] #h(3pt) #question
-  #if marks-note != none { text(fill: om-grey, size: 8pt)[ #marks-note] }
-  #v(2.5pt)
+  #if marks-note != none { text(fill: om-grey, size: 11pt)[ #marks-note] }
+  #v(4pt)
   #grid(
     columns: (1fr, 1fr),
-    column-gutter: 10pt,
-    row-gutter: 2.5pt,
+    column-gutter: 14pt,
+    row-gutter: 9pt,
     ..options.enumerate(start: 1).map(pair => {
       let letter = "ABCD".at(pair.first() - 1)
       [#text(fill: om-blue, weight: 800)[(#letter)] #h(3pt) #pair.at(1)]
     })
   )
 ]
+  make(measure(make(false), width: size.width).height > 165pt)
+})
 
-// Solution block — inline answer line (no separate answer key anywhere)
-#let solution(number, body, answer: none) = block(
+#let solution(number, body, answer: none) = layout(size => { let make(brk) = block(
   width: 100%,
-  inset: (x: 6pt, y: 1.8pt),
+  inset: (x: 10pt, y: 7pt),
   fill: rgb("#FAFBFD"),
-  radius: 4pt,
-  stroke: (left: 2pt + om-lime.darken(10%)),
-  breakable: false,
-  above: 1.5pt,
-  below: 1.5pt,
+  radius: 5pt,
+  stroke: (left: 2.5pt + om-lime.darken(10%)),
+  breakable: brk,
+  above: 6pt,
+  below: 10pt,
 )[
-  #text(fill: om-navy, weight: 800)[Sol. Q#number.] #h(4pt) #body
+  #text(fill: om-navy, weight: 800)[Sol. Q#number.]  #body
   #if answer != none [
-    #h(6pt) #text(fill: rgb("#4E7A00"), weight: 800)[Answer: (#answer)]
+    #v(2pt)
+    #text(fill: rgb("#4E7A00"), weight: 800)[Answer: ( #answer )]
   ]
 ]
+  // keep a solution and its answer line together unless it is long
+  make(measure(make(false), width: size.width).height > 110pt)
+})
 
-// ---------------- Document wrapper ----------------
-// Cover -> straight into content (no About page). Dense, flowing layout.
+#let concept-box(body, title: "Key Concept") = formula-box(body, title: title)
+
 #let om-doc(exam: "", subject: "", topic-title: "", subtitle: "", body) = {
   om-cover(exam, subject, topic-title, subtitle)
 
-  set text(font: om-body-font, lang: "en", size: 11pt, fill: om-ink)
+  set text(font: om-body-font, lang: "en", size: 13pt, fill: om-ink)
   set page(
     numbering: "1",
-    margin: (x: 1.80cm, top: 2.05cm, bottom: 1.85cm),
+    margin: (x: 1.85cm, top: 2.15cm, bottom: 1.95cm),
     header: om-header(exam),
     footer: om-footer(exam, subject),
     background: om-watermark,
   )
-  set par(leading: 0.68em, spacing: 0.98em, justify: true)
+  set par(leading: 0.68em, spacing: 0.94em, justify: true)
 
   // Section banner (flows continuously — no forced page breaks)
   show heading.where(level: 1): it => block(
-    width: 100%, above: 14pt, below: 9pt, breakable: false)[
-    #block(width: 100%, inset: (y: 8pt, x: 12pt), fill: om-navy, radius: 5pt)[
-      #text(fill: white, font: om-display-font, size: 15pt, weight: 800)[#it.body]
+    width: 100%, above: 17pt, below: 12pt, breakable: false)[
+    #block(width: 100%, inset: (y: 9pt, x: 13pt), fill: om-navy, radius: 6pt)[
+      #text(fill: white, font: om-display-font, size: 20pt, weight: 800)[#it.body]
     ]
   ]
   // Sub-headings: navy with a blue underline bar
-  show heading.where(level: 2): it => block(above: 9pt, below: 4pt)[
-    #text(fill: om-navy, font: om-display-font, size: 13pt, weight: 800)[#it.body]
+  show heading.where(level: 2): it => block(above: 17pt, below: 10pt, sticky: true)[
+    #text(fill: om-navy, font: om-display-font, size: 16.5pt, weight: 800)[#it.body]
     #v(-4pt)
-    #block(width: 100%, stroke: (bottom: 1pt + om-blue.lighten(45%)), inset: (bottom: 2pt))
+    #block(width: 100%, stroke: (bottom: 1.1pt + om-blue.lighten(45%)), inset: (bottom: 2pt))
   ]
-  show heading.where(level: 3): it => block(above: 7pt, below: 3pt)[
-    #text(fill: om-blue, font: om-display-font, size: 11.5pt, weight: 800)[#it.body]
+  show heading.where(level: 3): it => block(above: 14pt, below: 8pt, sticky: true)[
+    #text(fill: om-blue, font: om-display-font, size: 14.5pt, weight: 800)[#it.body]
   ]
 
+  // Inline fractions at full size, so they stay readable
+  show math.frac: it => math.display(it)
+  // ...and give lines holding them enough height
+  let strut = box(width: 0pt, height: 2.02em, baseline: 0.74em)
+  show math.equation.where(block: false): it => if repr(it.body).contains("frac(") {
+    strut + sym.wj + it + sym.wj + strut
+  } else { it }
+
+  show heading: set par(justify: false)
+  show math.equation.where(block: true): it => layout(size => {
+    let w = measure(it).width
+    if w <= size.width { it } else if w <= size.width * 1.1 {
+      block(width: 100%, align(center, scale(size.width / w * 99%, reflow: true, box(width: w, it))))
+    } else {
+      block(width: 100%, above: 0.8em, below: 0.8em, breakable: false, { set par(justify: false, leading: 0.8em); align(center, math.equation(block: false, math.display(it.body))) })
+    }
+  })
+  show raw.where(block: false): it => { show regex("[._/(]"): m => m + sym.zws; it }
+  set text(costs: (orphan: 0%, widow: 0%)) // the two-line rule can drop text next to floating figures
   // Lists: left-aligned (never justified), dense, branded markers
+  show table: set par(justify: false)
+  set table(inset: (x: 6pt, y: 5pt))
+  show table: it => {
+    // tables with many columns need slightly smaller text to avoid broken words
+    let n = if type(it.columns) == int { it.columns } else { it.columns.len() }
+    set text(size: if n >= 5 { 11.5pt } else { 13pt }, hyphenate: true)
+    // white text on dark header rows
+    let f = if type(it.fill) == function { (it.fill)(0, 0) } else if type(it.fill) == array and it.fill.len() > 0 { it.fill.at(0) } else { it.fill }
+    let dark = type(f) == color and luma(f).components().at(0) < 45%
+    show table.cell.where(y: 0): set text(fill: white) if dark
+    it
+  }
   show list: set par(justify: false)
   show enum: set par(justify: false)
-  set list(indent: 10pt, body-indent: 7pt, spacing: 0.78em,
+  set list(indent: 10pt, body-indent: 7pt, spacing: 0.7em,
     marker: text(fill: om-blue, weight: 800)[▸])
-  set enum(indent: 10pt, body-indent: 7pt, spacing: 0.78em, number-align: center)
-  set table(inset: (x: 6pt, y: 4.5pt), stroke: 0.7pt + om-navy.lighten(45%),
+  set enum(indent: 10pt, body-indent: 7pt, spacing: 0.7em, number-align: center)
+  set table(inset: 6pt, stroke: 0.7pt + om-navy.lighten(45%),
     fill: (x, y) => if y == 0 { om-navy-soft })
-  show figure.caption: set text(size: 9.5pt, fill: om-grey)
+  show figure.caption: set text(size: 11.5pt, fill: om-grey)
   show link: set text(fill: om-blue)
 
   body

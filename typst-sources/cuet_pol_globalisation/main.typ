@@ -81,8 +81,14 @@ While human history has witnessed prior waves of international contact (through 
 - Events occurring in one corner of the globe—whether a banking panic on Wall Street, a political uprising in the Middle East, or a viral epidemic in East Asia—reverberate worldwide almost instantaneously.
 
 #figure(
-  image("assets/pol_globalisation_three_dimensions.png", width: 84%),
-  caption: [Figure 1 — Globalisation Architectural Matrix: The four transnational flows, political transformation of state capacity, cultural dialectics, and global resistance movements.],
+  placement: auto,
+  image("assets/pol_globalisation_three_dimensions.pdf", width: 100%),
+  caption: [Globalisation Architectural Matrix: The four transnational flows, political transformation of state capacity, cultural dialectics, and global resistance movements.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_globalisation_three_dimensions_2.pdf", width: 100%),
+  caption: [Globalisation Architectural Matrix: The four transnational flows, political transformation of state capacity, cultural dialectics, and global resistance movements (continued).],
 )
 
 = 2. Political Consequences of Globalisation: State Capacity & Sovereignty
@@ -101,8 +107,19 @@ Paradoxically, globalisation does not merely weaken the nation-state; in critica
 - *Enduring Primacy of the State:* State sovereignty is far from extinct. In matters of national security, foreign policy, and immigration control, sovereign nation-states remain the undisputed preeminent actors on the global stage.
 
 #figure(
-  image("assets/pol_globalisation_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Globalisation Dynamics Architecture: Political state transformations, economic flow mechanics, cultural homogenisation vs heterogenisation, and India's LPG timeline.],
+  placement: auto,
+  image("assets/pol_globalisation_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Globalisation Dynamics Architecture: Political state transformations, economic flow mechanics, cultural homogenisation vs heterogenisation, and India's LPG timeline.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_globalisation_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Globalisation Dynamics Architecture: Political state transformations, economic flow mechanics, cultural homogenisation vs heterogenisation, and India's LPG timeline (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_globalisation_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Globalisation Dynamics Architecture: Political state transformations, economic flow mechanics, cultural homogenisation vs heterogenisation, and India's LPG timeline (continued).],
 )
 
 = 3. Economic Consequences of Globalisation: Gains, Asymmetries & Cleavages
@@ -234,13 +251,13 @@ India's ongoing engagement with regional trade globalization reflects a cautious
   - The *Regional Comprehensive Economic Partnership (RCEP)* was negotiated as a massive mega-regional trade bloc encompassing ASEAN and its dialogue partners.
   - In November 2019 at the Bangkok Summit, Prime Minister Narendra Modi announced India's definitive decision to walk out of RCEP.
   - *Strategic Justifications:* India cited core unresolved concerns: the lack of adequate safeguard mechanisms against import surges from China, refusal to grant market access for Indian service professionals and IT exports, and the threat of cheap agricultural and dairy dumping that would jeopardize the livelihoods of over 100 million Indian dairy and smallholder farmers.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_globalisation_mindmap.png", width: 80%),
-  caption: [Figure 3 — Globalisation and Its Critics Summary Mindmap: Complete structural map of the four flows, political minimalist state, cultural homogenisation vs heterogenisation, 1991 LPG reforms, and the World Social Forum.],
+  placement: auto,
+  { image("assets/pol_globalisation_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Globalisation and Its Critics Summary Mindmap: Complete structural map of the four flows, political minimalist state, cultural homogenisation vs heterogenisation, 1991 LPG reforms, and the World Social Forum.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -256,15 +273,14 @@ India's ongoing engagement with regional trade globalization reflects a cautious
   - *Left vs Right Critiques:* Left focuses on *economic inequality and welfare retreat*; Right focuses on *cultural and moral pollution*.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — GLOBALISATION & ITS CRITICS")[
-  ▸*Core Foundations:* Multidimensionality (political, economic, cultural). Core catalyst = digital revolution & microprocessors.
-  ▸*Four Flows Framework:* 1. Ideas (frictionless) $arrow.r$ 2. Capital (electronic FDI) $arrow.r$ 3. Commodities (global trade/WTO) $arrow.r$ 4. People (most restricted by state borders).
-  ▸*Political Consequences:* Minimalist State (sheds welfare, maintains defense/law & order) $arrow.r$ Enhanced capacity (digital intelligence, big data surveillance) $arrow.r$ Sovereignty endures.
-  ▸*Cultural Dialectics:* Homogenisation (Americanisation, McDonaldization, consumerism) vs Heterogenisation (hybridity, khadi kurta with blue jeans, ethnic food adaptations).
-  ▸*India's Paradigm Shifts:* 1947–1991: Protectionism & Import Substitution (ISI) $arrow.r$ 1991: Balance of Payments crisis $arrow.r$ LPG Reforms (Rao & Manmohan Singh) $arrow.r$ Outward growth.
-  ▸*Global Anti-Globalisation Front:* 1999 Seattle WTO Ministerial Protests $arrow.r$ World Social Forum (WSF, 2001 Porto Alegre, Brazil) $arrow.r$ 4th WSF (2004 Mumbai, India) $arrow.r$ "Another World is Possible".
+  - *Core Foundations:* Multidimensionality (political, economic, cultural). Core catalyst = digital revolution & microprocessors.
+  - *Four Flows Framework:* 1. Ideas (frictionless) $arrow.r$ 2. Capital (electronic FDI) $arrow.r$ 3. Commodities (global trade/WTO) $arrow.r$ 4. People (most restricted by state borders).
+  - *Political Consequences:* Minimalist State (sheds welfare, maintains defense/law & order) $arrow.r$ Enhanced capacity (digital intelligence, big data surveillance) $arrow.r$ Sovereignty endures.
+  - *Cultural Dialectics:* Homogenisation (Americanisation, McDonaldization, consumerism) vs Heterogenisation (hybridity, khadi kurta with blue jeans, ethnic food adaptations).
+  - *India's Paradigm Shifts:* 1947–1991: Protectionism & Import Substitution (ISI) $arrow.r$ 1991: Balance of Payments crisis $arrow.r$ LPG Reforms (Rao & Manmohan Singh) $arrow.r$ Outward growth.
+  - *Global Anti-Globalisation Front:* 1999 Seattle WTO Ministerial Protests $arrow.r$ World Social Forum (WSF, 2001 Porto Alegre, Brazil) $arrow.r$ 4th WSF (2004 Mumbai, India) $arrow.r$ "Another World is Possible".
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -277,9 +293,6 @@ India's ongoing engagement with regional trade globalization reflects a cautious
   7. *Trap 7 (Leftist vs Rightist Critique):* The Left opposes globalisation due to *economic inequality and corporate greed*; the Right opposes it due to *cultural contamination and loss of traditional values*.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -335,7 +348,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - *Cultural homogenisation* refers to the spread of a standardized, Western/Americanized monoculture (popularly dubbed "McDonaldization") that threatens to erode distinct indigenous cultures.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 2: Cultural Fusion, 1991 LPG Reforms & Seattle Protests (Q6 to Q10)
 
@@ -389,7 +401,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - The *4th World Social Forum* took place in *Mumbai, India, in January 2004*, bringing together over 100,000 activists from around the world to protest against imperialist wars and economic exploitation.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Left vs Right Critiques, Import Substitution & Digital State (Q11 to Q15)
 

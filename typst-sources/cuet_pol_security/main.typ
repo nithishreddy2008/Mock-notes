@@ -93,8 +93,19 @@ While Western industrialized nations had largely consolidated their domestic bou
 - *Dual Threat Environment:* Developing nations simultaneously faced external border disputes with neighbors and internal insurrections seeking to dismember the state from within.
 
 #figure(
-  image("assets/pol_traditional_vs_nontraditional_security.png", width: 84%),
-  caption: [Figure 1 — Security Paradigms & National Strategy Matrix: Comparative architecture of traditional military defense, non-traditional human threats, disarmament treaties, and India's four-pillar doctrine.],
+  placement: auto,
+  image("assets/pol_traditional_vs_nontraditional_security.pdf", width: 100%),
+  caption: [Security Paradigms & National Strategy Matrix: Comparative architecture of traditional military defense, non-traditional human threats, disarmament treaties, and India's four-pillar doctrine.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_traditional_vs_nontraditional_security_2.pdf", width: 100%),
+  caption: [Security Paradigms & National Strategy Matrix: Comparative architecture of traditional military defense, non-traditional human threats, disarmament treaties, and India's four-pillar doctrine (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_traditional_vs_nontraditional_security_3.pdf", width: 100%),
+  caption: [Security Paradigms & National Strategy Matrix: Comparative architecture of traditional military defense, non-traditional human threats, disarmament treaties, and India's four-pillar doctrine (continued).],
 )
 
 = 3. Traditional Security & Arms Cooperation: Disarmament & Control
@@ -121,8 +132,19 @@ Even within the traditional military security paradigm, sovereign states recogni
   - Providing advance formal notification of major military troop maneuvers.
 
 #figure(
-  image("assets/pol_security_board.png", width: 84%),
-  caption: [Figure 2 — Thematic Chronology & Security Instruments Architecture: Disarmament milestones, arms control treaties (NPT, ABM, START), human security dimensions, and refugee vs IDP legal frameworks.],
+  placement: auto,
+  image("assets/pol_security_board.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Instruments Architecture: Disarmament milestones, arms control treaties (NPT, ABM, START), human security dimensions, and refugee vs IDP legal frameworks.],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_security_board_2.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Instruments Architecture: Disarmament milestones, arms control treaties (NPT, ABM, START), human security dimensions, and refugee vs IDP legal frameworks (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/pol_security_board_3.pdf", width: 100%),
+  caption: [Thematic Chronology & Security Instruments Architecture: Disarmament milestones, arms control treaties (NPT, ABM, START), human security dimensions, and refugee vs IDP legal frameworks (continued).],
 )
 
 = 4. Non-Traditional Notions of Security: Human & Global Security
@@ -246,13 +268,13 @@ India's transition to an overt nuclear-weapon power in May 1998 led to the forma
   - *Strategic Air Deliveries:* Nuclear-capable strike aircraft (Mirage 2000, Sukhoi Su-30MKI, Rafale).
   - *Land-Based Ballistic Missiles:* The road- and rail-mobile *Agni* missile series (Agni-I through Agni-V) developed by the Defence Research and Development Organisation (DRDO).
   - *Sea-Based Deterrent:* Nuclear-powered ballistic missile submarines (SSBNs), spearheaded by the indigenous *INS Arihant*, providing an undetectable, survivable second-strike insurance.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/pol_security_mindmap.png", width: 88%),
-  caption: [Figure 3 — Security in Contemporary World Summary Mindmap: Complete structural map of traditional external defense, disarmament treaties, human security, migration dynamics, and India's fourfold strategy.],
+  placement: auto,
+  { image("assets/pol_security_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Security in Contemporary World Summary Mindmap: Complete structural map of traditional external defense, disarmament treaties, human security, migration dynamics, and India's fourfold strategy.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -268,16 +290,15 @@ India's transition to an overt nuclear-weapon power in May 1998 led to the forma
   - *Pokhran Tests:* Pokhran-I in *May 1974*; Pokhran-II in *May 1998*; doctrine is *Credible Minimum Deterrence & No First Use*.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — SECURITY IN CONTEMPORARY WORLD")[
-  ▸*Traditional Security (External):* Deterrence (prevent war) $arrow.r$ Defense (fight and limit damage) $arrow.r$ Balance of Power (parity with neighbors) $arrow.r$ Alliances (collective defense, NATO 1949).
-  ▸*Traditional Security (Internal):* Civil wars, ethnic insurgencies, and post-colonial state consolidation.
-  ▸*Disarmament Treaties:* Biological Weapons Convention (BWC, 1972) $arrow.r$ Chemical Weapons Convention (CWC, 1992, OPCW).
-  ▸*Arms Control Treaties:* NPT (1968, 1 Jan 1967 cutoff) $arrow.r$ ABM Treaty (1972) $arrow.r$ SALT I/II (1970s) $arrow.r$ START I/II (1990s).
-  ▸*Non-Traditional Security:* Human Security (individual referent, Freedom from Fear & Freedom from Want) $arrow.r$ Global Security (climate change, international terrorism 9/11, pandemics HIV/AIDS, COVID-19).
-  ▸*Forced Migration Framework:* Refugees (cross international borders, 1951 Convention, non-refoulement) vs IDPs (displaced inside own country, e.g., Kashmiri Pandits) vs Economic Migrants (voluntary).
-  ▸*India's 4-Pillar Security Architecture:* 1. Military capabilities (nuclear tests 1974/1998, NFU) $arrow.r$ 2. Global norms (NAM, UNPKO, disarmament) $arrow.r$ 3. Internal unity (federal accommodation, democratic accords) $arrow.r$ 4. Economic growth & poverty eradication.
+  - *Traditional Security (External):* Deterrence (prevent war) $arrow.r$ Defense (fight and limit damage) $arrow.r$ Balance of Power (parity with neighbors) $arrow.r$ Alliances (collective defense, NATO 1949).
+  - *Traditional Security (Internal):* Civil wars, ethnic insurgencies, and post-colonial state consolidation.
+  - *Disarmament Treaties:* Biological Weapons Convention (BWC, 1972) $arrow.r$ Chemical Weapons Convention (CWC, 1992, OPCW).
+  - *Arms Control Treaties:* NPT (1968, 1 Jan 1967 cutoff) $arrow.r$ ABM Treaty (1972) $arrow.r$ SALT I/II (1970s) $arrow.r$ START I/II (1990s).
+  - *Non-Traditional Security:* Human Security (individual referent, Freedom from Fear & Freedom from Want) $arrow.r$ Global Security (climate change, international terrorism 9/11, pandemics HIV/AIDS, COVID-19).
+  - *Forced Migration Framework:* Refugees (cross international borders, 1951 Convention, non-refoulement) vs IDPs (displaced inside own country, e.g., Kashmiri Pandits) vs Economic Migrants (voluntary).
+  - *India's 4-Pillar Security Architecture:* 1. Military capabilities (nuclear tests 1974/1998, NFU) $arrow.r$ 2. Global norms (NAM, UNPKO, disarmament) $arrow.r$ 3. Internal unity (federal accommodation, democratic accords) $arrow.r$ 4. Economic growth & poverty eradication.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -290,9 +311,6 @@ India's transition to an overt nuclear-weapon power in May 1998 led to the forma
   7. *Trap 7 (India's Alliances):* India has *never* joined formal military alliances like NATO or Warsaw Pact; India pursued strategic autonomy through Non-Alignment (NAM).
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -348,7 +366,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - Unlike traditional security which prioritizes the preservation of state sovereignty and physical borders, *human security* places *individual human beings and communities* at the center of protection.
 Therefore, Option D is the correct answer.], answer: [D])
 
-#pagebreak()
 
 == Part 2: Human Security, Pandemics, Displaced Persons & Alliances (Q6 to Q10)
 
@@ -402,7 +419,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - India has consistently rejected joining formal military alliances like NATO or the Warsaw Pact, choosing Non-Alignment (NAM) and strategic autonomy while balancing internal and external security.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: ABM Treaty, Non-Refoulement, NATO & START Accords (Q11 to Q15)
 
