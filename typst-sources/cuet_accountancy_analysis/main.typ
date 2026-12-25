@@ -44,7 +44,6 @@
   *CUET UG Exam Blueprint:* Unit V carries 8–12 questions (40–60 marks) in the CUET UG Accountancy exam. High-yield focal points include: (1) Schedule III heads and sub-heads (e.g., Loose Tools, Calls-in-Advance, Premium on Redemption), (2) Master identity: Operating Ratio + Operating Profit Ratio = 100%, (3) Effect of transactions on Current Ratio and Debt-Equity Ratio, (4) Treatment of Proposed Dividend and Provision for Tax in Cash Flow Statements, and (5) Classification of Bank Overdraft / Cash Credit as a Financing Activity under AS-3.
 ]
 
-#pagebreak()
 
 // PAGE 3: FINANCIAL STATEMENTS UNDER SCHEDULE III
 = 1. Financial Statements of a Company: Schedule III Architecture
@@ -78,7 +77,6 @@ VI.  Tax Expense (Current Tax + Deferred Tax)
 VII. Profit After Tax (V - VI)
 ```
 
-#pagebreak()
 
 // PAGE 4: TOOLS OF FINANCIAL ANALYSIS
 = 2. Tools of Financial Statement Analysis
@@ -109,11 +107,11 @@ Common-size statements convert each individual figure into a percentage of a com
   In a Common-Size Income Statement, *Other Income* and *Total Revenue* are NEVER used as the base! The base is ALWAYS *Revenue from Operations (Net Sales)*.
 ]
 
-#pagebreak()
 
 // PAGE 5: FIGURE 1 & LIMITATIONS
 #figure(
-  image("assets/acc_analysis_tools_and_comparative.png", width: 78%),
+  placement: auto,
+  image("assets/acc_analysis_tools_and_comparative.pdf", width: 100%),
   caption: [Financial Statement Architecture: Schedule III structure, comparative analysis, and common-size vertical models.],
 )
 
@@ -126,7 +124,6 @@ While financial statement analysis serves shareholders, creditors, debenture-hol
 4. *Subjectivity and Divergent Accounting Policies:* Different depreciation methods (Straight-Line vs Written Down Value) and inventory valuation methods (FIFO vs Weighted Average) impair inter-firm comparability.
 5. *Static Nature of Year-End Figures:* A balance sheet represents a snapshot of a single date, which may not reflect typical operating conditions during the year.
 
-#pagebreak()
 
 // PAGE 6: ACCOUNTING RATIOS I — LIQUIDITY & SOLVENCY
 = 4. Accounting Ratios I: Liquidity & Solvency Ratios
@@ -156,7 +153,6 @@ Solvency ratios assess the firm's ability to service long-term debt and repay pr
 4. *Interest Coverage Ratio (Times):*
   $ "Interest Coverage Ratio" = "Net Profit Before Interest and Tax (EBIT)" / "Fixed Interest Charges" $
 
-#pagebreak()
 
 // PAGE 7: ACCOUNTING RATIOS II — ACTIVITY / TURNOVER
 = 5. Accounting Ratios II: Activity / Turnover Ratios
@@ -191,7 +187,6 @@ Activity ratios measure the operational velocity and efficiency with which an en
   - *Collection Period:* $365 / 8.57 = bold("42.59 days")$.
 ]
 
-#pagebreak()
 
 // PAGE 8: ACCOUNTING RATIOS III — PROFITABILITY & RETURNS
 = 6. Accounting Ratios III: Profitability Ratios & Returns
@@ -219,12 +214,17 @@ Profitability ratios measure the operational efficiency and overall earning powe
 - *Current Ratio (Base 2 : 1):* Paying Creditors in cash *improves* CR; Credit purchase of goods *decreases* CR; Cash from Debtors causes *no change*.
 - *Debt-Equity Ratio (Base 2 : 1):* Issue of Equity Shares *decreases* D/E; Issue of Debentures *increases* D/E; Debenture conversion to equity *decreases* D/E.
 
-#pagebreak()
 
 // PAGE 9: FIGURE 2 & CASH FLOW FUNDAMENTALS
 #figure(
-  image("assets/acc_analysis_ratios_matrix.png", width: 78%),
+  placement: auto,
+  image("assets/acc_analysis_ratios_matrix.pdf", width: 100%),
   caption: [Master Accounting Ratios Matrix: Formulas, benchmarks, and interpretation across the four ratio families.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_analysis_ratios_matrix_2.pdf", width: 100%),
+  caption: [Master Accounting Ratios Matrix: Formulas, benchmarks, and interpretation across the four ratio families (continued).],
 )
 
 = 7. Cash Flow Statement (AS-3 Revised): Core Concepts
@@ -241,7 +241,6 @@ A Cash Flow Statement reports historical changes in cash and cash equivalents of
   3. *Movements between Cash & Cash Equivalents:* Cash deposited into bank, cash withdrawn from bank, or purchase of Treasury bills represent *management of cash*, NOT cash flows!
 ]
 
-#pagebreak()
 
 // PAGE 10: INDIRECT METHOD MECHANICS
 = 8. Cash Flow Statement: Indirect Method Mechanics
@@ -280,7 +279,6 @@ Less: Refund of Income Tax received
   - Inflows: Proceeds from issue of shares/debentures, Long-Term/Short-Term Borrowings taken, Increase in Bank Overdraft/Cash Credit.
   - Outflows: Redemption of Debentures/Preference Shares, Repayment of Loans, Decrease in Bank Overdraft, Payment of Interim/Final Dividend, Payment of Interest on Borrowings.
 
-#pagebreak()
 
 // PAGE 11: MASTER WORKED PROBLEM 1 — CASH FLOW STATEMENT
 = 9. Comprehensive Master Worked Problems
@@ -303,11 +301,11 @@ Less: Refund of Income Tax received
   3. *Total Assets & Shareholders' Funds:* Total Debt = Non-Current Debt (₹3,00,000) + CL (₹1,00,000) = ₹4,00,000. Since Proprietary Ratio = 0.6, Debt = 40% of Total Assets $==> text("Total Assets") = 4,00,000 / 0.4 =$ *₹10,00,000*; $text("Shareholders' Funds") = 0.6 times 10,00,000 =$ *₹6,00,000*.
 ]
 
-#pagebreak()
 
 // PAGE 12: MASTER MINDMAP & SYNTHESIS
 #figure(
-  image("assets/acc_analysis_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/acc_analysis_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit V Analysis of Financial Statements.],
 )
 
@@ -318,7 +316,6 @@ The complete financial statement analysis toolkit links corporate reporting to a
 2. *Ratios as Diagnostic Signals:* Liquidity ratios assess imminent solvency (2 : 1 and 1 : 1 benchmarks); Solvency ratios evaluate capital structure leverage (2 : 1 benchmark); Activity ratios track asset turnover velocity; Profitability ratios measure return on investment (ROCE) and operational efficiency.
 3. *Cash Flow Reality Check:* While the Income Statement reports accrual-based profitability, the Cash Flow Statement reveals true liquidity generated across Operating, Investing, and Financing activities.
 
-#pagebreak()
 
 // PAGE 13: CHEATSHEET & TOP 7 TRAPS
 #cheatsheet-box(title: "Master Financial Analysis Revision Cheatsheet")[
@@ -344,7 +341,6 @@ The complete financial statement analysis toolkit links corporate reporting to a
   7. *Debenture Interest Flow:* Interest is added back to Net Profit in Operating AND deducted as a Financing outflow!
 ]
 
-#pagebreak()
 
 // PAGE 14: PRACTICE MCQS (Q1 - Q5)
 = CUET UG Exam-Style Practice Questions
@@ -439,7 +435,6 @@ The complete financial statement analysis toolkit links corporate reporting to a
   ],
 )
 
-#pagebreak()
 
 // PAGE 15: PRACTICE MCQS (Q6 - Q10)
 #mcq(
@@ -532,7 +527,6 @@ The complete financial statement analysis toolkit links corporate reporting to a
   ],
 )
 
-#pagebreak()
 
 // PAGE 16: PRACTICE MCQS (Q11 - Q15)
 #mcq(

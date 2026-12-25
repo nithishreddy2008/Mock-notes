@@ -46,10 +46,9 @@
 )
 
 #exam-pointer[
-  *CUET UG Exam Blueprint:* Unit IV is the highest-weightage single module in CUET UG Accountancy (301), yielding 10–14 questions (50–70 marks). NTA consistently tests: (1) Default arithmetic in pro-rata allotment, (2) Securities Premium treatment when received vs unreceived upon forfeiture, (3) Capital Reserve computation on partial reissue, (4) Loss on Issue debits under the 6 redemption cases, and (5) Strict statutory restrictions under Section 52(2) and Section 53.
+  *CUET UG Exam Blueprint:* Unit IV is the highest-scoring single module in CUET UG Accountancy (301), yielding 10–14 questions (50–70 marks). NTA consistently tests: (1) Default arithmetic in pro-rata allotment, (2) Securities Premium treatment when received vs unreceived upon forfeiture, (3) Capital Reserve computation on partial reissue, (4) Loss on Issue debits under the 6 redemption cases, and (5) Strict statutory restrictions under Section 52(2) and Section 53.
 ]
 
-#pagebreak()
 
 // PAGE 3: NATURE OF COMPANIES & SHARE CAPITAL CLASSIFICATION
 = 1. Nature of Companies & Share Capital Classification
@@ -81,7 +80,6 @@ Share capital of a company limited by shares is structured into strict accountin
   - *Reserve Capital:* Uncalled capital callable *strictly upon winding up*; never recorded in books or Balance Sheet.
   - *Capital Reserve:* Created from capital profits (e.g., gain on reissue of forfeited shares); shown under *Reserves & Surplus*.
 
-#pagebreak()
 
 // PAGE 4: ISSUE OF SHARES FOR CASH
 = 2. Accounting for Issue of Shares for Cash
@@ -115,12 +113,17 @@ Securities Premium is a capital receipt credited to the *Securities Premium Acco
 == Section 39: Minimum Subscription Rule
 Under SEBI regulations and Section 39 of the Companies Act, 2013, a public issue must receive a minimum subscription of *90% of the issued capital* within 30 days of issuing the prospectus. If minimum subscription is not achieved, the entire application money received must be refunded within *15 days* of closure of the issue, failing which interest @ *15% p.a.* is payable.
 
-#pagebreak()
 
 // PAGE 5: FIGURE 1 & PRO-RATA OVER-SUBSCRIPTION WORKFLOW
 #figure(
-  image("assets/acc_company_share_capital_and_issue.png", width: 78%),
+  placement: auto,
+  image("assets/acc_company_share_capital_and_issue.pdf", width: 100%),
   caption: [Share Capital Architecture: Hierarchy, Section 52(2) applications, Table F provisions, and pro-rata workflow.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_company_share_capital_and_issue_2.pdf", width: 100%),
+  caption: [Share Capital Architecture: Hierarchy, Section 52(2) applications, Table F provisions, and pro-rata workflow (continued).],
 )
 
 = 3. Over-subscription & Pro-rata Allotment Mechanics
@@ -139,7 +142,6 @@ The surplus application money arising on pro-rata allotment is processed in stri
 2. *Step 2 (Adjustment towards Calls or Refund):*
   If surplus exceeds allotment due, the remaining balance can be transferred to *Calls-in-Advance Account* ONLY IF permitted by Articles and stated in the prospectus; otherwise, it *MUST be refunded immediately via Bank A/c*!
 
-#pagebreak()
 
 // PAGE 6: STEP-BY-STEP PRO-RATA DEFAULT COMPUTATION
 = 4. Pro-rata Default & Forfeiture Arithmetic
@@ -175,7 +177,6 @@ When a shareholder holding pro-rata shares fails to pay allotment or calls, comp
   - `To Share Forfeiture A/c` (Actual amount paid towards capital) = ₹4,500
 ]
 
-#pagebreak()
 
 // PAGE 7: ISSUE OTHER THAN CASH & VENDOR ACQUISITION
 = 5. Issue of Shares for Consideration Other Than Cash
@@ -213,7 +214,6 @@ $ "Number of Shares Issued" = "Purchase Consideration" / "Issue Price per Share"
     - `Apex Traders Dr. ₹8,00,000` to `Equity Share Capital A/c (6,400 × ₹100) ₹6,400,000` & `Securities Premium A/c (6,400 × ₹25) ₹1,60,000`.
 ]
 
-#pagebreak()
 
 // PAGE 8: FORFEITURE OF SHARES
 = 6. Forfeiture of Shares: Principles & Journal Entries
@@ -242,7 +242,6 @@ Forfeiture is the compulsory termination of membership and cancellation of share
   Prior to reissue, the balance standing in the *Share Forfeiture Account* is added to *Subscribed Capital* under *Subscribed but Not Fully Paid Up* in Note 1 to Accounts. It is *NEVER shown under Reserves and Surplus*!
 ]
 
-#pagebreak()
 
 // PAGE 9: REISSUE OF FORFEITED SHARES & CAPITAL RESERVE
 = 7. Reissue of Forfeited Shares & Capital Reserve Computation
@@ -282,12 +281,17 @@ $ "Capital Reserve" = [ ("Total Amount Forfeited" / "Total Shares Forfeited") ti
   Remaining 300 shares have $300 times "₹6" = bold("₹1,800")$ in Share Forfeiture A/c, shown in Note 1.
 ]
 
-#pagebreak()
 
 // PAGE 10: FIGURE 2 & ACCOUNTING FOR DEBENTURES
 #figure(
-  image("assets/acc_company_forfeiture_reissue_and_debentures.png", width: 78%),
+  placement: auto,
+  image("assets/acc_company_forfeiture_reissue_and_debentures.pdf", width: 100%),
   caption: [Forfeiture, Reissue & Debentures Architecture: Reissue formulas, 6 redemption cases, and collateral security.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_company_forfeiture_reissue_and_debentures_2.pdf", width: 100%),
+  caption: [Forfeiture, Reissue & Debentures Architecture: Reissue formulas, 6 redemption cases, and collateral security (continued).],
 )
 
 = 8. Accounting for Debentures: Fundamentals
@@ -306,7 +310,6 @@ A debenture is a written instrument issued by a company acknowledging a debt, un
   [*Winding Up*], [Repaid last after all creditors are settled.], [Repaid prior to preference and equity capital.],
 )
 
-#pagebreak()
 
 // PAGE 11: DEBENTURES & TERMS OF REDEMPTION
 = 9. Issue of Debentures Considering Terms of Redemption
@@ -341,7 +344,6 @@ Collateral security represents subsidiary or secondary security pledged to a len
   In Note to Accounts, Debenture Suspense is deducted directly from Debentures, resulting in *net NIL impact*.
 - *Interest Rule:* *Zero interest* is payable on debentures held as collateral security!
 
-#pagebreak()
 
 // PAGE 12: MASTER WORKED PROBLEM & MASTER MINDMAP
 = 10. Strategic Examination Synthesis
@@ -368,11 +370,11 @@ Collateral security represents subsidiary or secondary security pledged to a len
 ]
 
 #figure(
-  image("assets/acc_company_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/acc_company_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit IV Company Accounts.],
 )
 
-#pagebreak()
 
 // PAGE 13: CHEATSHEET & TOP 7 TRAPS
 #cheatsheet-box(title: "Master Company Accounts Revision Cheatsheet")[
@@ -398,7 +400,6 @@ Collateral security represents subsidiary or secondary security pledged to a len
   7. *Loss on Issue Write-off Order Trap:* You cannot write off Loss on Issue directly to P&L if Securities Premium balance is available. Securities Premium MUST be exhausted first!
 ]
 
-#pagebreak()
 
 // PAGE 14: PRACTICE MCQS (Q1 - Q5)
 = CUET UG Exam-Style Practice Questions
@@ -493,7 +494,6 @@ Collateral security represents subsidiary or secondary security pledged to a len
   ],
 )
 
-#pagebreak()
 
 // PAGE 15: PRACTICE MCQS (Q6 - Q10)
 #mcq(
@@ -586,7 +586,6 @@ Collateral security represents subsidiary or secondary security pledged to a len
   ],
 )
 
-#pagebreak()
 
 // PAGE 16: PRACTICE MCQS (Q11 - Q15)
 #mcq(

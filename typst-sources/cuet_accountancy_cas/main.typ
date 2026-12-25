@@ -44,7 +44,6 @@
   *CUET UG Exam Blueprint:* Unit VI contributes 4–6 questions (20–30 marks) in the 50-question paper. NTA frequently tests: (1) Sourcing criteria between Ready-to-Use, Customised, and Tailor-Made software, (2) Distinction between Primary Key and Foreign Key constraints, (3) Syntax and execution order of SQL queries (WHERE vs HAVING), (4) Difference between Absolute (`$A$1`) and Mixed (`$A1` or `A$1`) cell references, and (5) Financial function arguments in Excel (`PMT`, `SLN`, `DB`, `VLOOKUP`).
 ]
 
-#pagebreak()
 
 // PAGE 3: OVERVIEW OF CAS & AIS COMPONENTS
 = 1. Overview of Computerised Accounting System (CAS)
@@ -75,7 +74,6 @@ An Accounting Information System operates across five interrelated pillars:
 - *Online Real-Time Reporting:* Management can generate an instant balance sheet or cash position at any moment without waiting for year-end book closing.
 - *Scalability and Storage:* Capable of handling massive transaction volumes across multi-branch and multi-currency operations.
 
-#pagebreak()
 
 // PAGE 4: MANUAL VS CAS & ACCOUNT CODIFICATION
 = 2. Manual Accounting vs CAS & Codification Architecture
@@ -110,12 +108,17 @@ In a CAS, account titles are assigned alphanumeric codes to expedite data entry 
   *CUET Codification Rule:* Block coding allows future expansion without disrupting existing numbers. Hierarchical coding provides infinite scalability for multi-branch corporate balance sheets.
 ]
 
-#pagebreak()
 
 // PAGE 5: FIGURE 1 & SOURCING OF SOFTWARE
 #figure(
-  image("assets/acc_cas_architecture_and_software.png", width: 78%),
+  placement: auto,
+  image("assets/acc_cas_architecture_and_software.pdf", width: 100%),
   caption: [CAS Architecture: Five AIS pillars, manual vs computerized workflows, software sourcing matrix, and codification.],
+)
+#figure(
+  placement: auto,
+  image("assets/acc_cas_architecture_and_software_2.pdf", width: 100%),
+  caption: [CAS Architecture: Five AIS pillars, manual vs computerized workflows, software sourcing matrix, and codification (continued).],
 )
 
 = 3. Sourcing & Selection of Accounting Software Packages
@@ -139,7 +142,6 @@ In a CAS, account titles are assigned alphanumeric codes to expedite data entry 
 3. *Level of Secrecy & Data Security:* Highly sensitive financial records (banking, fintech) rule out generic packages in favour of tailor-made encrypted databases.
 4. *Ease of Adaptation & Vendor Support:* Intuitive UI minimizes operator errors; reliable vendor support ensures timely statutory updates (e.g., GST changes).
 
-#pagebreak()
 
 // PAGE 6: ACCOUNTING & DBMS
 = 4. Accounting and Database Management Systems (DBMS)
@@ -170,7 +172,6 @@ Relational databases enforce key constraints to guarantee entity integrity and e
   *Referential Integrity* mandates that a Foreign Key in a child table (e.g., Voucher Table) MUST match an existing Primary Key in the parent master table (e.g., Accounts Master). A user *cannot post a voucher* to an account code that does not exist in the master table!
 ]
 
-#pagebreak()
 
 // PAGE 7: BASIC SQL FOR ACCOUNTING
 = 5. Basic SQL Queries for Accounting
@@ -215,7 +216,6 @@ ORDER BY Sorting_Column ASC|DESC;
   - `HAVING` clause filters *aggregated groups* and is used exclusively after `GROUP BY`.
 ]
 
-#pagebreak()
 
 // PAGE 8: ELECTRONIC SPREADSHEETS IN ACCOUNTING
 = 6. Electronic Spreadsheets in Accounting
@@ -247,7 +247,6 @@ Cell referencing defines how cell addresses behave when formulas are copied acro
   [*`\#\#\#\#\#`*], [Column width is too narrow to display full numeric value.], [Double-click column header boundary to auto-expand cell width.],
 )
 
-#pagebreak()
 
 // PAGE 9: SPREADSHEET FUNCTIONS FOR ACCOUNTING
 = 7. Financial, Logical & Lookup Functions
@@ -280,11 +279,11 @@ Modern spreadsheets provide specialized built-in functions for financial modelin
   - Searches vertically down the leftmost column of `table_array` for `lookup_value` and returns a value from `col_index_num`.
   - Set `range_lookup = FALSE` (or `0`) for an *exact match* (mandatory for account codes and employee IDs!).
 
-#pagebreak()
 
 // PAGE 10: FIGURE 2 & PAYROLL ACCOUNTING
 #figure(
-  image("assets/acc_cas_dbms_and_sql.png", width: 70%),
+  placement: auto,
+  image("assets/acc_cas_dbms_and_sql.pdf", width: 100%),
   caption: [Relational Database & SQL Architecture: DBMS schema, data hierarchy, and core SQL queries.],
 )
 
@@ -310,7 +309,6 @@ Payroll accounting involves calculating gross earnings, statutory deductions, an
     - Spreadsheet formula: `=SLN(500000, 50000, 5)` yields (₹5,00,000 − ₹50,000) / 5 = *₹90,000* per year.
 ]
 
-#pagebreak()
 
 // PAGE 11: SECURITY, CONTROLS & AUDIT TRAIL
 = 9. Security, Internal Controls & Audit Trail in CAS
@@ -350,11 +348,11 @@ Under the Companies (Accounts) Rules, accounting software used by registered com
   )
 ]
 
-#pagebreak()
 
 // PAGE 12: MASTER MINDMAP & SYNTHESIS
 #figure(
-  image("assets/acc_cas_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/acc_cas_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit VI Computerised Accounting System.],
 )
 
@@ -366,7 +364,6 @@ The complete computerised accounting architecture connects four foundational dom
 3. *Spreadsheet Engine:* Leveraging financial (`PMT`, `PV`), depreciation (`SLN`, `DB`), and lookup (`VLOOKUP`) formulas to automate payroll, amortisation, and analytical reporting.
 4. *Internal Controls & Audit:* Protecting corporate accounting data through access segregation, encrypted vaults, and immutable digital audit trails.
 
-#pagebreak()
 
 // PAGE 13: CHEATSHEET & TOP 7 TRAPS
 #cheatsheet-box(title: "Master Computerised Accounting Revision Cheatsheet")[
@@ -392,7 +389,6 @@ The complete computerised accounting architecture connects four foundational dom
   7. *Audit Trail Feature Mandate:* Companies Act mandates an unalterable audit trail feature; software without it is legally non-compliant.
 ]
 
-#pagebreak()
 
 // PAGE 14: PRACTICE MCQS (Q1 - Q5)
 = CUET UG Exam-Style Practice Questions
@@ -487,7 +483,6 @@ The complete computerised accounting architecture connects four foundational dom
   ],
 )
 
-#pagebreak()
 
 // PAGE 15: PRACTICE MCQS (Q6 - Q10)
 #mcq(
@@ -580,7 +575,6 @@ The complete computerised accounting architecture connects four foundational dom
   ],
 )
 
-#pagebreak()
 
 // PAGE 16: PRACTICE MCQS (Q11 - Q15)
 #mcq(
