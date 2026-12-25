@@ -92,8 +92,14 @@ In a momentous address, Nehru delineated the historical contours of India's cons
 - *Unanimous Adoption:* After profound deliberations, the Objectives Resolution was unanimously adopted by the Assembly on *22 January 1947*, and its essential principles were later distilled into the majestic *Preamble* of the Indian Constitution.
 
 #figure(
-  image("assets/hist_constitution_debates_matrix.png", width: 84%),
-  caption: [Figure 1 — Multi-Dimensional Debates Matrix of the Constituent Assembly: Ideological contestations over central authority, minority protections, depressed caste emancipation, and the national language.],
+  placement: auto,
+  image("assets/hist_constitution_debates_matrix.pdf", width: 100%),
+  caption: [Multi-Dimensional Debates Matrix of the Constituent Assembly: Ideological contestations over central authority, minority protections, depressed caste emancipation, and the national language.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_constitution_debates_matrix_2.pdf", width: 100%),
+  caption: [Multi-Dimensional Debates Matrix of the Constituent Assembly: Ideological contestations over central authority, minority protections, depressed caste emancipation, and the national language (continued).],
 )
 
 == Universal Adult Franchise: The Bold Leap of Faith
@@ -141,8 +147,14 @@ Jaipal Singh demanded not special charity, but equal protection, physical securi
 The devastating experience of Partition exerted a profound influence on the federal architecture of the new Republic:
 
 #figure(
-  image("assets/hist_constitution_timeline.png", width: 84%),
-  caption: [Figure 2 — Chronological Trajectory of Constitutional Framing: Genesis from the Cabinet Mission, committee stages, fiery debates, and final adoption (1946–1950 CE).],
+  placement: auto,
+  image("assets/hist_constitution_timeline.pdf", width: 100%),
+  caption: [Chronological Trajectory of Constitutional Framing: Genesis from the Cabinet Mission, committee stages, fiery debates, and final adoption (1946–1950 CE).],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_constitution_timeline_2.pdf", width: 100%),
+  caption: [Chronological Trajectory of Constitutional Framing: Genesis from the Cabinet Mission, committee stages, fiery debates, and final adoption (1946–1950 CE) (continued).],
 )
 
 == The Impetus for a Strong Central Government
@@ -243,13 +255,13 @@ Over two-thirds of the Constitution's administrative provisions were adapted fro
 - *Australia:* The *Concurrent Legislative List*, freedom of interstate commerce and trade, and the provision for a joint sitting of both Houses of Parliament.
 - *South Africa:* The procedure for constitutional amendment (Article 368) and the election of members of the Rajya Sabha.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_constitution_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — The Making of the Constitution Summary Mindmap: Complete synthesis of the Cabinet Mission origins, Objectives Resolution, debates on minority electorates, tribal rights, federalism, language compromise, and Ambedkar's legacy.],
+  placement: auto,
+  { image("assets/hist_constitution_summary_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [The Making of the Constitution Summary Mindmap: Complete synthesis of the Cabinet Mission origins, Objectives Resolution, debates on minority electorates, tribal rights, federalism, language compromise, and Ambedkar's legacy.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -262,15 +274,14 @@ Over two-thirds of the Constitution's administrative provisions were adapted fro
   - *Ambedkar's Farewell Address (25 Nov 1949):* Warned against entering a "life of contradictions"—political equality alongside social-economic inequality.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — THE MAKING OF THE CONSTITUTION")[
-  ▸*Assembly Composition:* Formed under 1946 Cabinet Mission Plan; indirect elections; 300 members post-Partition; 82% Congress; Dr. Rajendra Prasad (President); Dr. B.R. Ambedkar (Drafting Committee Chair); B.N. Rau (Advisor); S.N. Mukherjee (Chief Draughtsman).
-  ▸*Objectives Resolution (1946):* Defined India as an "Independent Sovereign Republic"; synthesized ideals of American, French, and Russian revolutions; enacted Universal Adult Franchise (Article 326).
-  ▸*Debates on Rights & Castes:* Separate electorates abolished post-Partition; Article 17 abolished untouchability; reservations introduced for SCs and STs; Fifth & Sixth Schedules for tribal self-governance.
-  ▸*Federal Distribution:* Union List (97 subjects), State List (66), Concurrent List (47); residuary powers with the Union (Article 248); Article 356 (President's Rule); fiscal centralization critiqued by K. Santhanam.
-  ▸*Language Settlement:* R.V. Dhulekar's militant advocacy for Hindi opposed by G. Durgabai and Shankarrao Deo; Munshi-Ayyangar formula adopted Hindi as Official Language and preserved English for 15 years.
-  ▸*Commencement:* Signed by 284 members on 26 Nov 1949; enacted on 26 Jan 1950; Ambedkar warned of danger if social-economic inequality remained unaddressed.
+  - *Assembly Composition:* Formed under 1946 Cabinet Mission Plan; indirect elections; 300 members post-Partition; 82% Congress; Dr. Rajendra Prasad (President); Dr. B.R. Ambedkar (Drafting Committee Chair); B.N. Rau (Advisor); S.N. Mukherjee (Chief Draughtsman).
+  - *Objectives Resolution (1946):* Defined India as an "Independent Sovereign Republic"; synthesized ideals of American, French, and Russian revolutions; enacted Universal Adult Franchise (Article 326).
+  - *Debates on Rights & Castes:* Separate electorates abolished post-Partition; Article 17 abolished untouchability; reservations introduced for SCs and STs; Fifth & Sixth Schedules for tribal self-governance.
+  - *Federal Distribution:* Union List (97 subjects), State List (66), Concurrent List (47); residuary powers with the Union (Article 248); Article 356 (President's Rule); fiscal centralization critiqued by K. Santhanam.
+  - *Language Settlement:* R.V. Dhulekar's militant advocacy for Hindi opposed by G. Durgabai and Shankarrao Deo; Munshi-Ayyangar formula adopted Hindi as Official Language and preserved English for 15 years.
+  - *Commencement:* Signed by 284 members on 26 Nov 1949; enacted on 26 Jan 1950; Ambedkar warned of danger if social-economic inequality remained unaddressed.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -283,9 +294,6 @@ Over two-thirds of the Constitution's administrative provisions were adapted fro
   7. *Trap 7 (Residuary Powers Jurisdiction):* Assuming residuary powers belong to the States as in the US. In India, residuary powers belong exclusively to the *Union Parliament* (Article 248).
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -346,7 +354,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - He surveyed international democratic constitutions across the world, preparing comparative papers and the initial basic draft of the Constitution.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Separate Electorates, Tribal Democracy & Federalism (Q6 to Q10)
 
@@ -405,7 +412,6 @@ Therefore, Option D is the correct answer.], answer: [D])
   - English was retained for official purposes for a transitional period of *15 years* (until 1965).
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Adoption, Enactment, Adult Franchise & Warnings (Q11 to Q15)
 

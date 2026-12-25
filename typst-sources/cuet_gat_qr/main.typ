@@ -145,8 +145,14 @@ Avoid setting up traditional $x / 100$ equations. Use direct fractional or decim
 ]
 
 #figure(
-  image("assets/gat_qr_formula_board.png", width: 88%),
+  placement: auto,
+  image("assets/gat_qr_formula_board.pdf", width: 100%),
   caption: [The Master Quantitative Reasoning Formula Board: Architectural visual summary of operational algebraic identities, plane mensuration formulas, and commercial calculation paths.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_qr_formula_board_2.pdf", width: 100%),
+  caption: [The Master Quantitative Reasoning Formula Board: Architectural visual summary of operational algebraic identities, plane mensuration formulas, and commercial calculation paths (continued).],
 )
 
 = 4. Financial Mathematics: Simple & Compound Interest
@@ -226,8 +232,14 @@ Let the speed of the boat in still water be $u$ km/h, and the speed of the water
   - Time to meet at the starting point: $T = "LCM"(L / u, L / v)$.
 
 #figure(
-  image("assets/gat_qr_arithmetic_algebra_geometry_framework.png", width: 88%),
+  placement: auto,
+  image("assets/gat_qr_arithmetic_algebra_geometry_framework.pdf", width: 100%),
   caption: [The Master Architecture of Quantitative Reasoning: Four foundational pillars mapping commercial arithmetic, motion and rates, algebraic structures, and spatial geometry mechanics.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_qr_arithmetic_algebra_geometry_framework_2.pdf", width: 100%),
+  caption: [The Master Architecture of Quantitative Reasoning: Four foundational pillars mapping commercial arithmetic, motion and rates, algebraic structures, and spatial geometry mechanics (continued).],
 )
 
 = 7. Work, Wages & Fluid Flow Dynamics
@@ -313,7 +325,7 @@ For the general quadratic equation $a x^2 + b x + c = 0$ ($a != 0$):
   - Circumradius $R = (a b c) / (4 Delta)$.
   - For Right Triangle (legs $a, b$, hypotenuse $c$): $r = (a + b - c)/2$ and $R = c / 2$.
 - *Pythagorean Triplets:* Integers satisfying $a^2 + b^2 = c^2$.
-  - Common primitive sets: $(3, 4, 5), (5, 12, 13), (7, 24, 25), (8, 15, 17), (9, 40, 41), (11, 60, 61), (12, 35, 37), (20, 21, 29)$.
+  - Common primitive sets: (3, 4, 5), (5, 12, 13), (7, 24, 25), (8, 15, 17), (9, 40, 41), (11, 60, 61), (12, 35, 37), (20, 21, 29).
   - Any multiple of a triplet is also a triplet (e.g., $6, 8, 10$ or $15, 20, 25$).
 
 == Circle Theorems & Tangent Laws
@@ -398,12 +410,12 @@ For the general quadratic equation $a x^2 + b x + c = 0$ ($a != 0$):
   [$1/3 pi h (R^2 + r^2 + R r)$],
 )
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/gat_qr_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/gat_qr_mindmap.pdf", width: 100%); v(22pt) },
   caption: [Cognitive architectural mindmap of Quantitative Reasoning: Synthesizing number theory, speed arithmetic, algebraic expressions, geometric mechanics, and closing traps.],
 )
 
@@ -415,7 +427,6 @@ For the general quadratic equation $a x^2 + b x + c = 0$ ($a != 0$):
   - *Units Discipline in Kinematics:* Verify immediately whether speeds are in km/h or m/s. Multiply by $5/18$ before adding to length!
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Quantitative Reasoning")[
   *1. Commercial Arithmetic Formulas:*
@@ -449,11 +460,6 @@ For the general quadratic equation $a x^2 + b x + c = 0$ ($a != 0$):
   6. *The Cyclic Exponent Zero Trap:* Treating remainder $0$ in cyclicity as power $0$. When exponent mod $4 = 0$, the effective power is strictly $4$, not $0$!
   7. *The Work-Rate Addition Error:* Adding days together ($A + B = 10 + 15 = 25$ days). You must add reciprocal efficiencies ($1/10 + 1/15 = 1/6 arrow.r 6$ days)!
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -537,7 +543,6 @@ Therefore, the ratio is *7 : 5* (Option A).], answer: [A])
    $ P_14 = (3 / (2 + 3)) times 12000 = (3 / 5) times 12000 = "Rs " 7,200 $
 Therefore, the amount lent at 14% is *Rs 7,200* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Kinematics, Work & Algebra (Q6 to Q10)
 
@@ -618,7 +623,6 @@ Now evaluate both terms:
 Sum of unit digits $= 6 + 4 = 10 arrow.r$ Unit digit is *0*.
 Therefore, the unit digit of the expression is *0* (Option D).], answer: [D])
 
-#pagebreak()
 
 == Part 3: Geometry & Mensuration (Q11 to Q15)
 

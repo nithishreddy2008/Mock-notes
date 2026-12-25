@@ -69,7 +69,6 @@ NCERT Class 12 establishes three cardinal benchmark definitions frequently teste
   [Paul Vidal de la Blache (France)], [Ecological Interdependence], [Synthetic knowledge of *physical laws* and *living beings*.],
 )
 
----
 
 = Module 2: Naturalisation of Humans & Humanisation of Nature
 
@@ -111,8 +110,14 @@ Under Possibilism, nature acts as a cooperative partner offering latent resource
 - Kari's life represents the *State of Freedom*—the complete *Humanisation of Nature*.
 
 #figure(
-  image("assets/geog_hum_paradigms_matrix.png"),
+  placement: auto,
+  image("assets/geog_hum_paradigms_matrix.pdf", width: 100%),
   caption: [Comparative Matrix of Environmental Determinism, Possibilism, and Neo-Determinism],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_hum_paradigms_matrix_2.pdf", width: 100%),
+  caption: [Comparative Matrix of Environmental Determinism, Possibilism, and Neo-Determinism (continued).],
 )
 
 == 2.3 Neo-Determinism: Stop-and-Go Determinism (Sustainable Middle Path)
@@ -147,7 +152,6 @@ Unchecked Possibilism unleashed severe crises: stratospheric ozone depletion, gl
   [NCERT Case], [Benda of Abujh Maad], [Kari of Trondheim], [Sustainable Development],
 )
 
----
 
 = Module 3: Human Geography Through the Corridors of Time
 
@@ -155,7 +159,8 @@ Unchecked Possibilism unleashed severe crises: stratospheric ozone depletion, gl
 Human Geography evolved across distinct historical epochs in response to geopolitical and intellectual revolutions (NCERT Table 1.1).
 
 #figure(
-  image("assets/geog_hum_evolution_timeline.png"),
+  placement: auto,
+  image("assets/geog_hum_evolution_timeline.pdf", width: 100%),
   caption: [Evolutionary Sequence of Paradigms from Early Colonial Exploration to Post-Modernism],
 )
 
@@ -192,7 +197,6 @@ Human Geography evolved across distinct historical epochs in response to geopoli
   [1990s–Present], [Post-Modernism], [Rejection of grand universal theories; localized context and pluralism.],
 )
 
----
 
 = Module 4: The 1970s Radical Epistemological Triad
 
@@ -233,7 +237,6 @@ Human Geography evolved across distinct historical epochs in response to geopoli
   [Behavioural School], [Cognitive Psychology], [Mental maps, perception, bounded rationality, and social identity. William Kirk, Julian Wolpert.],
 )
 
----
 
 = Module 5: Fields, Sub-Fields & Interdisciplinary Linkages
 
@@ -241,7 +244,8 @@ Human Geography evolved across distinct historical epochs in response to geopoli
 Human Geography maintains close, interdisciplinary links with sister social sciences.
 
 #figure(
-  image("assets/geog_hum_summary_mindmap.png"),
+  placement: auto,
+  image("assets/geog_hum_summary_mindmap.pdf", width: 100%),
   caption: [Mindmap of Human Geography: Nature, Epistemology, Corridors of Time, and Sub-fields],
 )
 
@@ -277,7 +281,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   [Economic Geography], [Geography of International Trade], [International Economics],
 )
 
----
 
 = Module 6: High-Yield CUET Comparison Tables & Concept Synthesis
 
@@ -325,9 +328,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   [David Harvey (UK/USA)], [*Social Justice and the City* (1973)], [Pioneered the Marxian Radical School in Human Geography.],
 )
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.40em, spacing: 0.44em)
 
 = Module 7: Master Revision Cheatsheet & Epistemological Synthesis
 
@@ -358,9 +358,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   - *Transport Arteries:* Networks of railways, roadways, waterways, and optical-fiber conduits are universally conceptualized as *arteries and veins of circulation* sustaining the economic organism.
 ]
 
-#pagebreak()
-#set text(size: 7.8pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Module 8: The Seven Fatal CUET Traps & Diagnostic Rules
 
@@ -386,9 +383,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   - *Philosophical Paradigm Pairings:* Match environmental determinism with "state of necessity" (Benda), possibilism with "state of freedom" (Kari), and neo-determinism with "stop-and-go" (Taylor).
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Module 9: CUET UG Practice Questions — Part 1 (Q1 to Q5)
 
@@ -477,9 +471,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   answer: [C]
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -572,9 +563,6 @@ Human Geography maintains close, interdisciplinary links with sister social scie
   answer: [A]
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

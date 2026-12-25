@@ -68,7 +68,8 @@ Agricultural cultivation in semi-arid zones relied on sophisticated technologica
 - *Grain Processing Hardware:* Saddles querns (*grinding stones*) carved from hard volcanic or sandstone rocks were ubiquitous, categorized into querns for grinding grains and querns for pounding aromatic herbs and spices.
 
 #figure(
-  image("assets/hist_harappan_urban_mindmap.png", width: 84%),
+  placement: auto,
+  image("assets/hist_harappan_urban_mindmap.pdf", width: 100%),
   caption: [Urban Planning Architecture: Mohenjodaro Citadel, Drainage Grids, and Civic Engineering],
 )
 
@@ -135,8 +136,14 @@ The most famous public structure on the Mohenjodaro Citadel is the Great Bath:
 A colossal brick foundation platform measuring $45 "m" times 15 "m"$, featuring 27 brick blocks separated by narrow ventilation passages to prevent dampness and grain spoilage. The upper structure, made of perishable timber, decayed in antiquity.
 
 #figure(
-  image("assets/hist_harappan_economy_board.png", width: 84%),
+  placement: auto,
+  image("assets/hist_harappan_economy_board.pdf", width: 100%),
   caption: [Craft Specialization, Metallurgy, Trade Routes, and Mineral Procurement Networks],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_harappan_economy_board_2.pdf", width: 100%),
+  caption: [Craft Specialization, Metallurgy, Trade Routes, and Mineral Procurement Networks (continued).],
 )
 
 = Specialized Craft Production and Procurement Networks
@@ -322,12 +329,12 @@ The binary weight standard established by Harappan chert weights endured across 
 In the 21st century, archaeology has transcended pickaxes to incorporate cutting-edge forensic sciences:
 - *Palaeo-Environmental Satellite Mapping:* ISRO and NASA satellite radar imagery successfully traced the dried-up subterranean palaeo-channels of the legendary Vedic Saraswati (Ghaggar-Hakra system).
 - *Ancient DNA (aDNA) Analysis at Rakhigarhi:* Genetic sequencing of skeletal remains from the Rakhigarhi cemetery demonstrated genetic continuity with modern South Asian populations, confirming that the founders of Harappan civilization were indigenous to the subcontinent.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_harappan_summary_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/hist_harappan_summary_mindmap.pdf", width: 100%); v(27pt) },
   caption: [Hierarchical Knowledge Architecture: Harappan Urbanism, Economy, Material Culture, and Historiography],
 )
 
@@ -348,7 +355,6 @@ In the 21st century, archaeology has transcended pickaxes to incorporate cutting
   - *ASI Historiography:* Cunningham (confused by timeline) $arrow.r$ Marshall (1924 announcement, horizontal digging) $arrow.r$ Wheeler (1944, stratigraphic revolution).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Harappan Archaeology")[
   *1. Geographical Boundaries:*
@@ -381,11 +387,6 @@ In the 21st century, archaeology has transcended pickaxes to incorporate cutting
   - *Trap 6: Aryan Invasion Myth:* The "massacre at Mohenjodaro" cited by Wheeler was thoroughly refuted by modern archaeologists (George Dales).
   - *Trap 7: Chanhudaro Fortification:* Unlike Mohenjodaro and Harappa, Chanhudaro had *no fortified Citadel* and was devoted entirely to craft production.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -445,7 +446,6 @@ Therefore, the site is *Shortughai* (Option B).], answer: [B])
 - Unlike major administrative cities, Chanhudaro had no fortified Citadel.
 Therefore, the settlement is *Chanhudaro* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Urban Planning & Material Culture (Q6 to Q10)
 
@@ -515,7 +515,6 @@ Therefore, the correct matching code is A-3, B-1, C-4, D-2 (Option C).], answer:
 - Because he believed Indian urbanization began in the Gangetic valley around the 6th century BCE, he could not fit the Bronze Age Harappan seal into his chronological framework.
 Therefore, Option A explains Cunningham's dilemma.], answer: [A])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Historiographical Vignettes (Q11 to Q15)
 

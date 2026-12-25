@@ -34,8 +34,14 @@ Population density is defined as the number of persons inhabiting per unit area 
 ]
 
 #figure(
-  image("assets/geog_ind_pop_growth_density.png", width: 78%),
+  placement: auto,
+  image("assets/geog_ind_pop_growth_density.pdf", width: 100%),
   caption: [India's Historic Population Growth Epochs and Spatial Density Classification Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_ind_pop_growth_density_2.pdf", width: 100%),
+  caption: [India's Historic Population Growth Epochs and Spatial Density Classification Matrix (continued).],
 )
 
 #table-box(title: "Spatial Density Classification of Indian States (Census 2011)")[
@@ -51,7 +57,6 @@ Population density is defined as the number of persons inhabiting per unit area 
   )
 ]
 
----
 
 = Module 2: Population Growth: Four Historic Epochs
 
@@ -88,7 +93,6 @@ Demographers divide the modern trajectory of India's population growth over the 
 - *Fertility Deceleration:* The crude birth rate dropped from 37.2 in 1971–81 to 21.8 per 1,000 by 2011. This was catalyzed by rising female literacy, urbanization, postponement of marriage age, and widespread adoption of family welfare techniques.
 - *Decadal Slowdown:* Growth slipped from 23.87% (1981–91) to 21.54% (1991–2001), and down to *17.64%* during *2001–2011*.
 
----
 
 = Module 3: Regional Disparities & National Population Policies
 
@@ -116,7 +120,6 @@ To address demographic imperatives, the Government of India promulgated comprehe
   )
 ]
 
----
 
 = Module 4: Population Composition: Linguistic, Religious & Ethnic
 
@@ -124,8 +127,14 @@ To address demographic imperatives, the Government of India promulgated comprehe
 India is a veritable linguistic mosaic. Sir George Grierson's historic *Linguistic Survey of India (1903–1928)* identified 179 distinct languages and 544 regional dialects. In modern India, the Constitution recognizes *22 Scheduled Languages* under the Eighth Schedule.
 
 #figure(
-  image("assets/geog_ind_pop_composition_taxonomy.png", width: 75%),
+  placement: auto,
+  image("assets/geog_ind_pop_composition_taxonomy.pdf", width: 100%),
   caption: [Comprehensive Population Composition Framework: Linguistic, Religious, Rural-Urban, and Occupational Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_ind_pop_composition_taxonomy_2.pdf", width: 100%),
+  caption: [Comprehensive Population Composition Framework: Linguistic, Religious, Rural-Urban, and Occupational Matrix (continued).],
 )
 
 #table-box(title: "Classification of Language Families in India (Grierson Classification)")[
@@ -157,7 +166,6 @@ Religion exerts a decisive influence on the cultural, social, and political geog
   )
 ]
 
----
 
 = Module 5: Rural-Urban Dynamics & Migration Patterns
 
@@ -205,7 +213,6 @@ Internal migration generates profound spatial, demographic, and economic ramific
 - *Environmental Consequences:*
   - Colossal rural-to-urban influx overburdens existing urban physical infrastructure, leading to the proliferation of squatter settlements and unplanned slums (e.g., *Dharavi* in Mumbai), acute drinking water deficits, traffic congestion, and solid waste crises.
 
----
 
 = Module 6: Occupational Structure & High-Yield Synthesis Mindmap
 
@@ -238,7 +245,8 @@ The occupational structure of a nation reflects the proportion of its working po
 - *Gender Disparity:* Male work participation stands at *53.3%*, whereas female work participation is restricted to *25.5%*. A vast proportion of female labor in household chores, cooking, and unpaid family farm assistance remains unrecorded in formal census accounting.
 
 #figure(
-  image("assets/geog_ind_people_summary_mindmap.png", width: 70%),
+  placement: auto,
+  image("assets/geog_ind_people_summary_mindmap.pdf", width: 100%),
   caption: [Complete Architectural Framework: People — India: People and Economy],
 )
 
@@ -257,7 +265,6 @@ The occupational structure of a nation reflects the proportion of its working po
   )
 ]
 
-#pagebreak()
 
 = Module 7: CUET High-Yield Practice Questions
 
@@ -346,7 +353,6 @@ The occupational structure of a nation reflects the proportion of its working po
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -433,7 +439,6 @@ The occupational structure of a nation reflects the proportion of its working po
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   11,

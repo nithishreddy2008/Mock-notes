@@ -71,7 +71,6 @@ In contrast to nomadic herding, commercial livestock rearing is organized on sci
 - *Scientific Management:* Rearing practices emphasize selective breeding, genetic improvement, disease control, veterinary care, and mechanized shearing/slaughtering.
 - *Major World Regions:* The temperate grasslands of the *United States*, *Argentina*, *Uruguay*, *Australia*, and *New Zealand*.
 
----
 
 = Module 2: Global Agricultural Systems & Mining
 
@@ -79,8 +78,14 @@ In contrast to nomadic herding, commercial livestock rearing is organized on sci
 Agriculture varies from primitive self-sufficiency farming to highly sophisticated industrial agribusinesses.
 
 #figure(
-  image("assets/geog_act_agriculture_typologies.png", width: 82%),
+  placement: auto,
+  image("assets/geog_act_agriculture_typologies.pdf", width: 100%),
   caption: [Comparative Framework of Global Agricultural Typologies and Farming Systems],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_act_agriculture_typologies_2.pdf", width: 100%),
+  caption: [Comparative Framework of Global Agricultural Typologies and Farming Systems (continued).],
 )
 
 === 1. Primitive Subsistence Agriculture (Shifting Cultivation)
@@ -165,7 +170,6 @@ Mining involves the extraction of valuable mineral deposits from the earth's lit
   )
 ]
 
----
 
 = Module 3: Secondary Activities: Manufacturing & Industrial Geography
 
@@ -184,7 +188,8 @@ Mining involves the extraction of valuable mineral deposits from the earth's lit
 5. *Uneven Geographical Distribution:* Manufacturing is concentrated in highly restricted clusters covering less than 10% of the world's land area.
 
 #figure(
-  image("assets/geog_act_economic_sectors_hierarchy.png", width: 82%),
+  placement: auto,
+  image("assets/geog_act_economic_sectors_hierarchy.pdf", width: 100%),
   caption: [Hierarchical Structure of Economic Sectors: From Primary Extraction to Quinary Governance],
 )
 
@@ -226,7 +231,6 @@ Industries are systematically classified across four distinct criteria:
   - *Workforce Structure:* High-tech enterprises employ predominantly *White-Collar* professional scientists and *Gold-Collar* research directors, while traditional blue-collar assembly workers form a tiny minority.
   - *Technopolises:* Spatially concentrated clusters of high-tech industries situated in planned suburban park-like landscapes with modern low-rise campuses. Prominent global examples include *Silicon Valley* near San Francisco, *Route 128* near Boston, and *Silicon Forest* in Oregon.
 
----
 
 = Module 4: Tertiary, Quaternary & Quinary Activities
 
@@ -257,7 +261,8 @@ Tourism is the world's single largest tertiary activity in terms of employment g
   - *Drivers:* Western patients seek treatments in Asian hospital hubs to circumvent long domestic waiting lists and exorbitant private healthcare costs, benefiting from world-class accredited hospitals at a fraction of Western prices.
 
 #figure(
-  image("assets/geog_act_summary_mindmap.png", width: 75%),
+  placement: auto,
+  image("assets/geog_act_summary_mindmap.pdf", width: 100%),
   caption: [Comprehensive Structural Mindmap of Human Activities: Primary, Secondary, Tertiary, Quaternary & Quinary Sectors],
 )
 
@@ -285,7 +290,6 @@ Tourism is the world's single largest tertiary activity in terms of employment g
   The *Digital Divide* denotes the profound disparity in access to modern Information and Communication Technologies (ICT) across geographical territories and socio-economic strata. While metropolitan populations in developed nations enjoy high-speed fiber-optic bandwidth, vast rural tracts across developing nations in Africa, South Asia, and Latin America remain technologically marooned, exacerbating regional economic inequality.
 ]
 
----
 
 = Module 5: High-Yield Comparative Synthesis & Spatial Matrix
 

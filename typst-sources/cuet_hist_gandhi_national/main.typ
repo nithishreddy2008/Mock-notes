@@ -88,8 +88,14 @@ Gandhi established his moral authority through three localized agrarian and labo
 The conclusion of World War I brought severe economic distress, inflation, and coercive wartime measures that set the stage for a nationwide confrontation:
 
 #figure(
-  image("assets/hist_gandhi_satyagraha_quadrant.png", width: 84%),
-  caption: [Figure 1 — The Strategic Quadrant of Gandhian Satyagraha: Harmonizing moral philosophy, non-violent mass defiance, constructive rural work, and institutional negotiation.],
+  placement: auto,
+  image("assets/hist_gandhi_satyagraha_quadrant.pdf", width: 100%),
+  caption: [The Strategic Quadrant of Gandhian Satyagraha: Harmonizing moral philosophy, non-violent mass defiance, constructive rural work, and institutional negotiation.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_gandhi_satyagraha_quadrant_2.pdf", width: 100%),
+  caption: [The Strategic Quadrant of Gandhian Satyagraha: Harmonizing moral philosophy, non-violent mass defiance, constructive rural work, and institutional negotiation (continued).],
 )
 
 == The Rowlatt Act and Nationwide Satyagraha (1919)
@@ -151,8 +157,14 @@ In December 1929, the historic annual session of the Congress convened on the ba
 - *First Independence Day (26 January 1930):* The Congress Working Committee decided that *26 January 1930* would be observed nationwide as *Independence Day*, with millions taking a solemn pledge affirming the inalienable right of the Indian people to overthrow an oppressive colonial regime that had ruined them economically, politically, culturally, and spiritually.
 
 #figure(
-  image("assets/hist_gandhi_movements_timeline.png", width: 84%),
-  caption: [Figure 2 — Chronological Trajectory of Indian National Movements: Sequence of campaigns, constitutional negotiations, mass arrests, and freedom milestones (1915–1948 CE).],
+  placement: auto,
+  image("assets/hist_gandhi_movements_timeline.pdf", width: 100%),
+  caption: [Chronological Trajectory of Indian National Movements: Sequence of campaigns, constitutional negotiations, mass arrests, and freedom milestones (1915–1948 CE).],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_gandhi_movements_timeline_2.pdf", width: 100%),
+  caption: [Chronological Trajectory of Indian National Movements: Sequence of campaigns, constitutional negotiations, mass arrests, and freedom milestones (1915–1948 CE) (continued).],
 )
 
 = 5. Civil Disobedience, The Salt March & Constitutional Pacts (1930–1934)
@@ -223,13 +235,13 @@ Returning to Delhi in late 1947, Gandhi fasted again to compel the Government of
 - *The Assassination:* On the evening of *30 January 1948*, as Gandhi walked to his daily prayer meeting at Birla House in New Delhi, a Hindu fanatic, *Nathuram Godse*, stepped forward, bowed, and shot him three times at point-blank range. As he fell, Gandhi uttered his final words: *"He Ram!"*
 - *Nehru's Broadcast:* That night, Prime Minister Jawaharlal Nehru addressed a grief-stricken nation on All India Radio: *"Friends and comrades, the light has gone out of our lives and there is darkness everywhere... Our beloved leader, Bapu as we called him, the father of the nation, is no more."*
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_gandhi_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Mahatma Gandhi and National Movements Summary Mindmap: Complete synthesis of the South African laboratory, Rowlatt crisis, Non-Cooperation, Dandi March, RTCs, Quit India, and Partition martyrdom.],
+  placement: auto,
+  image("assets/hist_gandhi_summary_mindmap.pdf", width: 100%),
+  caption: [Mahatma Gandhi and National Movements Summary Mindmap: Complete synthesis of the South African laboratory, Rowlatt crisis, Non-Cooperation, Dandi March, RTCs, Quit India, and Partition martyrdom.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -243,15 +255,14 @@ Returning to Delhi in late 1947, Gandhi fasted again to compel the Government of
   - *Quit India (8 Aug 1942):* Proclaimed at Gowalia Tank, Bombay; *"Do or Die"*; underground radio run by Usha Mehta; parallel governments in Ballia, Tamluk, and Satara.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — MAHATMA GANDHI & NATIONAL MOVEMENTS")[
-  ▸*South African Crucible:* Formulated Satyagraha; founded Phoenix Settlement (1904) inspired by Ruskin's *Unto This Last*; returned to India in Jan 1915 on advice of Gokhale.
-  ▸*Non-Cooperation Movement (1920–22):* United with Khilafat; program of title surrender, foreign cloth boycott, and charkha promotion; suspended post-Chauri Chaura (Feb 1922); Broomfield trial.
-  ▸*Lahore Congress (1929):* Declared Purna Swaraj; unfurled tricolor on Ravi river; celebrated First Independence Day on 26 January 1930.
-  ▸*Salt March (1930):* 240-mile march from Sabarmati to Dandi (12 March – 6 April 1930); violated salt monopoly; reported globally by Webb Miller and *Time* magazine; led to Gandhi-Irwin Pact (March 1931).
-  ▸*Poona Pact (1932):* Fast unto death against Ramsay MacDonald's Communal Award; Ambedkar agreed to reserved seats within joint electorates.
-  ▸*Quit India Movement (1942):* Launched post-Cripps failure; "Do or Die" slogan; massive spontaneous sabotage; *Prati Sarkar* at Satara; martyred on 30 Jan 1948 by Godse.
+  - *South African Crucible:* Formulated Satyagraha; founded Phoenix Settlement (1904) inspired by Ruskin's *Unto This Last*; returned to India in Jan 1915 on advice of Gokhale.
+  - *Non-Cooperation Movement (1920–22):* United with Khilafat; program of title surrender, foreign cloth boycott, and charkha promotion; suspended post-Chauri Chaura (Feb 1922); Broomfield trial.
+  - *Lahore Congress (1929):* Declared Purna Swaraj; unfurled tricolor on Ravi river; celebrated First Independence Day on 26 January 1930.
+  - *Salt March (1930):* 240-mile march from Sabarmati to Dandi (12 March – 6 April 1930); violated salt monopoly; reported globally by Webb Miller and *Time* magazine; led to Gandhi-Irwin Pact (March 1931).
+  - *Poona Pact (1932):* Fast unto death against Ramsay MacDonald's Communal Award; Ambedkar agreed to reserved seats within joint electorates.
+  - *Quit India Movement (1942):* Launched post-Cripps failure; "Do or Die" slogan; massive spontaneous sabotage; *Prati Sarkar* at Satara; martyred on 30 Jan 1948 by Godse.
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -264,9 +275,6 @@ Returning to Delhi in late 1947, Gandhi fasted again to compel the Government of
   7. *Trap 7 (Direct Action Day Catalyst):* Direct Action Day was called on *16 August 1946* by the Muslim League post-Cabinet Mission breakdown, NOT during the 1942 Quit India Movement!
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -328,7 +336,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - Gandhi immediately suspended the Non-Cooperation Movement on *12 February 1922* via the Bardoli Resolution.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Purna Swaraj, Salt March & The Poona Pact (Q6 to Q10)
 
@@ -385,7 +392,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - The *Poona Pact* (September 1932) abandoned separate electorates for the Depressed Classes in favor of *reserved seats* in joint electorates, increasing seats from 71 to 148.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Quit India, Decolonization & Martyrdom (Q11 to Q15)
 

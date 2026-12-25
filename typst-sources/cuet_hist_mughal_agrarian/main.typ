@@ -100,8 +100,14 @@ Seventeenth-century revenue records divide the peasantry into two distinct socio
 2. *Pahi-kasht:* Non-resident cultivators who farmed land in villages other than their own on contractual terms. Cultivators became *pahi-kasht* either voluntarily (attracted by lower tax rates on freshly cleared land) or out of distress (driven from ancestral lands by localized famines, droughts, or oppressive zamindars).
 
 #figure(
-  image("assets/hist_mughal_agrarian_hierarchy_pyramid.png", width: 84%),
-  caption: [Figure 1 — Agrarian Social Stratification in Mughal India: Structural pyramid illustrating the hierarchy from the Mughal Emperor down to landless rural laborers.],
+  placement: auto,
+  image("assets/hist_mughal_agrarian_hierarchy_pyramid.pdf", width: 100%),
+  caption: [Agrarian Social Stratification in Mughal India: Structural pyramid illustrating the hierarchy from the Mughal Emperor down to landless rural laborers.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_mughal_agrarian_hierarchy_pyramid_2.pdf", width: 100%),
+  caption: [Agrarian Social Stratification in Mughal India: Structural pyramid illustrating the hierarchy from the Mughal Emperor down to landless rural laborers (continued).],
 )
 
 == Agricultural Technology & Crop Abundance
@@ -156,8 +162,14 @@ The *zamindars* were hereditary landed elites who occupied an elevated socio-eco
 - *Commercialization of Zamindaris:* Zamindari rights were legally alienable, buyable, and sellable, enabling prosperous merchants and bankers to purchase rural landed rights during the 17th century.
 
 #figure(
-  image("assets/hist_mughal_revenue_flow.png", width: 84%),
-  caption: [Figure 2 — The Mughal Land Revenue Flow: Operational systems flow tracing assessment, soil classification, official collection roles, and remittance to the imperial treasury.],
+  placement: auto,
+  image("assets/hist_mughal_revenue_flow.pdf", width: 100%),
+  caption: [The Mughal Land Revenue Flow: Operational systems flow tracing assessment, soil classification, official collection roles, and remittance to the imperial treasury.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_mughal_revenue_flow_2.pdf", width: 100%),
+  caption: [The Mughal Land Revenue Flow: Operational systems flow tracing assessment, soil classification, official collection roles, and remittance to the imperial treasury (continued).],
 )
 
 = 6. The Land Revenue System: Zabti & Dahsala
@@ -245,13 +257,13 @@ Nineteenth-century colonial administrators (notably Charles Metcalfe) characteri
 - *Commercial Integration:* The Mughal village was profoundly integrated into regional and global trade networks through cash revenue payments, commercial crop production (*jins-i kamil*), and artisanal specialization.
 - *Internal Stratification:* Far from being egalitarian, village society was fractured by intense caste hierarchies, wealth disparities, and bonded labor (*halis* and *kamin*).
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_mughal_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — The Mughal Empire & Agrarian Society Summary Mindmap: Complete synthesis of Abu'l-Fazl's Ain-i Akbari, peasant tenures, village panchayats, zamindari power, the Zabti system, and silver monetization.],
+  placement: auto,
+  image("assets/hist_mughal_summary_mindmap.pdf", width: 100%),
+  caption: [The Mughal Empire & Agrarian Society Summary Mindmap: Complete synthesis of Abu'l-Fazl's Ain-i Akbari, peasant tenures, village panchayats, zamindari power, the Zabti system, and silver monetization.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -265,7 +277,6 @@ Nineteenth-century colonial administrators (notably Charles Metcalfe) characteri
   - *Monetary Influx:* High trade surplus brought American silver bullion -> minted into *rupiyas*, monetizing rural revenue.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — The Mughal Empire and Agrarian Society")[
   - *Dahsala Mechanics:* Based on 10-year rolling average of yields and prices (1570–1580); state share was fixed at $1/3$ of the average yield, converted into regional cash schedules (*dastur*).
@@ -284,11 +295,6 @@ Nineteenth-century colonial administrators (notably Charles Metcalfe) characteri
   6. *Trap 6 (Soil Class Fallow Periods):* *Parauti* is fallow for 1–2 years; *Chachar* is fallow for 3–4 years; *Banjar* is fallow for 5+ years.
   7. *Trap 7 (Zamindars as Government Servants):* Assuming zamindars were salaried bureaucrats. They were hereditary landed gentry with private armed retinues and *milkiyat* lands.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -348,7 +354,6 @@ Therefore, Option C is the correct answer.], answer: [C])
 - Tobacco, maize, red chillies, tomatoes, and potatoes were American imports introduced in the 16th–17th centuries.
 Therefore, Option D is the correct answer.], answer: [D])
 
-#pagebreak()
 
 == Part 2: Village Community, Gender & Zamindars (Q6 to Q10)
 
@@ -403,7 +408,6 @@ Therefore, Option A is the correct answer.], answer: [A])
 - Zamindars received a customary share of collected revenue or an allocation of tax-free land known as *nankar* ("bread-earning allowance") in return for collecting imperial taxes.
 Therefore, Option D is the correct answer.], answer: [D])
 
-#pagebreak()
 
 == Part 3: Land Revenue, Soil Types & Monetization (Q11 to Q15)
 

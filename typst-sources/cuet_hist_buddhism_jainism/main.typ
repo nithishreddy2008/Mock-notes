@@ -131,8 +131,14 @@ The Buddha organized his disciples into a democratic monastic community known as
 - *The Therigatha:* Included within the Khuddaka Nikaya of the Sutta Pitaka, the *Therigatha* ("Verses of Elder Nuns") is an extraordinary Pali anthology of poems composed by Buddhist nuns, expressing personal spiritual struggles, patriarchal oppression, and the ecstasy of liberation.
 
 #figure(
-  image("assets/hist_culture_stupa_architecture.png", width: 84%),
-  caption: [Figure 1 — Buddhist Stupa Architectural Anatomy: Structural diagram depicting the hemispherical Anda, square Harmika railing, central Yashti mast, crowning Chhatri, pradakshinapatha, and carved toranas.],
+  placement: auto,
+  image("assets/hist_culture_stupa_architecture.pdf", width: 100%),
+  caption: [Buddhist Stupa Architectural Anatomy: Structural diagram depicting the hemispherical Anda, square Harmika railing, central Yashti mast, crowning Chhatri, pradakshinapatha, and carved toranas.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_culture_stupa_architecture_2.pdf", width: 100%),
+  caption: [Buddhist Stupa Architectural Anatomy: Structural diagram depicting the hemispherical Anda, square Harmika railing, central Yashti mast, crowning Chhatri, pradakshinapatha, and carved toranas (continued).],
 )
 
 == Classification of the Pali Canon: The Tripitaka ("Three Baskets")
@@ -181,8 +187,14 @@ Over centuries, simple semi-circular mounds developed into elaborate stone compl
 - *Pradakshinapatha & Vedika:* The circular circumambulatory pathway enclosed by a massive stone railing (*vedika*), entered through four ornamental gateways (*toranas*) aligned with the cardinal directions.
 
 #figure(
-  image("assets/hist_culture_religious_quadrant.png", width: 84%),
-  caption: [Figure 2 — Cultural & Philosophical Evolution: Comparative quadrant matrix contrasting early Theravada aniconism against Mahayana anthropomorphic sculpture, Jain asceticism, and Puranic temple architecture.],
+  placement: auto,
+  image("assets/hist_culture_religious_quadrant.pdf", width: 100%),
+  caption: [Cultural & Philosophical Evolution: Comparative quadrant matrix contrasting early Theravada aniconism against Mahayana anthropomorphic sculpture, Jain asceticism, and Puranic temple architecture.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_culture_religious_quadrant_2.pdf", width: 100%),
+  caption: [Cultural & Philosophical Evolution: Comparative quadrant matrix contrasting early Theravada aniconism against Mahayana anthropomorphic sculpture, Jain asceticism, and Puranic temple architecture (continued).],
 )
 
 == The Tale of Two Stupas: Why Sanchi Survived and Amaravati Fell
@@ -279,13 +291,13 @@ In the *Mahasudassana Sutta* of the Digha Nikaya, the Buddha describes the ideal
 - *Sovereignty of Dhamma:* Unlike imperial despots who conquered through bloodshed, the Chakkavatti conquers solely through moral righteousness, justice, and compassion.
 - *The Seven Treasures:* The sovereign rules with the aid of the Seven Treasures—including the Wheel Treasure, Elephant, Horse, Gem, Queen, Treasurer, and Minister—demonstrating that Buddhism envisioned an enlightened political order aligned with non-violence and social benevolence.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_culture_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — History of Buddhism & Jainism Summary Mindmap: Complete synthesis of mid-first millennium intellectual ferment, Jain Tirthankara doctrines, Buddhist Sangha governance, stupa preservation, and Puranic temple architecture.],
+  placement: auto,
+  { image("assets/hist_culture_summary_mindmap.pdf", width: 100%); v(18pt) },
+  caption: [History of Buddhism & Jainism Summary Mindmap: Complete synthesis of mid-first millennium intellectual ferment, Jain Tirthankara doctrines, Buddhist Sangha governance, stupa preservation, and Puranic temple architecture.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -299,7 +311,6 @@ In the *Mahasudassana Sutta* of the Digha Nikaya, the Buddha describes the ideal
   - *Temple Components:* *Garbhagriha* (inner sanctum), *Shikhara* (spire/tower), *Mandapa* (pillared hall). Monolithic rock-cut = *Ellora Kailashnatha* (Rashtrakuta Krishna I).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Buddhism, Jainism & Cultural Developments")[
   - *Aniconism vs Anthropomorphism:* Early Theravada depicted Buddha through symbols (*footprints, wheel, stupa, pipal tree*). Mahayana sculpted human statues under *Gandhara* (Greco-Roman style) and *Mathura* (indigenous red sandstone) schools.
@@ -318,11 +329,6 @@ In the *Mahasudassana Sutta* of the Digha Nikaya, the Buddha describes the ideal
   6. *Trap 6 (Sanchi Stone Material):* Confusing Sanchi with marble. Sanchi is made of local *sandstone*; Amaravati was famous for *limestone* carvings.
   7. *Trap 7 (Kailashnatha Construction):* Believing Kailashnatha temple was built with assembled stone blocks. It was carved *from the top down* out of a single living basalt rock cliff.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -383,7 +389,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - This event is celebrated as the *Dhammachakkappavattana* ("Turning of the Wheel of the Law").
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Buddhist Sangha, Stupa Architecture & Sculptural Motifs (Q6 to Q10)
 
@@ -441,7 +446,6 @@ Therefore, Option B is the correct answer.], answer: [B])
 - Buddhist sculptors adopted this popular auspicious fertility symbol to embellish gateway brackets.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 3: Mahayana, Puranic Temples & Archaeological Historiography (Q11 to Q15)
 

@@ -109,8 +109,9 @@ For over a century, historians accepted the *Fifth Report* at face value as conc
 To grasp how colonial land settlements transformed different regions of India, the comparative architecture below juxtaposes Bengal's Permanent Settlement with the Bombay Deccan's Ryotwari system:
 
 #figure(
-  image("assets/hist_colonial_settlement_process.png", width: 84%),
-  caption: [Figure 1 — Comparative Framework of Colonial Land Revenue Systems: Structural contrast between Bengal's Permanent Settlement and the Bombay Deccan's Ryotwari System.],
+  placement: auto,
+  image("assets/hist_colonial_settlement_process.pdf", width: 100%),
+  caption: [Comparative Framework of Colonial Land Revenue Systems: Structural contrast between Bengal's Permanent Settlement and the Bombay Deccan's Ryotwari System.],
 )
 
 == Structural Contrast
@@ -180,8 +181,14 @@ In the Bombay Deccan, conquered from the Peshwas in 1818, the British implemente
   - Sahukars refused to issue receipts for grain payments, entered fictitious loan sums, and forced ryots to sign blank papers (*kora kaghaz*).
 
 #figure(
-  image("assets/hist_colonial_rebellion_timeline.png", width: 84%),
-  caption: [Figure 2 — Chronological Trajectory of Rural Resistance & Agrarian Crisis: Sequence of rural uprisings, legislative enactments, and colonial official interventions (1780–1879 CE).],
+  placement: auto,
+  image("assets/hist_colonial_rebellion_timeline.pdf", width: 100%),
+  caption: [Chronological Trajectory of Rural Resistance & Agrarian Crisis: Sequence of rural uprisings, legislative enactments, and colonial official interventions (1780–1879 CE).],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_colonial_rebellion_timeline_2.pdf", width: 100%),
+  caption: [Chronological Trajectory of Rural Resistance & Agrarian Crisis: Sequence of rural uprisings, legislative enactments, and colonial official interventions (1780–1879 CE) (continued).],
 )
 
 == The Deccan Riots of May 1875
@@ -226,13 +233,13 @@ Every official document—from Buchanan's surveys and the Fifth Report to the De
 - *Instrumental Vision:* Land was recorded in terms of revenue potential, forests as merchantable timber or obstacles to cultivation, and peasants as taxable subjects.
 - *Historiographical Pitfalls:* Accepting official reports uncritically leads to adopting the colonizer's worldview. Historians must read "against the grain," comparing official dispatches with vernacular petitions, oral memories, folk ballads, and judicial records to reconstruct the authentic experiences, agency, and worldview of subaltern rural communities.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_colonial_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Colonialism and Rural Society Summary Mindmap: Complete synthesis of the Permanent Settlement, Jotedar dynamics, Fifth Report archives, the hoe vs plough, the Santhal Hul, and the Deccan peasant uprising.],
+  placement: auto,
+  { image("assets/hist_colonial_summary_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Colonialism and Rural Society Summary Mindmap: Complete synthesis of the Permanent Settlement, Jotedar dynamics, Fifth Report archives, the hoe vs plough, the Santhal Hul, and the Deccan peasant uprising.],
 )
 
 #exam-pointer(title: "HIGH-YIELD MEMORY HOOKS & HISTORIOGRAPHICAL POINTERS")[
@@ -245,15 +252,14 @@ Every official document—from Buchanan's surveys and the Fifth Report to the De
   - *Supa Village (Poona):* The historic spark of the May 1875 Deccan Riots, where account books (*bahikhatas*) and debt bonds were publicly burned.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "MASTER STRATEGY CHEATSHEET — COLONIALISM AND RURAL SOCIETY")[
-  ▸*Permanent Settlement (1793):* Enacted by Lord Cornwallis in Bengal, Bihar, and Orissa; fixed state revenue demand in perpetuity; converted rajas/taluqdars into legal landlords; strictly enforced via the Sunset Law.
-  ▸*Jotedar Dominance:* Rich resident peasants who owned thousands of acres, controlled rural moneylending, rented land to sharecroppers (*adhiyars* / *bargadars*), and actively resisted absentee zamindars.
-  ▸*The Fifth Report (1813):* 1,002-page British Parliamentary Select Committee report on Company misrule; exaggerated zamindari ruin to justify revoking the East India Company's trade monopoly.
-  ▸*Damin-i-Koh (1832):* Forested foothill territory demarcated for Santhals to practice sedentary plough agriculture; sparked the Santhal Hul (1855–56) led by Sidhu and Kanhu against usurious *dikus*.
-  ▸*Ryotwari System:* Operational in Bombay and Madras; inspired by David Ricardo's rent theory; eliminated intermediaries to assess revenue directly on individual peasants; revised every 30 years.
-  ▸*Deccan Cotton Boom & Slump:* Triggered by the American Civil War (1861–65); collapsed in 1865, resulting in credit freeze, peasant bankruptcy, and the May 1875 riots at Supa (burning of *bahikhatas*).
+  - *Permanent Settlement (1793):* Enacted by Lord Cornwallis in Bengal, Bihar, and Orissa; fixed state revenue demand in perpetuity; converted rajas/taluqdars into legal landlords; strictly enforced via the Sunset Law.
+  - *Jotedar Dominance:* Rich resident peasants who owned thousands of acres, controlled rural moneylending, rented land to sharecroppers (*adhiyars* / *bargadars*), and actively resisted absentee zamindars.
+  - *The Fifth Report (1813):* 1,002-page British Parliamentary Select Committee report on Company misrule; exaggerated zamindari ruin to justify revoking the East India Company's trade monopoly.
+  - *Damin-i-Koh (1832):* Forested foothill territory demarcated for Santhals to practice sedentary plough agriculture; sparked the Santhal Hul (1855–56) led by Sidhu and Kanhu against usurious *dikus*.
+  - *Ryotwari System:* Operational in Bombay and Madras; inspired by David Ricardo's rent theory; eliminated intermediaries to assess revenue directly on individual peasants; revised every 30 years.
+  - *Deccan Cotton Boom & Slump:* Triggered by the American Civil War (1861–65); collapsed in 1865, resulting in credit freeze, peasant bankruptcy, and the May 1875 riots at Supa (burning of *bahikhatas*).
 ]
 
 #exception-box(title: "THE SEVEN FATAL CUET TRAPS")[
@@ -266,9 +272,6 @@ Every official document—from Buchanan's surveys and the Fifth Report to the De
   7. *Trap 7 (Damin-i-Koh vs Santhal Pargana):* Damin-i-Koh was established in *1832* for settlement; Santhal Pargana was carved out in *1855* as a district following the suppression of the Santhal Hul.
 ]
 
-#pagebreak()
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -329,7 +332,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - *The Hoe* (*kural*) symbolized the shifting subsistence cultivation of the Paharias who resisted colonial sedentary control.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Rajmahal Hills, Santhal Hul & Ryotwari Settlement (Q6 to Q10)
 
@@ -388,7 +390,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - British merchants rushed advances into the Bombay Deccan, triggering an explosive expansion of cotton cultivation and credit from 1861 to 1865.
 Therefore, Option B is the correct answer.], answer: [B])
 
-#pagebreak()
 
 == Part 3: Deccan Riots, Official Commissions & Historiography (Q11 to Q15)
 

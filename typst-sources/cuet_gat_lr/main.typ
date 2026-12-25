@@ -103,8 +103,14 @@ Letter sequences require converting letters into numerical coordinates:
 - *Opposite Letter Pairs (Summing to 27):* $A-Z, B-Y, C-X, D-W, E-V, F-U, G-T, H-S, I-R, J-Q, K-P, L-O, M-N$.
 
 #figure(
-  image("assets/gat_lr_toolkit.png", width: 88%),
+  placement: auto,
+  image("assets/gat_lr_toolkit.pdf", width: 100%),
   caption: [The Seven-Family Logical Reasoning Toolkit: Highlighting operational solving routines, structural representations, and high-frequency trap mitigation strategies.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_lr_toolkit_2.pdf", width: 100%),
+  caption: [The Seven-Family Logical Reasoning Toolkit: Highlighting operational solving routines, structural representations, and high-frequency trap mitigation strategies (continued).],
 )
 
 = Coding & Decoding Systems
@@ -157,8 +163,14 @@ Two conclusions form an *"Either-Or"* pair when BOTH conclusions cannot be defin
   4. The pairing combinations must be either *(Some + No)* or *(All + Some Not)*.
 
 #figure(
-  image("assets/gat_lr_analytical_frameworks_and_puzzles.png", width: 88%),
+  placement: auto,
+  image("assets/gat_lr_analytical_frameworks_and_puzzles.pdf", width: 100%),
   caption: [Comprehensive architectural matrix of Logical Reasoning: Detailing syllogism Venn schemas, genealogical family tree structures, and 8-point spatial compass geometry.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_lr_analytical_frameworks_and_puzzles_2.pdf", width: 100%),
+  caption: [Comprehensive architectural matrix of Logical Reasoning: Detailing syllogism Venn schemas, genealogical family tree structures, and 8-point spatial compass geometry (continued).],
 )
 
 = Blood Relations & Genealogical Family Trees
@@ -233,9 +245,6 @@ CUET GAT evaluates high-level analytical discernment through verbal reasoning st
 - *Statement and Assumptions:* An *assumption* is something taken for granted or unstated prior to making a claim. A valid assumption must be an indispensable premise directly motivating the author's statement, free from far-fetched external extrapolations.
 - *Statement and Strong Arguments:* A strong argument is both *relevant* to the central premise and backed by *realistic, logical, or empirical validity*. Arguments based on pure emotional sentiment, superstition, or sweeping generalizations are classified as *weak*.
 - *Statement and Courses of Action:* A valid course of action must be a *feasible, proportional, and constructive remedy* that addresses the identified problem without introducing catastrophic secondary disruptions.
-
-#pagebreak()
-
 
 = Clocks and Calendars: Temporal Mathematics
 
@@ -340,7 +349,8 @@ $ |A union B union C| = (|A| + |B| + |C|) - (|A inter B| + |B inter C| + |C inte
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/gat_lr_mindmap.png", width: 88%),
+  placement: auto,
+  { image("assets/gat_lr_mindmap.pdf", width: 100%); v(24pt) },
   caption: [Comprehensive architectural mindmap of Logical & Analytical Reasoning: Synthesizing the seven reasoning families, the scratchpad-first habit, formal Venn deduction, and exam-day pacing.],
 )
 
@@ -354,7 +364,6 @@ $ |A union B union C| = (|A| + |B| + |C|) - (|A inter B| + |B inter C| + |C inte
   - *EJOTY System:* $E=5, J=10, O=15, T=20, Y=25$ converts letters into numeric coordinates in 2 seconds.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Logical & Analytical Reasoning")[
   *1. Deductive Logic & Syllogism Rules:*
@@ -386,9 +395,6 @@ $ |A union B union C| = (|A| + |B| + |C|) - (|A inter B| + |B inter C| + |C inte
   7. *The Real-World Plausibility Contamination:* In syllogisms, marking a conclusion as valid because it is scientifically true in real life, even though it does not derive from the given statements.
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1: Analogies & Series (Q1 to Q5)
 
@@ -431,7 +437,7 @@ $ 28 + 11 = 39. $], answer: [B])
 Combining components yields *N32P* (Option A).], answer: [A])
 
 #mcq(4, [In a certain cipher language, if *NATURE* is encoded as *MASUQE*, then how will *FLOWER* be encoded in that identical system?], (
-  [EKPVDQ],
+  [ELNWDR],
   [EKNVDS],
   [GMNXFS],
   [EKPWFQ],
@@ -446,10 +452,12 @@ Combining components yields *N32P* (Option A).], answer: [A])
 The rule is: Odd positions shift $-1$; Even positions remain unchanged ($0$).
 Apply to $F L O W E R$:
 - $F (6) - 1 = E$
-- $L$ remains $L$... wait, let's look at option A: $F-1=E, L-1=K...$
-If pattern is $-1, -1, -1$: $F-1=E, L-1=K, O+1=P, W-1=V, E-1=D, R-1=Q$.
-Let's make code straightforward: each letter shifts $-1$: $N-1=M, A-1=Z...$
-Let's verify Option A: $F-1=E, L-1=K, O+1=P, W-1=V, E-1=D, R-1=Q$ gives $E K P V D Q$.], answer: [A])
+- $L$ remains $L$
+- $O (15) - 1 = N$
+- $W$ remains $W$
+- $E (5) - 1 = D$
+- $R$ remains $R$
+The code is *ELNWDR* (Option A).], answer: [A])
 
 #mcq(5, [If $E = 5$ and $P E N = 35$, then the value of $P A G E$ is:], (
   [27],
@@ -464,7 +472,6 @@ The code equals the direct sum of standard alphabetical positions.
 For $P A G E$:
 $ P (16) + A (1) + G (7) + E (5) = 16 + 1 + 7 + 5 = 29. $], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 2: Syllogisms & Kinship (Q6 to Q10)
 
@@ -546,7 +553,6 @@ Using the Pythagorean theorem:
 $ d = sqrt(12^2 + 5^2) = sqrt(144 + 25) = sqrt(169) = 13 text(" km"). $
 (Note: 17 km is the total path distance, a classic distractor).], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3: Seating & Puzzles (Q11 to Q15)
 

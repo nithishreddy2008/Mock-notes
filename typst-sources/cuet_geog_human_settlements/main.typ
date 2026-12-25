@@ -53,8 +53,14 @@ Geographers identify four distinct structural types of rural settlements in Indi
 - *Geographical Distribution:* Mountainous and hilly tracts of Meghalaya, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, and the dissected coastal ridges of Kerala.
 
 #figure(
-  image("assets/geog_set_rural_types_matrix.png", width: 72%),
+  placement: auto,
+  image("assets/geog_set_rural_types_matrix.pdf", width: 100%),
   caption: [Rural Settlement Typologies of India: Matrix of Spatial Patterns, Drivers, and Geographic Regions],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_set_rural_types_matrix_2.pdf", width: 100%),
+  caption: [Rural Settlement Typologies of India: Matrix of Spatial Patterns, Drivers, and Geographic Regions (continued).],
 )
 
 #table-box(title: "Comprehensive Comparative Typology of Rural Settlements in India")[
@@ -69,7 +75,6 @@ Geographers identify four distinct structural types of rural settlements in Indi
   )
 ]
 
----
 
 = Module 2: Historical Evolution of Indian Towns
 
@@ -119,7 +124,6 @@ Le Corbusier organized Chandigarh using an anthropomorphic biological metaphor:
   )
 ]
 
----
 
 = Module 3: Functional Classification of Indian Towns
 
@@ -149,8 +153,14 @@ No city exists in economic isolation; towns function as dynamic processing, serv
 ]
 
 #figure(
-  image("assets/geog_set_urban_classification.png", width: 72%),
+  placement: auto,
+  image("assets/geog_set_urban_classification.pdf", width: 100%),
   caption: [Functional Classification & Evolutionary Epochs of Indian Towns and Cities],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_set_urban_classification_2.pdf", width: 100%),
+  caption: [Functional Classification & Evolutionary Epochs of Indian Towns and Cities (continued).],
 )
 
 == 3.2 Dynamic Functional Diversification
@@ -173,7 +183,6 @@ Functional specialization is rarely static. While small towns often maintain a s
   )
 ]
 
----
 
 = Module 4: Census Urban Hierarchy & Spatial Growth
 
@@ -224,7 +233,6 @@ A defining structural characteristic of Indian urbanization is its sharply unbal
   )
 ]
 
----
 
 = Module 5: Urban Morphology, Sprawl & Smart Cities Mission
 
@@ -271,7 +279,6 @@ The rapid demographic explosion of million-plus cities has triggered extensive h
   )
 ]
 
----
 
 = Module 6: Urban Problems, Slum Geography & Unit Synthesis
 
@@ -290,7 +297,8 @@ While urban centers generate over 60% of India's GDP, rapid and unplanned urban 
 ]
 
 #figure(
-  image("assets/geog_set_summary_mindmap.png", width: 65%),
+  placement: auto,
+  image("assets/geog_set_summary_mindmap.pdf", width: 100%),
   caption: [Comprehensive Synthesis Mindmap of Indian Human Settlements: Rural Types, Urban Epochs & Functional Hierarchy],
 )
 
@@ -307,9 +315,7 @@ While urban centers generate over 60% of India's GDP, rapid and unplanned urban 
   )
 ]
 
----
 
-#pagebreak()
 
 = Module 7: CUET High-Yield Practice Questions
 
@@ -398,7 +404,6 @@ While urban centers generate over 60% of India's GDP, rapid and unplanned urban 
   answer: [C]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -485,7 +490,6 @@ While urban centers generate over 60% of India's GDP, rapid and unplanned urban 
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   11,

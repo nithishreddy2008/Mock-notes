@@ -7,8 +7,6 @@
   subtitle: "Arterial Road Corridors, Railway Modernization, Inland Navigation, Coastal Gateways, Telecom Networks & Global Trade Dynamics",
 )
 
-#set text(size: 10.85pt)
-#set par(leading: 0.68em, spacing: 0.94em)
 
 = Module 1: Surface Transport — Road Networks & Strategic Corridors
 
@@ -54,8 +52,14 @@ The BRO undertakes engineering works in the world's most inhospitable terrains, 
 ]
 
 #figure(
-  image("assets/geog_ind_trans_infrastructure_matrix.png", width: 60%),
+  placement: auto,
+  image("assets/geog_ind_trans_infrastructure_matrix.pdf", width: 100%),
   caption: [India: Multimodal Transport Infrastructure — Arterial Networks, Rail Spine, Waterways & Aviation],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_ind_trans_infrastructure_matrix_2.pdf", width: 100%),
+  caption: [India: Multimodal Transport Infrastructure — Arterial Networks, Rail Spine, Waterways & Aviation (continued).],
 )
 
 == 1.4 Spatial Distribution of Road Density in India
@@ -166,8 +170,19 @@ India boasts a peninsular coastline spanning *7,516.6 kilometres* (inclusive of 
 India's maritime logistics infrastructure comprises *12 Major Ports* (governed under statutory central legislation by the Major Port Authorities Act, 2021) and over 200 notified Non-Major (minor and intermediate) ports administered by maritime state maritime boards (e.g., Gujarat Maritime Board, Maharashtra Maritime Board).
 
 #figure(
-  image("assets/geog_ind_ports_trade_taxonomy.png", width: 60%),
+  placement: auto,
+  image("assets/geog_ind_ports_trade_taxonomy.pdf", width: 100%),
   caption: [India: Major Seaports & International Trade Architecture — Gateways, Cargo & Trade Direction],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_ind_ports_trade_taxonomy_2.pdf", width: 100%),
+  caption: [India: Major Seaports & International Trade Architecture — Gateways, Cargo & Trade Direction (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_ind_ports_trade_taxonomy_3.pdf", width: 100%),
+  caption: [India: Major Seaports & International Trade Architecture — Gateways, Cargo & Trade Direction (continued).],
 )
 
 == 4.2 Major Seaports Along the Western Coast (Arabian Sea)
@@ -258,7 +273,8 @@ India's indigenous space capabilities, orchestrated by the *Indian Space Researc
 ]
 
 #figure(
-  image("assets/geog_ind_trans_summary_mindmap.png", width: 55%),
+  placement: auto,
+  image("assets/geog_ind_trans_summary_mindmap.pdf", width: 100%),
   caption: [India: Transport, Communication & International Trade — Master Unit Synthesis Mindmap],
 )
 
@@ -267,7 +283,6 @@ The advent of digital telecommunications and internet technologies has revolutio
 
 The *BharatNet Project* (originally launched as the National Optical Fibre Network - NOFN in October 2011) seeks to establish a high-speed broadband network backbone connecting over 250,000 Gram Panchayats across the nation. This fiber-optic infrastructure delivers digital delivery of governance (e-panchayat), telemedicine, online education, and direct benefit transfer (DBT) payments to rural citizens.
 
-#pagebreak()
 
 = Module 7: High-Yield Practice Questions (CUET UG Pattern)
 
@@ -356,7 +371,6 @@ The *BharatNet Project* (originally launched as the National Optical Fibre Netwo
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -443,7 +457,6 @@ The *BharatNet Project* (originally launched as the National Optical Fibre Netwo
   answer: [C]
 )
 
-#pagebreak()
 
 #mcq(
   11,

@@ -86,8 +86,14 @@ Between the sixth and fourth centuries BCE, Magadha (in modern Bihar) emerged as
 )
 
 #figure(
-  image("assets/hist_early_states_admin_tree.png", width: 84%),
+  placement: auto,
+  image("assets/hist_early_states_admin_tree.pdf", width: 100%),
   caption: [Mauryan Imperial Administrative Architecture, Provincial Capitals, and Military Hierarchy],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_early_states_admin_tree_2.pdf", width: 100%),
+  caption: [Mauryan Imperial Administrative Architecture, Provincial Capitals, and Military Hierarchy (continued).],
 )
 
 = The Mauryan Empire: Centralized Imperial Administration
@@ -127,8 +133,14 @@ Megasthenes explicitly documented that the imperial Mauryan military apparatus w
 6. *Sixth Sub-Committee:* Coordinated the *War Elephants*.
 
 #figure(
-  image("assets/hist_early_states_epigraphy_process.png", width: 84%),
+  placement: auto,
+  image("assets/hist_early_states_epigraphy_process.pdf", width: 100%),
   caption: [Decipherment of Early Scripts, Inscriptional Epigraphy, and Historiographical Methodology],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_early_states_epigraphy_process_2.pdf", width: 100%),
+  caption: [Decipherment of Early Scripts, Inscriptional Epigraphy, and Historiographical Methodology (continued).],
 )
 
 = New Notions of Kingship: Divine Monarchs and Prashastis
@@ -303,12 +315,12 @@ In the Deccan, the Satavahana dynasty (c. 1st c. BCE to 2nd c. CE) left rich ins
 - *The Metronymic Practice:* Satavahana kings derived names from their mothers—e.g., *Gautamiputra Satakarni* (son of Gautami) and *Vashishtiputra Pulumayi* (son of Vashishti).
 - *Patrilineal Dynastic Reality:* While royal titles reflected reverence for maternal lineages, political succession to the royal throne was strictly *patrilineal* (from father to son).
 - *Immunity in Land Grants:* Satavahana copperplate charters granted tax exemptions (*pariharas*) and forbade royal soldiers and revenue inspectors from entering gifted monastic villages, establishing the institutional foundation of early medieval agrarian feudalism.
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_early_states_summary_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/hist_early_states_summary_mindmap.pdf", width: 100%),
   caption: [Hierarchical Knowledge Architecture: Early States, Mauryan Administration, Agrarian Society, and Epigraphy],
 )
 
@@ -324,7 +336,6 @@ In the Deccan, the Satavahana dynasty (c. 1st c. BCE to 2nd c. CE) left rich ins
   - *Prabhavati Gupta:* Daughter of Chandragupta II, Vakataka queen; granted village Danguna; exception to Dharmashastric property bans on women.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Early States & Economies")[
   *1. Mahajanapadas & Magadha:*
@@ -357,11 +368,6 @@ In the Deccan, the Satavahana dynasty (c. 1st c. BCE to 2nd c. CE) left rich ins
   - *Trap 6: Prabhavati Gupta's Dynasty:* She was born a *Gupta* princess and married into the *Vakataka* dynasty of the Deccan.
   - *Trap 7: Mandasor Inscription Guild:* The guild was composed of *Silk Weavers* who migrated from Lata (Gujarat) to Dashapura (MP).
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -421,7 +427,6 @@ Therefore, Option B accurately describes the structure.], answer: [B])
 - (Banabhatta was Harsha's poet; Ravikirti composed the Aihole inscription of Pulakeshin II).
 Therefore, the poet was *Harishena* (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 2: Applied Agrarian Systems & Regional Polities (Q6 to Q10)
 
@@ -492,7 +497,6 @@ Therefore, the correct matching code is A-2, B-1, C-4, D-3 (Option C).], answer:
 - It was used to designate the heads of the three celebrated ruling dynasties of Tamilakam: the *Cholas*, the *Cheras*, and the *Pandyas*.
 Therefore, Option A is the correct answer.], answer: [A])
 
-#pagebreak()
 
 == Part 3: Advanced Evaluative & Epigraphic Scenarios (Q11 to Q15)
 

@@ -80,7 +80,8 @@ Regarded as the "Magna Carta of India," Fundamental Rights are legally enforceab
   5. *Quo Warranto:* "By what authority" — challenges an individual's legal claim to hold a public office.
 
 #figure(
-  image("assets/gat_gk_zones.png", width: 88%),
+  placement: auto,
+  image("assets/gat_gk_zones.pdf", width: 100%),
   caption: [The Three Zones of General Knowledge: Differentiating Static Bedrock, Dynamic Current Affairs, and Everyday Knowledge, bound by the 5-Field Event Deconstruction Framework.],
 )
 
@@ -121,8 +122,14 @@ CUET questions rigorously evaluate candidate mastery over international institut
 )
 
 #figure(
-  image("assets/gat_gk_constitutional_and_institutional_matrix.png", width: 88%),
+  placement: auto,
+  image("assets/gat_gk_constitutional_and_institutional_matrix.pdf", width: 100%),
   caption: [Comprehensive architectural matrix of General Knowledge: Synthesizing constitutional pillars, international institutions, cultural heritage anchors, and the 4-step GK answering protocol.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_gk_constitutional_and_institutional_matrix_2.pdf", width: 100%),
+  caption: [Comprehensive architectural matrix of General Knowledge: Synthesizing constitutional pillars, international institutions, cultural heritage anchors, and the 4-step GK answering protocol (continued).],
 )
 
 = Indian Physical Geography and Cultural Heritage
@@ -186,9 +193,6 @@ Developed largely under the Integrated Guided Missile Development Programme (IGM
   - *Wartime Gallantry:* *Param Vir Chakra (PVC)* (Highest military decoration; first recipient Major Somnath Sharma) $arrow$ Maha Vir Chakra $arrow$ Vir Chakra.
   - *Peacetime Gallantry:* *Ashok Chakra* (Highest peacetime bravery award) $arrow$ Kirti Chakra $arrow$ Shaurya Chakra.
 
-#pagebreak()
-
-
 = Chronology of the Indian Freedom Movement
 
 CUET GAT questions frequently target pivotal chronological milestones and leadership anchors of modern Indian history:
@@ -246,7 +250,8 @@ India has contributed seminal discoveries across physics, chemistry, medicine, a
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/gat_gk_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/gat_gk_mindmap.pdf", width: 100%),
   caption: [Comprehensive architectural mindmap of General Knowledge & Current Affairs: Synthesizing constitutional pillars, international bodies, cultural heritage, scientific milestones, and the 5-field event protocol.],
 )
 
@@ -261,7 +266,6 @@ India has contributed seminal discoveries across physics, chemistry, medicine, a
   - *National Space Day:* *August 23*, commemorating Chandrayaan-3's lunar south pole soft landing.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — General Knowledge & Current Affairs")[
   *1. Constitutional Quick Index:*
@@ -292,9 +296,6 @@ India has contributed seminal discoveries across physics, chemistry, medicine, a
   7. *The Blind Guessing Negative Penalty:* Wildly guessing on obscure factual questions. If you cannot eliminate at least two options, leave the question unattempted to shield your score against the $-1$ deduction.
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1: Polity & Constitution (Q1 to Q5)
 
@@ -338,7 +339,6 @@ India has contributed seminal discoveries across physics, chemistry, medicine, a
 ))
 #solution(5, [The Swaran Singh Committee was appointed by the Union Government in 1976 to assess constitutional amendments, and its recommendations directly resulted in the insertion of Fundamental Duties (Article 51A) via the 42nd Amendment Act. Sarkaria examined Center-State relations; Kothari addressed education reform.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 2: Global Institutions & Geography (Q6 to Q10)
 
@@ -382,7 +382,6 @@ India has contributed seminal discoveries across physics, chemistry, medicine, a
 ))
 #solution(10, [The Godavari River (1,465 km) is the longest river in Peninsular India and second longest in India after the Ganga; because of its vast size, age, and spiritual sanctity, it is termed *Dakshin Ganga* (Ganges of the South). Cauvery is sometimes referred to as the Ganga of the South due to ritual holiness, but Godavari is the official geographical Dakshin Ganga.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3: Culture, Science & Awards (Q11 to Q15)
 

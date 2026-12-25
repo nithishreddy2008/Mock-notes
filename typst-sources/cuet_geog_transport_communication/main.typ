@@ -7,8 +7,6 @@
   subtitle: "Fundamentals of Human Geography: Land, Water, Air, Pipelines, Cyberspace, WTO, Regional Blocs, and World Seaports",
 )
 
-#set text(size: 10.6pt)
-#set par(leading: 0.66em, spacing: 0.90em)
 
 = Module 1: Land Transport: Roadways, Railways & Trans-Continental Corridors
 
@@ -92,7 +90,6 @@ Trans-continental railways traverse vast continental landmasses from ocean to oc
 - *United States First Transcontinental Railroad (1869):* Joined the *Union Pacific* (building westward from Omaha, Nebraska) with the *Central Pacific* (building eastward from Sacramento, California) at Promontory Summit, Utah.
 - *Trans-Andean Railway:* Historic $248 "km"$ metre-gauge line connecting *Buenos Aires* (Argentina on the Atlantic) with *Valparaiso* (Chile on the Pacific), penetrating the colossal Andean cordillera via the Uspallata Pass ($3,200 "m"$ elevation).
 
----
 
 = Module 2: Water Transport: Inland Waterways, Ocean Routes & Global Canals
 
@@ -145,8 +142,14 @@ Ocean shipping handles more than 80% of total international trade volume and ove
 Two man-made maritime canals serve as the world's most critical strategic chokepoints, drastically shrinking global oceanic distances:
 
 #figure(
-  image("assets/geog_trans_canals_railways.png", width: 78%),
+  placement: auto,
+  image("assets/geog_trans_canals_railways.pdf", width: 100%),
   caption: [Comparative Engineering Architecture and Strategic Maritime Framework of the Suez and Panama Canals],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_trans_canals_railways_2.pdf", width: 100%),
+  caption: [Comparative Engineering Architecture and Strategic Maritime Framework of the Suez and Panama Canals (continued).],
 )
 
 #table-box(title: "Direct Contrast: The Suez Canal vs. The Panama Canal")[
@@ -165,7 +168,6 @@ Two man-made maritime canals serve as the world's most critical strategic chokep
   )
 ]
 
----
 
 = Module 3: Air Transport & Petroleum Pipelines
 
@@ -194,7 +196,6 @@ Pipelines provide continuous, uninterrupted, automated transport of liquids (cru
 - *Druzhba ("Friendship") Pipeline:* One of the world's longest oil pipeline networks, conveying Russian crude oil from the Volga-Urals basin over $4,000 "km"$ westward to refineries across Poland, Germany, the Czech Republic, and Slovakia.
 - *Natural Gas Corridors:* The *Power of Siberia* pipeline (Russia to China) and the proposed *TAPI* pipeline (Turkmenistan-Afghanistan-Pakistan-India).
 
----
 
 = Module 4: Communication, Satellite Technology & Cyberspace
 
@@ -218,7 +219,6 @@ The space age revolutionized telecommunications through artificial satellite con
   - *Intra-National Disparity:* Within developing nations (such as India), metropolitan tier-1 urban centers boast hyper-fast optical broadband and digital literacy, while remote rural, tribal, and agrarian tracts experience severe digital exclusion.
 ]
 
----
 
 = Module 5: International Trade, WTO & World Seaports
 
@@ -260,8 +260,14 @@ International trade is the cross-border exchange of goods, raw materials, capita
 Seaports serve as the cardinal transfer terminals between maritime oceanic carriage and domestic terrestrial rail/road networks.
 
 #figure(
-  image("assets/geog_trans_ports_trade_typology.png", width: 62%),
+  placement: auto,
+  image("assets/geog_trans_ports_trade_typology.pdf", width: 100%),
   caption: [Comprehensive Structural Typology of World Seaports: Cargo Types, Locations, and Strategic Functions],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_trans_ports_trade_typology_2.pdf", width: 100%),
+  caption: [Comprehensive Structural Typology of World Seaports: Cargo Types, Locations, and Strategic Functions (continued).],
 )
 
 #table-box(title: "Functional Classification Matrix of World Seaports")[
@@ -282,14 +288,13 @@ Seaports serve as the cardinal transfer terminals between maritime oceanic carri
   )
 ]
 
----
-
-= Module 6: High-Yield Synthesis & Comprehensive Topic Mindmap
 
 #figure(
-  image("assets/geog_trans_summary_mindmap.png", width: 58%),
+  placement: auto,
+  image("assets/geog_trans_summary_mindmap.pdf", width: 100%),
   caption: [Complete Architectural Framework: Global Transport, Communication & International Trade],
 )
+
 
 == 6.1 Spatial Matrix of Cardinal Transport Arteries
 #table-box(title: "Core Characteristics of Premier Global Transport Arteries")[
@@ -306,7 +311,6 @@ Seaports serve as the cardinal transfer terminals between maritime oceanic carri
   )
 ]
 
-#pagebreak()
 
 = Module 7: CUET High-Yield Practice Questions
 
@@ -395,7 +399,6 @@ Seaports serve as the cardinal transfer terminals between maritime oceanic carri
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -482,7 +485,6 @@ Seaports serve as the cardinal transfer terminals between maritime oceanic carri
   answer: [D]
 )
 
-#pagebreak()
 
 #mcq(
   11,

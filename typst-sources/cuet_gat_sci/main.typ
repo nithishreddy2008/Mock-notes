@@ -105,7 +105,8 @@ A lever rotates about a fixed fulcrum ($F$) to move a load ($L$) using an applie
   - Steam at $100°C$ causes far more severe burns than boiling water at $100°C$ due to latent heat of vaporization ($2260$ J/g).
 
 #figure(
-  image("assets/gat_sci_ladder.png", width: 88%),
+  placement: auto,
+  image("assets/gat_sci_ladder.pdf", width: 100%),
   caption: [The Scientific Literacy Ladder and Claim Checklist: Five-stage operational pipeline for distinguishing empirical evidence from sensationalist pseudoscience.],
 )
 
@@ -217,8 +218,24 @@ The pH scale measures hydrogen ion concentration: $text("pH") = -log_10 [H^+]$.
   - *Synthetic Detergents:* Sodium salts of alkylbenzene sulfonates. Their sulfonate groups do not form insoluble precipitates with $C a^(2+)$ and $M g^(2+)$, allowing detergents to lather and clean effectively even in hard water.
 
 #figure(
-  image("assets/gat_sci_everyday_science_and_technology.png", width: 88%),
+  placement: auto,
+  image("assets/gat_sci_everyday_science_and_technology.pdf", width: 100%),
   caption: [Integrated Conceptual Matrix of Scientific Literacy & Mental Ability: Physical principles, domestic chemical materials, health systems, and cognitive testing frameworks.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_sci_everyday_science_and_technology_2.pdf", width: 100%),
+  caption: [Integrated Conceptual Matrix of Scientific Literacy & Mental Ability: Physical principles, domestic chemical materials, health systems, and cognitive testing frameworks (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_sci_everyday_science_and_technology_3.pdf", width: 100%),
+  caption: [Integrated Conceptual Matrix of Scientific Literacy & Mental Ability: Physical principles, domestic chemical materials, health systems, and cognitive testing frameworks (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_sci_everyday_science_and_technology_4.pdf", width: 100%),
+  caption: [Integrated Conceptual Matrix of Scientific Literacy & Mental Ability: Physical principles, domestic chemical materials, health systems, and cognitive testing frameworks (continued).],
 )
 
 = 5. Human Biosystems, Nutrition, Endocrinology & Immunology
@@ -366,12 +383,12 @@ Human blood consists of plasma ($55%$) and formed elements ($45%$): Erythrocytes
   [Deflection of moving coil in magnetic field; detects micro-currents.],
 )
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/gat_sci_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/gat_sci_mindmap.pdf", width: 100%),
   caption: [Cognitive architectural mindmap of Scientific Literacy & General Mental Ability: Synthesizing core sciences, claim verification rules, health systems, and cognitive bias traps.],
 )
 
@@ -383,7 +400,6 @@ Human blood consists of plasma ($55%$) and formed elements ($45%$): Erythrocytes
   - *10% Ecological Rule:* Trophic energy divides by 10 at each step, while non-biodegradable toxins multiply via biomagnification.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Scientific Literacy & Mental Ability")[
   *1. Physical Phenomena & Laws:*
@@ -417,11 +433,6 @@ Human blood consists of plasma ($55%$) and formed elements ($45%$): Erythrocytes
   6. *The Post-Hoc Fallacy:* Assuming a remedy caused recovery; most mild viral illnesses resolve spontaneously.
   7. *The Mirror Image Flip Trap:* Standard vertical mirrors invert horizontal coordinates (Left-Right) ONLY.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -490,7 +501,6 @@ Therefore, it melts to break the circuit safely (Option D).], answer: [D])
 - If heated above $393$ K, it loses all water of crystallisation to form anhydrous calcium sulphate ("dead burnt plaster"), which lacks the property of setting with water.
 Therefore, POP is CaSO₄·½H₂O prepared by heating gypsum at 373 K (Option B).], answer: [B])
 
-#pagebreak()
 
 == Part 2: Biology, Health, Nutrition & Environment (Q6 to Q10)
 
@@ -561,7 +571,6 @@ Therefore, the energy available to tertiary consumers is *20 Joules* (Option A).
 - The chlorine radical is regenerated unchanged to repeat the destruction cycle up to $100,000$ times before terminating.
 Therefore, UV-released chlorine radicals catalytically destroy ozone (Option C).], answer: [C])
 
-#pagebreak()
 
 == Part 3: Methodology, Technology & Mental Ability (Q11 to Q15)
 

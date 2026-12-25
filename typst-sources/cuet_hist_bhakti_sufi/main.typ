@@ -91,8 +91,14 @@ Remarkably, female saint-poets played foundational roles in early Tamil Bhakti, 
 In the 12th century, a revolutionary social and devotional movement erupted in northern Karnataka, founded by a Brahmana named *Basavanna* (1106–1167 CE), a chief treasury minister in the court of the Kalachuri king Bijjala:
 
 #figure(
-  image("assets/hist_bhakti_traditions_matrix.png", width: 84%),
-  caption: [Figure 1 — Comparative Quadrant Matrix of Devotional Streams: Contrasting South Indian emotional Bhakti (Alvars/Nayanars), Karnataka Virashaiva social radicalism, Northern Nirguna mysticism, and Saguna visual poetry.],
+  placement: auto,
+  image("assets/hist_bhakti_traditions_matrix.pdf", width: 100%),
+  caption: [Comparative Quadrant Matrix of Devotional Streams: Contrasting South Indian emotional Bhakti (Alvars/Nayanars), Karnataka Virashaiva social radicalism, Northern Nirguna mysticism, and Saguna visual poetry.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_bhakti_traditions_matrix_2.pdf", width: 100%),
+  caption: [Comparative Quadrant Matrix of Devotional Streams: Contrasting South Indian emotional Bhakti (Alvars/Nayanars), Karnataka Virashaiva social radicalism, Northern Nirguna mysticism, and Saguna visual poetry (continued).],
 )
 
 - *Terminology & The Linga Box:* Followers were called *Virashaivas* ("heroes of Shiva") or *Lingayats* ("wearers of the linga"). Adult men and women wore a small silver reliquary box containing a miniature stone linga looped over their left shoulder.
@@ -127,8 +133,14 @@ In the early centuries of Islam, a spiritual movement known as *Tasawwuf* (Sufis
   - *Ziyarat:* Pilgrimage to the tomb (*dargah*) of a deceased Sufi saint on the anniversary of his death (*Urs*, signifying the mystical wedding of the saint's soul with God).
 
 #figure(
-  image("assets/hist_bhakti_sufi_silsila_tree.png", width: 84%),
-  caption: [Figure 2 — Genealogy of the Chishti Silsila in the Subcontinent: Tracing the spiritual succession from Khwaja Muinuddin Chishti of Ajmer down to Shaikh Nasiruddin Chiragh-i Dehli.],
+  placement: auto,
+  image("assets/hist_bhakti_sufi_silsila_tree.pdf", width: 100%),
+  caption: [Genealogy of the Chishti Silsila in the Subcontinent: Tracing the spiritual succession from Khwaja Muinuddin Chishti of Ajmer down to Shaikh Nasiruddin Chiragh-i Dehli.],
+)
+#figure(
+  placement: auto,
+  image("assets/hist_bhakti_sufi_silsila_tree_2.pdf", width: 100%),
+  caption: [Genealogy of the Chishti Silsila in the Subcontinent: Tracing the spiritual succession from Khwaja Muinuddin Chishti of Ajmer down to Shaikh Nasiruddin Chiragh-i Dehli (continued).],
 )
 
 = 6. The Chishti Silsila in the Subcontinent
@@ -213,13 +225,13 @@ Parallel devotional movements reshaped eastern and western India:
   - *Women Saints of the Varkari Tradition:* Women played a vital role in Maharashtrian devotion: *Janabai*, an indentured domestic maidservant in Namdev's house, composed moving Abhangas depicting Lord Vitthala sweeping floors, grinding grain, and washing clothes alongside her, demonstrating how women sanctified ordinary household labor through devotion.
   - *The Annual Wari Pilgrimage:* Millions of devotees (*Varkaris*) continue to undertake the biannual walking pilgrimage (*Wari*) across Maharashtra to Pandharpur, carrying the silver footprints (*padukas*) of Jnaneshwar and Tukaram in palanquins (*palkhis*), marching hundreds of miles united in communal singing without distinction of caste or social rank.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/hist_bhakti_summary_mindmap.png", width: 88%),
-  caption: [Figure 3 — Religious History & Bhakti-Sufi Traditions Summary Mindmap: Complete synthesis of Puranic-folk cult integration, Tamil Alvars/Nayanars, Karnataka Virashaivas, Chishti Sufism, and Northern Sants.],
+  placement: auto,
+  image("assets/hist_bhakti_summary_mindmap.pdf", width: 100%),
+  caption: [Religious History & Bhakti-Sufi Traditions Summary Mindmap: Complete synthesis of Puranic-folk cult integration, Tamil Alvars/Nayanars, Karnataka Virashaivas, Chishti Sufism, and Northern Sants.],
 )
 
 #exam-pointer(title: "High-Yield Memory Hooks & Historiographical Pointers")[
@@ -233,7 +245,6 @@ Parallel devotional movements reshaped eastern and western India:
   - *Regional Traditions:* *Shankaradeva* (Assam, *Sattras*, *Namghars*); *Varkaris* of Maharashtra (Pandharpur / Vithoba; Jnaneshwar, Namdev, Tukaram).
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Bhakti-Sufi Traditions")[
   - *Nirguna vs Saguna:*
@@ -254,11 +265,6 @@ Parallel devotional movements reshaped eastern and western India:
   6. *Trap 6 (Sikh Khalsa Year):* Confusing 1604 with 1699. *Adi Granth* was compiled in *1604*; the *Khalsa* was created in *1699* by Guru Gobind Singh.
   7. *Trap 7 (Mirabai's Preceptor):* Assuming Mirabai had a royal Brahmana guru. Her chosen spiritual preceptor was *Raidas*, an untouchable leather-worker.
 ]
-
-#pagebreak()
-
-#set text(size: 7.6pt)
-#set par(leading: 0.32em, spacing: 0.32em)
 
 = Exam-Style Practice Questions & Detailed Solutions
 
@@ -316,7 +322,6 @@ Therefore, Option D is the correct answer.], answer: [D])
 - Lingayats rejected rebirth (believing the soul merged directly with Shiva), *buried* their dead peacefully without cremation, discarded *shraddha* rituals, and permitted widow remarriage (*kudike*).
 Therefore, Option A correctly describes their social departure.], answer: [A])
 
-#pagebreak()
 
 == Part 2: Sufi Silsilas, Khanqahs & Chishti Traditions (Q6 to Q10)
 
@@ -371,7 +376,6 @@ Therefore, Option B is the correct answer.], answer: [B])
 - He revolutionized devotional music by introducing the *qawl* (hymn) and pioneering *Qawwali*.
 Therefore, Option D is the correct answer.], answer: [D])
 
-#pagebreak()
 
 == Part 3: Northern Sants: Kabir, Guru Nanak & Mirabai (Q11 to Q15)
 

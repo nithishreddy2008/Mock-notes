@@ -7,8 +7,6 @@
   subtitle: "Fundamentals of Human Geography: Distribution, Density, Growth, Composition, Demographic Transition, and Human Development",
 )
 
-#set text(size: 10.3pt)
-#set par(leading: 0.64em, spacing: 0.88em)
 
 = Module 1: World Population Distribution, Density & Growth
 
@@ -91,7 +89,6 @@ Human locational decisions are shaped by a complex interplay of physical, econom
   [Social & Cultural], [Religious sanctity, cultural heritage, peace.], [Varanasi, Jerusalem, Mecca; flight from war zones.],
 )
 
----
 
 = Module 2: Components of Population Change & Spatial Dynamics
 
@@ -153,11 +150,16 @@ However, the advent of the Industrial Revolution, modern medicine, public sanita
 ]
 
 #figure(
-  image("assets/geog_pop_demographic_transition.png"),
+  placement: auto,
+  image("assets/geog_pop_demographic_transition.pdf", width: 100%),
   caption: [The Three Stages of the Demographic Transition Model and Associated Age-Sex Pyramids],
 )
+#figure(
+  placement: auto,
+  image("assets/geog_pop_demographic_transition_2.pdf", width: 100%),
+  caption: [The Three Stages of the Demographic Transition Model and Associated Age-Sex Pyramids (continued).],
+)
 
----
 
 = Module 3: Demographic Transition Theory & Population Composition
 
@@ -215,7 +217,6 @@ Sex ratio is the index of numerical balance between men and women.
   - *Lowest Female Ratio:* *United Arab Emirates (UAE)* and Qatar (300+ males per 100 females), caused by massive selective immigration of male foreign contract laborers.
 ]
 
----
 
 = Module 4: The Human Development Paradigm (Haq & Sen)
 
@@ -257,11 +258,16 @@ Human development methodologies evolved through four historical approaches:
 4. *Capability Approach:* Pioneered by *Prof. Amartya Sen*. Focuses on building human capabilities in education, health, and access to resources to unlock true human agency and freedom.
 
 #figure(
-  image("assets/geog_pop_human_development_matrix.png"),
+  placement: auto,
+  image("assets/geog_pop_human_development_matrix.pdf", width: 100%),
   caption: [The Human Development Matrix: The Four Pillars, Four Approaches, and HDI Dimensions],
 )
+#figure(
+  placement: auto,
+  image("assets/geog_pop_human_development_matrix_2.pdf", width: 100%),
+  caption: [The Human Development Matrix: The Four Pillars, Four Approaches, and HDI Dimensions (continued).],
+)
 
----
 
 = Module 5: Measuring Human Development & Global Indexation
 
@@ -283,7 +289,7 @@ Published annually since 1990 by the United Nations Development Programme (UNDP)
   [3. Decent Living Standard], [*Gross National Income (GNI) per capita in PPP USD*], [Adjusts for international price parity to measure real purchasing power.],
 )
 
-#tip-box(title: "HDI Scoring and Weightage")[
+#tip-box(title: "HDI Scoring and Marks Share")[
   - Each of the three dimensions is assigned an equal weight of *$1/3$*.
   - The composite score ranges from *$0.000$ to $1.000$*. The closer the score is to $1.0$, the higher the level of human development.
   - *Human Poverty Index (HPI):* Measures non-income shortfalls in human development (probability of not surviving to age 40, adult illiteracy rate, unweighted average of lack of access to clean water and underweight children).
@@ -316,11 +322,11 @@ UNDP classifies countries into four distinct human development tiers based on co
 ]
 
 #figure(
-  image("assets/geog_pop_summary_mindmap.png"),
+  placement: auto,
+  image("assets/geog_pop_summary_mindmap.pdf", width: 100%),
   caption: [Comprehensive Summary Mindmap: World Population Dynamics, DTM, and Human Development],
 )
 
----
 
 = Module 6: High-Yield CUET Comparison Tables & Concept Synthesis
 
@@ -367,9 +373,6 @@ UNDP classifies countries into four distinct human development tiers based on co
   [Sex Ratio (UN / World)], [$( "Number of Males" / "Number of Females" ) times 1000$], [$"Males per 1,000 females"$],
 )
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.38em, spacing: 0.42em)
 
 = Module 7: Master Revision Cheatsheet & Demographic Metrics
 
@@ -400,9 +403,6 @@ UNDP classifies countries into four distinct human development tiers based on co
   - *Malthusian Natural Checks:* Thomas Malthus (1798) posited that population grows geometrically ($1, 2, 4, 8$) while food supply grows arithmetically ($1, 2, 3, 4$), resulting in catastrophic famine, disease, and war (*positive checks*) unless controlled by moral restraint.
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.38em, spacing: 0.42em)
 
 = Module 8: The Seven Fatal CUET Traps & Diagnostic Rules
 
@@ -428,9 +428,6 @@ UNDP classifies countries into four distinct human development tiers based on co
   - *HDI Score Ranges:* Very High ($>= 0.800$); High ($0.700 - 0.799$); Medium ($0.550 - 0.699$); Low ($< 0.550$). India consistently falls in the Medium Human Development category.
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Module 9: CUET UG Practice Questions — Part 1 (Q1 to Q5)
 
@@ -519,9 +516,6 @@ UNDP classifies countries into four distinct human development tiers based on co
   answer: [A]
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -610,9 +604,6 @@ UNDP classifies countries into four distinct human development tiers based on co
   answer: [C]
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

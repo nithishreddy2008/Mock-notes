@@ -7,8 +7,6 @@
   subtitle: "Land Resources, Agricultural Systems, Water Dynamics, Mineral Belts, Energy Transition & Major Industrial Corridors",
 )
 
-#set text(size: 10.6pt)
-#set par(leading: 0.64em, spacing: 0.90em)
 
 = Module 1: Land Resources & Agricultural Land Use
 
@@ -46,8 +44,14 @@ India's agricultural year spans from June to May and is divided into three disti
 - *3. Zaid Season (April to June):* A short summer cropping cycle between the harvest of Rabi crops and the arrival of the Kharif monsoon. Cultivated under assured irrigation, featuring *Watermelon, Muskmelon, Cucumber, Gourds, Vegetables, and green fodder*.
 
 #figure(
-  image("assets/geog_res_land_agriculture_matrix.png", width: 60%),
+  placement: auto,
+  image("assets/geog_res_land_agriculture_matrix.pdf", width: 100%),
   caption: [India: Land & Agricultural Resources — Cropping Matrix, Agro-Ecological Zones & Farming Challenges],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_res_land_agriculture_matrix_2.pdf", width: 100%),
+  caption: [India: Land & Agricultural Resources — Cropping Matrix, Agro-Ecological Zones & Farming Challenges (continued).],
 )
 
 #table-box(title: "Comprehensive Classification of Land Utilization in India")[
@@ -63,7 +67,6 @@ India's agricultural year spans from June to May and is divided into three disti
   )
 ]
 
----
 
 = Module 2: Major Agricultural Crops & Spatial Distribution
 
@@ -121,7 +124,6 @@ Food grains occupy approximately two-thirds of the total cropped area in India, 
   )
 ]
 
----
 
 = Module 3: Agricultural Development & Structural Crises
 
@@ -162,7 +164,6 @@ Indian agriculture continues to confront chronic structural handicaps:
   )
 ]
 
----
 
 = Module 4: Water Resources: Availability, Dynamics & Conservation
 
@@ -208,7 +209,6 @@ To combat worsening hydrological crises, decentralized watershed management has 
   )
 ]
 
----
 
 = Module 5: Mineral & Energy Resources: Belts & Transition
 
@@ -241,8 +241,14 @@ Minerals are natural inorganic substances possessing definite chemical compositi
   - Outstanding dielectric strength and insulating resistance for electronic/electrical industries. Leading belt: *Jharkhand* (Koderma-Hazaribagh belt — Koderma is known as the "Mica Capital of India"), followed by *Nellore* (Andhra Pradesh) and Rajasthan.
 
 #figure(
-  image("assets/geog_res_minerals_energy_taxonomy.png", width: 60%),
+  placement: auto,
+  image("assets/geog_res_minerals_energy_taxonomy.pdf", width: 100%),
   caption: [India: Mineral & Energy Resources — Taxonomy, Spatial Belts & Conventional/Renewable Energy Networks],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_res_minerals_energy_taxonomy_2.pdf", width: 100%),
+  caption: [India: Mineral & Energy Resources — Taxonomy, Spatial Belts & Conventional/Renewable Energy Networks (continued).],
 )
 
 == 5.3 Conventional and Non-Conventional Energy
@@ -270,7 +276,6 @@ Minerals are natural inorganic substances possessing definite chemical compositi
   )
 ]
 
----
 
 = Module 6: Manufacturing Industries, Spatial Corridors & Unit Synthesis
 
@@ -298,7 +303,8 @@ Industrial location is determined by complex spatial interactions of raw materia
 - *Sugar Industry:* Seasonal weight-losing agro-industry. Underwent a major geographic shift from UP/Bihar to peninsular states (*Maharashtra, Karnataka, Tamil Nadu*) due to higher sucrose recovery and longer crushing seasons.
 
 #figure(
-  image("assets/geog_res_summary_mindmap.png", width: 55%),
+  placement: auto,
+  image("assets/geog_res_summary_mindmap.pdf", width: 100%),
   caption: [India: Resources & Development — Comprehensive Synthesis Mindmap of Agriculture, Minerals & Industrial Hubs],
 )
 
@@ -316,9 +322,7 @@ Industrial location is determined by complex spatial interactions of raw materia
   )
 ]
 
----
 
-#pagebreak()
 
 = Module 7: CUET High-Yield Practice Questions
 
@@ -407,7 +411,6 @@ Industrial location is determined by complex spatial interactions of raw materia
   answer: [D]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -494,7 +497,6 @@ Industrial location is determined by complex spatial interactions of raw materia
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   11,

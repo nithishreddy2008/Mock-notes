@@ -7,8 +7,6 @@
   subtitle: "Environmental Pollution Vectors, Municipal Solid Waste Crises, Slum Ecosystems, Land Degradation & Community Watershed Restoration Models",
 )
 
-#set text(size: 10.6pt)
-#set par(leading: 0.66em, spacing: 0.95em)
 
 = Module 1: Environmental Pollution — Typologies, Vectors & Impacts
 
@@ -38,8 +36,14 @@ Pollutants enter aquatic ecosystems via two primary pathways:
 ]
 
 #figure(
-  image("assets/geog_issues_pollution_matrix.png", width: 58%),
+  placement: auto,
+  image("assets/geog_issues_pollution_matrix.pdf", width: 100%),
   caption: [India: Environmental Pollution Typology & Ecological Impact Matrix — Air, Water, Noise & Soil],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_issues_pollution_matrix_2.pdf", width: 100%),
+  caption: [India: Environmental Pollution Typology & Ecological Impact Matrix — Air, Water, Noise & Soil (continued).],
 )
 
 #table-box(title: "Critical Polluted River Stretches in India (NCERT Benchmarks)")[
@@ -160,8 +164,19 @@ Consequently, they are forced to illegally occupy marginal, precarious public la
 ]
 
 #figure(
-  image("assets/geog_issues_urban_slum_taxonomy.png", width: 58%),
+  placement: auto,
+  image("assets/geog_issues_urban_slum_taxonomy.pdf", width: 100%),
   caption: [India: Urban Waste, Slum Dynamics & Land Degradation Taxonomy — Slums, Dharavi & Watersheds],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_issues_urban_slum_taxonomy_2.pdf", width: 100%),
+  caption: [India: Urban Waste, Slum Dynamics & Land Degradation Taxonomy — Slums, Dharavi & Watersheds (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/geog_issues_urban_slum_taxonomy_3.pdf", width: 100%),
+  caption: [India: Urban Waste, Slum Dynamics & Land Degradation Taxonomy — Slums, Dharavi & Watersheds (continued).],
 )
 
 == 3.3 Case Study: Dharavi (Mumbai) — Anatomy of an Informal Urban Hub
@@ -228,7 +243,8 @@ Key interventions include:
 - Promoting *social fencing*—community agreements to voluntarily prohibit uncontrolled grazing and indiscriminate tree felling.
 
 #figure(
-  image("assets/geog_issues_summary_mindmap.png", width: 55%),
+  placement: auto,
+  image("assets/geog_issues_summary_mindmap.pdf", width: 100%),
   caption: [India: Selected Issues & Problems — Master Synthesis Mindmap],
 )
 
@@ -285,7 +301,6 @@ India's environmental planning is directly aligned with the United Nations *2030
 - *SDG 13 (Climate Action):* Anchored by the *National Action Plan on Climate Change (NAPCC)* and India's commitment to achieve *Net-Zero Carbon Emissions by 2070*.
 - *SDG 15 (Life on Land):* Prioritizes wasteland reclamation, combating desertification, afforestation, and biodiversity preservation under the National Mission for a Green India.
 
-#pagebreak()
 
 = Module 7: High-Yield Practice Questions (CUET UG Pattern)
 
@@ -374,7 +389,6 @@ India's environmental planning is directly aligned with the United Nations *2030
   answer: [C]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -461,7 +475,6 @@ India's environmental planning is directly aligned with the United Nations *2030
   answer: [D]
 )
 
-#pagebreak()
 
 #mcq(
   11,
