@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Theoretical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Theoretical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Modern Ecological Thought*], [Deep Ecology vs. Shallow Ecology (Arne Næss 1973), Biocentric Egalitarianism, Self-Realization, Radical activism (Earth First!, Dave Foreman).], [2 - 3 MCQs], [10 - 15 Marks],
   [*Stewardship & Land Ethic*], [Aldo Leopold's Land Ethic (*A Sand County Almanac* 1949), Biotic Community expansion, Wendell Berry's agrarian stewardship, Traditional Ecological Knowledge (TEK).], [2 MCQs], [10 Marks],
   [*Social Ecology & Marxism*], [Murray Bookchin (*The Ecology of Freedom* 1982), Domination of nature as a consequence of social hierarchies, Libertarian municipalism, Barry Commoner's 4 Laws of Ecology.], [2 MCQs], [10 Marks],
@@ -34,7 +34,6 @@
   - *4. Ecofeminist Authorship:* Associate *Staying Alive* and seed sovereignty with *Vandana Shiva*; the term "écoféminisme" was coined by *Françoise d'Eaubonne* in 1974.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -77,8 +76,14 @@ Deep ecological philosophy directly inspired the radical ecological movement *Ea
 - *Influence of Edward Abbey:* Abbey's 1975 novel, *The Monkey Wrench Gang*, provided the imaginative template for biocentric resistance against dam construction (Glen Canyon Dam) and strip mining.
 
 #figure(
-  image("assets/evs_ecological_thought_matrix.png", width: 76%),
-  caption: [Modern Schools of Ecological Thought: Philosophical Comparative Matrix]
+  placement: auto,
+  image("assets/evs_ecological_thought_matrix.pdf", width: 100%),
+  caption: [Modern Schools of Ecological Thought: Philosophical Comparative Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_ecological_thought_matrix_2.pdf", width: 100%),
+  caption: [Modern Schools of Ecological Thought: Philosophical Comparative Matrix (continued).],
 )
 
 = 2. Land Ethic and Stewardship: From Aldo Leopold to Wendell Berry
@@ -112,8 +117,9 @@ Long before formal environmental philosophy emerged, indigenous and traditional 
 - *Bishnoi Community of Rajasthan:* Founded in the 15th century by *Guru Jambheshwar (Jamboji)*, who established 29 environmental and moral commandments. In 1730 AD, *Amrita Devi Bishnoi* and 363 Bishnoi villagers sacrificed their lives clinging to sacred *Khejri trees (Prosopis cineraria)* at Khejarli village to protect them from the axes of the Maharaja of Jodhpur's soldiers. This historical sacrifice became the direct forerunner to the Chipko movement.
 
 #figure(
-  image("assets/evs_human_nature_interaction_framework.png", width: 76%),
-  caption: [Evolutionary Paradigm of Human-Nature Interactions & Environmental Ethics]
+  placement: auto,
+  image("assets/evs_human_nature_interaction_framework.pdf", width: 100%),
+  caption: [Evolutionary Paradigm of Human-Nature Interactions & Environmental Ethics],
 )
 
 = 3. Social Ecology and Marxist Environmentalism
@@ -218,7 +224,6 @@ Traditional Western legal systems classified all non-human nature as inert *prop
   [*Garrett Hardin*], [1968], [The Tragedy of the Commons], [Unregulated open-access common pool resources face inexorable overexploitation.]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: SYNTHESIZER MINDMAP
@@ -227,11 +232,11 @@ Traditional Western legal systems classified all non-human nature as inert *prop
 = Human Beings and Nature: Synthesis Mindmap
 
 #figure(
-  image("assets/evs_human_beings_nature_synthesis_mindmap.png", width: 70%),
-  caption: [Unit 1: Human Beings and Nature — Comprehensive Synthesis Mindmap]
+  placement: auto,
+  image("assets/evs_human_beings_nature_synthesis_mindmap.pdf", width: 100%),
+  caption: [Unit 1: Human Beings and Nature — Comprehensive Synthesis Mindmap],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & FATAL CUET TRAPS
@@ -240,14 +245,13 @@ Traditional Western legal systems classified all non-human nature as inert *prop
 = Human Beings & Nature: Quick Reference Cheatsheet
 
 #cheatsheet-box(title: "Essential Theoretical & Historical Invariants")[
-  ▸ *Deep Ecology vs. Shallow Ecology (Arne Næss 1973):* Deep = Ecocentric, intrinsic value of all living entities, population reduction; Shallow = Anthropocentric, technological fixes, fighting pollution for human affluence.  ▸ *Aldo Leopold's Land Ethic (1949):* "A thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community. It is wrong otherwise." Enlarges boundary of community to include soils, waters, plants, and animals.  ▸ *Social Ecology (Murray Bookchin 1982):* Ecological crises originate directly from human-on-human hierarchical domination and capitalism. Rejects deep ecology's misanthropy.  ▸ *Commoner's 4 Laws of Ecology (1971):* 1. Everything is connected to everything else. 2. Everything must go somewhere. 3. Nature knows best. 4. There is no such thing as a free lunch.  ▸ *Ecofeminism (Françoise d'Eaubonne 1974):* Structural link between the subjugation of women and exploitation of nature. Vandana Shiva: *Prakriti*, seed sovereignty (*Bija Swaraj*), Navdanya.  ▸ *Four Pillars of Green Politics (Petra Kelly 1980):* Ecological Wisdom, Social Justice, Grassroots Democracy, Non-violence.  ▸ *Historic Resistance:* Bishnoi Sacrifice (1730 AD, Amrita Devi, 363 martyrs, Khejri trees); Chipko Movement (1974, Reni village, Gaura Devi, Sunderlal Bahuguna).
+  - *Deep Ecology vs. Shallow Ecology (Arne Næss 1973):* Deep = Ecocentric, intrinsic value of all living entities, population reduction; Shallow = Anthropocentric, technological fixes, fighting pollution for human affluence.  ▸ *Aldo Leopold's Land Ethic (1949):* "A thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community. It is wrong otherwise." Enlarges boundary of community to include soils, waters, plants, and animals.  ▸ *Social Ecology (Murray Bookchin 1982):* Ecological crises originate directly from human-on-human hierarchical domination and capitalism. Rejects deep ecology's misanthropy.  ▸ *Commoner's 4 Laws of Ecology (1971):* 1. Everything is connected to everything else. 2. Everything must go somewhere. 3. Nature knows best. 4. There is no such thing as a free lunch.  ▸ *Ecofeminism (Françoise d'Eaubonne 1974):* Structural link between the subjugation of women and exploitation of nature. Vandana Shiva: *Prakriti*, seed sovereignty (*Bija Swaraj*), Navdanya.  ▸ *Four Pillars of Green Politics (Petra Kelly 1980):* Ecological Wisdom, Social Justice, Grassroots Democracy, Non-violence.  ▸ *Historic Resistance:* Bishnoi Sacrifice (1730 AD, Amrita Devi, 363 martyrs, Khejri trees); Chipko Movement (1974, Reni village, Gaura Devi, Sunderlal Bahuguna).
 ]
 
 #tip-box(title: "THE SEVEN FATAL CUET TRAPS IN HUMAN BEINGS AND NATURE")[
-  ▸ *FATAL TRAP 1 (Shallow vs. Deep Ecology Confusion):* Examiners will describe an anti-pollution sewage treatment plant or catalytic converter program and ask for the philosophy. Do NOT mark Deep Ecology! Technocratic fixes to protect human health are the hallmark of *Shallow Ecology*!  ▸ *FATAL TRAP 2 (Origin of Social Ecology):* Do NOT attribute Social Ecology to Karl Marx or Barry Commoner. The formal founder of Social Ecology is *Murray Bookchin* (*The Ecology of Freedom* 1982)!  ▸ *FATAL TRAP 3 (Coined Term vs. Popularizer):* The term "Ecofeminism" was NOT coined by Vandana Shiva; it was coined by French author *Françoise d'Eaubonne* in 1974 (*Le Féminisme ou la Mort*)!  ▸ *FATAL TRAP 4 (Aldo Leopold's Book Title):* Do not confuse Leopold's *A Sand County Almanac* (1949) with Rachel Carson's *Silent Spring* (1962) or Barry Commoner's *The Closing Circle* (1971)!  ▸ *FATAL TRAP 5 (Chipko Leadership Nuance):* While Sunderlal Bahuguna and Chandi Prasad Bhatt were the public leaders, the physical defiance at Reni village in March 1974 was led by *Gaura Devi* and 27 rural women!  ▸ *FATAL TRAP 6 (Anthropocentrism vs. Ecocentrism):* Utilitarian conservation (Gifford Pinchot: "greatest good for greatest number") is *anthropocentric*, NOT ecocentric. Preservation (John Muir) and Land Ethic (Leopold) are *ecocentric*!  ▸ *FATAL TRAP 7 (Deep Ecology on Human Population):* Deep Ecology explicitly advocates for a substantial, voluntary *decrease in the human population* over time to allow non-human life to flourish. Candidates often mistakenly mark this as anti-environmental!
+  - *FATAL TRAP 1 (Shallow vs. Deep Ecology Confusion):* Examiners will describe an anti-pollution sewage treatment plant or catalytic converter program and ask for the philosophy. Do NOT mark Deep Ecology! Technocratic fixes to protect human health are the hallmark of *Shallow Ecology*!  ▸ *FATAL TRAP 2 (Origin of Social Ecology):* Do NOT attribute Social Ecology to Karl Marx or Barry Commoner. The formal founder of Social Ecology is *Murray Bookchin* (*The Ecology of Freedom* 1982)!  ▸ *FATAL TRAP 3 (Coined Term vs. Popularizer):* The term "Ecofeminism" was NOT coined by Vandana Shiva; it was coined by French author *Françoise d'Eaubonne* in 1974 (*Le Féminisme ou la Mort*)!  ▸ *FATAL TRAP 4 (Aldo Leopold's Book Title):* Do not confuse Leopold's *A Sand County Almanac* (1949) with Rachel Carson's *Silent Spring* (1962) or Barry Commoner's *The Closing Circle* (1971)!  ▸ *FATAL TRAP 5 (Chipko Leadership Nuance):* While Sunderlal Bahuguna and Chandi Prasad Bhatt were the public leaders, the physical defiance at Reni village in March 1974 was led by *Gaura Devi* and 27 rural women!  ▸ *FATAL TRAP 6 (Anthropocentrism vs. Ecocentrism):* Utilitarian conservation (Gifford Pinchot: "greatest good for greatest number") is *anthropocentric*, NOT ecocentric. Preservation (John Muir) and Land Ethic (Leopold) are *ecocentric*!  ▸ *FATAL TRAP 7 (Deep Ecology on Human Population):* Deep Ecology explicitly advocates for a substantial, voluntary *decrease in the human population* over time to allow non-human life to flourish. Candidates often mistakenly mark this as anti-environmental!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 14–16: 15 SOLVED MCQS STRICTLY [5, 5, 5]
@@ -335,7 +339,6 @@ Traditional Western legal systems classified all non-human nature as inert *prop
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -417,7 +420,6 @@ Traditional Western legal systems classified all non-human nature as inert *prop
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   11,

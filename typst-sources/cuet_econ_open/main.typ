@@ -52,10 +52,7 @@
   4. *Currency Depreciation vs Appreciation Direction Checks:* Reading quotes properly ($e$ in ₹/USD rising means domestic currency depreciation).
 ]
 
----
 
-#set text(size: 10.5pt)
-#set par(leading: 0.46em, spacing: 0.50em)
 = The Open Economy Framework: Meaning & The Three Linkages
 
 An *Open Economy* is an economy that conducts economic and financial transactions with the rest of the world. In contrast to a closed economy (which operates in self-contained autarky without international trade or capital flows), an open economy establishes three distinct channels of cross-border interaction:
@@ -86,7 +83,6 @@ An *Open Economy* is an economy that conducts economic and financial transaction
   A higher ratio signifies greater integration into global trade supply chains, but also increases vulnerability to global economic shocks (such as international crude oil price spikes or global recessions).
 ]
 
----
 
 = Balance of Payments (BoP): Fundamental Accounting Principles
 
@@ -111,7 +107,6 @@ BoP accounting strictly adheres to the principle of *Double-Entry Bookkeeping*. 
   Therefore, *the Balance of Payments ALWAYS balances in the accounting sense*. When economists refer to a "BoP deficit" or "BoP crisis", they are referring strictly to the autonomous ("above the line") balance, NOT the grand accounting balance.
 ]
 
----
 
 = Structure of the Current Account
 
@@ -161,14 +156,18 @@ A classic CUET UG testing point is the structural distinction between the *Balan
   - *India's Structural Pattern:* India typically runs a persistent *Merchandise Trade Deficit* (due to massive crude oil, electronics, and gold imports), but this trade deficit is significantly cushioned by a massive *Net Invisibles Surplus* (driven by robust software service exports and world-leading NRI remittances).
 ]
 
----
 
 #figure(
-  image("assets/econ_open_bop_current_capital.png", width: 82%),
-  caption: [Figure 1: Complete Balance of Payments Architecture — Current Account (Goods, Services, Income, Transfers) vs Capital Account (Investments, Borrowings, Banking Capital), and Autonomous vs Accommodating settlement mechanics.],
+  placement: auto,
+  image("assets/econ_open_bop_current_capital.pdf", width: 100%),
+  caption: [Complete Balance of Payments Architecture — Current Account (Goods, Services, Income, Transfers) vs Capital Account (Investments, Borrowings, Banking Capital), and Autonomous vs Accommodating settlement mechanics.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_open_bop_current_capital_2.pdf", width: 100%),
+  caption: [Complete Balance of Payments Architecture — Current Account (Goods, Services, Income, Transfers) vs Capital Account (Investments, Borrowings, Banking Capital), and Autonomous vs Accommodating settlement mechanics (continued).],
 )
 
----
 
 = Structure of the Capital Account
 
@@ -216,7 +215,6 @@ The *Capital Account* records all international transactions between residents a
   - *FPI (Foreign Portfolio Investment):* Pure financial asset acquisition, short-term profit seeking, zero management control, highly liquid (can exit at the click of a button). Highly volatile.
 ]
 
----
 
 = Autonomous vs Accommodating Transactions & The BoP Deficit
 
@@ -266,7 +264,6 @@ When an economy experiences an autonomous *BoP Deficit*:
   - When the Central Bank *accumulates (increases) forex reserves* during a BoP surplus $==>$ it enters as *DEBIT ($-$)* in the BoP table!
 ]
 
----
 
 = Foreign Exchange Market & Exchange Rate Determination
 
@@ -296,14 +293,18 @@ Where does the supply of foreign exchange into the domestic economy originate?
 Under a flexible exchange rate regime, the equilibrium exchange rate ($e^*$) and equilibrium quantity ($Q^*$) are determined at the intersection of the downward-sloping demand curve and the upward-sloping supply curve:
 $ D_"forex" = S_"forex" $
 
----
 
 #figure(
-  image("assets/econ_open_forex_determination.png", width: 82%),
-  caption: [Figure 2: Foreign Exchange Rate Determination and Systems — Market demand & supply forces, Currency Depreciation vs Appreciation, and comparative analysis of Fixed, Flexible, and Managed Floating regimes.],
+  placement: auto,
+  image("assets/econ_open_forex_determination.pdf", width: 100%),
+  caption: [Foreign Exchange Rate Determination and Systems — Market demand & supply forces, Currency Depreciation vs Appreciation, and comparative analysis of Fixed, Flexible, and Managed Floating regimes.],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_open_forex_determination_2.pdf", width: 100%),
+  caption: [Foreign Exchange Rate Determination and Systems — Market demand & supply forces, Currency Depreciation vs Appreciation, and comparative analysis of Fixed, Flexible, and Managed Floating regimes (continued).],
 )
 
----
 
 = Currency Valuation Shifts: Depreciation vs Appreciation
 
@@ -348,7 +349,6 @@ A vital distinction frequently tested in CUET:
 - *Depreciation & Appreciation:* Occur *automatically through free market forces* (demand and supply) under a *Flexible Exchange Rate System*.
 - *Devaluation & Revaluation:* Occur *deliberately through administrative government or central bank action* under a *Fixed Exchange Rate System*. Devaluation is an official reduction in the par value of the domestic currency; revaluation is an official increase.
 
----
 
 = Foreign Exchange Regimes: Fixed, Flexible & Managed Floating
 
@@ -394,7 +394,6 @@ Countries adopt different institutional frameworks to govern how their currencie
   Historically, under the Bretton Woods system, India operated a fixed exchange rate regime. Following the 1991 Balance of Payments crisis, India devalued the rupee and progressively transitioned to the *Liberalised Exchange Rate Management System (LERMS)* in March 1993. Today, India operates a *Managed Floating Exchange Rate System*. The Reserve Bank of India (RBI) does not target a specific exchange rate level (e.g. fixing USD 1 = ₹80), but enters the forex market actively to buy or sell dollars to prevent disorderly market movements and curb speculative bubbles.
 ]
 
----
 
 = Real Exchange Rate (RER) & Purchasing Power Parity (PPP)
 
@@ -426,7 +425,6 @@ The *Purchasing Power Parity (PPP)* hypothesis states that in the long run, exch
   *Implication:* If domestic inflation exceeds foreign inflation ($P$ rises faster than $P_f$), the nominal exchange rate $e$ must rise ($==>$ domestic currency must depreciate) to maintain purchasing power equivalence!
 ]
 
----
 
 = Aggregate Demand in an Open Economy & The Open Multiplier
 
@@ -461,12 +459,11 @@ $ Y = frac(bar(A), 1 - c + m) $
   *Conclusion:* The *Open Economy Multiplier is ALWAYS smaller than the Closed Economy Multiplier*. In an open economy, whenever domestic income rises, a portion of the expenditure "leaks" abroad into the purchase of imported goods, diluting subsequent domestic rounds of income generation!
 ]
 
----
 
-#pagebreak()
 #figure(
-  image("assets/econ_open_macroeconomics_mindmap.png", width: 82%),
-  caption: [Figure 3: Open Economy Macroeconomics Master Synthesis Mindmap — The three international market linkages, BoP identity and deficit mechanics, RER and PPP parities, and the Open Economy Multiplier with import leakage.],
+  placement: auto,
+  image("assets/econ_open_macroeconomics_mindmap.pdf", width: 100%),
+  caption: [Open Economy Macroeconomics Master Synthesis Mindmap — The three international market linkages, BoP identity and deficit mechanics, RER and PPP parities, and the Open Economy Multiplier with import leakage.],
 )
 
 #v(4pt)
@@ -478,11 +475,7 @@ $ Y = frac(bar(A), 1 - c + m) $
   - *The Open Economy Multiplier:* Because marginal propensity to import ($m > 0$) acts as an expenditure leakage abroad, the open multiplier $k_("open") = 1 / (s + m)$ is strictly smaller than the closed multiplier $1 / s$.
 ]
 
----
 
-#pagebreak()
-#set text(size: 7.2pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 = Formula Cheatsheet & 7 Common CUET Traps
 
 #cheatsheet-box(title: "Open Economy Macroeconomics — Master Formula Revision")[
@@ -515,11 +508,7 @@ $ Y = frac(bar(A), 1 - c + m) $
   )
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -565,11 +554,7 @@ $ C A B = B o T + "Net Invisibles" = -700 + 900 = +₹200 " crore" ("Current Acc
 ))
 #solution(5, [To bridge an autonomous BoP deficit, the Central Bank sells foreign exchange reserves into the market. Under the official reserve accounting convention, a *decrease in official reserves* represents an inflow of foreign currency into the BoP ledger and is recorded as a *Credit ($+$)* in Official Reserve Transactions.], answer: "D")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -615,11 +600,7 @@ An $R E R$ of 100 (when normalized to an index base) reflects the relative purch
 ))
 #solution(10, [PPP dictates that $e = P / P_f$. If domestic prices rise faster than foreign prices by a net inflation differential of $8% - 2% = 6%$, the domestic currency must *depreciate* by approximately 6% (exchange rate $e$ in ₹/USD must increase) to equalize the purchasing power of the two currencies.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

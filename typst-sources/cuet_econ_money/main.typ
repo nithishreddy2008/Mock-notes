@@ -38,10 +38,6 @@
   *CUET UG Exam Dynamics:* The Economics paper carries *50 compulsory questions* to be attempted in *60 minutes* ($+5$ marks for correct, $-1$ mark for incorrect answers). Money and Banking represents a high-yield macroeconomic scoring unit. Questions rigorously test the direction of monetary policy tools (e.g., repo vs reverse repo, open market purchases vs sales), numerical calculations of the credit multiplier ($k = 1 / L R R$), and the exact legal nuances of money supply measures ($M_1$ through $M_4$).
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
-#set par(leading: 0.36em, spacing: 0.38em)
 = The Barter System and the Genesis of Money
 
 #concept-box(title: "The C-C Economy (Commodity-for-Commodity)")[
@@ -210,12 +206,17 @@ $M_4 = M_3 +$ Total deposits with Post Office Savings Organisations.
   A unit change in high-powered money leads to a multiple expansion in total money supply.
 ]
 
-= Figure 1: Commercial Banking & The Credit Creation Engine
-
 #figure(
-  image("assets/econ_money_creation_credit_multiplier.png", width: 70%),
-  caption: [Figure 1: The Commercial Banking Fractional Reserve Engine. Tracing the round-by-round expansion of an initial primary deposit of ₹10,000 into ₹1,00,000 of total deposits under an LRR of 10% (1/LRR multiplier). Real-world leakages like currency drain and excess reserves attenuate the theoretical multiplier.],
+  placement: auto,
+  image("assets/econ_money_creation_credit_multiplier.pdf", width: 100%),
+  caption: [The Commercial Banking Fractional Reserve Engine. Tracing the round-by-round expansion of an initial primary deposit of ₹10,000 into ₹1,00,000 of total deposits under an LRR of 10% (1/LRR multiplier). Real-world leakages like currency drain and excess reserves attenuate the theoretical multiplier.],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_money_creation_credit_multiplier_2.pdf", width: 100%),
+  caption: [The Commercial Banking Fractional Reserve Engine (continued).],
+)
+
 
 = Commercial Banking: Operational Architecture & Credit Creation
 
@@ -356,12 +357,17 @@ The RBI holds and manages the nation's foreign exchange reserves (US Dollars, Eu
 === 6. Controller of Credit and Money Supply
 The most crucial macroeconomic function of the RBI is controlling the total volume, cost, and sectoral allocation of credit in the economy using its monetary policy toolkit.
 
-= Figure 2: RBI Monetary Policy Architecture
-
 #figure(
-  image("assets/econ_money_rbi_monetary_policy.png", width: 70%),
-  caption: [Figure 2: RBI Monetary Policy Architecture. Comparing Quantitative tools (affecting overall credit volume: Repo, Reverse Repo, Bank Rate, CRR, SLR, OMOs) and Qualitative tools (steering sectoral credit direction: Margin, Rationing, Moral Suasion). The bottom matrix maps transmission under Inflation vs Deflation.],
+  placement: auto,
+  image("assets/econ_money_rbi_monetary_policy.pdf", width: 100%),
+  caption: [RBI Monetary Policy Architecture. Comparing Quantitative tools (affecting overall credit volume: Repo, Reverse Repo, Bank Rate, CRR, SLR, OMOs) and Qualitative tools (steering sectoral credit direction: Margin, Rationing, Moral Suasion). The bottom matrix maps transmission under Inflation vs Deflation.],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_money_rbi_monetary_policy_2.pdf", width: 100%),
+  caption: [RBI Monetary Policy Architecture (continued).],
+)
+
 
 = The RBI Policy Toolbox: Quantitative vs Qualitative Instruments
 
@@ -455,10 +461,10 @@ At the time of the announcement, ₹500 and ₹1,000 notes accounted for *86.4% 
 - *Widening of the Tax Base:* Electronic bank trails enabled tax authorities to cross-reference large cash deposits with historical tax filings, adding millions of new income tax filers.
 - *Short-Term Real Sector Shock:* Due to acute initial cash shortages while new ₹500 and ₹2,000 notes were printed and ATMs recalibrated, cash-reliant unorganized sectors (agriculture, construction, small unorganized retail) experienced temporary disruptions in output and employment.
 
-#pagebreak()
 #figure(
-  image("assets/econ_money_banking_mindmap.png", width: 70%),
-  caption: [Figure 3: Master Synthesis Mindmap. Unifying the 4 pillars of the chapter: Money & Money Supply ($M_1-M_4, H$), Commercial Banking & Credit Multiplier, Central Bank Functions (RBI), and Monetary Policy Tools & Demonetisation.],
+  placement: auto,
+  { image("assets/econ_money_banking_mindmap.pdf", width: 100%); v(36pt) },
+  caption: [Master Synthesis Mindmap. Unifying the 4 pillars of the chapter: Money & Money Supply ($M_1-M_4, H$), Commercial Banking & Credit Multiplier, Central Bank Functions (RBI), and Monetary Policy Tools & Demonetisation.],
 )
 
 #v(4pt)
@@ -470,9 +476,6 @@ At the time of the announcement, ₹500 and ₹1,000 notes accounted for *86.4% 
   - *Monetary Policy Toolkit:* Deploying quantitative instruments (Repo, Reverse Repo, Bank Rate, CRR, SLR, OMOs) and qualitative credit controls (margins, selective credit, moral suasion) to regulate aggregate demand and stabilize macro prices.
 ]
 
-#pagebreak()
-#set text(size: 7.2pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 = Key Formulas & The Seven Fatal CUET Exam Traps
 
 #cheatsheet-box(title: "Money and Banking — Comprehensive Formula Reference")[
@@ -501,11 +504,7 @@ At the time of the announcement, ₹500 and ₹1,000 notes accounted for *86.4% 
   7. *Open Market Operations (OMOs) Cash Flow Trap:* When the RBI *sells* securities, money leaves commercial banks and enters the RBI (tightening). When the RBI *buys* securities, fresh money flows into commercial banks (loosening).
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -561,11 +560,7 @@ $ "Total Credit" = "Total Deposits" - "Initial Primary Deposit" = 2,50,000 - 50,
 ))
 #solution(5, [Under Indian currency statutes, the Reserve Bank of India holds the monopoly to issue currency notes of ₹2 and above, bearing the signature of the *Governor of the RBI*. However, the *One-Rupee note and all metallic coins are issued directly by the Ministry of Finance, Government of India*, and the One-Rupee note bears the official signature of the *Finance Secretary*.], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -615,11 +610,7 @@ $ "Total Credit" = "Total Deposits" - "Initial Primary Deposit" = 2,50,000 - 50,
 $ H = C + R $
 Where $C$ is currency held by the public, and $R$ encompasses total commercial bank cash reserves (statutory CRR balances with RBI + excess reserves + vault cash). It forms the base upon which the deposit multiplier operates.], answer: "A")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

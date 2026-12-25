@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Energy Systems & Physics*], [Conventional fuels, Nuclear 3-stage program, Renewables: Solar PV/CSP, Wind Betz limit (59.3%), Small hydro (&le; 25 MW), EROI metrics, BEE Star labeling, PAT scheme.], [3 MCQs], [15 Marks],
   [*Biofuels & Green Hydrogen*], [1G food crops, 2G non-food lignocellulose, 3G algae, 4G engineered microbes, Green H2 electrolysis, National Green Hydrogen Mission (5 MMT by 2030).], [2 MCQs], [10 Marks],
   [*Green Revolution & Agroecology*], [Chemical fertilizer NPK distortions, pesticide treadmill, Biofertilizers (Rhizobium, Azotobacter, VAM, Azolla), Biopesticides (Neem, Bt Cry toxins), NPOP, PGS-India.], [3 MCQs], [15 Marks],
@@ -34,9 +34,6 @@
   - *4. Total Economic Value (TEV) Invariant:* TEV is the sum of *Use Values* (Direct, Indirect ecosystem functions, Option) and *Non-Use Values* (Existence, Bequest values).
   - *5. Nuclear Fuel Cycle:* India's three-stage nuclear power program is: (Stage 1) Natural Uranium in PHWRs → (Stage 2) Fast Breeder Reactors utilizing Plutonium-239 → (Stage 3) Advanced Heavy Water Reactors fueled by vast domestic *Thorium-232*.
 ]
-
-
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -79,8 +76,14 @@ Under the Energy Conservation Act, 2001, the *Bureau of Energy Efficiency (BEE)*
 
 #v(6pt)
 #figure(
-  image("assets/evs_energy_transition_matrix.png", width: 76%),
-  caption: [Comparative Matrix: Conversion Physics, Capacity Factors, EROI, and Ecological Trade-offs across Energy Technologies (CUET Unit 5).]
+  placement: auto,
+  image("assets/evs_energy_transition_matrix.pdf", width: 100%),
+  caption: [Comparative Matrix: Conversion Physics, Capacity Factors, EROI, and Ecological Trade-offs across Energy Technologies (CUET Unit 5).],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_energy_transition_matrix_2.pdf", width: 100%),
+  caption: [Comparative Matrix: Conversion Physics, Capacity Factors, EROI, and Ecological Trade-offs across Energy Technologies (CUET Unit 5) (continued).],
 )
 #v(6pt)
 
@@ -152,8 +155,9 @@ Biofertilizers are microbial preparations containing living cells of beneficial 
 
 #v(6pt)
 #figure(
-  image("assets/evs_sustainable_agri_circular_framework.png", width: 76%),
-  caption: [The Agroecological Transition: Industrial Green Revolution Limits, Bio-inputs, IPM Threshold Dynamics, and Circular Valuation (CUET Unit 5).]
+  placement: auto,
+  image("assets/evs_sustainable_agri_circular_framework.pdf", width: 100%),
+  caption: [The Agroecological Transition: Industrial Green Revolution Limits, Bio-inputs, IPM Threshold Dynamics, and Circular Valuation (CUET Unit 5).],
 )
 #v(6pt)
 
@@ -243,9 +247,6 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
   [*Industrial Symbiosis*], [Circular Economy], [Kalundborg Framework], [Byproducts and waste heat of one plant serve as raw inputs for another.]
 )
 
-
-#pagebreak()
-
 // ==========================================
 // PAGE 12: SYNTHESIZER MINDMAP
 // ==========================================
@@ -253,7 +254,7 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
 #align(center)[
   #text(size: 14pt, weight: "bold", fill: rgb("#071A4D"))[Unit 5: Concept Synthesizer Mindmap]
   
-  #text(size: 9pt, style: "italic", fill: rgb("#475569"))[
+  #text(size: 11pt, style: "italic", fill: rgb("#475569"))[
     Visual Topology: Renewable Decarbonization, Biofuels, Agroecology, IPM Decision Gates & Natural Capital Valuation
   ]
 ]
@@ -261,12 +262,10 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
 #v(14pt)
 
 #figure(
-  image("assets/evs_energy_agriculture_synthesis_mindmap.png", width: 70%),
-  caption: [Synthesizer Mindmap: Structural Integration of Energy Physics, Agroecology, IPM Decision Architecture, and Ecosystem Valuation (CUET Unit 5).]
+  placement: auto,
+  image("assets/evs_energy_agriculture_synthesis_mindmap.pdf", width: 100%),
+  caption: [Synthesizer Mindmap: Structural Integration of Energy Physics, Agroecology, IPM Decision Architecture, and Ecosystem Valuation (CUET Unit 5).],
 )
-
-
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & FATAL CUET TRAPS
@@ -275,17 +274,14 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
 = Energy, Sustainable Agri & Resource Economics: Cheatsheet
 
 #cheatsheet-box(title: "Essential Energy Formulations & Agroecological Diagnostics")[
-  ▸ *Betz's Law (Wind Power):* Theoretical maximum energy extraction limit is 59.26% (16/27 of total wind flux). Power scales with $v^3$.  ▸ *India's 3-Stage Nuclear Blueprint:* Stage 1: PHWR (Natural U → Pu-239); Stage 2: Fast Breeder Reactor (Pu-239 → U-233); Stage 3: Thorium-232 breeders.  ▸ *Biofuel Generations:* 1G = Food crops (sugarcane, corn); 2G = Non-food lignocellulose (paddy straw, bagasse); 3G = Microalgae; 4G = Engineered solar fuel microbes.  ▸ *Green Hydrogen:* Zero-carbon water electrolysis powered strictly by 100% renewable electricity. Target: 5 MMT/yr by 2030.  ▸ *IPM Core Rule:* Economic Threshold is ALWAYS lower than Economic Injury Level: ET < EIL. Never spray chemicals before ET is breached.  ▸ *Bio-inputs Taxonomy:* Symbiotic N2 fixers: *Rhizobium* (pulses); Free-living: *Azotobacter*; Cyanobacteria: *Anabaena azollae* (paddy); P-mobilizer: *VAM* mycorrhizae. Biopesticides: Neem (*Azadirachtin*), *Bacillus thuringiensis* (*Bt* Cry toxins).  ▸ *Costanza Ecosystem Valuation:* 33 trillion dollars/yr in 1997, vastly exceeding global GNP.  ▸ *TEV Components:* Use Values (Direct, Indirect, Option) + Non-Use Values (Existence, Bequest).  ▸ *Circular Economy:* Ellen MacArthur loop replacing linear "Take-Make-Dispose" with biological and technical closed cycles.
+  - *Betz's Law (Wind Power):* Theoretical maximum energy extraction limit is 59.26% (16/27 of total wind flux). Power scales with $v^3$.  ▸ *India's 3-Stage Nuclear Blueprint:* Stage 1: PHWR (Natural U → Pu-239); Stage 2: Fast Breeder Reactor (Pu-239 → U-233); Stage 3: Thorium-232 breeders.  ▸ *Biofuel Generations:* 1G = Food crops (sugarcane, corn); 2G = Non-food lignocellulose (paddy straw, bagasse); 3G = Microalgae; 4G = Engineered solar fuel microbes.  ▸ *Green Hydrogen:* Zero-carbon water electrolysis powered strictly by 100% renewable electricity. Target: 5 MMT/yr by 2030.  ▸ *IPM Core Rule:* Economic Threshold is ALWAYS lower than Economic Injury Level: ET < EIL. Never spray chemicals before ET is breached.  ▸ *Bio-inputs Taxonomy:* Symbiotic N2 fixers: *Rhizobium* (pulses); Free-living: *Azotobacter*; Cyanobacteria: *Anabaena azollae* (paddy); P-mobilizer: *VAM* mycorrhizae. Biopesticides: Neem (*Azadirachtin*), *Bacillus thuringiensis* (*Bt* Cry toxins).  ▸ *Costanza Ecosystem Valuation:* 33 trillion dollars/yr in 1997, vastly exceeding global GNP.  ▸ *TEV Components:* Use Values (Direct, Indirect, Option) + Non-Use Values (Existence, Bequest).  ▸ *Circular Economy:* Ellen MacArthur loop replacing linear "Take-Make-Dispose" with biological and technical closed cycles.
 ]
 
 #v(8pt)
 
 #tip-box(title: "The Seven Fatal CUET Traps in Energy, Agriculture & Resource Economics")[
-  ▸ *FATAL TRAP 1 (The IPM Action Threshold Inequality):* Candidates frequently confuse ET with EIL. Remember: ET is the *action threshold* where management begins, whereas EIL is the *injury threshold* where cost of treatment equals financial loss! Thus, ET < EIL is an invariant law!  ▸ *FATAL TRAP 2 (Betz Limit Maximum):* Wind turbines *cannot* convert 100% of wind energy! The physical ceiling established by Betz's law is exactly *59.3%*!  ▸ *FATAL TRAP 3 (2G vs. 1G Biofuels Differentiation):* 1G ethanol uses *edible food crops* (sugarcane, corn); 2G ethanol uses *non-food lignocellulosic residues* (rice straw, stalks). Rice straw is 2G, NOT 1G!  ▸ *FATAL TRAP 4 (Thorium Fissile Fallacy):* Thorium-232 is *fertile*, NOT fissile! It cannot sustain a nuclear chain reaction on its own; it must capture a neutron in a breeder reactor to transmute into fissile *Uranium-233*!  ▸ *FATAL TRAP 5 (Biofertilizer Specificity):* Do NOT apply *Rhizobium* to wheat or rice! *Rhizobium* forms root nodules exclusively on *legumes*! For rice, the appropriate biofertilizer is *Azolla-Anabaena* or *Blue-Green Algae*!  ▸ *FATAL TRAP 6 (Existence Value Misconception):* Existence value is a *Non-Use Value*, NOT a direct use value! It represents satisfaction that a species (e.g. polar bears) exists, even if the person will never see or use it!  ▸ *FATAL TRAP 7 (Small Hydro Classification):* In India, hydroelectric projects up to *25 MW* capacity are classified as *Small Hydro (Renewable Energy)*, while large dams above 25 MW fall under the conventional power sector!
+  - *FATAL TRAP 1 (The IPM Action Threshold Inequality):* Candidates frequently confuse ET with EIL. Remember: ET is the *action threshold* where management begins, whereas EIL is the *injury threshold* where cost of treatment equals financial loss! Thus, ET < EIL is an invariant law!  ▸ *FATAL TRAP 2 (Betz Limit Maximum):* Wind turbines *cannot* convert 100% of wind energy! The physical ceiling established by Betz's law is exactly *59.3%*!  ▸ *FATAL TRAP 3 (2G vs. 1G Biofuels Differentiation):* 1G ethanol uses *edible food crops* (sugarcane, corn); 2G ethanol uses *non-food lignocellulosic residues* (rice straw, stalks). Rice straw is 2G, NOT 1G!  ▸ *FATAL TRAP 4 (Thorium Fissile Fallacy):* Thorium-232 is *fertile*, NOT fissile! It cannot sustain a nuclear chain reaction on its own; it must capture a neutron in a breeder reactor to transmute into fissile *Uranium-233*!  ▸ *FATAL TRAP 5 (Biofertilizer Specificity):* Do NOT apply *Rhizobium* to wheat or rice! *Rhizobium* forms root nodules exclusively on *legumes*! For rice, the appropriate biofertilizer is *Azolla-Anabaena* or *Blue-Green Algae*!  ▸ *FATAL TRAP 6 (Existence Value Misconception):* Existence value is a *Non-Use Value*, NOT a direct use value! It represents satisfaction that a species (e.g. polar bears) exists, even if the person will never see or use it!  ▸ *FATAL TRAP 7 (Small Hydro Classification):* In India, hydroelectric projects up to *25 MW* capacity are classified as *Small Hydro (Renewable Energy)*, while large dams above 25 MW fall under the conventional power sector!
 ]
-
-
-#pagebreak()
 
 // ==========================================
 // PAGES 14–16: 15 SOLVED MCQS STRICTLY [5, 5, 5]
@@ -373,9 +369,6 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
   answer: [A]
 )
 
-
-#pagebreak()
-
 #mcq(
   6,
   [In Dr. Robert Costanza's landmark 1997 valuation of global ecosystem services published in Nature, what was the estimated annual economic value of the biosphere's services?],
@@ -455,9 +448,6 @@ Promoted globally by the *Ellen MacArthur Foundation*, the Circular Economy repl
   [Bt Cry protoxins dissolve only in the alkaline midgut (pH > 9) of insects and bind specific cadherin receptors absent in mammals, causing pore formation and lysis.],
   answer: [B]
 )
-
-
-#pagebreak()
 
 #mcq(
   11,

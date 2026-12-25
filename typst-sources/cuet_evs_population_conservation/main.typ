@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Theoretical Dimensions & Formulae*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Theoretical Dimensions & Formulae*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Population Dynamics*], [Exponential growth ($d N / d t = r N$) vs. Logistic growth ($d N / d t = r N ((K - N) / K)$), carrying capacity ($K$), $r$- vs. $K$-selection, Survivorship curves (Types I, II, III).], [2 - 3 MCQs], [10 - 15 Marks],
   [*Demographic Transitions*], [5-Stage Demographic Transition Model (DTM), Crude Birth Rate (CBR), Crude Death Rate (CDR), Total Fertility Rate (TFR), Age-sex population pyramids.], [2 MCQs], [10 Marks],
   [*Protected Area Networks*], [In-situ (National Parks, Wildlife Sanctuaries, Biosphere Reserves, Sacred Groves) vs. Ex-situ (Zoos, Botanical Gardens, Cryopreservation, Gene Banks), WPA 1972.], [2 - 3 MCQs], [10 - 15 Marks],
@@ -34,7 +34,6 @@
   - *4. Hotspot Dual Criteria:* Both criteria are mandatory: at least *1,500 endemic vascular plant species* AND *loss of $>= 70%$ of primary native vegetation*.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -102,8 +101,14 @@ Plotting the logarithmic number of surviving individuals against percentage of m
 - *Type III (Concave Curve):* Extremely high mortality in juvenile stages; the minute fraction that survives early bottlenecks exhibits high subsequent longevity. Characteristic of $r$-strategists (oysters, pelagic marine fish, frogs, perennial trees).
 
 #figure(
-  image("assets/evs_conservation_biodiversity_matrix.png", width: 76%),
-  caption: [Protected Areas & Biodiversity Conservation Matrix: In-Situ vs. Ex-Situ Systems]
+  placement: auto,
+  image("assets/evs_conservation_biodiversity_matrix.pdf", width: 100%),
+  caption: [Protected Areas & Biodiversity Conservation Matrix: In-Situ vs. Ex-Situ Systems],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_conservation_biodiversity_matrix_2.pdf", width: 100%),
+  caption: [Protected Areas & Biodiversity Conservation Matrix: In-Situ vs. Ex-Situ Systems (continued).],
 )
 
 = 2. Human Demography & The Demographic Transition Model (DTM)
@@ -141,8 +146,9 @@ The Demographic Transition Model (formalized by Warren Thompson and Frank Notest
 - *India's Demographic Context:* India has transitioned into *Stage 3*, with its national TFR dropping to *2.0* (NFHS-5, 2019–21), which is below the replacement threshold of 2.1.
 
 #figure(
-  image("assets/evs_population_dynamics_framework.png", width: 76%),
-  caption: [Population Dynamics Architecture: Growth Models, r/K Strategies & Demography]
+  placement: auto,
+  image("assets/evs_population_dynamics_framework.pdf", width: 100%),
+  caption: [Population Dynamics Architecture: Growth Models, r/K Strategies & Demography],
 )
 
 = 3. Conservation Biology: Protected Area Networks & Legal Architecture
@@ -264,7 +270,6 @@ Raymond Lindeman demonstrated that energy flow through ecological trophic levels
   [*Project Tiger*], [Govt of India (1973)], [April 1, 1973 (Corbett)], [NTCA statutory status in 2006; Core-Buffer management framework.]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: SYNTHESIZER MINDMAP
@@ -273,11 +278,11 @@ Raymond Lindeman demonstrated that energy flow through ecological trophic levels
 = Population & Conservation Ecology: Synthesis Mindmap
 
 #figure(
-  image("assets/evs_population_conservation_synthesis_mindmap.png", width: 70%),
-  caption: [Unit 2: Population and Conservation Ecology — Comprehensive Synthesis Mindmap]
+  placement: auto,
+  image("assets/evs_population_conservation_synthesis_mindmap.pdf", width: 100%),
+  caption: [Unit 2: Population and Conservation Ecology — Comprehensive Synthesis Mindmap],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & FATAL CUET TRAPS
@@ -286,14 +291,13 @@ Raymond Lindeman demonstrated that energy flow through ecological trophic levels
 = Population & Conservation Ecology: Quick Reference Cheatsheet
 
 #cheatsheet-box(title: "Essential Quantitative & Conservation Invariants")[
-  ▸ *Population Kinetics:* Exponential: $d N / d t = r N$; Logistic: $d N / d t = r N ((K - N)/K)$. Growth rate is zero when $N = K$; growth rate is maximal at $N = K / 2$.  ▸ *Survivorship Profiles:* Type I = Convex (high late-life mortality, $K$-strategists); Type II = Linear diagonal (constant mortality, birds); Type III = Concave (massive juvenile mortality, $r$-strategists).  ▸ *Demographic Transition:* Stage 1 (High CBR, High CDR); Stage 2 (High CBR, Falling CDR $->$ explosion); Stage 3 (Falling CBR, Low CDR); Stage 4 (Low CBR, Low CDR $->$ stable); Stage 5 (CBR $<$ CDR $->$ decline).  ▸ *Conservation Jurisprudence:* National Parks (zero grazing, zero private rights, Section 35 WPA 1972); Wildlife Sanctuaries (regulated grazing permitted, Section 18); Biosphere Reserves (UNESCO MAB, 3 zones: Core, Buffer, Transition).  ▸ *Norman Myers Hotspots:* 1,500 endemic vascular plant species AND $>= 70%$ habitat lost. 36 globally; 4 in India.  ▸ *Ecological Energetics:* Lindeman's 10% law. Energy pyramid = NEVER INVERTED. Biomass pyramid = INVERTED in open oceans/lakes.
+  - *Population Kinetics:* Exponential: $d N / d t = r N$; Logistic: $d N / d t = r N ((K - N)/K)$. Growth rate is zero when $N = K$; growth rate is maximal at $N = K / 2$.  ▸ *Survivorship Profiles:* Type I = Convex (high late-life mortality, $K$-strategists); Type II = Linear diagonal (constant mortality, birds); Type III = Concave (massive juvenile mortality, $r$-strategists).  ▸ *Demographic Transition:* Stage 1 (High CBR, High CDR); Stage 2 (High CBR, Falling CDR $->$ explosion); Stage 3 (Falling CBR, Low CDR); Stage 4 (Low CBR, Low CDR $->$ stable); Stage 5 (CBR $<$ CDR $->$ decline).  ▸ *Conservation Jurisprudence:* National Parks (zero grazing, zero private rights, Section 35 WPA 1972); Wildlife Sanctuaries (regulated grazing permitted, Section 18); Biosphere Reserves (UNESCO MAB, 3 zones: Core, Buffer, Transition).  ▸ *Norman Myers Hotspots:* 1,500 endemic vascular plant species AND $>= 70%$ habitat lost. 36 globally; 4 in India.  ▸ *Ecological Energetics:* Lindeman's 10% law. Energy pyramid = NEVER INVERTED. Biomass pyramid = INVERTED in open oceans/lakes.
 ]
 
 #tip-box(title: "THE SEVEN FATAL CUET TRAPS IN POPULATION & CONSERVATION ECOLOGY")[
-  ▸ *FATAL TRAP 1 (Inverted Biomass Pyramid Context):* Examiners ask which pyramid is inverted in an aquatic ocean ecosystem. Mark *Pyramid of Biomass* (phytoplankton standing crop is smaller than zooplankton/whales)! The *Pyramid of Energy is NEVER inverted* under any circumstances!  ▸ *FATAL TRAP 2 (Maximal Population Growth Point):* In logistic growth, growth rate ($d N / d t$) is NOT maximal when $N = K$ (at $N = K$, growth rate is zero!). Growth rate is maximal at the inflection point: *$N = K / 2$*!  ▸ *FATAL TRAP 3 (National Park vs. Sanctuary Rights):* Can private livestock grazing be permitted in a National Park? *NO, strictly prohibited by law!* Regulated grazing can only be permitted in a *Wildlife Sanctuary* by the Chief Wildlife Warden!  ▸ *FATAL TRAP 4 (India's Biosphere Reserve Counts):* Do not confuse total Biosphere Reserves with UNESCO WNBR reserves! India has *18 Biosphere Reserves*, but only *12 are included in UNESCO's WNBR*!  ▸ *FATAL TRAP 5 (Hotspot Dual Requirement):* Having high biodiversity alone does NOT make a region a hotspot! It must have lost *at least 70% of its primary habitat*! The Amazon basin has immense biodiversity but is NOT a hotspot because it retains $> 30%$ of its primary forest!  ▸ *FATAL TRAP 6 (Keystone vs. Dominant Species):* A dominant species has high biomass and high impact (e.g., dominant forest trees). A *Keystone species* has a *disproportionate impact relative to its low biomass* (e.g., predatory sea stars, sea otters)!  ▸ *FATAL TRAP 7 (India's Current DTM Stage):* Candidates often guess India is still in Stage 2 explosion. India has entered *Stage 3 (Late Expanding)*, with TFR reaching replacement level (~2.0)!
+  - *FATAL TRAP 1 (Inverted Biomass Pyramid Context):* Examiners ask which pyramid is inverted in an aquatic ocean ecosystem. Mark *Pyramid of Biomass* (phytoplankton standing crop is smaller than zooplankton/whales)! The *Pyramid of Energy is NEVER inverted* under any circumstances!  ▸ *FATAL TRAP 2 (Maximal Population Growth Point):* In logistic growth, growth rate ($d N / d t$) is NOT maximal when $N = K$ (at $N = K$, growth rate is zero!). Growth rate is maximal at the inflection point: *$N = K / 2$*!  ▸ *FATAL TRAP 3 (National Park vs. Sanctuary Rights):* Can private livestock grazing be permitted in a National Park? *NO, strictly prohibited by law!* Regulated grazing can only be permitted in a *Wildlife Sanctuary* by the Chief Wildlife Warden!  ▸ *FATAL TRAP 4 (India's Biosphere Reserve Counts):* Do not confuse total Biosphere Reserves with UNESCO WNBR reserves! India has *18 Biosphere Reserves*, but only *12 are included in UNESCO's WNBR*!  ▸ *FATAL TRAP 5 (Hotspot Dual Requirement):* Having high biodiversity alone does NOT make a region a hotspot! It must have lost *at least 70% of its primary habitat*! The Amazon basin has immense biodiversity but is NOT a hotspot because it retains $> 30%$ of its primary forest!  ▸ *FATAL TRAP 6 (Keystone vs. Dominant Species):* A dominant species has high biomass and high impact (e.g., dominant forest trees). A *Keystone species* has a *disproportionate impact relative to its low biomass* (e.g., predatory sea stars, sea otters)!  ▸ *FATAL TRAP 7 (India's Current DTM Stage):* Candidates often guess India is still in Stage 2 explosion. India has entered *Stage 3 (Late Expanding)*, with TFR reaching replacement level (~2.0)!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 14–16: 15 SOLVED MCQS STRICTLY [5, 5, 5]
@@ -381,7 +385,6 @@ Raymond Lindeman demonstrated that energy flow through ecological trophic levels
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -463,7 +466,6 @@ Raymond Lindeman demonstrated that energy flow through ecological trophic levels
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   11,

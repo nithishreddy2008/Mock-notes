@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thinkers*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Growth Limits*], [GDP/GNP critique, Herman Daly's Steady-State Economics, Club of Rome's *The Limits to Growth* (1972) World3 model, Ecological Footprint (Rees & Wackernagel), Earth Overshoot Day.], [2 - 3 MCQs], [10 - 15 Marks],
   [*The Commons*], [Hardin's *Tragedy of the Commons* (1968), CPRs (high rivalry, high exclusion cost), Elinor Ostrom's 8 Design Principles (*Governing the Commons* 1990), Polycentricity.], [3 MCQs], [15 Marks],
   [*Urbanization*], [Push-pull migration, sprawl, Urban Heat Island (UHI delta 2-8°C), low albedo materials, canyon trapping, runoff coefficient surge, flash floods, slum civic deficits.], [2 - 3 MCQs], [10 - 15 Marks],
@@ -34,9 +34,6 @@
   - *4. UHI & Runoff:* UHI delta reaches 2°C to 8°C due to low albedo and canyon trapping. Runoff coefficient surges from 10% to over 55%.
   - *5. GRIHA Identity:* India's indigenous rating tool is *GRIHA* (TERI/MNRE), scoring 34 criteria on a 100-point scale.
 ]
-
-
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -87,8 +84,6 @@ In the 1990s, *William Rees* and *Mathis Wackernagel* introduced the *Ecological
   $ "Earth Overshoot Day" = ("Planet's Biocapacity" / "Humanity's Ecological Footprint") times 365 $
   - In 1970, EOD fell on December 30. Today, it falls in early August, meaning humanity consumes at a rate of *1.7 Earths*.
 
-
-
 == 1.6 Kenneth Boulding's "Spaceship Earth" & Max-Neef's Human Scale Development
 In his seminal 1966 essay, _"The Economics of the Coming Spaceship Earth"_, economist *Kenneth Boulding* contrasted two civilizational worldviews:
 - *The Cowboy Economy:* Characteristic of open frontiers, reckless resource extraction, and unrestrained waste dumping. Success is measured by the volume of throughput from production to consumption.
@@ -110,8 +105,14 @@ In December 1968, *Garrett Hardin* published _"The Tragedy of the Commons"_ in *
 
 #v(6pt)
 #figure(
-  image("assets/evs_urbanization_development_matrix.png", width: 76%),
-  caption: [Comparative Matrix: Urbanization Vectors, Thermal Microclimates, Impervious Surfaces, and Green Building Rating Systems (CUET Unit 4).]
+  placement: auto,
+  image("assets/evs_urbanization_development_matrix.pdf", width: 100%),
+  caption: [Comparative Matrix: Urbanization Vectors, Thermal Microclimates, Impervious Surfaces, and Green Building Rating Systems (CUET Unit 4).],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_urbanization_development_matrix_2.pdf", width: 100%),
+  caption: [Comparative Matrix: Urbanization Vectors, Thermal Microclimates, Impervious Surfaces, and Green Building Rating Systems (CUET Unit 4) (continued).],
 )
 #v(6pt)
 
@@ -156,8 +157,6 @@ Political economist *Elinor Ostrom* (1933–2012; Nobel Memorial Prize 2009) cha
 6. *Low-Cost Conflict Resolution:* Rapid, local, accessible mechanisms for dispute resolution.
 7. *Minimal Recognition of Rights:* External government authorities respect community self-governance.
 8. *Nested Enterprises:* Complex, multi-tiered CPRs are organized into polycentric, nested governance layers.
-
-
 
 == 2.6 Game Theory of CPRs & Traditional Indian Community Institutions
 - *The Prisoner's Dilemma of the Commons:* When resource appropriators make decisions in isolation without institutional communication, the *Nash Equilibrium* results in mutual defection (over-extraction), leading to sub-optimal collective ruin. Ostrom proved that repeated communication, monitoring, and shared social norms transform the game from a competitive dilemma into an iterated cooperative equilibrium.
@@ -205,8 +204,9 @@ Informal settlements (*slums*) experience severe deficits in basic civic infrast
 
 #v(6pt)
 #figure(
-  image("assets/evs_commons_governance_framework.png", width: 76%),
-  caption: [The Commons Governance Lifecycle: Hardin's Open-Access Dilemma, CPR Institutional Diagnostics, Ostrom's 8 Principles, and Steady-State Equilibrium (CUET Unit 4).]
+  placement: auto,
+  image("assets/evs_commons_governance_framework.pdf", width: 100%),
+  caption: [The Commons Governance Lifecycle: Hardin's Open-Access Dilemma, CPR Institutional Diagnostics, Ostrom's 8 Principles, and Steady-State Equilibrium (CUET Unit 4).],
 )
 #v(6pt)
 
@@ -258,8 +258,6 @@ Formulated in 2009 by *Johan Rockström* and *Will Steffen* (Stockholm Resilienc
 1. *Environmental Justice Movement:* Sparked in *1982 in Warren County, North Carolina*, protesting against a toxic PCB landfill sited in a poor African American community. Sociologist *Robert Bullard* (*Dumping in Dixie*, 1990) documented systemic *environmental racism* in hazardous facility siting.
 2. *Climate Refugees:* Populations displaced by sea-level rise (Tuvalu, Sundarbans), desertification, and floods. They possess *zero legal refugee status* under the 1951 UN Refugee Convention, which strictly covers persecution based on race, religion, nationality, or political affiliation.
 
-
-
 == 5.6 Kate Raworth's "Doughnut Economics" (2017)
 British ecological economist *Kate Raworth* synthesized human development and ecological limits into the *Doughnut Framework*:
 - *The Social Foundation:* Derived from the internationally agreed minimum standards of the *Sustainable Development Goals (SDGs)*—ensuring no human falls short on essentials: clean water, adequate nutrition, healthcare, education, housing, energy, gender equality, and political voice.
@@ -287,9 +285,6 @@ British ecological economist *Kate Raworth* synthesized human development and ec
   [*Environmental Justice*], [Robert Bullard (1990)], [Warren County (1982)], [Protests against toxic PCB landfill siting; environmental racism baseline.]
 )
 
-
-#pagebreak()
-
 // ==========================================
 // PAGE 12: SYNTHESIZER MINDMAP
 // ==========================================
@@ -297,7 +292,7 @@ British ecological economist *Kate Raworth* synthesized human development and ec
 #align(center)[
   #text(size: 14pt, weight: "bold", fill: rgb("#071A4D"))[Unit 4: Concept Synthesizer Mindmap]
   
-  #text(size: 9pt, style: "italic", fill: rgb("#475569"))[
+  #text(size: 11pt, style: "italic", fill: rgb("#475569"))[
     Comprehensive Visual Topology: Growth Limits, Ostrom's Commons, Urban Systems & Environmental Justice
   ]
 ]
@@ -305,12 +300,10 @@ British ecological economist *Kate Raworth* synthesized human development and ec
 #v(14pt)
 
 #figure(
-  image("assets/evs_development_environment_synthesis_mindmap.png", width: 70%),
-  caption: [Synthesizer Mindmap: Structural Integration of Growth Limits, Ostrom's CPR Design Principles, Urban Heat Island, and Environmental Equity (CUET Unit 4).]
+  placement: auto,
+  image("assets/evs_development_environment_synthesis_mindmap.pdf", width: 100%),
+  caption: [Synthesizer Mindmap: Structural Integration of Growth Limits, Ostrom's CPR Design Principles, Urban Heat Island, and Environmental Equity (CUET Unit 4).],
 )
-
-
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & FATAL CUET TRAPS
@@ -319,17 +312,14 @@ British ecological economist *Kate Raworth* synthesized human development and ec
 = Development and Environment: Quick Reference Cheatsheet
 
 #cheatsheet-box(title: "Essential Theoretical Dimensions & Regulatory Benchmarks")[
-  ▸ *IPAT Formulation:* $I = P times A times T$ (Impact = Population $times$ Affluence $times$ Technology) formulated by Paul Ehrlich & John Holdren.  ▸ *Earth Overshoot Day:* $("Planet's Biocapacity" / "Humanity's Ecological Footprint") times 365$. Currently marks consumption at approx 1.7 Earths.  ▸ *Thermodynamic Subsystem (Herman Daly):* The economy is an *open subsystem* inside a *finite, closed biophysical ecosphere*. SSE requires constant stocks of capital and people maintained at minimal physical throughput.  ▸ *CPRs Economic Definition:* High subtractability (rivalry) paired with high cost of exclusion (difficult to fence).  ▸ *Ostrom's 8 Principles:* (1) Defined boundaries, (2) Congruent rules, (3) Collective choice, (4) Accountable monitoring, (5) Graduated sanctions, (6) Low-cost conflict resolution, (7) Recognized rights, (8) Nested polycentric tiers.  ▸ *Urban Heat Island (UHI):* Ambient temperature delta (ΔT = 2°C to 8°C) caused by low albedo ($0.05-0.20$), high thermal mass, street canyon radiant trapping, and loss of latent evaporative cooling.  ▸ *Runoff Coefficient ($C$):* Fraction of rainfall converted to surface runoff. Natural forest: $0.10-0.20$; Dense urban core: $0.70-0.95$.  ▸ *GRIHA Rating System:* India's indigenous green building code formulated by TERI/MNRE; 100-point scale across 34 criteria awarding 1-Star to 5-Star ratings.  ▸ *Planetary Boundaries (Rockström):* 9 global biophysical systems; Climate change, Biosphere integrity, Land-use change, Freshwater change, Biogeochemical flows, and Novel entities are currently transgressed.
+  - *IPAT Formulation:* $I = P times A times T$ (Impact = Population $times$ Affluence $times$ Technology) formulated by Paul Ehrlich & John Holdren.  ▸ *Earth Overshoot Day:* $("Planet's Biocapacity" / "Humanity's Ecological Footprint") times 365$. Currently marks consumption at approx 1.7 Earths.  ▸ *Thermodynamic Subsystem (Herman Daly):* The economy is an *open subsystem* inside a *finite, closed biophysical ecosphere*. SSE requires constant stocks of capital and people maintained at minimal physical throughput.  ▸ *CPRs Economic Definition:* High subtractability (rivalry) paired with high cost of exclusion (difficult to fence).  ▸ *Ostrom's 8 Principles:* (1) Defined boundaries, (2) Congruent rules, (3) Collective choice, (4) Accountable monitoring, (5) Graduated sanctions, (6) Low-cost conflict resolution, (7) Recognized rights, (8) Nested polycentric tiers.  ▸ *Urban Heat Island (UHI):* Ambient temperature delta (ΔT = 2°C to 8°C) caused by low albedo ($0.05-0.20$), high thermal mass, street canyon radiant trapping, and loss of latent evaporative cooling.  ▸ *Runoff Coefficient ($C$):* Fraction of rainfall converted to surface runoff. Natural forest: $0.10-0.20$; Dense urban core: $0.70-0.95$.  ▸ *GRIHA Rating System:* India's indigenous green building code formulated by TERI/MNRE; 100-point scale across 34 criteria awarding 1-Star to 5-Star ratings.  ▸ *Planetary Boundaries (Rockström):* 9 global biophysical systems; Climate change, Biosphere integrity, Land-use change, Freshwater change, Biogeochemical flows, and Novel entities are currently transgressed.
 ]
 
 #v(8pt)
 
 #tip-box(title: "The Seven Fatal CUET Traps in Development and Environment")[
-  ▸ *FATAL TRAP 1 (Hardin vs. Ostrom Core Fallacy):* Candidates frequently assume Garrett Hardin was describing communal property. Hardin described *unregulated open access* with zero communication! Elinor Ostrom proved that true *Common Pool Resources (CPRs)* are governed through community institutions and graduated sanctions.  ▸ *FATAL TRAP 2 (GDP Defensive Expenditure Illusion):* Oil spill cleanups, hospital treatments after toxic gas leaks, and rebuilding after floods *increase* GDP! GDP measures market activity, NOT ecological or social welfare.  ▸ *FATAL TRAP 3 (CPRs vs. Public Goods Distinction):* Both have high exclusion costs, but CPRs are *rival (high subtractability)*—one herdsman's grazing subtracts grass from others—whereas Public Goods (clean air, national defense) are *non-rival (low subtractability)*!  ▸ *FATAL TRAP 4 (GRIHA National Identity):* Do not confuse GRIHA with LEED! LEED was developed by the *U.S. Green Building Council (USGBC)*; *GRIHA* is India's own national rating system developed by TERI and adopted by MNRE!  ▸ *FATAL TRAP 5 (UHI Evapotranspiration Invariant):* Candidates confuse sensible heat with latent heat. Urban areas have *higher sensible heat* and *lower latent heat flux* because concrete and asphalt prevent vegetative evapotranspiration!  ▸ *FATAL TRAP 6 (Intergenerational vs. Intragenerational Equity):* Intergenerational equity is across *time* (present vs unborn future generations); Intragenerational equity is across *space/societies today* (Global North vs Global South, rich vs poor).  ▸ *FATAL TRAP 7 (Climate Refugee Legal Status):* Under the 1951 UN Refugee Convention, climate-displaced individuals *do not* possess legal refugee status! The convention strictly covers persecution based on race, religion, nationality, or political group.
+  - *FATAL TRAP 1 (Hardin vs. Ostrom Core Fallacy):* Candidates frequently assume Garrett Hardin was describing communal property. Hardin described *unregulated open access* with zero communication! Elinor Ostrom proved that true *Common Pool Resources (CPRs)* are governed through community institutions and graduated sanctions.  ▸ *FATAL TRAP 2 (GDP Defensive Expenditure Illusion):* Oil spill cleanups, hospital treatments after toxic gas leaks, and rebuilding after floods *increase* GDP! GDP measures market activity, NOT ecological or social welfare.  ▸ *FATAL TRAP 3 (CPRs vs. Public Goods Distinction):* Both have high exclusion costs, but CPRs are *rival (high subtractability)*—one herdsman's grazing subtracts grass from others—whereas Public Goods (clean air, national defense) are *non-rival (low subtractability)*!  ▸ *FATAL TRAP 4 (GRIHA National Identity):* Do not confuse GRIHA with LEED! LEED was developed by the *U.S. Green Building Council (USGBC)*; *GRIHA* is India's own national rating system developed by TERI and adopted by MNRE!  ▸ *FATAL TRAP 5 (UHI Evapotranspiration Invariant):* Candidates confuse sensible heat with latent heat. Urban areas have *higher sensible heat* and *lower latent heat flux* because concrete and asphalt prevent vegetative evapotranspiration!  ▸ *FATAL TRAP 6 (Intergenerational vs. Intragenerational Equity):* Intergenerational equity is across *time* (present vs unborn future generations); Intragenerational equity is across *space/societies today* (Global North vs Global South, rich vs poor).  ▸ *FATAL TRAP 7 (Climate Refugee Legal Status):* Under the 1951 UN Refugee Convention, climate-displaced individuals *do not* possess legal refugee status! The convention strictly covers persecution based on race, religion, nationality, or political group.
 ]
-
-
-#pagebreak()
 
 // ==========================================
 // PAGES 14–16: 15 SOLVED MCQS STRICTLY [5, 5, 5]
@@ -417,9 +407,6 @@ British ecological economist *Kate Raworth* synthesized human development and ec
   answer: [A]
 )
 
-
-#pagebreak()
-
 #mcq(
   6,
   [Why does the Urban Heat Island (UHI) effect cause nighttime temperatures in cities to remain significantly higher (ΔT = 2°C to 8°C)?],
@@ -499,9 +486,6 @@ British ecological economist *Kate Raworth* synthesized human development and ec
   [Warren County protests in 1982 against a toxic PCB landfill catalyzed the Environmental Justice movement against environmental racism.],
   answer: [B]
 )
-
-
-#pagebreak()
 
 #mcq(
   11,

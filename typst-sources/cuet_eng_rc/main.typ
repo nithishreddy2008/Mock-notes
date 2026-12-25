@@ -80,8 +80,14 @@ Literary passages feature excerpts from classical or modern literature, contempl
 - *Reading Protocol:* Read with heightened sensitivity to adjectives, descriptive adverbs, and stylistic devices. Ask at the end of each paragraph: *What is the author's emotional posture toward the subject?*
 
 #figure(
-  image("assets/eng_rc_passage_types.png", width: 88%),
+  placement: auto,
+  image("assets/eng_rc_passage_types.pdf", width: 100%),
   caption: [Comparative architectural matrix of the three CUET passage types, detailing their linguistic texture, cognitive focus, reading protocols, and characteristic question traps.],
+)
+#figure(
+  placement: auto,
+  image("assets/eng_rc_passage_types_2.pdf", width: 100%),
+  caption: [Comparative architectural matrix of the three CUET passage types, detailing their linguistic texture, cognitive focus, reading protocols, and characteristic question traps (continued).],
 )
 
 #table(
@@ -166,8 +172,14 @@ Almost every reading comprehension question administered in CUET UG belongs to o
 - *Solving Protocol:* Execute the *Substitution Technique*. Disregard your preconceived dictionary definitions. Replace the target word in the original sentence with each given option. Whichever option preserves the author's original tone and grammatical coherence is the correct answer.
 
 #figure(
-  image("assets/eng_rc_question_taxonomy_and_tone.png", width: 88%),
+  placement: auto,
+  image("assets/eng_rc_question_taxonomy_and_tone.pdf", width: 100%),
   caption: [Comprehensive question taxonomy and the emotional tone spectrum, highlighting cognitive requirements, solving mechanisms, and linguistic sentiment markers.],
+)
+#figure(
+  placement: auto,
+  image("assets/eng_rc_question_taxonomy_and_tone_2.pdf", width: 100%),
+  caption: [Comprehensive question taxonomy and the emotional tone spectrum, highlighting cognitive requirements, solving mechanisms, and linguistic sentiment markers (continued).],
 )
 
 == 5. Author's Tone, Mood, and Attitude
@@ -285,12 +297,12 @@ Examiners frequently craft wrong options around classical cognitive and logical 
 - *False Dichotomy:* Posing a complex situation as an all-or-nothing binary choice (e.g., "Either we halt industrial growth entirely or accept complete extinction").
 - *The Straw Man Distortion:* Exaggerating or mischaracterizing the author's nuanced position into an absurd, indefensible extreme.
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/eng_rc_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/eng_rc_mindmap.pdf", width: 100%),
   caption: [Comprehensive architectural mindmap of CUET Reading Comprehension: Synthesizing the 3 passage archetypes, the 4-step solving algorithm, the 6 question families, tone evaluation, and exam-day pacing.],
 )
 
@@ -304,7 +316,6 @@ Examiners frequently craft wrong options around classical cognitive and logical 
   - *Absolute Word Filter:* Treat *always, never, only, all, impossible* with extreme suspicion—they are examiner distractor markers.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy & Elimination Cheatsheet — Reading Comprehension")[
   *1. Core Operational Algorithm:*
@@ -334,9 +345,6 @@ Examiners frequently craft wrong options around classical cognitive and logical 
   7. *The Speculative Inference Leap:* Treating an unstated but plausible future outcome as an inference. An inference must be provable from premises already inside the text.
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1: Factual Passage (Q1 to Q5)
 
@@ -384,7 +392,6 @@ Examiners frequently craft wrong options around classical cognitive and logical 
 ))
 #solution(5, [Applying the Goldilocks rule: Option C captures both the biological mechanisms (trophic transfer/biomagnification) and engineering limits (wastewater/remediation bottlenecks). Option A states a distortion; Option B is counter-factual ("insurmountable"); Option D is contradicted by ongoing pollution.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 2: Narrative Passage (Q6 to Q10)
 
@@ -432,7 +439,6 @@ Examiners frequently craft wrong options around classical cognitive and logical 
 ))
 #solution(10, [Linguistic markers: The author employs admiring diction: "audacious clandestine expedition", "unflinching cadence", "determination never faltered", and "astonishing cartographic fidelity". These reflect deep admiration and reverent appreciation (Option A).], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 3: Literary Passage (Q11 to Q15)
 

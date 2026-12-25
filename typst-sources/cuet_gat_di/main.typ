@@ -84,7 +84,8 @@ When given a terminal value after an $x%$ appreciation or depreciation:
   $ "Cost Price" = 15,000 times 4/5 = 12,000 text(" rupees"). $
 
 #figure(
-  image("assets/gat_di_chart_panel.png", width: 88%),
+  placement: auto,
+  image("assets/gat_di_chart_panel.pdf", width: 100%),
   caption: [Systematic extraction workflow for Data Interpretation: Highlighting frame triage, coordinate mapping, fraction conversions, and the eye-check validation routine.],
 )
 
@@ -139,8 +140,14 @@ $ A_"weighted" = (n_1 A_1 + n_2 A_2) / (n_1 + n_2) $
 - *Pitfall:* One cannot simply average the averages ($A_1 + A_2 / 2$) unless both sub-groups contain an identical number of observations ($n_1 = n_2$).
 
 #figure(
-  image("assets/gat_di_advanced_chart_models.png", width: 88%),
+  placement: auto,
+  image("assets/gat_di_advanced_chart_models.pdf", width: 100%),
   caption: [Comprehensive architectural taxonomy of Data Interpretation: Illustrating chart modalities, arithmetic multipliers, statistical measures, and the 4-phase solving algorithm.],
+)
+#figure(
+  placement: auto,
+  image("assets/gat_di_advanced_chart_models_2.pdf", width: 100%),
+  caption: [Comprehensive architectural taxonomy of Data Interpretation: Illustrating chart modalities, arithmetic multipliers, statistical measures, and the 4-phase solving algorithm (continued).],
 )
 
 = Modalities of Data Interpretation
@@ -209,9 +216,6 @@ To conquer 50 questions in 60 minutes, candidates must execute calculations thro
   - Since $1%$ of $682 approx 6.8$, the ratio is approximately $20% + 1% = 21.0%$.
   - This calculation takes 6 seconds mentally without scrap paper!
 - *Unit Scaling Vigilance:* In NTA papers, graphs often print labels like *Production in '000 Units* or *Values in ₹ Millions*. An answer of 45 on the axis actually denotes $45,000$ or $₹ 4,50,00,000$.
-
-#pagebreak()
-
 
 = Advanced Commercial Arithmetic: Discounts, Interest & Faulty Weights
 
@@ -309,7 +313,8 @@ Let the speed of a boat in still water be $v$ and the speed of the water current
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/gat_di_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/gat_di_mindmap.pdf", width: 100%),
   caption: [Comprehensive architectural mindmap of Numerical Ability & Data Interpretation: Synthesizing percentage anchors, ratio partitioning, average manipulation, chart topologies, and speed analytics.],
 )
 
@@ -323,7 +328,6 @@ Let the speed of a boat in still water be $v$ and the speed of the water current
   - *Partnership Capital-Time:* Profit splits strictly in tildeortion to $(C_1 T_1) : (C_2 T_2)$.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Formula Cheatsheet — Numerical Ability & Data Interpretation")[
   *1. Percentages & Multipliers:*
@@ -353,9 +357,6 @@ Let the speed of a boat in still water be $v$ and the speed of the water current
   7. *Subtractive Segment Failure in Stacked Bars:* Reading the total height of a stacked bar instead of subtracting the lower boundary to isolate an internal component's true magnitude.
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1: Percentages & Ratios (Q1 to Q5)
 
@@ -422,7 +423,6 @@ Merchant B's share $= 3 times 13,000 = ₹39,000$.
 Let $x$ litres of water be added. The volume of milk remains constant at 70 litres:
 $ 70 / (10 + x) = 4 / 1 ==> 4(10 + x) = 70 ==> 40 + 4x = 70 ==> 4x = 30 ==> x = 7.5 text(" litres"). $], answer: [B])
 
-#pagebreak()
 
 = Practice Questions — Part 2: Averages & Statistics (Q6 to Q10)
 
@@ -490,7 +490,6 @@ $ "Mode" approx 3 times "Median" - 2 times "Mean" $
 Substitute the given parameters:
 $ "Mode" approx 3(34.0) - 2(36.0) = 102.0 - 72.0 = 30.0. $], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 3: Data Interpretation Set (Q11 to Q15)
 

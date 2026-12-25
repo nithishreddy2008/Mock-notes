@@ -85,8 +85,14 @@ A scrambled sentence or paragraph is an exercise in structural logic. Sentences 
 ]
 
 #figure(
-  image("assets/eng_va_question_families.png", width: 88%),
+  placement: auto,
+  image("assets/eng_va_question_families.pdf", width: 100%),
   caption: [Systematic taxonomy of the four CUET Verbal Ability question families, outlining their operational solving routines, cognitive verification checks, and high-frequency traps.],
+)
+#figure(
+  placement: auto,
+  image("assets/eng_va_question_families_2.pdf", width: 100%),
+  caption: [Systematic taxonomy of the four CUET Verbal Ability question families, outlining their operational solving routines, cognitive verification checks, and high-frequency traps (continued).],
 )
 
 = Master Grammar & Syntactic Architecture
@@ -135,8 +141,14 @@ Elements performing identical grammatical functions in a sentence must share ide
   - *Type 3 (Counterfactual Past):* _If they *had alerted* the authorities, the disaster *would have been* averted._ (Past Perfect $arrow$ Would have + V3)
 
 #figure(
-  image("assets/eng_va_grammar_and_vocabulary.png", width: 88%),
+  placement: auto,
+  image("assets/eng_va_grammar_and_vocabulary.pdf", width: 100%),
   caption: [Comprehensive architecture of CUET Verbal Ability: Detailing core syntactic rules, sentence rearrangement signposts, lexical acquisition models, and the 4-step solving protocol.],
+)
+#figure(
+  placement: auto,
+  image("assets/eng_va_grammar_and_vocabulary_2.pdf", width: 100%),
+  caption: [Comprehensive architecture of CUET Verbal Ability: Detailing core syntactic rules, sentence rearrangement signposts, lexical acquisition models, and the 4-step solving protocol (continued).],
 )
 
 = Lexical Precision: The Three-Tier Blank Solving Protocol
@@ -296,12 +308,12 @@ The Verbal Ability section rewards algorithmic pacing. Candidates must complete 
   [Match the Following], [30–40 sec], [Anchor absolute certainty pair; eliminate mismatched option bundles; verify quad.],
 )
 
-#pagebreak()
 
 = Chapter Synthesis & Cognitive Mindmap
 
 #figure(
-  image("assets/eng_va_mindmap.png", width: 88%),
+  placement: auto,
+  image("assets/eng_va_mindmap.pdf", width: 100%),
   caption: [Comprehensive architectural mindmap of CUET Verbal Ability: Synthesizing the four question families, core syntactic rules, sentence rearrangement signposts, word power habits, and exam-day pacing.],
 )
 
@@ -315,12 +327,12 @@ The Verbal Ability section rewards algorithmic pacing. Candidates must complete 
   - *Confusables Concord:* Affect = Verb (influence); Effect = Noun (result). Advise = Verb; Advice = Noun. Principle = Rule; Principal = Chief/Head.
 ]
 
-#pagebreak()
 
 #cheatsheet-box(title: "Master Strategy Cheatsheet — Verbal Ability")[
   *1. Core Grammar Rules:*
   $ "Subject" + ["as well as" / "along with" + "Object"] + "VERB (agrees with Subject 1)" $
-  $ "Either" S_1 "or" S_2 "VERB" (S_2 "governs concord"), quad quad "Neither" S_1 "nor" S_2 "VERB" (S_2 "governs concord") $
+  $ "Either" S_1 "or" S_2 "VERB" (S_2 "governs concord") $
+  $ "Neither" S_1 "nor" S_2 "VERB" (S_2 "governs concord") $
   $ "Negative Inversion:" quad "Hardly" / "Scarcely" / "Barely" + "had" + S + V_3 + "when" $
   $ "No sooner" + "did" / "had" + S + V_1 / V_3 + "than" $
 
@@ -346,9 +358,6 @@ The Verbal Ability section rewards algorithmic pacing. Candidates must complete 
   7. *The Partial Match Mirage in Two-Column Matching:* Marking an option after verifying only two pairs. Examiners craft options where two pairs are correct but the other two are swapped!
 ]
 
-#pagebreak()
-#set text(size: 8.0pt)
-#set par(leading: 0.35em, spacing: 0.35em)
 
 = Practice Questions — Part 1: Vocabulary & Word Power (Q1 to Q5)
 
@@ -402,7 +411,6 @@ The Verbal Ability section rewards algorithmic pacing. Candidates must complete 
 ))
 #solution(5, [Anchor-and-strike routine: Lock known pairs: "Burn the midnight oil" = study late (1-c) and "At the eleventh hour" = at the last moment (4-d). Looking at the options, only Option A pairs 1-c and 4-d. Verifying the rest: "Bite the bullet" = face hardship bravely (2-a); "Turn a blind eye" = deliberately ignore (3-b). All four verified ✓.], answer: [A])
 
-#pagebreak()
 
 = Practice Questions — Part 2: Grammar & Error Detection (Q6 to Q10)
 
@@ -449,12 +457,11 @@ The Verbal Ability section rewards algorithmic pacing. Candidates must complete 
 ))
 #solution(10, [Conditional Type 3 (Counterfactual Past): Refers to an unreal past condition and its probable past result. The *if-clause* requires the Past Perfect (*had + V3*), while the main clause requires *would have + V3*. Therefore, "had issued; would have evacuated" (Option C) is the sole grammatically valid structure.], answer: [C])
 
-#pagebreak()
 
 = Practice Questions — Part 3: Para Jumbles, Analogies & One Word (Q11 to Q15)
 
 #mcq(11, [Rearrange the sentences (P, Q, R, S) into a coherent, logical paragraph:
-#text(size: 7.8pt)[
+#text(size: 11pt)[
   *P:* It possesses the remarkable capability to camouflage itself by altering its skin pigmentation and texture in milliseconds.
   *Q:* Marine biologists consider the common octopus to be one of the most intellectually sophisticated invertebrates on Earth.
   *R:* This instantaneous physiological adaptation allows it to evade apex predators such as sharks and moray eels.
@@ -469,7 +476,7 @@ The correct order is:], (
 #solution(11, [Structural sequencing: Sentence Q introduces the subject by name ("Marine biologists consider the common octopus..."). Sentence S expands on its intellectual sophistication (problem-solving, tool usage). Sentence P introduces its physiological camouflage ability ("It possesses the remarkable capability..."). Sentence R connects directly to P via demonstrative reference ("This instantaneous physiological adaptation..."). Hence, *PR* is a mandatory pair. Sequence: *Q $arrow$ S $arrow$ P $arrow$ R* (Option A).], answer: [A])
 
 #mcq(12, [Rearrange the sentences (P, Q, R, S) into a meaningful chronological paragraph:
-#text(size: 7.8pt)[
+#text(size: 11pt)[
   *P:* In 1969, this pioneering research body was formally reorganized as the Indian Space Research Organisation (ISRO).
   *Q:* Over subsequent decades, ISRO achieved international acclaim by executing lunar and interplanetary missions with unprecedented efficiency.
   *R:* India's modern space endeavors commenced in 1962 with the founding of the Indian National Committee for Space Research (INCOSPAR).

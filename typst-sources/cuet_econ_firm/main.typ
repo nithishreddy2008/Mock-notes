@@ -11,7 +11,7 @@
 
 #table(
   columns: (1.2fr, 2fr, 1.15fr),
-  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Weightage*]),
+  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Marks Share*]),
   [*Features of Perfect Competition*], [Defining structural features; Price-taker vs. Price-maker; Perfectly elastic horizontal demand curve; Revenue identities ($P = A R = M R$); Shape of Total Revenue ($T R$).], [Knowledge & Direct Recall (2 Questions)],
   [*Profit Maximization Conditions*], [The $M R = M C$ condition; The rising $M C$ condition (second-order condition); The shutdown condition ($P >= A V C_"min"$ in short run, $P >= A T C_"min"$ in long run); Tabular and algebraic optimization.], [Analytical Rigour (3 Questions)],
   [*Supply Curve Derivation*], [Derivation of the firm's short-run supply curve from $S M C$; Derivation of long-run supply curve from $L M C$; Break-even point vs. Shutdown point; Loss minimization zone.], [Core Theoretical Focus (3 Questions)],
@@ -24,7 +24,6 @@
   *CUET UG Exam Strategy:* The Theory of the Firm under Perfect Competition is one of the most heavily tested microeconomic units. Questions frequently probe subtle distinctions: why a firm continues to produce at a loss in the short run if price covers $A V C$, why the short-run supply curve is NOT the entire $M C$ curve but only the segment on or above minimum $A V C$, and the geometric proof that ANY linear supply curve originating from the origin has unitary elasticity ($e_s = 1$) regardless of how steep or flat it appears!
 ]
 
----
 
 = 1. Perfect Competition: Core Features & Revenue Architecture
 
@@ -71,7 +70,6 @@ Let a competitive firm sell $Q$ units of output at the constant market price $P$
   In perfect competition, Price, Average Revenue, and Marginal Revenue are identically equal to one another and remain constant across all output levels.
 ]
 
----
 
 = 2. Profit Maximization: The Golden Equilibrium Conditions
 
@@ -137,11 +135,21 @@ In the long run, all costs are variable ($T F C = 0$). If a firm cannot cover it
   $ T R >= T C ==> frac(T R, Q) >= frac(T C, Q) ==> P >= A T C quad ("or " P >= L A C) $
 
 #figure(
-  image("assets/econ_firm_equilibrium_supply.png", width: 95%),
-  caption: [Figure 1: Theory of the Firm Equilibrium showing Short-Run Supply Curve (Left) and Long-Run Competitive Equilibrium with Free Entry & Exit (Right)],
+  placement: auto,
+  image("assets/econ_firm_equilibrium_supply.pdf", width: 100%),
+  caption: [Theory of the Firm Equilibrium showing Short-Run Supply Curve (Left) and Long-Run Competitive Equilibrium with Free Entry & Exit (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_firm_equilibrium_supply_2.pdf", width: 100%),
+  caption: [Theory of the Firm Equilibrium showing Short-Run Supply Curve (Left) and Long-Run Competitive Equilibrium with Free Entry & Exit (Right) (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_firm_equilibrium_supply_3.pdf", width: 100%),
+  caption: [Theory of the Firm Equilibrium showing Short-Run Supply Curve (Left) and Long-Run Competitive Equilibrium with Free Entry & Exit (Right) (continued).],
 )
 
----
 
 = 3. Derivation of the Firm's Supply Curve
 
@@ -185,7 +193,6 @@ In the long run, there are no fixed costs. Capital and plant size can be freely 
   *The Long-Run Supply Curve of a competitive firm is that portion of its Long-Run Marginal Cost ($L M C$) curve that lies on and above the minimum point of its Long-Run Average Cost ($L A C$) curve.*
 ]
 
----
 
 = 4. Shifts in the Supply Curve: Determinants of Supply
 
@@ -220,11 +227,21 @@ A supply curve is graphed holding all non-price variables constant (*ceteris par
    - If the market price of an alternative good that uses similar inputs (e.g., soybean vs. corn) rises, producers reallocate resources toward the more profitable alternative. The supply of the original good *shifts leftward*.
 
 #figure(
-  image("assets/econ_firm_elasticity_market_supply.png", width: 95%),
-  caption: [Figure 2: Price Elasticity of Supply showing Geometric Intercept Methods (Left) and Horizontal Summation of Industry Supply (Right)],
+  placement: auto,
+  image("assets/econ_firm_elasticity_market_supply.pdf", width: 100%),
+  caption: [Price Elasticity of Supply showing Geometric Intercept Methods (Left) and Horizontal Summation of Industry Supply (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_firm_elasticity_market_supply_2.pdf", width: 100%),
+  caption: [Price Elasticity of Supply showing Geometric Intercept Methods (Left) and Horizontal Summation of Industry Supply (Right) (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_firm_elasticity_market_supply_3.pdf", width: 100%),
+  caption: [Price Elasticity of Supply showing Geometric Intercept Methods (Left) and Horizontal Summation of Industry Supply (Right) (continued).],
 )
 
----
 
 = 5. Market Supply Aggregation & Price Determination
 
@@ -242,7 +259,6 @@ $ D(P^*) = S(P^*) $
 
 At this price, the market clears ($Q_D = Q_S$). The firm takes this equilibrium price as a given datum and sets $P^* = S M C$ to determine its individual profit-maximizing output ($q^*$).
 
----
 
 = 6. Price Elasticity of Supply ($e_s$): Measurement & Geometry
 
@@ -288,7 +304,6 @@ Consider a straight-line supply curve extended until it intersects the coordinat
 3. *Factor Mobility & Availability of Inputs:* If inputs are readily available and mobile across industries, firms can quickly expand output when prices rise, making supply highly elastic.
 4. *Technological Complexity:* Commodities requiring intricate, specialized machinery have inelastic supply because expanding production requires long gestation lags.
 
----
 
 = 7. Long-Run Competitive Equilibrium & The Zero-Profit Theorem
 
@@ -319,11 +334,11 @@ In long-run competitive equilibrium, every firm produces at the minimum point of
 ]
 
 #figure(
-  image("assets/econ_firm_perfect_competition_mindmap.png", width: 95%),
-  caption: [Figure 3: Comprehensive Synthesis Mindmap of Perfect Competition: Structural Features, Revenue Mechanics, Supply Geometry, and Elasticity],
+  placement: auto,
+  image("assets/econ_firm_perfect_competition_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Synthesis Mindmap of Perfect Competition: Structural Features, Revenue Mechanics, Supply Geometry, and Elasticity],
 )
 
----
 
 = 8. Master Formula Cheatsheet & Diagnostic Traps
 
@@ -361,11 +376,7 @@ In long-run competitive equilibrium, every firm produces at the minimum point of
   7. *Firm Demand vs. Industry Demand:* The demand curve for an individual competitive firm is horizontal ($e_d = oo$), but the demand curve for the *entire industry* is downward sloping ($e_d < oo$). Never confuse the micro firm with the macro industry!
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -409,9 +420,6 @@ In long-run competitive equilibrium, every firm produces at the minimum point of
 ))
 #solution(5, [In a perfectly competitive market, price is completely fixed for the individual seller ($P = ₹25$). Every additional unit sold yields exactly the prevailing market price in additional revenue. Therefore, $M R = P = ₹25$ regardless of whether the firm sells its 1st, 10th, or 100th unit.], answer: "C")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -455,9 +463,6 @@ In long-run competitive equilibrium, every firm produces at the minimum point of
 ))
 #solution(10, [At the shutdown point, price equals minimum Average Variable Cost ($P = A V C_"min"$), so $T R = T V C$. Operating revenue covers variable costs with zero surplus remaining to cover fixed costs. Thus, Total Profit is $pi = T R - T C = T V C - (T F C + T V C) = -T F C$. The firm incurs a loss exactly equal to its Total Fixed Cost whether it produces or shuts down.], answer: "D")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

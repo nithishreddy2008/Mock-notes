@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Statutory Frameworks*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Statutory Frameworks*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*EIA Origins & Legal Mandates*], [NEPA 1969 origins. Evolution in India (1976 Planning Commission). Statutory notifications under EPA 1986 (1994 Notification and 2006 revised Notification).], [2 - 3 MCQs], [10 - 15 Marks],
   [*Categorization & 4-Stage EC*], [Category A (MoEFCC & EAC, mandatory EIA) vs Category B (SEIAA & SEAC, screened into B1 and B2). 4 sequential stages: Screening, Scoping, Public Consultation, Appraisal.], [4 - 5 MCQs], [20 - 25 Marks],
   [*Impact Methodologies & Leopold*], [Checklists (Simple, Scaling, Weighting), Leopold Interaction Matrix (100 actions × 88 factors, M/I scoring 1–10), Sorensen Network, McHarg Overlays, Battelle BEES system.], [3 - 4 MCQs], [15 - 20 Marks],
@@ -35,7 +35,6 @@
   - *5. ISO 14001 vs. ISO 14040:* ISO 14001 specifies *Environmental Management Systems (EMS)* using the Plan-Do-Check-Act (PDCA) cycle; ISO 14040/14044 govern *Life Cycle Assessment (LCA)* (cradle-to-grave).
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -104,8 +103,9 @@ Under Paragraph 7 of the EIA Notification 2006, the environmental clearance proc
 
 #v(6pt)
 #figure(
-  image("assets/fig1_eia_methodology_matrix.png", width: 76%),
-  caption: [Comparative Evaluation of EIA Impact Identification and Prediction Methodologies: Structural Mechanics, Strengths, Limitations, and Analytical Lineage (CUET Unit 7).]
+  placement: auto,
+  image("assets/evs_eia_methodology_matrix.pdf", width: 100%),
+  caption: [Comparative Evaluation of EIA Impact Identification and Prediction Methodologies: Structural Mechanics, Strengths, Limitations, and Analytical Lineage (CUET Unit 7).],
 )
 #v(6pt)
 
@@ -127,7 +127,7 @@ Developed by Dr. Luna B. Leopold and colleagues for the United States Geological
 - *Dual Coordinate Scoring Scheme:*
   - Each interacting cell is bisected diagonally by a slash:
     #align(center)[
-      #text(weight: "bold", size: 12pt)[Magnitude / Importance $quad$ (written as $M slash I$)]
+      #text(weight: "bold", size: 13pt)[Magnitude / Importance $quad$ (written as $M slash I$)]
     ]
   - *Magnitude (M):* The degree, extensiveness, or physical scale of the impact (from 1 = negligible physical change to 10 = extreme transformation). Assigned a positive (+) sign for beneficial impacts and a negative (-) sign for adverse impacts.
   - *Importance (I):* The qualitative societal, ecological, or legal significance of the affected parameter (from 1 = minor local significance to 10 = critical national/ecological priority). Importance is always expressed as a positive number.
@@ -159,8 +159,9 @@ Developed by Dr. Luna B. Leopold and colleagues for the United States Geological
 
 #v(6pt)
 #figure(
-  image("assets/fig2_eia_lifecycle_audit.png", width: 76%),
-  caption: [Thematic Workflow: The 4-Stage Environmental Clearance Architecture, 3-Phase Environmental Audit Protocol, and ISO 14001 Continual Improvement Framework (CUET Unit 7).]
+  placement: auto,
+  image("assets/evs_eia_lifecycle_audit_framework.pdf", width: 100%),
+  caption: [Thematic Workflow: The 4-Stage Environmental Clearance Architecture, 3-Phase Environmental Audit Protocol, and ISO 14001 Continual Improvement Framework (CUET Unit 7).],
 )
 #v(6pt)
 
@@ -267,7 +268,6 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
   [*Indian Eco-Mark*], [1991 (MoEF & BIS)], [Earthen pot (Matka) logo for eco-friendly consumer goods meeting BIS standards.], [Matka (Earthen Pot) Logo]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: CONCEPT SYNTHESIZER MINDMAP
@@ -276,7 +276,7 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
 #align(center)[
   #text(size: 14pt, weight: "bold", fill: rgb("#071A4D"))[Unit 7: Concept Synthesizer Mindmap]
   
-  #text(size: 9pt, style: "italic", fill: rgb("#475569"))[
+  #text(size: 11pt, style: "italic", fill: rgb("#475569"))[
     Visual Knowledge Topology: EIA Clearance Regimes, Leopold Interaction Matrices, Environmental Audit Cycles & ISO 14000
   ]
 ]
@@ -284,11 +284,11 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
 #v(14pt)
 
 #figure(
-  image("assets/fig3_eia_auditing_mindmap.png", width: 70%),
-  caption: [Hierarchical Mindmap: EIA Categorization, 4-Stage Clearance, Leopold Matrix, Rule 14 Audit Protocol, and ISO 14001 Standards (CUET Unit 7).]
+  placement: auto,
+  image("assets/evs_eia_auditing_synthesis_mindmap.pdf", width: 100%),
+  caption: [Hierarchical Mindmap: EIA Categorization, 4-Stage Clearance, Leopold Matrix, Rule 14 Audit Protocol, and ISO 14001 Standards (CUET Unit 7).],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: QUICK REFERENCE CHEATSHEET & FATAL TRAPS
@@ -297,16 +297,15 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
 = EIA & Environmental Auditing: High-Yield Cheatsheet
 
 #cheatsheet-box(title: "Essential Clearance Timelines, Formulas & Audit Protocols")[
-  ▸ *EIA 2006 Categorization:* Category A (Central MoEFCC / EAC, mandatory EIA, NO screening); Category B (State SEIAA / SEAC, screened into B1 [requires EIA] and B2 [no EIA]).  ▸ *The 4 Sequential Stages:* Stage 1: Screening (Category B only) → Stage 2: Scoping (ToR formulated within 60 days, 1-season baseline monitoring) → Stage 3: Public Consultation (SPCB 45-day hearing, 30-day notice) → Stage 4: Appraisal (EAC/SEAC recommendations within 60 days).  ▸ *Baseline Season Rule:* Baseline monitoring must be conducted over *one full season* (three months) other than the monsoon season.  ▸ *Leopold Matrix Coordinates:* 100 project actions (horizontal) × 88 environmental characteristics (vertical) = 8,800 cells. Dual score: *Magnitude (M) / Importance (I)* from 1 to 10.  ▸ *Battelle BEES Weighting:* 78 parameters allocated across 1,000 Parameter Importance Units (PIU). Environmental Quality (EQ) scaled from 0 to 1.  ▸ *Rule 14 EPA 1986:* Submission of annual *Environmental Statement in Form V* on or before *September 30* to the State Pollution Control Board.  ▸ *3-Phase Audit Methodology:* Pre-Audit (scoping, questionnaire) → On-Site (inspection, testing, interviews) → Post-Audit (audit report, Corrective Action Plan).  ▸ *ISO 14001 Core Engine:* Plan-Do-Check-Act (PDCA) continual improvement cycle.  ▸ *ISO 14040/14044 LCA Phases:* 1. Goal & Scope Definition → 2. Inventory Analysis (LCI) → 3. Impact Assessment (LCIA) → 4. Interpretation.  ▸ *Indian Eco-Mark Scheme (1991):* Administered by MoEF and BIS; logo is an *Earthen Pot (Matka)*.
+  - *EIA 2006 Categorization:* Category A (Central MoEFCC / EAC, mandatory EIA, NO screening); Category B (State SEIAA / SEAC, screened into B1 [requires EIA] and B2 [no EIA]).  ▸ *The 4 Sequential Stages:* Stage 1: Screening (Category B only) → Stage 2: Scoping (ToR formulated within 60 days, 1-season baseline monitoring) → Stage 3: Public Consultation (SPCB 45-day hearing, 30-day notice) → Stage 4: Appraisal (EAC/SEAC recommendations within 60 days).  ▸ *Baseline Season Rule:* Baseline monitoring must be conducted over *one full season* (three months) other than the monsoon season.  ▸ *Leopold Matrix Coordinates:* 100 project actions (horizontal) × 88 environmental characteristics (vertical) = 8,800 cells. Dual score: *Magnitude (M) / Importance (I)* from 1 to 10.  ▸ *Battelle BEES Weighting:* 78 parameters allocated across 1,000 Parameter Importance Units (PIU). Environmental Quality (EQ) scaled from 0 to 1.  ▸ *Rule 14 EPA 1986:* Submission of annual *Environmental Statement in Form V* on or before *September 30* to the State Pollution Control Board.  ▸ *3-Phase Audit Methodology:* Pre-Audit (scoping, questionnaire) → On-Site (inspection, testing, interviews) → Post-Audit (audit report, Corrective Action Plan).  ▸ *ISO 14001 Core Engine:* Plan-Do-Check-Act (PDCA) continual improvement cycle.  ▸ *ISO 14040/14044 LCA Phases:* 1. Goal & Scope Definition → 2. Inventory Analysis (LCI) → 3. Impact Assessment (LCIA) → 4. Interpretation.  ▸ *Indian Eco-Mark Scheme (1991):* Administered by MoEF and BIS; logo is an *Earthen Pot (Matka)*.
 ]
 
 #v(8pt)
 
 #tip-box(title: "The Seven Fatal CUET Traps in EIA & Auditing")[
-  ▸ *FATAL TRAP 1 (Category A Screening Fallacy):* CUET questions frequently state that Category A projects undergo screening. *FALSE.* Screening applies *strictly to Category B* projects! Category A projects undergo mandatory EIA without any screening!  ▸ *FATAL TRAP 2 (Leopold Matrix Scoring Confusion):* Remember that *Magnitude* reflects physical scale/extensiveness (can be + or -), whereas *Importance* reflects qualitative significance/value and is *always positive*! Both are scored from 1 to 10, separated by a slash (M/I)!  ▸ *FATAL TRAP 3 (Baseline Monitoring Season):* Baseline environmental data collection is done for *one season other than the monsoon*! Never select "four seasons" or "monsoon season" in CUET!  ▸ *FATAL TRAP 4 (Rule 14 Form and Deadline):* The annual Environmental Statement must be submitted in *Form V* by *September 30*! Candidates often confuse Form V with Form 1 (EIA application) or miss the September 30 deadline!  ▸ *FATAL TRAP 5 (Public Hearing Timeline):* SPCB must complete the public hearing and forward proceedings within *45 days* of receipt of draft EIA, with a minimum *30 days* advance notice in newspapers! Do not mix 45 days (hearing process) with 30 days (notice period)!  ▸ *FATAL TRAP 6 (EIA vs. Environmental Audit Timing):* EIA is an *ex-ante* (anticipatory/pre-project) tool; Environmental Audit is an *ex-post* (retrospective/operational) tool!  ▸ *FATAL TRAP 7 (ISO 14001 vs. ISO 9001 vs. ISO 14040):* ISO 9001 is Quality Management; ISO 14001 is Environmental Management Systems (EMS); ISO 14040 is Life Cycle Assessment (LCA)!
+  - *FATAL TRAP 1 (Category A Screening Fallacy):* CUET questions frequently state that Category A projects undergo screening. *FALSE.* Screening applies *strictly to Category B* projects! Category A projects undergo mandatory EIA without any screening!  ▸ *FATAL TRAP 2 (Leopold Matrix Scoring Confusion):* Remember that *Magnitude* reflects physical scale/extensiveness (can be + or -), whereas *Importance* reflects qualitative significance/value and is *always positive*! Both are scored from 1 to 10, separated by a slash (M/I)!  ▸ *FATAL TRAP 3 (Baseline Monitoring Season):* Baseline environmental data collection is done for *one season other than the monsoon*! Never select "four seasons" or "monsoon season" in CUET!  ▸ *FATAL TRAP 4 (Rule 14 Form and Deadline):* The annual Environmental Statement must be submitted in *Form V* by *September 30*! Candidates often confuse Form V with Form 1 (EIA application) or miss the September 30 deadline!  ▸ *FATAL TRAP 5 (Public Hearing Timeline):* SPCB must complete the public hearing and forward proceedings within *45 days* of receipt of draft EIA, with a minimum *30 days* advance notice in newspapers! Do not mix 45 days (hearing process) with 30 days (notice period)!  ▸ *FATAL TRAP 6 (EIA vs. Environmental Audit Timing):* EIA is an *ex-ante* (anticipatory/pre-project) tool; Environmental Audit is an *ex-post* (retrospective/operational) tool!  ▸ *FATAL TRAP 7 (ISO 14001 vs. ISO 9001 vs. ISO 14040):* ISO 9001 is Quality Management; ISO 14001 is Environmental Management Systems (EMS); ISO 14040 is Life Cycle Assessment (LCA)!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGE 14: SOLVED MCQS (QUESTIONS 1 TO 5)
@@ -394,7 +393,6 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
   answer: [A]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 15: SOLVED MCQS (QUESTIONS 6 TO 10)
@@ -480,7 +478,6 @@ Life Cycle Assessment (LCA) is an objective analytical methodology evaluating cu
   answer: [B]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 16: SOLVED MCQS (QUESTIONS 11 TO 15)

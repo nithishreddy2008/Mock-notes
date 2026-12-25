@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thresholds*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Thresholds*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Air Quality Monitoring*], [NAAQS standards, PM2.5/PM10, National AQI (8 pollutants, 6 categories), ESP (>99% efficiency), baghouse, wet scrubbers, catalytic converters.], [2 - 3 MCQs], [10 - 15 Marks],
   [*Aquatic Diagnostics*], [Dissolved Oxygen (min 4-6 mg/L), BOD5 (20°C incubation), COD (dichromate reflux), COD/BOD ratio, cultural eutrophication, bioindicators (lichens, Tubifex).], [3 MCQs], [15 Marks],
   [*Toxicology & Noise*], [Biomagnification (DDT), Minamata (Hg), Itai-Itai (Cd), CPCB Leq day/night noise limits across Industrial, Commercial, Residential, and Silence zones.], [1 - 2 MCQs], [5 - 10 Marks],
@@ -34,7 +34,6 @@
   - *4. Catalytic Converter Invariant:* Automobiles equipped with catalytic converters must use *unleaded petrol* because tetraethyl lead permanently poisons the platinum-palladium-rhodium catalyst.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -85,8 +84,14 @@ Industrial point sources employ specialized thermodynamic and mechanical equipme
   - *Reactions:* Oxidizes poisonous CO to CO2, unburned hydrocarbons to CO2 and H2O, and reduces toxic nitric oxides (NOx) to inert atmospheric nitrogen gas (N2). Unleaded fuel is mandatory to prevent catalytic lead poisoning.
 
 #figure(
-  image("assets/evs_pollution_monitoring_matrix.png", width: 76%),
-  caption: [Environmental Pollution Monitoring Parameters & Diagnostic Thresholds]
+  placement: auto,
+  image("assets/evs_pollution_monitoring_matrix.pdf", width: 100%),
+  caption: [Environmental Pollution Monitoring Parameters & Diagnostic Thresholds],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_pollution_monitoring_matrix_2.pdf", width: 100%),
+  caption: [Environmental Pollution Monitoring Parameters & Diagnostic Thresholds (continued).],
 )
 
 = 2. Aquatic Diagnostics & Water Quality Monitoring
@@ -127,8 +132,9 @@ Non-biodegradable, fat-soluble (lipophilic) synthetic chemicals and heavy metals
   4. *Fluorosis:* Excess fluoride (F⁻ > 1.5 mg/L) in drinking groundwater causing permanent dental enamel mottling (Dental Fluorosis) and calcification of spinal ligaments (Skeletal Fluorosis).
 
 #figure(
-  image("assets/evs_waste_management_lifecycle.png", width: 76%),
-  caption: [Integrated Waste Management & Sewage Treatment Architecture]
+  placement: auto,
+  image("assets/evs_waste_management_lifecycle.pdf", width: 100%),
+  caption: [Integrated Waste Management & Sewage Treatment Architecture],
 )
 
 = 3. Acoustic Noise Pollution & Biological Sentinel Indicators
@@ -248,7 +254,6 @@ Biomedical waste generated from hospitals, clinics, and laboratories must be seg
   [*Biomedical Red*], [BMW Rules (2016)], [Autoclave + Recycle], [Contaminated recyclable plastic tubing, catheters, IV bottles, gloves.]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: SYNTHESIZER MINDMAP
@@ -257,11 +262,11 @@ Biomedical waste generated from hospitals, clinics, and laboratories must be seg
 = Monitoring Pollution: Synthesis Mindmap
 
 #figure(
-  image("assets/evs_monitoring_pollution_synthesis_mindmap.png", width: 70%),
-  caption: [Unit 3: Monitoring Pollution — Comprehensive Synthesis Mindmap]
+  placement: auto,
+  image("assets/evs_monitoring_pollution_synthesis_mindmap.pdf", width: 100%),
+  caption: [Unit 3: Monitoring Pollution — Comprehensive Synthesis Mindmap],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: CHEATSHEET & FATAL CUET TRAPS
@@ -270,14 +275,13 @@ Biomedical waste generated from hospitals, clinics, and laboratories must be seg
 = Monitoring Pollution: Quick Reference Cheatsheet
 
 #cheatsheet-box(title: "Essential Pollution Diagnostics & Regulatory Invariants")[
-  ▸ *Air Quality Metrics:* NAAQS 24-hr: PM2.5 = 60 µg/m³; PM10 = 100 µg/m³. National AQI: 8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb), 6 bands (0-50 Good to 401-500 Severe).  ▸ *Emission Control Devices:* Electrostatic Precipitator (ESP): >99% particulate removal via corona ionization. Catalytic Converter: Pt-Pd-Rh catalyst, requires unleaded petrol.  ▸ *Aquatic Diagnostics:* Dissolved Oxygen (DO) min 4-6 mg/L; Hypoxia < 2 mg/L. BOD5 (5 days at 20°C); COD >= BOD. Cultural Eutrophication: NO3⁻ and PO4³⁻ runoff → algal bloom → hypolimnetic anoxia.  ▸ *Toxicology:* Biomagnification (DDT thins bird eggshells); Methylmercury (Minamata neurotoxicity); Cadmium (Itai-Itai osteomalacia); Arsenic (Black foot disease).  ▸ *CPCB Noise Limits (Leq Day/Night):* Industrial (75/70 dB); Commercial (65/55 dB); Residential (55/45 dB); Silence Zone within 100m of hospitals/schools (50/40 dB).  ▸ *Biomedical Waste (Rules 2016):* Yellow = Incinerate (human anatomical, soiled); Red = Autoclave + Recycle (plastics, catheters); White = Sharps (needles); Blue = Glassware.
+  - *Air Quality Metrics:* NAAQS 24-hr: PM2.5 = 60 µg/m³; PM10 = 100 µg/m³. National AQI: 8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb), 6 bands (0-50 Good to 401-500 Severe).  ▸ *Emission Control Devices:* Electrostatic Precipitator (ESP): >99% particulate removal via corona ionization. Catalytic Converter: Pt-Pd-Rh catalyst, requires unleaded petrol.  ▸ *Aquatic Diagnostics:* Dissolved Oxygen (DO) min 4-6 mg/L; Hypoxia < 2 mg/L. BOD5 (5 days at 20°C); COD >= BOD. Cultural Eutrophication: NO3⁻ and PO4³⁻ runoff → algal bloom → hypolimnetic anoxia.  ▸ *Toxicology:* Biomagnification (DDT thins bird eggshells); Methylmercury (Minamata neurotoxicity); Cadmium (Itai-Itai osteomalacia); Arsenic (Black foot disease).  ▸ *CPCB Noise Limits (Leq Day/Night):* Industrial (75/70 dB); Commercial (65/55 dB); Residential (55/45 dB); Silence Zone within 100m of hospitals/schools (50/40 dB).  ▸ *Biomedical Waste (Rules 2016):* Yellow = Incinerate (human anatomical, soiled); Red = Autoclave + Recycle (plastics, catheters); White = Sharps (needles); Blue = Glassware.
 ]
 
 #tip-box(title: "THE SEVEN FATAL CUET TRAPS IN MONITORING POLLUTION")[
-  ▸ *FATAL TRAP 1 (COD vs. BOD Order of Magnitude):* Candidates sometimes mark BOD as greater than COD. Remember: *COD is ALWAYS greater than or equal to BOD* (COD >= BOD) because chemical dichromate oxidizes both biodegradable and non-biodegradable refractory organics!  ▸ *FATAL TRAP 2 (Pollutants in National AQI):* Carbon dioxide (CO2) is *NOT included* in India's National Air Quality Index! The 8 criteria pollutants are PM10, PM2.5, NO2, SO2, CO, O3, NH3, and Pb!  ▸ *FATAL TRAP 3 (Biomedical Waste Red vs. Yellow Bin):* Do NOT put plastic catheters or IV tubing into the Yellow bin! Recyclable contaminated plastics go into the *Red Bin for autoclaving*; human anatomical and soiled waste goes into the *Yellow Bin for incineration*!  ▸ *FATAL TRAP 4 (ESP Gaseous Removal Fallacy):* An Electrostatic Precipitator (ESP) removes *particulate matter only* (>99% efficiency). It *cannot remove gaseous sulfur dioxide (SO2)*! SO2 is removed by wet scrubbers / Flue Gas Desulfurization (FGD)!  ▸ *FATAL TRAP 5 (Catalytic Converter Fuel Requirement):* Cars fitted with catalytic converters must use *unleaded petrol*! Leaded petrol contains tetraethyl lead, which irreversibly poisons the platinum-palladium catalyst!  ▸ *FATAL TRAP 6 (Lichens as Environmental Indicators):* Lichens are biological indicators of *Air Pollution (SO2)*, NOT water pollution! For water organic pollution, indicator species are *Tubifex* and *E. coli*!  ▸ *FATAL TRAP 7 (Silence Zone Boundary):* The statutory Silence Zone defined under the Noise Rules 2000 extends strictly to an area within *100 meters* around hospitals, educational institutions, and courts!
+  - *FATAL TRAP 1 (COD vs. BOD Order of Magnitude):* Candidates sometimes mark BOD as greater than COD. Remember: *COD is ALWAYS greater than or equal to BOD* (COD >= BOD) because chemical dichromate oxidizes both biodegradable and non-biodegradable refractory organics!  ▸ *FATAL TRAP 2 (Pollutants in National AQI):* Carbon dioxide (CO2) is *NOT included* in India's National Air Quality Index! The 8 criteria pollutants are PM10, PM2.5, NO2, SO2, CO, O3, NH3, and Pb!  ▸ *FATAL TRAP 3 (Biomedical Waste Red vs. Yellow Bin):* Do NOT put plastic catheters or IV tubing into the Yellow bin! Recyclable contaminated plastics go into the *Red Bin for autoclaving*; human anatomical and soiled waste goes into the *Yellow Bin for incineration*!  ▸ *FATAL TRAP 4 (ESP Gaseous Removal Fallacy):* An Electrostatic Precipitator (ESP) removes *particulate matter only* (>99% efficiency). It *cannot remove gaseous sulfur dioxide (SO2)*! SO2 is removed by wet scrubbers / Flue Gas Desulfurization (FGD)!  ▸ *FATAL TRAP 5 (Catalytic Converter Fuel Requirement):* Cars fitted with catalytic converters must use *unleaded petrol*! Leaded petrol contains tetraethyl lead, which irreversibly poisons the platinum-palladium catalyst!  ▸ *FATAL TRAP 6 (Lichens as Environmental Indicators):* Lichens are biological indicators of *Air Pollution (SO2)*, NOT water pollution! For water organic pollution, indicator species are *Tubifex* and *E. coli*!  ▸ *FATAL TRAP 7 (Silence Zone Boundary):* The statutory Silence Zone defined under the Noise Rules 2000 extends strictly to an area within *100 meters* around hospitals, educational institutions, and courts!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 14–16: 15 SOLVED MCQS STRICTLY [5, 5, 5]
@@ -365,7 +369,6 @@ Biomedical waste generated from hospitals, clinics, and laboratories must be seg
   answer: [A]
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -447,7 +450,6 @@ Biomedical waste generated from hospitals, clinics, and laboratories must be seg
   answer: [B]
 )
 
-#pagebreak()
 
 #mcq(
   11,

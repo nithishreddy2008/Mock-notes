@@ -11,7 +11,7 @@
 
 #table(
   columns: (1.2fr, 2fr, 1.15fr),
-  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Weightage*]),
+  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Marks Share*]),
   [*Production Function*], [Short-run vs. Long-run time horizons; Fixed vs. Variable factors; TP, AP, and M P concepts and calculations; Shapes of product curves; Inflection point.], [Knowledge & Application (2–3 Questions)],
   [*Law of Variable Proportions*], [Statement, assumptions, and three distinct stages of production; Economic rationale for operating exclusively in Stage II; Technical reasons for increasing, diminishing, and negative returns.], [Conceptual Rigour (2–3 Questions)],
   [*Returns to Scale & Isoquants*], [Long-run production function; Constant, Increasing, and Decreasing Returns to Scale; Cobb-Douglas production function ($Q = A K^alpha L^beta$); MRTS and producer equilibrium.], [High-Yield Analytical (1–2 Questions)],
@@ -24,14 +24,7 @@
   *CUET UG Exam Alert:* Microeconomics accounts for nearly 50% of the Economics domain paper (Course I). Production and Costs forms the structural foundation for both Firm Supply (Unit 3) and Market Equilibrium (Unit 4). Questions frequently test exact geometric properties: the relationship between $A P$ and $M P$ at their crossing point, why $A F C$ never intersects the horizontal axis, why $M C$ cuts $A V C$ before $A T C$, and why a change in fixed cost has zero mathematical effect on marginal cost.
 ]
 
----
 
-#pagebreak()
-
-
-#set text(size: 9.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
-#set par(leading: 0.46em, spacing: 0.48em)
 = 1. The Production Function: Core Concepts & Time Horizons
 
 == 1.1 Technical Definition of Production
@@ -62,7 +55,6 @@ In economics, time horizons are determined entirely by *factor adjustability (fi
   [*Calendar Duration*], [Variable across industries: A local tea vendor's short run is 2 days; an oil refinery or nuclear plant's short run may span 5–8 years!], [The operational planning horizon where the entrepreneur chooses the optimum plant size for the future.],
 )
 
----
 
 = 2. Short-Run Product Measures: TP, AP, and M P Dynamics
 
@@ -102,11 +94,21 @@ Consider a firm with a fixed plant ($macron(K) = 1$ machine) hiring successive u
 )
 
 #figure(
-  image("assets/econ_production_tp_ap_mp.png", width: 75%),
-  caption: [Figure 1: Law of Variable Proportions showing T P Curve (Top), A P and M P Curves (Bottom), and the Three Classical Stages of Production],
+  placement: auto,
+  image("assets/econ_production_tp_ap_mp.pdf", width: 100%),
+  caption: [Law of Variable Proportions showing T P Curve (Top), A P and M P Curves (Bottom), and the Three Classical Stages of Production],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_production_tp_ap_mp_2.pdf", width: 100%),
+  caption: [Law of Variable Proportions showing T P Curve (Top), A P and M P Curves (Bottom), and the Three Classical Stages of Production (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_production_tp_ap_mp_3.pdf", width: 100%),
+  caption: [Law of Variable Proportions showing T P Curve (Top), A P and M P Curves (Bottom), and the Three Classical Stages of Production (continued).],
 )
 
----
 
 = 3. The Law of Variable Proportions (Returns to a Factor)
 
@@ -162,7 +164,6 @@ A rational, profit-seeking producer will NEVER choose to operate in Stage I or S
   5. When $M P = 0$, $T P$ is at its absolute maximum ($frac(d(T P), d L) = 0$).
 ]
 
----
 
 = 4. Long-Run Production: Returns to Scale & Factor Optimization
 
@@ -209,7 +210,6 @@ Where $A$ is Total Factor Productivity (efficiency parameter), and $alpha, beta 
   $ M R T S_(L, K) = frac(M P_L, M P_K) = frac(w, r) quad <==> quad frac(M P_L, w) = frac(M P_K, r) $
   *Economic Intuition:* The marginal product per rupee spent must be equal across all inputs!
 
----
 
 = 5. Theory of Costs: Concepts, Classifications, and Economic Profit
 
@@ -235,7 +235,6 @@ Costs in economic theory differ fundamentally from naive accounting concepts:
 - *Opportunity Cost:* The value of the next best alternative forgone when a choice is made. In production, the opportunity cost of using a resource is the revenue it could have earned in its best alternative employment.
 - *Sunk Cost:* A cost that has already been incurred and cannot be recovered by any future decision (e.g., specialized drilling equipment with zero scrap value). *Economic Rule:* Sunk costs are completely irrelevant for future rational economic choices!
 
----
 
 = 6. Short-Run Total Costs: TC, TFC, and T V C Geometry
 
@@ -268,11 +267,16 @@ $ T C = T F C + T V C $
     $ frac(d(T C), d Q) = frac(d(T V C), d Q) = M C $
 
 #figure(
-  image("assets/econ_cost_curves_shortrun.png", width: 75%),
-  caption: [Figure 2: Short-Run Cost Curves showing Total Cost Curves (Left) and Unit Cost Curves with Dual-Cut Geometry (Right)],
+  placement: auto,
+  image("assets/econ_cost_curves_shortrun.pdf", width: 100%),
+  caption: [Short-Run Cost Curves showing Total Cost Curves (Left) and Unit Cost Curves with Dual-Cut Geometry (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_cost_curves_shortrun_2.pdf", width: 100%),
+  caption: [Short-Run Cost Curves showing Total Cost Curves (Left) and Unit Cost Curves with Dual-Cut Geometry (Right) (continued).],
 )
 
----
 
 = 7. Short-Run Per-Unit Costs: AFC, AVC, ATC, and MC
 
@@ -335,7 +339,6 @@ $ A T C = frac(T C, Q) = frac(T F C + T V C, Q) = A F C + A V C $
   $ T C(Q) = integral_0^Q M C \, d q + T F C $
 ]
 
----
 
 = 8. Long-Run Cost Curves: The Envelope & Planning Curve
 
@@ -357,7 +360,6 @@ The firm can choose among various plant sizes, each represented by a Short-Run A
   - *External Economies:* Accrue to all firms in an industry when the entire industry expands (better transport infrastructure, availability of skilled labor pool, industry research).
 - *Diseconomies of Scale:* Rises in long-run average cost when the firm grows excessively large (managerial communication bottlenecks, bureaucracy, worker alienation).
 
----
 
 = 9. Revenue Concepts & Producer's Equilibrium Foundations
 
@@ -385,11 +387,11 @@ Profit is defined as $pi = T R - T C$. Maximizing profit requires two golden con
 2. *Second-Order Condition (Sufficient Condition):* Marginal Cost must be *rising* at the point of intersection (or $M C$ must cut $M R$ from below):
   $ frac(d(M C), d Q) > frac(d(M R), d Q) $
 
-#pagebreak()
 
 #figure(
-  image("assets/econ_production_costs_mindmap.png", width: 70%),
-  caption: [Figure 3: Comprehensive Synthesis Mindmap of Production & Cost Theory: Short-Run Laws, Long-Run Optimization, Cost Dualities, and Revenue Structures],
+  placement: auto,
+  { image("assets/econ_production_costs_mindmap.pdf", width: 100%); v(34pt) },
+  caption: [Comprehensive Synthesis Mindmap of Production & Cost Theory: Short-Run Laws, Long-Run Optimization, Cost Dualities, and Revenue Structures],
 )
 
 #v(2pt)
@@ -402,10 +404,6 @@ Profit is defined as $pi = T R - T C$. Maximizing profit requires two golden con
   - *Fixed Cost Independence:* Marginal cost reflects changes in total variable costs only ($M C = d(T V C)/d Q$). A change in fixed overhead costs (rent, property tax) shifts $T F C, T C, A F C,$ and $A T C$, but has ZERO impact on $M C$ and $A V C$!
 ]
 
-
-#pagebreak()
-
-#set text(size: 7.2pt)
 = 10. Master Formula Cheatsheet & Diagnostic Traps
 
 #cheatsheet-box(title: "Master Formula Cheatsheet — Production & Costs")[
@@ -439,9 +437,6 @@ Profit is defined as $pi = T R - T C$. Maximizing profit requires two golden con
   7. *LAC Tangency to Minimum SAC:* $L A C$ is tangent to the minimum of an $S A C$ curve *only at the single lowest point of the LAC curve itself*! On the falling phase, $L A C$ touches $S A C$ on its falling segment; on the rising phase, it touches $S A C$ on its rising segment.
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -485,9 +480,6 @@ Profit is defined as $pi = T R - T C$. Maximizing profit requires two golden con
 ))
 #solution(5, [Doubling inputs represents a 100% increase in all factor inputs. The resulting increase in output is 150%. Because the percentage increase in output (150%) strictly exceeds the percentage increase in inputs (100%), the firm is experiencing Increasing Returns to Scale (IRS). Note: "Returns to a variable factor" applies only when one factor is fixed, whereas here ALL inputs were doubled.], answer: "C")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -531,9 +523,6 @@ Profit is defined as $pi = T R - T C$. Maximizing profit requires two golden con
 ))
 #solution(10, [Factory rent is a contractual fixed cost ($T F C$). Marginal cost is the change in variable cost or total cost from one additional unit: $M C_n = T V C_n - T V C_(n-1)$. Because $Delta T F C$ is independent of output, fixed costs cancel out completely in the derivative ($frac(d(T F C), d Q) = 0$). An increase in fixed costs shifts $T F C, T C$, and $A T C$ upward, but leaves $M C$ entirely unaffected.], answer: "C")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

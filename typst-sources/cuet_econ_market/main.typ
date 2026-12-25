@@ -11,7 +11,7 @@
 
 #table(
   columns: (1.2fr, 2fr, 1.15fr),
-  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Weightage*]),
+  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Marks Share*]),
   [*Market Equilibrium Concept*], [Definition of market equilibrium; Market clearing price ($P^*$) and equilibrium quantity ($Q^*$); Excess demand (shortage) and excess supply (surplus); Self-adjusting price mechanism.], [Knowledge & Recall (2 Questions)],
   [*Equilibrium with Fixed Firms*], [Equilibrium determination under competitive markets; Shifts in demand and supply; Simultaneous shifts in demand and supply; Extreme elasticity cases (perfectly elastic/inelastic supply and demand).], [Analytical & Graphical (3–4 Questions)],
   [*Equilibrium with Free Entry & Exit*], [Long-run equilibrium condition ($P^* = min L A C$); Optimum output per firm ($q^*$); Equilibrium number of firms ($n^* = Q^* / q^*$); Impact of demand shifts on the number of firms.], [Conceptual Rigour (2–3 Questions)],
@@ -26,10 +26,6 @@
   3. The free entry/exit theorem: why an increase in demand alters the *number of firms* ($n^*$) rather than the long-run market price.
   4. The non-binding trap: why a ceiling *above* equilibrium or a floor *below* equilibrium has zero economic effect!
 ]
-
----
-
-#pagebreak()
 
 
 = 1. Market Equilibrium: Concepts & Self-Correcting Mechanics
@@ -74,7 +70,6 @@ A cornerstone theorem in neoclassical welfare economics states that a free compe
    - Total Social Surplus ($W = C S + P S$) is maximized at the competitive market equilibrium output $Q^*$, where the marginal social benefit equals the marginal social cost ($M B = M C$).
    - Any departure from $Q^*$ (underproduction or overproduction) creates an unrecovered net loss of social welfare termed *Deadweight Loss ($D W L$)*.
 
----
 
 
 == 1.4 Algebraic Formulation of Competitive Market Equilibrium
@@ -109,8 +104,19 @@ In the short run, the number of firms in the industry is fixed at $macron(n)$. O
 )
 
 #figure(
-  image("assets/econ_market_equilibrium_shifts.png", width: 95%),
-  caption: [Figure 1: Market Equilibrium Clearance showing Excess Demand/Supply Pressures (Left) and Simultaneous Shift Mechanics (Right)],
+  placement: auto,
+  image("assets/econ_market_equilibrium_shifts.pdf", width: 100%),
+  caption: [Market Equilibrium Clearance showing Excess Demand/Supply Pressures (Left) and Simultaneous Shift Mechanics (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_market_equilibrium_shifts_2.pdf", width: 100%),
+  caption: [Market Equilibrium Clearance showing Excess Demand/Supply Pressures (Left) and Simultaneous Shift Mechanics (Right) (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_market_equilibrium_shifts_3.pdf", width: 100%),
+  caption: [Market Equilibrium Clearance showing Excess Demand/Supply Pressures (Left) and Simultaneous Shift Mechanics (Right) (continued).],
 )
 
 == 2.2 Simultaneous Shifts in Demand and Supply
@@ -149,7 +155,6 @@ When both market demand and market supply shift at the same time, the net impact
 4. *Perfect Inelastic Demand ($e_d = 0$ — Vertical Demand Curve):*
    - A rightward shift in supply leads to a *decrease in equilibrium price only*, while quantity remains strictly *unchanged*!
 
----
 
 
 == 2.4 Wage Determination in a Competitive Labour Market
@@ -199,7 +204,6 @@ Suppose consumer demand increases (the market demand curve shifts to the right f
   With free entry and exit, a rightward shift in market demand leaves equilibrium price and individual firm output *completely unchanged* in the long run! It results exclusively in an *increase in the number of active firms ($n^*$)* and an increase in total industry output!
 ]
 
----
 
 
 == 3.4 Impact of a Per-Unit Commodity Tax under Free Entry and Exit
@@ -242,8 +246,19 @@ When free market equilibrium prices are perceived as socially undesirable, gover
    - With massive excess demand, sellers have zero incentive to maintain product quality. Landlords neglect repairs in rent-controlled apartments; grocers blend impurities into rationed grains.
 
 #figure(
-  image("assets/econ_market_ceiling_floor_applications.png", width: 95%),
-  caption: [Figure 2: Government Intervention Applications showing Price Ceiling Shortage (Left) and Price Floor Surplus with Government Procurement (Right)],
+  placement: auto,
+  image("assets/econ_market_ceiling_floor_applications.pdf", width: 100%),
+  caption: [Government Intervention Applications showing Price Ceiling Shortage (Left) and Price Floor Surplus with Government Procurement (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_market_ceiling_floor_applications_2.pdf", width: 100%),
+  caption: [Government Intervention Applications showing Price Ceiling Shortage (Left) and Price Floor Surplus with Government Procurement (Right) (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_market_ceiling_floor_applications_3.pdf", width: 100%),
+  caption: [Government Intervention Applications showing Price Ceiling Shortage (Left) and Price Floor Surplus with Government Procurement (Right) (continued).],
 )
 
 == 4.2 Price Floor / Minimum Support Price (MSP)
@@ -284,7 +299,6 @@ Government price controls intentionally distort the free competitive equilibrium
    - Producers produce $Q_S > Q^*$, consuming societal resources on goods that consumers value less than their marginal cost of production.
    - The public treasury incurs substantial financial outlays to buy and store surplus grain, representing a significant deadweight loss to taxpayers.
 
----
 
 
 == 4.4 Quantitative Welfare Loss: Deadweight Loss Triangles
@@ -310,11 +324,11 @@ When price controls prevent the market from reaching equilibrium, mutually benef
   [*If Ineffective / Non-Binding*], [Imposed *above* equilibrium ($P_c > P^*$) $==>$ Zero market impact; price stays at $P^*$.], [Imposed *below* equilibrium ($P_f < P^*$) $==>$ Zero market impact; price stays at $P^*$.],
 )
 
-#pagebreak()
 
 #figure(
-  image("assets/econ_market_equilibrium_mindmap.png", width: 95%),
-  caption: [Figure 3: Comprehensive Synthesis Mindmap of Market Equilibrium: Foundations, Simultaneous Shifts, Free Entry/Exit, and Policy Controls],
+  placement: auto,
+  image("assets/econ_market_equilibrium_mindmap.pdf", width: 100%),
+  caption: [Comprehensive Synthesis Mindmap of Market Equilibrium: Foundations, Simultaneous Shifts, Free Entry/Exit, and Policy Controls],
 )
 
 #v(2pt)
@@ -327,10 +341,6 @@ When price controls prevent the market from reaching equilibrium, mutually benef
   - *Intervention Distortions:* Price ceilings must be below equilibrium ($P_c < P^*$) to bind, generating shortages, queues, and black markets; price floors must be above equilibrium ($P_f > P^*$) to bind, necessitating government buffer stock procurement.
 ]
 
-
-#pagebreak()
-
-#set text(size: 7.5pt)
 #cheatsheet-box(title: "Master Formula Cheatsheet — Market Equilibrium & Applications")[
   *Equilibrium Determination (Fixed Firms):*
   - Equilibrium Clearance: $q_D(P^*) = q_S(P^*)$.
@@ -364,9 +374,6 @@ When price controls prevent the market from reaching equilibrium, mutually benef
   7. *Simultaneous Opposite Shifts Quantity Confusion:* When demand increases and supply decreases, students wrongly guess quantity rises. Quantity is *indeterminate*; only price is guaranteed to rise!
 ]
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -419,9 +426,6 @@ $ "Excess Demand" = q_D - q_S = 300 - 200 = 100 " units". $], answer: "A")
 ))
 #solution(5, [Higher input costs increase marginal costs, shifting the industry supply curve leftward (inward). At the original price, quantity demanded exceeds new quantity supplied (excess demand). Competing buyers bid prices up. As price rises, consumers demand less. In the new equilibrium, price is higher and transacted quantity is lower ($P^* arrow.t, Q^* arrow.b$).], answer: "D")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -465,9 +469,6 @@ $ "Excess Demand" = q_D - q_S = 300 - 200 = 100 " units". $], answer: "A")
 ))
 #solution(10, [Free entry and exit guarantees that firms can earn neither supernormal profit nor economic losses in long-run equilibrium. If price were above minimum $L A C$, new firms would enter, shifting supply rightward and lowering price. If price were below, firms would exit. Long-run price is anchored strictly at the minimum average cost of production ($P^* = min L A C$). Demand changes affect only the number of operating firms ($n^*$), leaving price unchanged.], answer: "B")
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

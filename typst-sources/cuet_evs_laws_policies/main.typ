@@ -12,14 +12,14 @@
 // PAGE 2: SYLLABUS ALIGNMENT & EXAM INVARIANTS
 // ==========================================
 
-= Syllabus Alignment & CUET Exam Weightage
+= Syllabus Alignment & CUET Exam Marks Share
 
 #table(
   columns: (1.2fr, 2.8fr, 1.1fr, 0.9fr),
   fill: (col, row) => if row == 0 { rgb("#071A4D") } else if calc.even(row) { rgb("#F8FAFC") } else { none },
   stroke: (col, row) => if row == 0 { none } else { 0.4pt + rgb("#CBD5E1") },
   align: (col, row) => if row == 0 { center + horizon } else { left + horizon },
-  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Statutory Frameworks*], [*Expected MCQs*], [*Marks Weightage*]),
+  table.header([*Syllabus Component*], [*Core Analytical Dimensions & Statutory Frameworks*], [*Expected MCQs*], [*Marks Marks Share*]),
   [*Constitutional Environmental Law*], [Articles 48A (DPSP) and 51A(g) (Duties) via 42nd Amendment 1976. Art 21 judicial expansion (Subhash Kumar, M.C. Mehta, Dehradun Quarrying).], [2 - 3 MCQs], [10 - 15 Marks],
   [*Statutory Acts & Institutions*], [WPA 1972 (2022 Amendment, 4 Schedules, NTCA, CZA), Water Act 1974, Air Act 1981 (Noise 1987), EPA 1986 (Umbrella Act), FCA 1980, BDA 2002, FRA 2006, NGT Act 2010.], [4 - 5 MCQs], [20 - 25 Marks],
   [*Landmark Judicial Doctrines*], [Absolute Liability (Oleum Gas 1987, zero exceptions), Public Trust (Span Motels 1997), Precautionary & Polluter Pays (Vellore 1996), Inter-Generational Equity.], [3 MCQs], [15 Marks],
@@ -35,7 +35,6 @@
   - *5. Gandhian Maxim:* *"Earth provides enough for every man's need, but not for every man's greed"* underpins sustainable consumption and inter-generational equity.
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGES 3–11: RIGOROUS ACADEMIC THEORY
@@ -100,8 +99,14 @@ Enacted under Article 253 to implement the 1972 Stockholm Conference decisions:
 
 #v(6pt)
 #figure(
-  image("assets/fig1_legislation_matrix.png", width: 76%),
-  caption: [Comparative Matrix of India's Core Environmental Acts: Legislative Mandates, Apex Authorities, Regulatory Sanctions, and Seminal Amendments (CUET Unit 6).]
+  placement: auto,
+  image("assets/evs_environmental_legislation_matrix.pdf", width: 100%),
+  caption: [Comparative Matrix of India's Core Environmental Acts: Legislative Mandates, Apex Authorities, Regulatory Sanctions, and Seminal Amendments (CUET Unit 6).],
+)
+#figure(
+  placement: auto,
+  image("assets/evs_environmental_legislation_matrix_2.pdf", width: 100%),
+  caption: [Comparative Matrix of India's Core Environmental Acts: Legislative Mandates, Apex Authorities, Regulatory Sanctions, and Seminal Amendments (CUET Unit 6) (continued).],
 )
 #v(6pt)
 
@@ -157,8 +162,9 @@ Enacted under Article 21 to create a specialized, expeditious environmental cour
 
 #v(6pt)
 #figure(
-  image("assets/fig2_summits_gandhian_lifecycle.png", width: 76%),
-  caption: [Milestone Chronology of Global Environmental Summits, Multilateral Treaties, and Gandhian Grassroots Satyagraha Frameworks (CUET Unit 6).]
+  placement: auto,
+  image("assets/evs_global_summits_gandhian_lifecycle.pdf", width: 100%),
+  caption: [Milestone Chronology of Global Environmental Summits, Multilateral Treaties, and Gandhian Grassroots Satyagraha Frameworks (CUET Unit 6).],
 )
 #v(6pt)
 
@@ -249,7 +255,6 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
   [*Mahatma Gandhi / Chipko*], [1909 / 1973], [Need vs Greed; Trusteeship; Gram Swaraj; Sunderlal Bahuguna & Gaura Devi.], [Ecology is Permanent Economy]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 12: CONCEPT SYNTHESIZER MINDMAP
@@ -258,7 +263,7 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
 #align(center)[
   #text(size: 14pt, weight: "bold", fill: rgb("#071A4D"))[Unit 6: Concept Synthesizer Mindmap]
   
-  #text(size: 9pt, style: "italic", fill: rgb("#475569"))[
+  #text(size: 11pt, style: "italic", fill: rgb("#475569"))[
     Visual Knowledge Topology: Environmental Laws, Judicial Precedents, Multilateral Accords & Gandhian Grassroots Satyagraha
   ]
 ]
@@ -266,11 +271,11 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
 #v(14pt)
 
 #figure(
-  image("assets/fig3_laws_gandhi_mindmap.png", width: 70%),
-  caption: [Hierarchical Mindmap: Constitutional Articles, Statutory Legislation, Judicial Doctrines, Multilateral Accords, and Gandhian Environmental Movements (CUET Unit 6).]
+  placement: auto,
+  image("assets/evs_laws_gandhi_synthesis_mindmap.pdf", width: 100%),
+  caption: [Hierarchical Mindmap: Constitutional Articles, Statutory Legislation, Judicial Doctrines, Multilateral Accords, and Gandhian Environmental Movements (CUET Unit 6).],
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 13: QUICK REFERENCE CHEATSHEET & FATAL TRAPS
@@ -279,16 +284,15 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
 = Environmental Laws, Policies & Ethics: High-Yield Cheatsheet
 
 #cheatsheet-box(title: "Essential Legal Formulations, Case Rulings & Multilateral Treaties")[
-  ▸ *Article 48A vs 51A(g):* Article 48A directs the *State* (DPSP); Article 51A(g) obligates every *citizen* (Fundamental Duty). Both inserted via 42nd Amendment, 1976.  ▸ *Article 21 Coverage:* Right to Life guarantees clean, pollution-free water and air (*Subhash Kumar v. State of Bihar, 1991*).  ▸ *Air Act Noise Inclusion:* Noise was formally added as an air pollutant in *1987*, not in the original 1981 Act.  ▸ *EPA 1986 Umbrella:* Enacted post-Bhopal gas tragedy under *Article 253*; Section 5 confers sweeping closure powers.  ▸ *WPA 2022 Schedules:* Rationalized from 6 to *4 schedules* (I: high protection; II: lesser protection; III: plants; IV: CITES). Vermin schedule deleted.  ▸ *NGT Jurisdiction:* Covers 7 statutes; strictly *excludes* Wildlife Protection Act 1972 and Indian Forest Act 1927. Target disposal within 6 months.  ▸ *Absolute Liability Invariant:* *Oleum Gas Leak case (1987)*; absolute liability without any *Rylands v. Fletcher* exceptions.  ▸ *Public Trust Doctrine:* *M.C. Mehta v. Kamal Nath (1997)*; natural resources held in sovereign trust by the State for citizens.  ▸ *Precautionary Principle:* *Vellore Citizens (1996)*; reversal of burden of proof onto the developer/polluter.  ▸ *Montreal vs Kigali:* Montreal (1987) phased out ODS (CFCs); Kigali (2016) phases down warming HFCs to avert 0.5°C rise.  ▸ *Kyoto vs Paris:* Kyoto (1997) had top-down binding cuts for Annex I only; Paris (2015) has bottom-up NDCs for all parties.  ▸ *Movement Leaders:* Chipko = Sunderlal Bahuguna & Gaura Devi; Appiko = Pandurang Hegde; Silent Valley = KSSP & Sugathakumari; Narmada Bachao Andolan = Medha Patkar & Baba Amte.
+  - *Article 48A vs 51A(g):* Article 48A directs the *State* (DPSP); Article 51A(g) obligates every *citizen* (Fundamental Duty). Both inserted via 42nd Amendment, 1976.  ▸ *Article 21 Coverage:* Right to Life guarantees clean, pollution-free water and air (*Subhash Kumar v. State of Bihar, 1991*).  ▸ *Air Act Noise Inclusion:* Noise was formally added as an air pollutant in *1987*, not in the original 1981 Act.  ▸ *EPA 1986 Umbrella:* Enacted post-Bhopal gas tragedy under *Article 253*; Section 5 confers sweeping closure powers.  ▸ *WPA 2022 Schedules:* Rationalized from 6 to *4 schedules* (I: high protection; II: lesser protection; III: plants; IV: CITES). Vermin schedule deleted.  ▸ *NGT Jurisdiction:* Covers 7 statutes; strictly *excludes* Wildlife Protection Act 1972 and Indian Forest Act 1927. Target disposal within 6 months.  ▸ *Absolute Liability Invariant:* *Oleum Gas Leak case (1987)*; absolute liability without any *Rylands v. Fletcher* exceptions.  ▸ *Public Trust Doctrine:* *M.C. Mehta v. Kamal Nath (1997)*; natural resources held in sovereign trust by the State for citizens.  ▸ *Precautionary Principle:* *Vellore Citizens (1996)*; reversal of burden of proof onto the developer/polluter.  ▸ *Montreal vs Kigali:* Montreal (1987) phased out ODS (CFCs); Kigali (2016) phases down warming HFCs to avert 0.5°C rise.  ▸ *Kyoto vs Paris:* Kyoto (1997) had top-down binding cuts for Annex I only; Paris (2015) has bottom-up NDCs for all parties.  ▸ *Movement Leaders:* Chipko = Sunderlal Bahuguna & Gaura Devi; Appiko = Pandurang Hegde; Silent Valley = KSSP & Sugathakumari; Narmada Bachao Andolan = Medha Patkar & Baba Amte.
 ]
 
 #v(8pt)
 
 #tip-box(title: "The Seven Fatal CUET Traps in Environmental Laws & Ethics")[
-  ▸ *FATAL TRAP 1 (Article 48A vs. 51A(g) Confusion):* Article 48A addresses the *State*; Article 51A(g) addresses the *citizen*. Do not confuse citizen duties with state directives!  ▸ *FATAL TRAP 2 (Noise Inclusion Year):* Noise was NOT part of the original Air Act, 1981. It was inserted into Section 2(a) strictly by the *Air (Amendment) Act, 1987*!  ▸ *FATAL TRAP 3 (Strict vs. Absolute Liability):* In Indian law (*Oleum Gas Leak case*), Absolute Liability allows *zero exceptions* (not even Act of God or sabotage), whereas English Strict Liability (*Rylands v. Fletcher*) admits exceptions!  ▸ *FATAL TRAP 4 (Wildlife Act NGT Exclusion):* The *Wildlife (Protection) Act, 1972* is strictly *EXCLUDED* from the National Green Tribunal's jurisdiction!  ▸ *FATAL TRAP 5 (Montreal Target Chemical Fallacy):* Montreal (1987) targeted *Ozone Depleting Substances (CFCs)*, NOT greenhouse gases. *HFCs* were tackled later under *Kigali (2016)* because HFCs are greenhouse gases!  ▸ *FATAL TRAP 6 (Grassroots Movement Attribution):* Sunderlal Bahuguna led *Chipko* (Uttarakhand), NOT *Appiko* (Karnataka / Pandurang Hegde) or *Silent Valley* (Kerala / KSSP)!  ▸ *FATAL TRAP 7 (Kyoto Developing Country Obligations):* Kyoto did NOT impose binding cuts on developing nations like India and China (Non-Annex I)! Binding targets applied strictly to Annex I nations under CBDR!
+  - *FATAL TRAP 1 (Article 48A vs. 51A(g) Confusion):* Article 48A addresses the *State*; Article 51A(g) addresses the *citizen*. Do not confuse citizen duties with state directives!  ▸ *FATAL TRAP 2 (Noise Inclusion Year):* Noise was NOT part of the original Air Act, 1981. It was inserted into Section 2(a) strictly by the *Air (Amendment) Act, 1987*!  ▸ *FATAL TRAP 3 (Strict vs. Absolute Liability):* In Indian law (*Oleum Gas Leak case*), Absolute Liability allows *zero exceptions* (not even Act of God or sabotage), whereas English Strict Liability (*Rylands v. Fletcher*) admits exceptions!  ▸ *FATAL TRAP 4 (Wildlife Act NGT Exclusion):* The *Wildlife (Protection) Act, 1972* is strictly *EXCLUDED* from the National Green Tribunal's jurisdiction!  ▸ *FATAL TRAP 5 (Montreal Target Chemical Fallacy):* Montreal (1987) targeted *Ozone Depleting Substances (CFCs)*, NOT greenhouse gases. *HFCs* were tackled later under *Kigali (2016)* because HFCs are greenhouse gases!  ▸ *FATAL TRAP 6 (Grassroots Movement Attribution):* Sunderlal Bahuguna led *Chipko* (Uttarakhand), NOT *Appiko* (Karnataka / Pandurang Hegde) or *Silent Valley* (Kerala / KSSP)!  ▸ *FATAL TRAP 7 (Kyoto Developing Country Obligations):* Kyoto did NOT impose binding cuts on developing nations like India and China (Non-Annex I)! Binding targets applied strictly to Annex I nations under CBDR!
 ]
 
-#pagebreak()
 
 // ==========================================
 // PAGE 14: SOLVED MCQS (QUESTIONS 1 TO 5)
@@ -376,7 +380,6 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
   answer: [A]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 15: SOLVED MCQS (QUESTIONS 6 TO 10)
@@ -462,7 +465,6 @@ Held in Rio de Janeiro (June 1992); produced five foundational instruments:
   answer: [B]
 )
 
-#pagebreak()
 
 // ==========================================
 // PAGE 16: SOLVED MCQS (QUESTIONS 11 TO 15)

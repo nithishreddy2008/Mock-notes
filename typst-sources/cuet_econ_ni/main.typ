@@ -11,10 +11,10 @@
 
 #table(
   columns: (1.2fr, 2fr, 1.15fr),
-  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Weightage*]),
+  table.header([*Sub-Topic*], [*Official NTA CUET UG Syllabus Scope*], [*Cognitive Level & Marks Share*]),
   [*Macroeconomics & Core Concepts*], [Origins of macroeconomics (Keynesian revolution); Micro vs. Macro; Stock vs. Flow variables; Final vs. Intermediate goods; Consumer vs. Capital goods; Gross vs. Net investment; Consumption of fixed capital (Depreciation); Economic territory and normal residents.], [Knowledge & Distinction (2–3 Questions)],
   [*Circular Flow of Income*], [Two-sector economy circular flow model; Real flows (factor services, goods) vs. Money flows (factor payments, consumption outlay); The 3 phases (production, distribution, disposition); Triple identity of national income.], [Conceptual Rigour (2 Questions)],
-  [*National Income Aggregates*], [The 3 Conversion Pillars (Gross/Net via Depreciation, Domestic/National via NFIA, MP/FC via NIT); Derivation and meaning of all 8 aggregates ($G D P_(M P), G D P_(F C), N D P_(M P), N D P_(F C), G N P_(M P), G N P_(F C), N N P_(M P), N N P_(F C)$); Identification of Domestic Income ($N D P_(F C)$) and National Income ($N N P_(F C)$).], [Core Mathematical (3–4 Questions)],
+  [*National Income Aggregates*], [The 3 Conversion Pillars (Gross/Net via Depreciation, Domestic/National via NFIA, MP/FC via NIT); Derivation and meaning of all 8 aggregates ($G D P_(M P)$, $G D P_(F C)$, $N D P_(M P)$, $N D P_(F C)$, $G N P_(M P)$, $G N P_(F C)$, $N N P_(M P)$, $N N P_(F C)$); Identification of Domestic Income ($N D P_(F C)$) and National Income ($N N P_(F C)$).], [Core Mathematical (3–4 Questions)],
   [*Methods of Calculating NI*], [Value Added (Product) Method, Income Method, and Expenditure Method; Component breakdowns, algebraic identities, and step-by-step numerical conversions; Problem of double counting and its solutions.], [High-Yield Numerical (3–4 Questions)],
   [*Precautions & Treatment of Items*], [Mandatory inclusions and exclusions: Transfer payments, second-hand goods, financial securities, imputed rent, self-consumption production, black money, windfalls.], [Critical High-Yield (2 Questions)],
   [*Real vs. Nominal GDP & Welfare*], [Nominal GDP, Real GDP, and GDP Deflator calculations; Why GDP is an incomplete indicator of economic welfare (externalities, income distribution, non-monetary transactions, composition of output).], [Analytical & Applied (2 Questions)],
@@ -24,10 +24,7 @@
   *CUET UG Exam Strategy:* National Income Accounting is the mathematical backbone of Course II (Macroeconomics). CUET questions rigorously test the three bridge equations. Remember the golden identity: *Domestic Income is always $N D P_(F C)$* and *National Income is always $N N P_(F C)$*. In numericals, watch out for "Gross Fixed Capital Formation" vs "Gross Domestic Capital Formation" (the former requires adding Change in Stock, while the latter already includes it!).
 ]
 
----
 
-#set text(size: 10.3pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = 1. Foundations of Macroeconomics & Basic Concepts
 
@@ -109,7 +106,6 @@ The distinction between goods in national income accounting depends strictly on 
    - Normal residents include both citizens and non-citizens (foreign nationals residing &gt; 1 year with economic interest).
    - Foreign tourists, seasonal medical patients, foreign diplomats, and daily border crossers are NOT normal residents.
 
----
 
 = 2. The Circular Flow of Income & The Triple Equivalence
 
@@ -123,8 +119,14 @@ Consider a simplified closed economy consisting of only two economic sectors: *H
   - Households spend their entire factor income on Consumption Outlay to purchase goods from firms.
 
 #figure(
-  image("assets/econ_ni_circular_flow_aggregates.png", width: 78%),
-  caption: [Figure 1: Circular Flow of Income in a Two-Sector Economy (Left) and the 3 Conversion Pillars with 8 National Income Aggregates Bridge (Right)],
+  placement: auto,
+  image("assets/econ_ni_circular_flow_aggregates.pdf", width: 100%),
+  caption: [Circular Flow of Income in a Two-Sector Economy (Left) and the 3 Conversion Pillars with 8 National Income Aggregates Bridge (Right)],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_ni_circular_flow_aggregates_2.pdf", width: 100%),
+  caption: [Circular Flow of Income in a Two-Sector Economy (Left) and the 3 Conversion Pillars with 8 National Income Aggregates Bridge (Right) (continued).],
 )
 
 == 2.2 The Three Phases of Circular Flow & The Triple Equivalence
@@ -139,7 +141,6 @@ The circular flow never ends; it moves through three continuous operational phas
   This fundamental identity proves that National Income can be measured with complete mathematical equivalence from three different angles: the *Product (Value Added) Method*, the *Income Method*, and the *Expenditure Method*!
 ]
 
----
 
 = 3. The 3 Conversion Pillars & The 8 National Income Aggregates
 
@@ -190,7 +191,6 @@ Every national income aggregate is constructed from a three-tier binary nomencla
   [*$N N P_(F C)$*], [*Net National Product at Factor Cost (NATIONAL INCOME)*], [$N D P_(F C) + "NFIA"$. The true macro definition of *National Income*! Sum of all factor incomes earned by normal residents of a country.],
 )
 
----
 
 = 4. The Three Methods of Measuring National Income
 
@@ -223,8 +223,14 @@ Measures the net contribution of each producing enterprise in the domestic terri
   2. *Value Added Method:* Sum only the *Value Added* ($"Value of Output" - "Intermediate Consumption"$) at each successive processing stage.
 
 #figure(
-  image("assets/econ_ni_three_measurement_methods.png", width: 78%),
-  caption: [Figure 2: The Three Methods of Estimating National Income: Step-by-Step Formulations, Flow Paths, and Precautionary Checklists],
+  placement: auto,
+  image("assets/econ_ni_three_measurement_methods.pdf", width: 100%),
+  caption: [The Three Methods of Estimating National Income: Step-by-Step Formulations, Flow Paths, and Precautionary Checklists],
+)
+#figure(
+  placement: auto,
+  image("assets/econ_ni_three_measurement_methods_2.pdf", width: 100%),
+  caption: [The Three Methods of Estimating National Income: Step-by-Step Formulations, Flow Paths, and Precautionary Checklists (continued).],
 )
 
 == 4.2 Method 2: Income Method (Factor Payment Method)
@@ -271,7 +277,6 @@ Measures national income at the point of final disposition—the total expenditu
 6. *Convert to National Income ($N N P_(F C)$):*
   $ N N P_(F C) = G D P_(M P) - "Depreciation" + "NFIA" - "NIT" $
 
----
 
 = 5. Inclusions and Exclusions: The Master Precautions Checklist
 
@@ -291,7 +296,6 @@ Measures national income at the point of final disposition—the total expenditu
   [*Windfall Gains (Lottery Prizes, Horse Racing)*], [*EXCLUDED*], [Zero productive activity involved; pure transfers of existing purchasing power.],
 )
 
----
 
 = 6. Real vs. Nominal GDP, The GDP Deflator & Welfare Limitations
 
@@ -331,7 +335,6 @@ While GDP is universally employed as an indicator of economic growth, it cannot 
    - *Green GDP* adjusts traditional GDP by explicitly deducting the monetary cost of natural resource depletion and environmental degradation:
      $ "Green GDP" = "GDP" - "Net Depletion of Natural Capital" - "Environmental Pollution Damage" $
 
-#pagebreak()
 = Macroeconomics Synthesis & Strategic Blueprint
 
 The complete national income framework unites macro accounting across four foundational stages:
@@ -341,13 +344,11 @@ The complete national income framework unites macro accounting across four found
 4. *Welfare Calibration:* Real GDP eliminates inflationary price illusions via the GDP Deflator, while acknowledging welfare distortions caused by negative externalities and non-monetary transactions.
 
 #figure(
-  image("assets/econ_ni_macroeconomics_mindmap.png", width: 70%),
-  caption: [Figure 3: National Income Accounting Master Synthesis: Core Foundations, The 3 Pillars, Measurement Framework, and Welfare Indicators],
+  placement: auto,
+  image("assets/econ_ni_macroeconomics_mindmap.pdf", width: 100%),
+  caption: [National Income Accounting Master Synthesis: Core Foundations, The 3 Pillars, Measurement Framework, and Welfare Indicators],
 )
 
-#pagebreak()
-#set text(size: 7.5pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 = 7. Master Formula Cheatsheet & Diagnostic Traps
 
 #cheatsheet-box(title: "Master Formula Cheatsheet — National Income Accounting")[
@@ -388,11 +389,7 @@ The complete national income framework unites macro accounting across four found
   7. *Exports and Imports Double Addition:* If a question provides "Sales", do NOT add exports (exports are part of sales). If a question provides "Domestic Sales", you MUST add exports! Same rule applies to Intermediate Consumption vs. Domestic Purchases of Raw Materials.
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -436,11 +433,7 @@ The complete national income framework unites macro accounting across four found
 ))
 #solution(5, [By definition, $N F I A = "Factor Income from Abroad (FIFA)" - "Factor Income to Abroad (FITA)"$. Given $F I F A = 80$ and $F I T A = 110$: $N F I A = 80 - 110 = -₹30$ crore. A negative NFIA indicates that factor payments to non-residents exceed factor receipts from abroad, making National Income smaller than Domestic Income.], answer: "C")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -484,11 +477,7 @@ The complete national income framework unites macro accounting across four found
 ))
 #solution(10, [Operating Surplus is defined as the total income earned from property and entrepreneurship. It consists of four distinct factor payments: Rent (for land), Royalty (for sub-soil/copyright assets), Interest (for loanable production funds), and Profit (dividends, corporate tax, undistributed profits).], answer: "B")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

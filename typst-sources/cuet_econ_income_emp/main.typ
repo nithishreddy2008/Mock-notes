@@ -38,9 +38,6 @@
   *CUET UG Exam Dynamics:* This chapter is the mathematical and analytical core of Keynesian Macroeconomics in Class 12. Questions test algebraic numericals: solving for equilibrium income ($Y^* = (bar(c) + bar(I)) / M P S$), computing the investment multiplier ($K = 1 / (1 - M P C)$), calculating induced consumption increases, and determining the exact fiscal or monetary correction required to close inflationary and deflationary gaps.
 ]
 
-#pagebreak()
-#set text(size: 8.7pt)
-#set par(leading: 0.34em, spacing: 0.34em)
 
 = Aggregate Demand and Its Components
 
@@ -226,12 +223,17 @@ The corresponding saving equation is $S = -100 + 0.2Y$. Autonomous dissaving is 
 - In every row, $A P C + A P S = 1$ and $M P C + M P S = 1$ holds true.
 ]
 
-= Figure 1: Macroeconomic Equilibrium Dual Determination Model
-
 #figure(
-  image("assets/econ_income_determination_equilibrium.png", width: 72%),
-  caption: [Figure 1: The Keynesian Dual Equilibrium Determination. The upper panel illustrates the AD = AS framework where planned expenditure (AD = C + I) intersects the 45° line at point E, establishing equilibrium income Y*. The lower panel illustrates the S = I framework where planned saving intersects autonomous investment at E', yielding the identical equilibrium income Y*.],
+  placement: auto,
+  image("assets/econ_income_determination_equilibrium.pdf", width: 100%),
+  caption: [The Keynesian Dual Equilibrium Determination. The upper panel illustrates the AD = AS framework where planned expenditure (AD = C + I) intersects the 45° line at point E, establishing equilibrium income Y*. The lower panel illustrates the S = I framework where planned saving intersects autonomous investment at E', yielding the identical equilibrium income Y*.],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_income_determination_equilibrium_2.pdf", width: 100%),
+  caption: [The Keynesian Dual Equilibrium Determination (continued).],
+)
+
 
 = Determination of Equilibrium Income in a Two-Sector Model
 
@@ -418,12 +420,17 @@ The initial ₹1,000 crore investment generated ₹5,000 crore of new national i
 - *Voluntary Unemployment:* A situation where workers choose not to work at the ruling wage rate (e.g., holding out for higher pay or leisure). It is excluded from unemployment estimates.
 - *Natural Rate of Unemployment (NRU):* The minimum baseline unemployment that persists even in a healthy full-employment economy due to *Frictional Unemployment* (job transitions, search delays) and *Structural Unemployment* (technological obsolescence, mismatch of skills).
 
-= Figure 2: Macroeconomic Disequilibrium: Inflationary & Deflationary Gaps
-
 #figure(
-  image("assets/econ_income_inflationary_deflationary_gaps.png", width: 72%),
-  caption: [Figure 2: Macroeconomic Disequilibrium Gaps. The left panel shows Excess Demand where planned AD exceeds full employment output, generating an Inflationary Gap (EG). The right panel shows Deficient Demand where planned AD falls short of full employment output, creating a Deflationary Gap (EH) and an Underemployment Equilibrium (E_U).],
+  placement: auto,
+  image("assets/econ_income_inflationary_deflationary_gaps.pdf", width: 100%),
+  caption: [Macroeconomic Disequilibrium Gaps. The left panel shows Excess Demand where planned AD exceeds full employment output, generating an Inflationary Gap (EG). The right panel shows Deficient Demand where planned AD falls short of full employment output, creating a Deflationary Gap (EH) and an Underemployment Equilibrium (E_U).],
 )
+#figure(
+  placement: auto,
+  image("assets/econ_income_inflationary_deflationary_gaps_2.pdf", width: 100%),
+  caption: [Macroeconomic Disequilibrium Gaps (continued).],
+)
+
 
 = Problems of Excess Demand & Deficient Demand
 
@@ -488,10 +495,10 @@ Macroeconomic gaps do not automatically self-correct in the short run. Governmen
   [*Margin Requirement*], [Hiked ($arrow.t$) to curb credit access], [Reduced ($arrow.b$) to expand credit access],
 )
 
-#pagebreak()
 #figure(
-  image("assets/econ_income_multiplier_mindmap.png", width: 70%),
-  caption: [Figure 3: Master Synthesis Mindmap. Integrating the 4 core pillars: AD & AS Components, Equilibrium Determination ($A D = A S$ and $S = I$), The Multiplier Engine ($K$), and Macroeconomic Gaps with Fiscal and Monetary remedies.],
+  placement: auto,
+  { image("assets/econ_income_multiplier_mindmap.pdf", width: 100%); v(31pt) },
+  caption: [Master Synthesis Mindmap. Integrating the 4 core pillars: AD & AS Components, Equilibrium Determination ($A D = A S$ and $S = I$), The Multiplier Engine ($K$), and Macroeconomic Gaps with Fiscal and Monetary remedies.],
 )
 
 #v(4pt)
@@ -503,9 +510,6 @@ Macroeconomic gaps do not automatically self-correct in the short run. Governmen
   - *Disequilibrium Gaps & Policy Solutions:* When planned aggregate demand exceeds full-employment output, an Inflationary Gap emerges (cured by contractionary fiscal and monetary policies); when planned aggregate demand falls short, a Deflationary Gap (Deficient Demand) emerges (cured by expansionary fiscal spending, tax cuts, repo rate cuts, and CRR/SLR reductions).
 ]
 
-#pagebreak()
-#set text(size: 7.2pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 = Key Formulas & The Seven Fatal CUET Exam Traps
 
 #cheatsheet-box(title: "Determination of Income and Employment — Master Formula Reference")[
@@ -534,11 +538,7 @@ Macroeconomic gaps do not automatically self-correct in the short run. Governmen
   7. *Paradox of Thrift Inversion:* If society tries to save a higher proportion of income ($M P S arrow.t$), national income drops so severely that *total realized savings do not increase at all*.
 ]
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -590,11 +590,7 @@ Step 2: Use the multiplier formula to find $M P C$:
 $ K = 1 / (1 - M P C) ==> 4 = 1 / (1 - M P C) ==> 1 - M P C = 1 / 4 = 0.25 $
 $ M P C = 1 - 0.25 = 0.75. $], answer: "C")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -641,11 +637,7 @@ $ Y^* = 200 / 0.20 = ₹1,000 "crore". $], answer: "D")
 ))
 #solution(10, [At full employment ($Y_F$), all productive economic resources are 100% utilized. In the short run, technology and resource endowments are fixed. Therefore, excess demand cannot call forth additional physical output; it only bids up the general price level.], answer: "D")
 
----
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
