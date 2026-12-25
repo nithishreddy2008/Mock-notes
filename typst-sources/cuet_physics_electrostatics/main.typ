@@ -20,7 +20,7 @@
   [*Electric Field & Dipoles*], [
     Electric field, electric field lines, electric field due to a point charge, electric field due to a dipole, torque on a dipole in a uniform electric field.
   ], [
-    Field vector addition, axial ($2k p/r^3$) vs equatorial ($k p/r^3$) ratio, dipole torque $vec(tau) = vec(p) times vec(E)$, stable/unstable equilibrium.
+    Field vector addition, axial ($2k p/r^3$) vs equatorial ($k p/r^3$) ratio, dipole torque $arrow(tau) = arrow(p) times arrow(E)$, stable/unstable equilibrium.
   ],
   [*Gauss's Theorem & Applications*], [
     Electric flux, statement of Gauss's theorem and its applications to find field due to infinitely long straight wire, uniformly charged infinite plane sheet, and uniformly charged thin spherical shell (inside and outside).
@@ -71,9 +71,9 @@ In 1785, Charles-Augustin de Coulomb formulated the fundamental quantitative law
 #formula-box(title: "Coulomb's Law (Scalar & Vector Form)")[
   The electrostatic force between two stationary point charges $q_1$ and $q_2$ separated by distance $r$ in vacuum acts along the line joining them:
   $ F = 1 / (4 pi epsilon_0) (abs(q_1 q_2)) / r^2 $
-  In vector form, the electrostatic force $vec(F)_(1 2)$ exerted *on* charge $q_1$ *by* charge $q_2$ is:
-  $ vec(F)_(1 2) = 1 / (4 pi epsilon_0) (q_1 q_2) / r^2 hat(r)_(2 1) = 1 / (4 pi epsilon_0) (q_1 q_2) / abs(vec(r)_1 - vec(r)_2)^3 (vec(r)_1 - vec(r)_2) $
-  where $hat(r)_(2 1)$ points from $q_2$ toward $q_1$. Electrostatic interaction obeys Newton's 3rd Law: $vec(F)_(1 2) = -vec(F)_(2 1)$.
+  In vector form, the electrostatic force $arrow(F)_(1 2)$ exerted *on* charge $q_1$ *by* charge $q_2$ is:
+  $ arrow(F)_(1 2) = 1 / (4 pi epsilon_0) (q_1 q_2) / r^2 hat(r)_(2 1) = 1 / (4 pi epsilon_0) (q_1 q_2) / abs(arrow(r)_1 - arrow(r)_2)^3 (arrow(r)_1 - arrow(r)_2) $
+  where $hat(r)_(2 1)$ points from $q_2$ toward $q_1$. Electrostatic interaction obeys Newton's 3rd Law: $arrow(F)_(1 2) = -arrow(F)_(2 1)$.
 ]
 
 *Constants & Dielectric Attenuation:*
@@ -86,7 +86,7 @@ In 1785, Charles-Augustin de Coulomb formulated the fundamental quantitative law
 == Principle of Superposition & Equilibrium of Charges
 
 When multiple charges are present, the net electrostatic force on any charge is computed using the *Principle of Superposition*:
-$ vec(F)_("net") = sum_(i=1)^n 1 / (4 pi epsilon_0) (q_0 q_i) / r_(0 i)^2 hat(r)_(i 0) $
+$ arrow(F)_("net") = sum_(i=1)^n 1 / (4 pi epsilon_0) (q_0 q_i) / r_(0 i)^2 hat(r)_(i 0) $
 The pairwise interaction between any two charges is completely independent of the presence of third charges.
 
 #note-box(title: "Earnshaw's Theorem & Electrostatic Equilibrium")[
@@ -119,20 +119,20 @@ The electric field eliminates action-at-a-distance by postulating that every cha
 
 == Electric Field Definition & Field Lines
 
-The electric field $vec(E)$ at any point is defined as the force experienced per unit positive test charge $q_0$ as $q_0 -> 0$:
-$ vec(E) = lim_(q_0 -> 0) vec(F) / q_0 = 1 / (4 pi epsilon_0) q / r^2 hat(r) quad ["SI unit: N/C or V/m"] $
+The electric field $arrow(E)$ at any point is defined as the force experienced per unit positive test charge $q_0$ as $q_0 -> 0$:
+$ arrow(E) = lim_(q_0 -> 0) arrow(F) / q_0 = 1 / (4 pi epsilon_0) q / r^2 hat(r) quad ["SI unit: N/C or V/m"] $
 
 #note-box(title: "Canonical Field Line Invariants")[
   + Originate on positive charges (or $+infinity$) and terminate on negative charges (or $-infinity$).
-  + Electrostatic field lines *never form closed loops*, confirming the conservative nature ($integral.cont vec(E) dot d vec(r) = 0$).
+  + Electrostatic field lines *never form closed loops*, confirming the conservative nature ($integral.cont arrow(E) dot d arrow(r) = 0$).
   + Two field lines *never intersect*; intersection would yield two distinct field vectors at one spatial point.
-  + Relative density of lines is proportional to field magnitude ($abs(vec(E))$).
+  + Relative density of lines is proportional to field magnitude ($abs(arrow(E))$).
   + Field lines always meet conducting surfaces at strictly right angles ($90 degree$).
 ]
 
 == Motion of Charged Particles in Uniform Electric Fields
 
-Consider a particle of mass $m$ and charge $q$ projected with initial velocity $v_0 hat(i)$ into a uniform electric field $vec(E) = - E hat(j)$ established between two parallel plates of length $L$:
+Consider a particle of mass $m$ and charge $q$ projected with initial velocity $v_0 hat(i)$ into a uniform electric field $arrow(E) = - E hat(j)$ established between two parallel plates of length $L$:
 - *Horizontal Motion:* No force acts along the $x$-direction ($F_x = 0 ==> a_x = 0$). The transit time to cross the plates is $t = L / v_0$.
 - *Vertical Motion:* Electrostatic force acts along the $y$-direction: $F_y = q E ==> a_y = (q E)/m$.
 - *Trajectory Equation:* The vertical displacement at any horizontal coordinate $x$ is:
@@ -156,35 +156,41 @@ Consider a thin circular ring of radius $R$ carrying total charge $q$ distribute
 
 == The Electric Dipole & Field Topologies
 
-An electric dipole consists of equal and opposite charges ($+q, -q$) separated by vector distance $2 vec(a)$. The dipole moment $vec(p)$ points from $-q$ to $+q$:
-$ vec(p) = q (2 vec(a)) quad ["SI unit: C"dot"m"] $
+An electric dipole consists of equal and opposite charges ($+q, -q$) separated by vector distance $2 arrow(a)$. The dipole moment $arrow(p)$ points from $-q$ to $+q$:
+$ arrow(p) = q (2 arrow(a)) quad ["SI unit: C"dot"m"] $
 
 #figure(
-  image("assets/physics_electrostatics_fields_gauss.png", width: 86%),
+  placement: auto,
+  image("assets/physics_electrostatics_fields_gauss.pdf", width: 100%),
   caption: [Electrostatic Forces, Electric Fields and Gauss's Law Architecture Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_electrostatics_fields_gauss_2.pdf", width: 100%),
+  caption: [Electrostatic Forces, Electric Fields and Gauss's Law Architecture Matrix (continued).],
 )
 
 === Axial and Equatorial Electric Fields (Short Dipole: $r >> a$)
 
-+ *Axial Line (End-on):* Field points parallel to $vec(p)$:
-  $ vec(E)_("axial") = 1 / (4 pi epsilon_0) (2 vec(p)) / r^3 $
-+ *Equatorial Line (Broadside-on):* Field points antiparallel to $vec(p)$:
-  $ vec(E)_("equatorial") = - 1 / (4 pi epsilon_0) vec(p) / r^3 $
++ *Axial Line (End-on):* Field points parallel to $arrow(p)$:
+  $ arrow(E)_("axial") = 1 / (4 pi epsilon_0) (2 arrow(p)) / r^3 $
++ *Equatorial Line (Broadside-on):* Field points antiparallel to $arrow(p)$:
+  $ arrow(E)_("equatorial") = - 1 / (4 pi epsilon_0) arrow(p) / r^3 $
 + *General Point $(r, theta)$:*
   $ E = 1 / (4 pi epsilon_0) p / r^3 sqrt(3 cos^2 theta + 1), quad tan alpha = 1/2 tan theta $
   *Critical Ratio:* At equal distance $r$, $E_("axial") / E_("equatorial") = 2$. Dipole field decays as $1/r^3$ (faster than monopole $1/r^2$).
 
 == Dipole Dynamics in External Fields
 
-- *In Uniform Electric Field $vec(E)$:*
-  - Net force: $vec(F)_("net") = +q vec(E) - q vec(E) = 0$ (no translational acceleration).
-  - Torque: $vec(tau) = vec(p) times vec(E) ==> tau = p E sin theta$.
-  - Potential Energy: $U = - vec(p) dot vec(E) = - p E cos theta$.
+- *In Uniform Electric Field $arrow(E)$:*
+  - Net force: $arrow(F)_("net") = +q arrow(E) - q arrow(E) = 0$ (no translational acceleration).
+  - Torque: $arrow(tau) = arrow(p) times arrow(E) ==> tau = p E sin theta$.
+  - Potential Energy: $U = - arrow(p) dot arrow(E) = - p E cos theta$.
   - *Equilibria:*
-    - *Stable:* $theta = 0 degree$ ($vec(p) parallel vec(E)$), $tau = 0$, $U_("min") = -p E$. Oscillates with $f = 1/(2 pi) sqrt((p E)/I)$.
-    - *Unstable:* $theta = 180 degree$ ($vec(p) "antiparallel to" vec(E)$), $tau = 0$, $U_("max") = +p E$.
+    - *Stable:* $theta = 0 degree$ ($arrow(p) parallel arrow(E)$), $tau = 0$, $U_("min") = -p E$. Oscillates with $f = 1/(2 pi) sqrt((p E)/I)$.
+    - *Unstable:* $theta = 180 degree$ ($arrow(p) "antiparallel to" arrow(E)$), $tau = 0$, $U_("max") = +p E$.
   - Work done in rotating from $theta_1$ to $theta_2$: $W = p E (cos theta_1 - cos theta_2)$.
-- *In Non-Uniform Field:* $vec(F)_("net") != 0$ and $vec(tau) != 0$. A neutral dipole experiences net translation toward regions of higher field strength.
+- *In Non-Uniform Field:* $arrow(F)_("net") != 0$ and $arrow(tau) != 0$. A neutral dipole experiences net translation toward regions of higher field strength.
 
 #worked-example("Worked Example 2: Dipole Work & Torque")[
   *Problem:* A dipole with $q = 2 mu"C"$, $2a = 3" cm"$ is aligned at $30 degree$ in $E = 4 times 10^5" N/C"$. Find the torque and work required to rotate it from $0 degree$ to $180 degree$.
@@ -197,11 +203,11 @@ $ vec(p) = q (2 vec(a)) quad ["SI unit: C"dot"m"] $
 
 = Gauss's Theorem & High-Symmetry Applications
 
-Electric flux measures field lines crossing a surface: $d Phi_E = vec(E) dot d vec(A) = E d A cos theta$.
+Electric flux measures field lines crossing a surface: $d Phi_E = arrow(E) dot d arrow(A) = E d A cos theta$.
 
 #formula-box(title: "Gauss's Theorem")[
   The total electric flux penetrating any closed Gaussian surface $S$ in vacuum equals $1/epsilon_0$ times the net enclosed charge:
-  $ Phi_E = integral.cont_S vec(E) dot d vec(A) = (q_("enclosed")) / epsilon_0 $
+  $ Phi_E = integral.cont_S arrow(E) dot d arrow(A) = (q_("enclosed")) / epsilon_0 $
   *Invariants:* Flux is independent of surface geometry, size, or internal charge positions. External charges contribute zero net flux.
 ]
 
@@ -209,8 +215,8 @@ Electric flux measures field lines crossing a surface: $d Phi_E = vec(E) dot d v
 
 === 1. Infinitely Long Straight Wire (Linear Density $lambda$)
 Construct a coaxial cylindrical Gaussian surface of radius $r$ and length $L$.
-- Flat circular end caps contribute zero flux ($vec(E) perp hat(n)$).
-- Curved mantle of area $2 pi r L$ has $vec(E) parallel hat(n)$:
+- Flat circular end caps contribute zero flux ($arrow(E) perp hat(n)$).
+- Curved mantle of area $2 pi r L$ has $arrow(E) parallel hat(n)$:
 $ E (2 pi r L) = (lambda L) / epsilon_0 ==> E = lambda / (2 pi epsilon_0 r) quad (E prop 1/r) $
 
 === 2. Uniformly Charged Infinite Plane Sheet (Surface Density $sigma$)
@@ -238,12 +244,12 @@ For a solid insulating sphere of uniform volume charge density $rho = q / (4/3 p
 
 = Electrostatic Potential & Potential Energy
 
-The electrostatic field is conservative ($integral.cont vec(E) dot d vec(r) = 0$). Hence, the work done moving a charge is path-independent.
+The electrostatic field is conservative ($integral.cont arrow(E) dot d arrow(r) = 0$). Hence, the work done moving a charge is path-independent.
 
 == Electric Potential & Potential Difference
 
 The potential difference $Delta V$ is the external work per unit charge:
-$ V_B - V_A = - integral_A^B vec(E) dot d vec(r) = (W_(A -> B)_("ext")) / q_0 $
+$ V_B - V_A = - integral_A^B arrow(E) dot d arrow(r) = (W_(A -> B)_("ext")) / q_0 $
 Taking $V_infinity = 0$, the absolute potential at distance $r$ from an isolated point charge $q$ is:
 $ V(r) = 1 / (4 pi epsilon_0) q / r quad ["SI unit: Volt (V) = J/C"] $
 - Scalar quantity: positive charges yield $V > 0$; negative charges yield $V < 0$.
@@ -252,7 +258,7 @@ $ V(r) = 1 / (4 pi epsilon_0) q / r quad ["SI unit: Volt (V) = J/C"] $
 === Potential of a Short Dipole ($r >> a$)
 $ V(r, theta) = 1 / (4 pi epsilon_0) (p cos theta) / r^2 $
 - Axial line ($theta = 0 degree$): $V = (k p)/r^2$.
-- Equatorial line ($theta = 90 degree$): $V = 0$ everywhere, yet $vec(E) != 0$.
+- Equatorial line ($theta = 90 degree$): $V = 0$ everywhere, yet $arrow(E) != 0$.
 
 == Potential Distributions for Conducting & Non-Conducting Spheres
 
@@ -268,14 +274,20 @@ $ V(r, theta) = 1 / (4 pi epsilon_0) (p cos theta) / r^2 $
     $ V_("center") = 3 / 2 (1 / (4 pi epsilon_0) q / R) = 1.5 V_("surface") $
 
 #figure(
-  image("assets/physics_electrostatics_potential_capacitors.png", width: 86%),
+  placement: auto,
+  image("assets/physics_electrostatics_potential_capacitors.pdf", width: 100%),
   caption: [Electric Potential, Dielectrics and Capacitance Architecture Matrix],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_electrostatics_potential_capacitors_2.pdf", width: 100%),
+  caption: [Electric Potential, Dielectrics and Capacitance Architecture Matrix (continued).],
 )
 
 == Potential Gradient & Equipotential Surfaces
 
 The electric field vector is the negative spatial nablaient of potential:
-$ vec(E) = - nabla V = - ((partial V)/(partial x) hat(i) + (partial V)/(partial y) hat(j) + (partial V)/(partial z) hat(k)), quad E_r = - (d V)/(d r) $
+$ arrow(E) = - nabla V = - ((partial V)/(partial x) hat(i) + (partial V)/(partial y) hat(j) + (partial V)/(partial z) hat(k)), quad E_r = - (d V)/(d r) $
 The field points in the direction of steepest potential decrease.
 
 #definition-box(title: "Equipotential Surfaces")[
@@ -292,16 +304,16 @@ The field points in the direction of steepest potential decrease.
 Potential energy $U$ equals the work required to assemble charges from infinite separation:
 - *Two charges:* $U = (1/(4 pi epsilon_0)) (q_1 q_2) / r_(1 2)$. ($U > 0$ for like; $U < 0$ for unlike).
 - *Three charges:* $U = k [(q_1 q_2)/r_(1 2) + (q_2 q_3)/r_(2 3) + (q_1 q_3)/r_(1 3)]$.
-- *Dipole in field:* $U = - vec(p) dot vec(E) = - p E cos theta$.
+- *Dipole in field:* $U = - arrow(p) dot arrow(E) = - p E cos theta$.
 
 #worked-example("Worked Example 3: Electric Field from Potential Function")[
-  *Problem:* If $V(x, y, z) = 6 x - 8 x y - 8 y + 6 y z$, find $vec(E)$ at $(1, 1, 1)" m"$.
+  *Problem:* If $V(x, y, z) = 6 x - 8 x y - 8 y + 6 y z$, find $arrow(E)$ at $(1, 1, 1)" m"$.
 
   *Solution:*
   + $E_x = - partial V/partial x = -(6 - 8 y) = 8 y - 6 ==> E_x(1,1,1) = 2" V/m"$.
   + $E_y = - partial V/partial y = -(-8 x - 8 + 6 z) = 8 x + 8 - 6 z ==> E_y(1,1,1) = 10" V/m"$.
   + $E_z = - partial V/partial z = -(6 y) = -6 y ==> E_z(1,1,1) = -6" V/m"$.
-  + $vec(E) = 2 hat(i) + 10 hat(j) - 6 hat(k)$, $abs(vec(E)) = sqrt(4 + 100 + 36) = sqrt(140) approx 11.83" V/m"$.
+  + $arrow(E) = 2 hat(i) + 10 hat(j) - 6 hat(k)$, $abs(arrow(E)) = sqrt(4 + 100 + 36) = sqrt(140) approx 11.83" V/m"$.
 ]
 
 = Conductors, Dielectrics & Electric Polarization
@@ -311,24 +323,25 @@ Potential energy $U$ equals the work required to assemble charges from infinite 
 Conductors contain free conduction electrons. In electrostatic equilibrium:
 + *Internal Field $E = 0$:* Free electrons redistribute until internal induced field cancels external field.
 + *Internal Net Charge $rho = 0$:* All excess charge resides strictly on the outer conductor boundary.
-+ *Surface Field is Normal:* $vec(E)_("surface") = (sigma / epsilon_0) hat(n)$. No tangential field exists.
++ *Surface Field is Normal:* $arrow(E)_("surface") = (sigma / epsilon_0) hat(n)$. No tangential field exists.
 + *Equipotential Body:* Potential is constant throughout volume and equals surface potential ($V_("in") = V_("surf")$).
 + *Electrostatic Shielding:* Inside a hollow cavity in a conductor, $E = 0$ regardless of external charges.
 
 == Dielectric Materials & Polarization Mechanics
 
 Dielectrics are insulators without mobile charge carriers. External fields cause microscopic dipole alignment.
-- *Non-Polar (H₂, O₂, CO₂, CH₄):* Centers of positive and negative charges coincide ($p_("perm") = 0$). External field induces dipole moment $vec(p)_("ind") = alpha epsilon_0 vec(E)$.
+- *Non-Polar (H₂, O₂, CO₂, CH₄):* Centers of positive and negative charges coincide ($p_("perm") = 0$). External field induces dipole moment $arrow(p)_("ind") = alpha epsilon_0 arrow(E)$.
 - *Polar (H₂O, NH₃, HCl, CO):* Permanent dipole moments exist ($approx 10^(-30)" C"dot"m"$). Field exerts torque aligning dipoles against thermal randomization.
 
-*Polarization Vector ($vec(P)$) & Permittivity:*
-$ vec(P) = chi_e epsilon_0 vec(E) quad ["SI unit: C/m"^2] $
-Bound surface charges $sigma_b = vec(P) dot hat(n)$ create an opposing depolarization field $vec(E)_p = sigma_b / epsilon_0$.
-The net field is reduced: $vec(E) = vec(E)_0 - vec(E)_p = vec(E)_0 / K$, where $K = 1 + chi_e$.
+*Polarization Vector ($arrow(P)$) & Permittivity:*
+$ arrow(P) = chi_e epsilon_0 arrow(E) quad ["SI unit: C/m"^2] $
+Bound surface charges $sigma_b = arrow(P) dot hat(n)$ create an opposing depolarization field $arrow(E)_p = sigma_b / epsilon_0$.
+The net field is reduced: $arrow(E) = arrow(E)_0 - arrow(E)_p = arrow(E)_0 / K$, where $K = 1 + chi_e$.
 - *Dielectric strength:* Maximum electric field a dielectric withstands without breakdown (dry air: $3 times 10^6" V/m"$).
 
 #figure(
-  image("assets/physics_electrostatics_mindmap.png", width: 86%),
+  placement: auto,
+  image("assets/physics_electrostatics_mindmap.pdf", width: 100%),
   caption: [Unit 1: Electrostatics Master Synthesis Mindmap],
 )
 
@@ -389,11 +402,10 @@ Connecting two charged capacitors $C_1, C_2$ at potentials $V_1, V_2$ in paralle
 #cheatsheet-box(title: "Master Electrostatics Revision Formula Cheatsheet")[
   - *Quantization, Force & Dipole:* $q = n e$ | $F = (k q_1 q_2)/r^2$ | $F_m = F_0 / K$ | $p = 2 a q$ | $E_("ax") = (2 k p)/r^3$ | $E_("eq") = (k p)/r^3$ | $tau = p E sin theta$ | $U = -p E cos theta$
   - *Gauss's Law:* $Phi = q_("enc")/epsilon_0$ | Wire: $E = lambda / (2 pi epsilon_0 r)$ | Sheet: $E = sigma / (2 epsilon_0)$ | Shell: $E_("in") = 0$, $E_("out") = (k q)/r^2$
-  - *Potential & Energy:* $V = (k q)/r$ | $vec(E) = -nabla V$ | $U = (k q_1 q_2)/r$ | Dipole $V = (k p cos theta)/r^2$
+  - *Potential & Energy:* $V = (k q)/r$ | $arrow(E) = -nabla V$ | $U = (k q_1 q_2)/r$ | Dipole $V = (k p cos theta)/r^2$
   - *Capacitance & Redistribution:* $C_0 = (epsilon_0 A)/d$ | Slab $t$: $C = (epsilon_0 A) / (d - t(1 - 1/K))$ | $U = 1/2 C V^2$ | $u = 1/2 epsilon_0 E^2$ | $V_c = (C_1 V_1 + C_2 V_2)/(C_1 + C_2)$ | $Delta U = (C_1 C_2 (V_1 - V_2)^2)/(2(C_1 + C_2))$
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions
 
@@ -436,7 +448,7 @@ Connecting two charged capacitors $C_1, C_2$ at potentials $V_1, V_2$ in paralle
 
 #mcq(
   3,
-  [An electric dipole $vec(p)$ in a uniform field $vec(E)$ is rotated from stable to unstable equilibrium. The work done by an external agent is:],
+  [An electric dipole $arrow(p)$ in a uniform field $arrow(E)$ is rotated from stable to unstable equilibrium. The work done by an external agent is:],
   (
     [$p E$],
     [$-2 p E$],
@@ -488,7 +500,6 @@ Connecting two charged capacitors $C_1, C_2$ at potentials $V_1, V_2$ in paralle
   answer: [B],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -580,7 +591,6 @@ Connecting two charged capacitors $C_1, C_2$ at potentials $V_1, V_2$ in paralle
   answer: [D],
 )
 
-#pagebreak()
 
 #mcq(
   11,

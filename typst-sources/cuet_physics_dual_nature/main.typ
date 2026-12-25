@@ -48,8 +48,6 @@
   *CUET UG Exam Architecture:* Unit 7 (Dual Nature) constitutes 6% to 8% of the total physics paper (typically 3 to 4 MCQs). The questions are heavily numerical and graphical: stopping potential graphs (slope $h/e$), work function conversions ($"eV" <-> "J"$), de Broglie wavelength ratios of proton, deuteron, and alpha particles accelerated across identical potentials, and Davisson-Germer peak parameters.
 ]
 
-#set text(size: 10.0pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Concept Module 1: Electron Emission & Work Function Fundamentals
 
@@ -111,9 +109,18 @@ The apparatus consists of an evacuated quartz-glass envelope containing two elec
 - Metal plate $A$ (Anode / Collector).
 Monochromatic light from an external source passes through a quartz window (which transmits UV light transparently) and falls on plate $C$. A variable DC voltage is applied between $C$ and $A$ using a commutator and potential divider, while a microammeter ($mu"A"$) measures the resulting photocurrent.
 
-#align(center)[
-  #image("assets/physics_dual_nature_photoelectric_einstein.png", width: 78%)
-]
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_photoelectric_einstein.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_photoelectric_einstein_2.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_photoelectric_einstein_3.pdf", width: 100%),
+)
 
 == Variation of Photocurrent with Light Intensity
 When the frequency of incident radiation is kept fixed ($nu > nu_0$) and the accelerating potential of collector $A$ is held positive and constant:
@@ -249,9 +256,18 @@ $ E_k = q V $
 Substituting into the de Broglie equation:
 $ lambda = h / sqrt(2 m q V) $
 
-#align(center)[
-  #image("assets/physics_dual_nature_debroglie_matter_waves.png", width: 78%)
-]
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_debroglie_matter_waves.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_debroglie_matter_waves_2.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_debroglie_matter_waves_3.pdf", width: 100%),
+)
 
 == Standard Particle Acceleration Formulas (V in Volts)
 Substituting numerical values of $h, m,$ and $q$:
@@ -361,8 +377,6 @@ For an electromagnetic beam of power $P$ and wavelength $lambda$:
   [*Deflection*], [No deflection in electric/magnetic fields], [Deflected by $E, B$ fields if charged],
 )
 
-
-
 #worked-example("Radiation Force on a Reflecting Mirror")[
   *Problem:* A 100 W laser beam ($lambda = 660" nm"$) strikes a perfectly reflecting mirror normally. Calculate: (a) photons striking per second, (b) radiation force exerted.
 
@@ -371,21 +385,11 @@ For an electromagnetic beam of power $P$ and wavelength $lambda$:
   (b) Force on perfectly reflecting mirror: $F = (2 P) / c = (2 times 100) / (3 times 10^8) = 6.67 times 10^(-7)" N"$.
 ]
 
-#pagebreak()
 
-= Concept Module 7: Conceptual Synthesis & Mindmap
-
-#v(1fr)
-#align(center)[
-  #image("assets/physics_dual_nature_mindmap.png", width: 70%)
-]
-#v(1fr)
-
-
-#pagebreak()
-
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
+#figure(
+  placement: auto,
+  image("assets/physics_dual_nature_mindmap.pdf", width: 100%),
+)
 
 = High-Yield Formula Cheatsheet & Key Traps
 
@@ -412,11 +416,6 @@ For an electromagnetic beam of power $P$ and wavelength $lambda$:
   6. *Radiation Force on Reflecting Surface:* Radiation force on a completely reflecting surface is $F = 2 P / c$, exactly *twice* that of an absorbing surface ($F = P / c$).
   7. *Threshold Frequency vs Cutoff Wavelength:* $Phi_0 = h nu_0 = h c / lambda_0$. Ejection occurs for $nu >= nu_0$ (higher frequency) but $lambda <= lambda_0$ (shorter wavelength)!
 ]
-
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -510,9 +509,6 @@ For an electromagnetic beam of power $P$ and wavelength $lambda$:
   answer: [B],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -607,9 +603,6 @@ For an electromagnetic beam of power $P$ and wavelength $lambda$:
   answer: [A],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

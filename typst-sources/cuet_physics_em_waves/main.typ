@@ -20,17 +20,17 @@
   [*Maxwell's Four Equations*], [
     Electromagnetic waves, their characteristics, and their transverse nature.
   ], [
-    Gauss's laws for $vec(E)$ and $vec(B)$, Faraday's law of induction, Ampere-Maxwell law, source of electromagnetic waves (accelerated electric charges).
+    Gauss's laws for $arrow(E)$ and $arrow(B)$, Faraday's law of induction, Ampere-Maxwell law, source of electromagnetic waves (accelerated electric charges).
   ],
   [*Transverse Propagation & Speed*], [
     Electromagnetic waves, their characteristics, and their transverse nature.
   ], [
-    Orthogonal vibration $vec(E) bot vec(B) bot vec(k)$ ($vec(k) parallel vec(E) times vec(B)$), phase coincidence, speed in vacuum $c = 1 / sqrt(mu_0 epsilon_0) = E_0 / B_0$, speed in dielectric $v = c / n$.
+    Orthogonal vibration $arrow(E) bot arrow(B) bot arrow(k)$ ($arrow(k) parallel arrow(E) times arrow(B)$), phase coincidence, speed in vacuum $c = 1 / sqrt(mu_0 epsilon_0) = E_0 / B_0$, speed in dielectric $v = c / n$.
   ],
   [*Energetics & Radiation Pressure*], [
     Electromagnetic waves, their characteristics, and their transverse nature.
   ], [
-    Equipartition of energy ($u_E = u_B$), average energy density $u_"avg" = 1/2 epsilon_0 E_0^2 = B_0^2 / (2 mu_0)$, intensity $I = u_"avg" c$, Poynting vector $vec(S)$, radiation pressure $P_"rad" = I/c$ (absorption) and $2I/c$ (reflection).
+    Equipartition of energy ($u_E = u_B$), average energy density $u_"avg" = 1/2 epsilon_0 E_0^2 = B_0^2 / (2 mu_0)$, intensity $I = u_"avg" c$, Poynting vector $arrow(S)$, radiation pressure $P_"rad" = I/c$ (absorption) and $2I/c$ (reflection).
   ],
   [*Electromagnetic Spectrum Taxonomy*], [
     Electromagnetic spectrum (radio waves, microwaves, infrared, visible, ultraviolet, X-rays, and gamma rays).
@@ -48,24 +48,22 @@
   *CUET UG Exam Architecture:* Unit 5 accounts for roughly 6% to 8% of the CUET UG Physics test (3 to 4 MCQs). Standard question archetypes include identifying spectral bands by wavelength/frequency, calculating displacement current during capacitor charging, finding $E_0$ or $B_0$ using $c = E_0 / B_0$, and radiation pressure / intensity relations.
 ]
 
-#set text(size: 9.8pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Concept of Displacement Current & Ampere-Maxwell Law
 
 == Inconsistency of Ampere's Circuital Law
 
-Ampere's Circuital Law states that the line integral of magnetic field $vec(B)$ around any closed loop is equal to $mu_0$ times the total conduction current enclosed:
-$ integral.cont vec(B) dot d vec(l) = mu_0 I_c $
+Ampere's Circuital Law states that the line integral of magnetic field $arrow(B)$ around any closed loop is equal to $mu_0$ times the total conduction current enclosed:
+$ integral.cont arrow(B) dot d arrow(l) = mu_0 I_c $
 In 1864, James Clerk Maxwell pointed out that this law is mathematically inconsistent for time-varying electrical processes, such as charging or discharging a parallel-plate capacitor:
 - Consider a loop $C$ encircling the wire feeding a charging capacitor.
-- For a flat planar surface $S_1$ spanning loop $C$, conduction current passes through it: $I_("enclosed") = I_c ==> integral.cont vec(B) dot d vec(l) = mu_0 I_c$.
-- For a pot-shaped balloon surface $S_2$ spanning the same loop $C$ but bulging between the capacitor plates, no conduction current crosses it ($I_c = 0$): $integral.cont vec(B) dot d vec(l) = 0$.
+- For a flat planar surface $S_1$ spanning loop $C$, conduction current passes through it: $I_("enclosed") = I_c ==> integral.cont arrow(B) dot d arrow(l) = mu_0 I_c$.
+- For a pot-shaped balloon surface $S_2$ spanning the same loop $C$ but bulging between the capacitor plates, no conduction current crosses it ($I_c = 0$): $integral.cont arrow(B) dot d arrow(l) = 0$.
 - Since both surfaces share the identical boundary curve $C$, Ampere's original circuital law yields a mathematical contradiction ($mu_0 I_c = 0$), indicating an incomplete equation!
 
 == Maxwell's Resolution: The Displacement Current ($I_d$)
 
-Maxwell reasoned that between the capacitor plates, although no real charges cross the vacuum gap, the electric field $vec(E)$ is continuously changing with time as charge accumulates on the plates ($q = C V$).
+Maxwell reasoned that between the capacitor plates, although no real charges cross the vacuum gap, the electric field $arrow(E)$ is continuously changing with time as charge accumulates on the plates ($q = C V$).
 - Let $A$ be the plate area and $sigma = q / A$ be the surface charge density.
 - The electric field between the plates is:
   $ E = sigma / epsilon_0 = q / (epsilon_0 A) ==> Phi_E = E A = q / epsilon_0 $
@@ -76,7 +74,7 @@ Maxwell reasoned that between the capacitor plates, although no real charges cro
   *Displacement Current:*
   $ I_d = epsilon_0 (d Phi_E) / (d t) = epsilon_0 A (d E) / (d t) quad ["SI Unit: Ampere (A)"] $
   *Generalised Ampere-Maxwell Law:*
-  $ integral.cont vec(B) dot d vec(l) = mu_0 (I_c + I_d) = mu_0 I_c + mu_0 epsilon_0 (d Phi_E) / (d t) $
+  $ integral.cont arrow(B) dot d arrow(l) = mu_0 (I_c + I_d) = mu_0 I_c + mu_0 epsilon_0 (d Phi_E) / (d t) $
   *Continuity of Electric Current:*
   - Outside the capacitor plates: Conduction current exists ($I = I_c$), while $I_d = 0$.
   - Between the capacitor plates: Displacement current exists ($I = I_d$), while $I_c = 0$.
@@ -106,22 +104,22 @@ Maxwell unified all classical electrostatic, magnetostatic, and electrodynamic p
   columns: (1.1fr, 1.3fr, 1.6fr),
   table.header[*Law*][*Mathematical Statement*][*Physical Significance*],
   [*1. Gauss's Law (Electrostatics)*], [
-    $integral.cont vec(E) dot d vec(A) = q_("enc") / epsilon_0$
+    $integral.cont arrow(E) dot d arrow(A) = q_("enc") / epsilon_0$
   ], [
     Electric charges are monopolar sources or sinks of electric fields.
   ],
   [*2. Gauss's Law (Magnetism)*], [
-    $integral.cont vec(B) dot d vec(A) = 0$
+    $integral.cont arrow(B) dot d arrow(A) = 0$
   ], [
     Magnetic field lines form continuous closed loops; isolated magnetic monopoles do not exist.
   ],
   [*3. Faraday-Lenz Law*], [
-    $integral.cont vec(E) dot d vec(l) = - (d Phi_B) / (d t)$
+    $integral.cont arrow(E) dot d arrow(l) = - (d Phi_B) / (d t)$
   ], [
     A time-varying magnetic flux induces a non-conservative, circulating electric field.
   ],
   [*4. Ampere-Maxwell Law*], [
-    $integral.cont vec(B) dot d vec(l) = mu_0 (I_c + epsilon_0 (d Phi_E) / (d t))$
+    $integral.cont arrow(B) dot d arrow(l) = mu_0 (I_c + epsilon_0 (d Phi_E) / (d t))$
   ], [
     Magnetic fields are generated by electric conduction currents and time-varying electric fluxes.
   ],
@@ -129,9 +127,9 @@ Maxwell unified all classical electrostatic, magnetostatic, and electrodynamic p
 
 == Production of Electromagnetic Waves
 
-- *Static Charge:* Produces only a static electrostatic field $vec(E)$. No magnetic field ($vec(B) = 0$). No radiation.
+- *Static Charge:* Produces only a static electrostatic field $arrow(E)$. No magnetic field ($arrow(B) = 0$). No radiation.
 - *Uniformly Moving Charge (Steady Current):* Produces both a steady electric field and a steady magnetic field. Energy is transported along conductors, but no electromagnetic radiation is emitted into space.
-- *Accelerated Charge (Oscillating Dipole):* Produces a time-varying electric field $vec(E)(t)$, which generates a time-varying magnetic field $vec(B)(t)$, which in turn regenerates $vec(E)(t)$. This self-sustaining, mutually regenerating coupled oscillation decouples from the source and propagates through space as an *electromagnetic wave*.
+- *Accelerated Charge (Oscillating Dipole):* Produces a time-varying electric field $arrow(E)(t)$, which generates a time-varying magnetic field $arrow(B)(t)$, which in turn regenerates $arrow(E)(t)$. This self-sustaining, mutually regenerating coupled oscillation decouples from the source and propagates through space as an *electromagnetic wave*.
 - *Frequency of Radiation:* An oscillating charge radiating at frequency $nu$ emits electromagnetic waves of the *identical frequency* $nu$.
 
 == Hertz's Experimental Verification
@@ -171,15 +169,26 @@ Consider an electromagnetic wave propagating along the $+x$-direction. The elect
 ]
 
 #figure(
-  image("assets/physics_em_waves_displacement_propagation.png", width: 78%),
+  placement: auto,
+  image("assets/physics_em_waves_displacement_propagation.pdf", width: 100%),
   caption: [Electromagnetic Wave Propagation: Displacement current in capacitor gaps, transverse orthogonal field vectors ($E bot B bot k$), and energy equipartition.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_em_waves_displacement_propagation_2.pdf", width: 100%),
+  caption: [Electromagnetic Wave Propagation: Displacement current in capacitor gaps, transverse orthogonal field vectors ($E bot B bot k$), and energy equipartition (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_em_waves_displacement_propagation_3.pdf", width: 100%),
+  caption: [Electromagnetic Wave Propagation: Displacement current in capacitor gaps, transverse orthogonal field vectors ($E bot B bot k$), and energy equipartition (continued).],
 )
 
 == Crucial Characteristics of Electromagnetic Waves
 
-1. *Transverse Nature:* The electric field $vec(E)$ and magnetic field $vec(B)$ vibrate perpendicular to each other and perpendicular to the direction of propagation $vec(k)$:
-   $ vec(k) parallel (vec(E) times vec(B)) $
-2. *In-Phase Oscillations:* The electric and magnetic fields attain their maxima, minima, and nodal zeros at the exact same coordinates in space and moments in time. There is *zero phase difference* between $vec(E)$ and $vec(B)$.
+1. *Transverse Nature:* The electric field $arrow(E)$ and magnetic field $arrow(B)$ vibrate perpendicular to each other and perpendicular to the direction of propagation $arrow(k)$:
+   $ arrow(k) parallel (arrow(E) times arrow(B)) $
+2. *In-Phase Oscillations:* The electric and magnetic fields attain their maxima, minima, and nodal zeros at the exact same coordinates in space and moments in time. There is *zero phase difference* between $arrow(E)$ and $arrow(B)$.
 3. *Ratio of Field Amplitudes:* At every point and instant, the ratio of electric field magnitude to magnetic field magnitude equals the speed of light:
    $ E / B = E_0 / B_0 = E_"rms" / B_"rms" = c $
 4. *Velocity in Vacuum:* Determined purely by the universal electromagnetic constants:
@@ -187,16 +196,16 @@ Consider an electromagnetic wave propagating along the $+x$-direction. The elect
 5. *Velocity in a Material Medium:* In a medium with permittivity $epsilon = epsilon_r epsilon_0$ and permeability $mu = mu_r mu_0$:
    $ v = 1 / sqrt(mu epsilon) = 1 / sqrt((mu_r mu_0)(epsilon_r epsilon_0)) = c / sqrt(mu_r epsilon_r) = c / n $
    where $n = sqrt(mu_r epsilon_r)$ is the refractive index of the medium (for non-magnetic media, $mu_r approx 1 ==> n approx sqrt(epsilon_r)$).
-6. *Light Vector:* The electric field vector $vec(E)$ produces all visual, photographic, and physiological optical sensations because electric forces on charges ($F_e = q E$) are vastly stronger than magnetic forces ($F_m = q v B = q v (E/c) = (v/c) F_e << F_e$).
+6. *Light Vector:* The electric field vector $arrow(E)$ produces all visual, photographic, and physiological optical sensations because electric forces on charges ($F_e = q E$) are vastly stronger than magnetic forces ($F_m = q v B = q v (E/c) = (v/c) F_e << F_e$).
 
 #worked-example("Worked Example 3: EM Wave Parameters and Field Equation")[
-  *Problem:* A plane electromagnetic wave travels in vacuum along the $x$-axis. At a point, its electric field is $E_y = 6.0" V/m"$ directed along the $+y$-direction at frequency $nu = 2.0 times 10^7" Hz"$. Determine: (a) the magnitude and direction of magnetic field $vec(B)$, (b) the wavelength $lambda$, and (c) the propagation constant $k$.
+  *Problem:* A plane electromagnetic wave travels in vacuum along the $x$-axis. At a point, its electric field is $E_y = 6.0" V/m"$ directed along the $+y$-direction at frequency $nu = 2.0 times 10^7" Hz"$. Determine: (a) the magnitude and direction of magnetic field $arrow(B)$, (b) the wavelength $lambda$, and (c) the propagation constant $k$.
 
   *Solution:*
   (a) Amplitude of magnetic field:
   $ B_0 = E_0 / c = 6.0 / (3.0 times 10^8) = 2.0 times 10^(-8)" T" = 20" nT" $
-  Since wave propagates along $+hat(i)$ and $vec(E)$ points along $+hat(j)$, by $vec(k) parallel vec(E) times vec(B)$:
-  $ hat(i) = hat(j) times hat(k) ==> vec(B) " must be oriented along the " +z"-direction " (+hat(k)). $
+  Since wave propagates along $+hat(i)$ and $arrow(E)$ points along $+hat(j)$, by $arrow(k) parallel arrow(E) times arrow(B)$:
+  $ hat(i) = hat(j) times hat(k) ==> arrow(B) " must be oriented along the " +z"-direction " (+hat(k)). $
   (b) Wavelength:
   $ lambda = c / nu = (3.0 times 10^8) / (2.0 times 10^7) = 15" m" $
   (c) Propagation constant:
@@ -226,12 +235,12 @@ The intensity $I$ is the average electromagnetic energy flowing per unit time pe
 $ I = "Energy" / ("Area" times "Time") = (u_"avg" times A times c times Delta t) / (A times Delta t) = u_"avg" c $
 $ I = (1 / 2 epsilon_0 E_0^2) c = 1 / 2 epsilon_0 c E_0^2 = (E_0 B_0) / (2 mu_0) = (E_"rms" B_"rms") / mu_0 $
 
-== Poynting Vector ($vec(S)$)
+== Poynting Vector ($arrow(S)$)
 
 The instantaneous rate of energy flow per unit area is represented by the *Poynting Vector*:
-$ vec(S) = 1 / mu_0 (vec(E) times vec(B)) quad ["SI Unit: W/m"^2] $
-- The direction of $vec(S)$ specifies the instantaneous direction of wave energy propagation.
-- The time average of Poynting vector magnitude equals the intensity: $macron(|vec(S)|) = I$.
+$ arrow(S) = 1 / mu_0 (arrow(E) times arrow(B)) quad ["SI Unit: W/m"^2] $
+- The direction of $arrow(S)$ specifies the instantaneous direction of wave energy propagation.
+- The time average of Poynting vector magnitude equals the intensity: $macron(|arrow(S)|) = I$.
 
 == Momentum & Radiation Pressure ($P_"rad"$)
 
@@ -330,8 +339,19 @@ The electromagnetic spectrum comprises the entire continuous range of electromag
 )
 
 #figure(
-  image("assets/physics_em_spectrum_classification_applications.png", width: 78%),
+  placement: auto,
+  image("assets/physics_em_spectrum_classification_applications.pdf", width: 100%),
   caption: [Electromagnetic Spectrum Architecture: Wavelength ladder, physical generation mechanisms, and essential CUET technological applications.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_em_spectrum_classification_applications_2.pdf", width: 100%),
+  caption: [Electromagnetic Spectrum Architecture: Wavelength ladder, physical generation mechanisms, and essential CUET technological applications (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_em_spectrum_classification_applications_3.pdf", width: 100%),
+  caption: [Electromagnetic Spectrum Architecture: Wavelength ladder, physical generation mechanisms, and essential CUET technological applications (continued).],
 )
 
 == Detailed Spectral Characteristics & Real-World Uses
@@ -445,30 +465,27 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
   $ "Population" = "Area" times "Density" = 6434 times 1200 approx 7.72 times 10^6 " persons" = 77.2 " lakhs" $
 ]
 
-#pagebreak()
 = Master Mindmap: Electromagnetic Waves
 
 #v(1em)
 #align(center)[
   #figure(
-    image("assets/physics_em_waves_mindmap.png", width: 70%),
-    caption: [Master Synthesis Mindmap: Structural framework of Unit 5 Electromagnetic Waves.],
-  )
+  placement: auto,
+  image("assets/physics_em_waves_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Structural framework of Unit 5 Electromagnetic Waves.],
+)
 ]
 
-#pagebreak()
 = High-Yield Cheatsheet & Exam Traps
 
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 #cheatsheet-box(title: "Master Electromagnetic Waves Revision Cheatsheet")[
-  - *Displacement Current:* $I_d = epsilon_0 (d Phi_E / d t) = epsilon_0 A (d E / d t)$ | Ampere-Maxwell: $integral.cont vec(B) dot d vec(l) = mu_0 (I_c + I_d)$.
+  - *Displacement Current:* $I_d = epsilon_0 (d Phi_E / d t) = epsilon_0 A (d E / d t)$ | Ampere-Maxwell: $integral.cont arrow(B) dot d arrow(l) = mu_0 (I_c + I_d)$.
   - *Current Continuity:* In capacitor circuit, $I_c = I_d$ at all times; inside capacitor gap, magnetic field $B(r) = (mu_0 I_d r) / (2 pi R^2)$ for $r <= R$.
-  - *Transverse Waves:* $vec(E) bot vec(B) bot vec(k)$ ($vec(k) parallel vec(E) times vec(B)$) | Speed $c = 1 / sqrt(mu_0 epsilon_0) = E_0 / B_0 = omega / k$.
+  - *Transverse Waves:* $arrow(E) bot arrow(B) bot arrow(k)$ ($arrow(k) parallel arrow(E) times arrow(B)$) | Speed $c = 1 / sqrt(mu_0 epsilon_0) = E_0 / B_0 = omega / k$.
   - *Refractive Index:* $n = c / v = sqrt(mu_r epsilon_r) approx sqrt(epsilon_r)$ (for non-magnetic media).
   - *Equipartition of Energy:* $u_E = u_B = 1/4 epsilon_0 E_0^2$ | Total average $u_"avg" = 1/2 epsilon_0 E_0^2 = B_0^2 / (2 mu_0)$.
-  - *Intensity & Poynting Vector:* $I = u_"avg" c = 1/2 epsilon_0 c E_0^2$ | $vec(S) = (1 / mu_0) (vec(E) times vec(B))$.
+  - *Intensity & Poynting Vector:* $I = u_"avg" c = 1/2 epsilon_0 c E_0^2$ | $arrow(S) = (1 / mu_0) (arrow(E) times arrow(B))$.
   - *Radiation Pressure:* Absorbing: $P_"rad" = I / c$ | Perfectly reflecting: $P_"rad" = (2 I) / c$.
   - *Wavelength Order:* $lambda_gamma (< 10^(-12)" m") < lambda_X (10^(-10)" m") < lambda_"UV" (10^(-8)" m") < lambda_"Vis" (400-700" nm") < lambda_"IR" (10^(-5)" m") < lambda_"Micro" (10^(-2)" m") < lambda_"Radio" (> 0.1" m")$.
   - *Frequency Order:* $nu_gamma > nu_X > nu_"UV" > nu_"Vis" > nu_"IR" > nu_"Micro" > nu_"Radio"$.
@@ -478,19 +495,14 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
 #tip-box(title: "The Seven Fatal CUET Traps in Electromagnetic Waves")[
   1. *Displacement Current vs Conduction Current:* $I_d = epsilon_0 (d Phi_E / d t)$. In a purely DC circuit at steady state, $d Phi_E / d t = 0$, so $I_d = 0$ even if $I_c$ flowed during transient charging.
   2. *Magnetic Field Inside Capacitor Gap:* Do not use standard long-wire formula $B = (mu_0 I)/(2 pi r)$ for points inside the plates! Inside $r <= R$, Ampere-Maxwell law gives $B(r) = (mu_0 I_d r) / (2 pi R^2)$, which increases linearly from center to edge.
-  3. *Phase of E and B Fields:* In a vacuum plane EM wave, $vec(E)$ and $vec(B)$ oscillate *in phase* ($Delta phi = 0$). They reach their maxima and zeros at the exact same instant, even though their spatial vectors are perpendicular ($vec(E) bot vec(B)$).
+  3. *Phase of E and B Fields:* In a vacuum plane EM wave, $arrow(E)$ and $arrow(B)$ oscillate *in phase* ($Delta phi = 0$). They reach their maxima and zeros at the exact same instant, even though their spatial vectors are perpendicular ($arrow(E) bot arrow(B)$).
   4. *Energy Equipartition Trap:* Even though $E_0 / B_0 = c approx 3 times 10^8" m/s"$ (making $E_0$ appear huge compared to $B_0$), the electric energy density and magnetic energy density are exactly equal: $u_E = u_B = 1/4 epsilon_0 E_0^2$.
   5. *Radiation Pressure: Absorbing vs Reflecting:* For normal incidence, completely absorbing surface exerts pressure $P = I / c$, while completely reflecting surface exerts *double* the pressure: $P = (2 I) / c$ due to momentum reversal ($Delta p = 2 p$).
-  6. *Wave Direction Vector:* The direction of wave propagation is along $vec(E) times vec(B)$, NOT $vec(B) times vec(E)$! Switching the vector cross product flips the wave direction by $180 degree$.
+  6. *Wave Direction Vector:* The direction of wave propagation is along $arrow(E) times arrow(B)$, NOT $arrow(B) times arrow(E)$! Switching the vector cross product flips the wave direction by $180 degree$.
   7. *Spectrum Ordering Confusions:* Frequency is highest for Gamma rays and lowest for Radio waves ($nu_gamma > nu_X > nu_"UV" > nu_"Vis" > nu_"IR" > nu_"Micro" > nu_"Radio"$). Wavelength order is the exact reverse! Remember that microwaves have longer wavelength than infrared.
 ]
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions (15 MCQs)
-
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
-
 
 #mcq(
   1,
@@ -514,16 +526,16 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
   2,
   [Which of Maxwell's equations implies the non-existence of isolated magnetic monopoles in nature?],
   (
-    [$integral.cont vec(B) dot d vec(A) = 0$],
-    [$integral.cont vec(E) dot d vec(A) = q / epsilon_0$],
-    [$integral.cont vec(E) dot d vec(l) = - d Phi_B / d t$],
-    [$integral.cont vec(B) dot d vec(l) = mu_0 (I_c + I_d)$],
+    [$integral.cont arrow(B) dot d arrow(A) = 0$],
+    [$integral.cont arrow(E) dot d arrow(A) = q / epsilon_0$],
+    [$integral.cont arrow(E) dot d arrow(l) = - d Phi_B / d t$],
+    [$integral.cont arrow(B) dot d arrow(l) = mu_0 (I_c + I_d)$],
   ),
 )
 #solution(
   2,
   [
-    $integral.cont vec(B) dot d vec(A) = 0$ (Gauss's Law for Magnetism) signifies that net magnetic flux over any closed Gaussian surface is zero, confirming magnetic monopoles do not exist.
+    $integral.cont arrow(B) dot d arrow(A) = 0$ (Gauss's Law for Magnetism) signifies that net magnetic flux over any closed Gaussian surface is zero, confirming magnetic monopoles do not exist.
   ],
   answer: [A],
 )
@@ -584,7 +596,6 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
   answer: [C],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -677,7 +688,6 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
   answer: [C],
 )
 
-#pagebreak()
 
 #mcq(
   11,
@@ -735,18 +745,18 @@ Electromagnetic waves propagate through the atmosphere via three distinct mechan
 
 #mcq(
   14,
-  [The Poynting vector $vec(S)$ representing energy flux in an electromagnetic wave is given by:],
+  [The Poynting vector $arrow(S)$ representing energy flux in an electromagnetic wave is given by:],
   (
-    [$vec(E) times vec(B)$],
-    [$mu_0 (vec(E) times vec(B))$],
-    [$(1 / mu_0) (vec(E) times vec(B))$],
-    [$(1 / epsilon_0) (vec(E) times vec(B))$],
+    [$arrow(E) times arrow(B)$],
+    [$mu_0 (arrow(E) times arrow(B))$],
+    [$(1 / mu_0) (arrow(E) times arrow(B))$],
+    [$(1 / epsilon_0) (arrow(E) times arrow(B))$],
   ),
 )
 #solution(
   14,
   [
-    The Poynting vector is defined as $vec(S) = (1 / mu_0) (vec(E) times vec(B))$, with SI units of Watts per square metre ($"W/m"^2$).
+    The Poynting vector is defined as $arrow(S) = (1 / mu_0) (arrow(E) times arrow(B))$, with SI units of Watts per square metre ($"W/m"^2$).
   ],
   answer: [C],
 )

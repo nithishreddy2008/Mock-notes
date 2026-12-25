@@ -48,8 +48,6 @@
   *CUET UG Exam Architecture:* Unit 9 (Electronic Devices) consistently yields 3 to 5 questions in Section II Physics. High-frequency question archetypes include: (1) Energy band gap thresholds ($E_g$ of $"Si"$, $"Ge"$, Diamond); (2) Mass-action law calculations ($n_e n_h = n_i^2$); (3) Depletion layer behavior under forward/reverse bias; (4) Rectifier output ripple frequency ($50" Hz" -> 50" Hz"$ vs $100" Hz"$); and (5) Zener diode series resistance sizing ($R_S$).
 ]
 
-#set text(size: 10.4pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Concept Module 1: Energy Bands in Solids & Material Classification
 
@@ -95,12 +93,17 @@ $ E_g = E_c - E_v $
   - Germanium has $E_g = 0.7" eV"$ $==>$ *Semiconductor* (outer electrons are farthest from nucleus, easiest to liberate).
 ]
 
-= Concept Module 2: Intrinsic & Extrinsic Semiconductors
-
 #figure(
-  image("assets/physics_semiconductors_energy_bands_doping.png", width: 78%),
+  placement: auto,
+  image("assets/physics_semiconductors_energy_bands_doping.pdf", width: 100%),
   caption: [Energy band structures in solids, intrinsic hole-electron pair generation, and donor/acceptor energy levels in extrinsic semiconductors.],
 )
+#figure(
+  placement: auto,
+  image("assets/physics_semiconductors_energy_bands_doping_2.pdf", width: 100%),
+  caption: [Energy band structures in solids, intrinsic hole-electron pair generation, and donor/acceptor energy levels in extrinsic semiconductors (continued).],
+)
+
 
 == Intrinsic Semiconductors (Pure Crystals)
 An intrinsic semiconductor is a chemically pure semiconductor crystal devoid of impurity atoms. Elemental Silicon ($Z = 14$) and Germanium ($Z = 32$) form a diamond-cubic tetrahedral lattice where each atom shares its 4 valence electrons with 4 adjacent neighbors via covalent bonds.
@@ -204,12 +207,17 @@ $ r_d = (Delta V) / (Delta I) $
   $ r_d = (Delta V) / (Delta I) = (0.05" V") / (25 times 10^(-3)" A") = 2.0 " \u{03A9}" $
 ]
 
-= Concept Module 4: Diode as a Rectifier (AC to DC Conversion)
-
 #figure(
-  image("assets/physics_diode_rectifiers_zener.png", width: 78%),
+  placement: auto,
+  image("assets/physics_diode_rectifiers_zener.pdf", width: 100%),
   caption: [p-n junction I-V curves, half-wave & full-wave rectifier topologies with smoothing filter, and Zener diode voltage regulator circuit.],
 )
+#figure(
+  placement: auto,
+  image("assets/physics_diode_rectifiers_zener_2.pdf", width: 100%),
+  caption: [p-n junction I-V curves, half-wave & full-wave rectifier topologies with smoothing filter, and Zener diode voltage regulator circuit (continued).],
+)
+
 
 == Rectification Principle
 A p-n junction diode offers very low resistance ($r_f approx 1$ to $10 " \u{03A9}"$) when forward-biased and extremely high resistance ($r_r approx 10^5$ to $10^7 " \u{03A9}"$) when reverse-biased. This unilateral conduction property allows the diode to convert alternating current (bidirectional AC) into pulsating direct current (unidirectional DC).
@@ -301,24 +309,16 @@ $ V_"in" - V_Z = I_S R_S ==> R_S = (V_"in" - V_Z) / (I_Z + I_L) $
   - *I-V Curve:* Plotted strictly in the *fourth quadrant* because the cell supplies power to the circuit rather than absorbing it.
   - *Key Parameters:* Open-Circuit Voltage ($V_"oc"$) and Short-Circuit Current ($I_"sc"$).
 
-#pagebreak()
 
 = Concept Module 7: Conceptual Synthesis & Mindmap
 
-#v(1fr)
 #align(center)[
   #figure(
-    image("assets/physics_electronic_devices_mindmap.png", width: 70%),
-    caption: [Electronic Devices Master Synthesis Mindmap covering solid-state physics, junction dynamics, rectifiers, and optoelectronics.],
-  )
+  placement: auto,
+  image("assets/physics_electronic_devices_mindmap.pdf", width: 100%),
+  caption: [Electronic Devices Master Synthesis Mindmap covering solid-state physics, junction dynamics, rectifiers, and optoelectronics.],
+)
 ]
-#v(1fr)
-
-
-#pagebreak()
-
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 = High-Yield Formula Cheatsheet & Key Traps
 
@@ -346,11 +346,6 @@ $ V_"in" - V_Z = I_S R_S ==> R_S = (V_"in" - V_Z) / (I_Z + I_L) $
   6. *Photodiode Reverse Saturation Current Fractional Change:* Measured in reverse bias because the fractional increase in minority carrier reverse current ($Delta I / I_0$) is vastly larger and easier to measure than in forward bias.
   7. *Temperature Coefficient of Resistance:* Semiconductors have *negative temperature coefficient* ($alpha < 0$): conductivity increases exponentially with temperature.
 ]
-
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -445,9 +440,6 @@ $ V_"in" - V_Z = I_S R_S ==> R_S = (V_"in" - V_Z) / (I_Z + I_L) $
   answer: [A],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -543,9 +535,6 @@ $ V_"in" - V_Z = I_S R_S ==> R_S = (V_"in" - V_Z) / (I_Z + I_L) $
   answer: [B],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

@@ -45,11 +45,9 @@
 )
 
 #exam-pointer[
-  *CUET UG Exam Architecture:* Unit 8 carries substantial weightage in Section II Physics (typically 4 to 5 direct MCQs). The questions rigorously test numerical scaling ($r prop n^2$, $v prop 1/n$, $E prop 1/n^2$), energy differences in hydrogen transitions, nuclear radius ratio ($R_1 / R_2 = (A_1 / A_2)^(1/3)$), constant nuclear density, and Q-value calculations in fission and fusion.
+  *CUET UG Exam Architecture:* Unit 8 carries substantial share of marks in Section II Physics (typically 4 to 5 direct MCQs). The questions rigorously test numerical scaling ($r prop n^2$, $v prop 1/n$, $E prop 1/n^2$), energy differences in hydrogen transitions, nuclear radius ratio ($R_1 / R_2 = (A_1 / A_2)^(1/3)$), constant nuclear density, and Q-value calculations in fission and fusion.
 ]
 
-#set text(size: 9.8pt)
-#set par(leading: 0.38em, spacing: 0.40em)
 
 = Concept Module 1: Alpha-Particle Scattering & Rutherford's Nuclear Model
 
@@ -110,9 +108,14 @@ To overcome the limitations of Rutherford's model, Niels Bohr incorporated Planc
 2. *Postulate 2 (Quantization of Angular Momentum):* $L = m v r_n = (n h) / (2 pi) = n \u{0127}, quad n = 1, 2, 3, dots$
 3. *Postulate 3 (Frequency Condition):* Radiation is emitted/absorbed on quantum jumps: $E_2 - E_1 = h nu = (h c) / lambda$.
 
-#align(center)[
-  #image("assets/physics_atoms_bohr_energy_spectra.png", width: 78%)
-]
+#figure(
+  placement: auto,
+  image("assets/physics_atoms_bohr_energy_spectra.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_atoms_bohr_energy_spectra_2.pdf", width: 100%),
+)
 
 == Derivation of Orbital Radius ($r_n$)
 From Postulate 2, the speed in orbit $n$ is:
@@ -255,9 +258,14 @@ The nuclear radius $R$ follows the empirical formula:
 $ R = R_0 A^(1/3) $
 where $R_0 = (1.20 plus.minus 0.1) times 10^(-15)" m" approx 1.2" fm"$.
 
-#align(center)[
-  #image("assets/physics_nuclei_binding_energy_fission_fusion.png", width: 78%)
-]
+#figure(
+  placement: auto,
+  image("assets/physics_nuclei_binding_energy_fission_fusion.pdf", width: 100%),
+)
+#figure(
+  placement: auto,
+  image("assets/physics_nuclei_binding_energy_fission_fusion_2.pdf", width: 100%),
+)
 
 == Proof that Nuclear Density is Independent of Mass Number
 Consider a nucleus of mass number $A$:
@@ -376,8 +384,6 @@ In the core of the Sun, the *Proton-Proton Chain* cycle dominates:
 $ 4 ""^1_1"H" -> ""^4_2"He" + 2 e^+ + 2 nu_e + 2 gamma + 26.7" MeV" $
 Energy released per unit mass in fusion is $approx 6.7" MeV/amu"$, nearly 8 times higher than fission ($0.85" MeV/amu"$).
 
-
-
 #worked-example("Energy Released in Nuclear Fission")[
   *Problem:* Calculate energy released in fission of $1" g"$ of $""^(235)_92"U"$ ($200" MeV"$ per event, $N_A = 6.023 times 10^(23)" mol"^(-1)$).
 
@@ -385,21 +391,11 @@ Energy released per unit mass in fusion is $approx 6.7" MeV/amu"$, nearly 8 time
   Total energy: $E = 2.563 times 10^(21) times 200 times 1.6 times 10^(-13)" J" = 8.20 times 10^(10)" J" approx 22.8" MWh"$ (~2.5 tons of coal!).
 ]
 
-#pagebreak()
 
-= Concept Module 7: Conceptual Synthesis & Mindmap
-
-#v(1fr)
-#align(center)[
-  #image("assets/physics_atoms_nuclei_mindmap.png", width: 70%)
-]
-#v(1fr)
-
-
-#pagebreak()
-
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
+#figure(
+  placement: auto,
+  { image("assets/physics_atoms_nuclei_mindmap.pdf", width: 100%); v(52pt) },
+)
 
 = High-Yield Formula Cheatsheet & Key Traps
 
@@ -426,11 +422,6 @@ Energy released per unit mass in fusion is $approx 6.7" MeV/amu"$, nearly 8 time
   6. *Mass Defect vs Fusion:* In fusion, lighter nuclei combine because binding energy per nucleon of the daughter nucleus is *higher*, releasing mass defect as energy.
   7. *Rydberg Constant Formula:* $1 / lambda = R Z^2 (1/n_1^2 - 1/n_2^2)$ includes $Z^2$! For hydrogen-like ions ($"He"^+, "Li"^(2+)$), always multiply by $Z^2$ ($Z=2$ gives 4, $Z=3$ gives 9).
 ]
-
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -527,9 +518,6 @@ Energy released per unit mass in fusion is $approx 6.7" MeV/amu"$, nearly 8 time
   answer: [C],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -624,9 +612,6 @@ Energy released per unit mass in fusion is $approx 6.7" MeV/amu"$, nearly 8 time
   answer: [B],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 

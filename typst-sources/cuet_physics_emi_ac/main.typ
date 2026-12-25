@@ -52,14 +52,14 @@
 
 == Magnetic Flux ($Phi_B$)
 
-Magnetic flux measures the total number of magnetic field lines passing through a given surface area $vec(A)$:
+Magnetic flux measures the total number of magnetic field lines passing through a given surface area $arrow(A)$:
 
 #formula-box(title: "Magnetic Flux Definition")[
-  $ Phi_B = integral vec(B) dot d vec(A) = B A cos theta quad ["SI Unit: Weber (Wb) or T"dot"m"^2] $
-  where $theta$ is the angle between the magnetic field vector $vec(B)$ and the outward area normal vector $hat(n)$.
+  $ Phi_B = integral arrow(B) dot d arrow(A) = B A cos theta quad ["SI Unit: Weber (Wb) or T"dot"m"^2] $
+  where $theta$ is the angle between the magnetic field vector $arrow(B)$ and the outward area normal vector $hat(n)$.
   - *Dimensional formula:* $[Phi_B] = [M L^2 T^(-2) A^(-1)]$.
-  - When $vec(B) bot$ surface ($theta = 0 degree$), $Phi_B = B A$ (maximum).
-  - When $vec(B) parallel$ surface ($theta = 90 degree$), $Phi_B = 0$.
+  - When $arrow(B) bot$ surface ($theta = 0 degree$), $Phi_B = B A$ (maximum).
+  - When $arrow(B) parallel$ surface ($theta = 90 degree$), $Phi_B = 0$.
 ]
 
 == Faraday's Laws of Electromagnetic Induction
@@ -106,15 +106,15 @@ The negative sign in $e = - (d Phi / d t)$ mathematically represents Lenz's Law.
 
 == Motional Electromotive Force
 
-When a conductor moves across a magnetic field, the magnetic Lorentz force on free conduction electrons ($vec(F)_m = -e (vec(v) times vec(B))$) separates charges, establishing an induced EMF.
+When a conductor moves across a magnetic field, the magnetic Lorentz force on free conduction electrons ($arrow(F)_m = -e (arrow(v) times arrow(B))$) separates charges, establishing an induced EMF.
 
 #grid(
   columns: (1fr, 1fr),
   gutter: 12pt,
   [
     *1. Translational Conductor:*
-    Straight rod of length $l$ moving with velocity $vec(v)$ perpendicular to a uniform field $vec(B)$:
-    $ e = vec(v) times vec(B) dot vec(l) = B v l $
+    Straight rod of length $l$ moving with velocity $arrow(v)$ perpendicular to a uniform field $arrow(B)$:
+    $ e = arrow(v) times arrow(B) dot arrow(l) = B v l $
     Induced current: $I = (B v l) / R$.
     External mechanical force required:
     $ F = I l B = (B^2 l^2 v) / R $
@@ -123,7 +123,7 @@ When a conductor moves across a magnetic field, the magnetic Lorentz force on fr
   ],
   [
     *2. Rotating Conductor:*
-    Rod of length $l$ rotated with angular speed $omega$ about one end perpendicular to field $vec(B)$:
+    Rod of length $l$ rotated with angular speed $omega$ about one end perpendicular to field $arrow(B)$:
     Linear velocity at distance $x$: $v(x) = omega x$.
     $ e = integral_0^l B v(x) d x = B omega integral_0^l x d x $
     $ e = 1 / 2 B omega l^2 = 1 / 2 B (2 pi f) l^2 = B pi f l^2 $
@@ -133,8 +133,19 @@ When a conductor moves across a magnetic field, the magnetic Lorentz force on fr
 )
 
 #figure(
-  image("assets/physics_emi_faraday_lenz_induction.png", width: 84%),
+  placement: auto,
+  image("assets/physics_emi_faraday_lenz_induction.pdf", width: 100%),
   caption: [Electromagnetic Induction Dynamics: Faraday's flux change, Lenz's energy opposing reaction, and translational/rotational motional EMF.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_emi_faraday_lenz_induction_2.pdf", width: 100%),
+  caption: [Electromagnetic Induction Dynamics: Faraday's flux change, Lenz's energy opposing reaction, and translational/rotational motional EMF (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_emi_faraday_lenz_induction_3.pdf", width: 100%),
+  caption: [Electromagnetic Induction Dynamics: Faraday's flux change, Lenz's energy opposing reaction, and translational/rotational motional EMF (continued).],
 )
 
 == Eddy Currents (Foucault Currents)
@@ -221,7 +232,7 @@ $ U = integral_0^I L i d i = 1 / 2 L I^2 $
 == AC Generator (Alternator)
 
 An AC generator converts mechanical energy into alternating electrical energy based on Faraday's law of electromagnetic induction.
-- *Construction:* Consists of an armature coil with $N$ turns and area $A$ rotating with constant angular velocity $omega = 2 pi f$ in a uniform magnetic field $vec(B)$ between two slip rings and carbon brushes.
+- *Construction:* Consists of an armature coil with $N$ turns and area $A$ rotating with constant angular velocity $omega = 2 pi f$ in a uniform magnetic field $arrow(B)$ between two slip rings and carbon brushes.
 - *Generated EMF:*
   Angle at time $t$ is $theta = omega t$. Flux linkage: $Phi(t) = N B A cos(omega t)$.
   $ e(t) = - (d Phi) / (d t) = - N B A (- omega sin(omega t)) = N B A omega sin(omega t) $
@@ -304,8 +315,8 @@ Alternating current varies sinusoidally: $I(t) = I_0 sin(omega t)$, $V(t) = V_0 
 == Impedance and Phasor Analysis of Series LCR Circuit
 
 In a series LCR circuit connected to an AC source $V = V_0 sin(omega t)$, the same instantaneous current $I = I_0 sin(omega t - phi)$ flows through all three elements.
-- Phasor relationship: $vec(V) = vec(V)_R + vec(V)_L + vec(V)_C$.
-- Since $vec(V)_L$ and $vec(V)_C$ are collinear and $180 degree$ out of phase, their net reactive phasor is $vec(V)_L - vec(V)_C$.
+- Phasor relationship: $arrow(V) = arrow(V)_R + arrow(V)_L + arrow(V)_C$.
+- Since $arrow(V)_L$ and $arrow(V)_C$ are collinear and $180 degree$ out of phase, their net reactive phasor is $arrow(V)_L - arrow(V)_C$.
 - Resultant voltage: $V_0^2 = V_R^2 + (V_L - V_C)^2 = (I_0 R)^2 + (I_0 X_L - I_0 X_C)^2 = I_0^2 [R^2 + (X_L - X_C)^2]$.
 
 #formula-box(title: "Impedance and Phase Angle")[
@@ -319,8 +330,19 @@ In a series LCR circuit connected to an AC source $V = V_0 sin(omega t)$, the sa
 ]
 
 #figure(
-  image("assets/physics_ac_lcr_phasors_transformer.png", width: 84%),
+  placement: auto,
+  image("assets/physics_ac_lcr_phasors_transformer.pdf", width: 100%),
   caption: [Alternating Current Analysis: Series LCR phasor triangle, frequency resonance response curve, and wattless power decomposition in transformers.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_ac_lcr_phasors_transformer_2.pdf", width: 100%),
+  caption: [Alternating Current Analysis: Series LCR phasor triangle, frequency resonance response curve, and wattless power decomposition in transformers (continued).],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_ac_lcr_phasors_transformer_3.pdf", width: 100%),
+  caption: [Alternating Current Analysis: Series LCR phasor triangle, frequency resonance response curve, and wattless power decomposition in transformers (continued).],
 )
 
 == Electrical Resonance in Series LCR Circuit
@@ -425,7 +447,8 @@ A transformer is a static electromagnetic device that steps AC voltage up or dow
 4. *Flux Leakage:* Incomplete linkage between primary and secondary flux; minimized by winding primary and secondary coils concentrically over one another.
 
 #figure(
-  image("assets/physics_emi_ac_mindmap.png", width: 84%),
+  placement: auto,
+  image("assets/physics_emi_ac_mindmap.pdf", width: 100%),
   caption: [Master Synthesis Mindmap: Structural framework of Unit 4 Electromagnetic Induction and Alternating Currents.],
 )
 
@@ -439,7 +462,6 @@ A transformer is a static electromagnetic device that steps AC voltage up or dow
   - *AC Power & Transformers:* $P_"avg" = V_"rms" I_"rms" cos phi$ | Power factor $cos phi = R/Z$ | $V_s / V_p = N_s / N_p = I_p / I_s = k$.
 ]
 
-#pagebreak()
 
 = CUET UG Exam-Style Practice Questions (15 MCQs)
 
@@ -535,7 +557,6 @@ A transformer is a static electromagnetic device that steps AC voltage up or dow
   answer: [D],
 )
 
-#pagebreak()
 
 #mcq(
   6,
@@ -631,7 +652,6 @@ A transformer is a static electromagnetic device that steps AC voltage up or dow
   answer: [B],
 )
 
-#pagebreak()
 
 #mcq(
   11,

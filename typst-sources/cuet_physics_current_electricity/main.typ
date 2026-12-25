@@ -15,12 +15,12 @@
   [*Electric Current & Microscopic Conduction*], [
     Electric current, flow of electric charges in a metallic conductor, drift velocity, mobility and their relation with electric current.
   ], [
-    Drift equation $I = n e A v_d$, relaxation time $tau$, mobility $mu = v_d / E$, current density vector $vec(J)$.
+    Drift equation $I = n e A v_d$, relaxation time $tau$, mobility $mu = v_d / E$, current density vector $arrow(J)$.
   ],
   [*Ohm's Law & Resistivity*], [
     Ohm's law, electrical resistivity and conductivity, temperature dependence of resistance, V-I characteristics (linear and non-linear).
   ], [
-    Microscopic Ohm's law $vec(J) = sigma vec(E)$, resistivity $rho = m/(n e^2 tau)$, temperature coefficient $alpha$, non-ohmic devices (diode, thyristor).
+    Microscopic Ohm's law $arrow(J) = sigma arrow(E)$, resistivity $rho = m/(n e^2 tau)$, temperature coefficient $alpha$, non-ohmic devices (diode, thyristor).
   ],
   [*Electrical Energy & Power*], [
     Electrical energy and power, heating effects of current, rated vs actual power, maximum power transfer theorem.
@@ -48,8 +48,6 @@
   *CUET UG Exam Architecture:* In the CUET UG Physics examination, Unit 2 (Current Electricity) is one of the highest-yield topics, consistently contributing 5 to 6 MCQs out of 50. Questions range from straightforward numerical problems on cell combinations and drift velocity to conceptual questions on temperature dependence of resistivity and circuit reductions using Kirchhoff's rules.
 ]
 
-#set text(size: 9.4pt)
-#set par(leading: 0.35em, spacing: 0.36em)
 
 = Electric Current & Microscopic Conduction
 
@@ -65,22 +63,22 @@ $ I = lim_(Delta t -> 0) (Delta Q) / (Delta t) = (d Q) / (d t) quad ["SI unit: A
 Electric current is a *scalar quantity* because it obeys ordinary laws of scalar algebra rather than vector addition, even though an arrow indicates the direction of positive charge flow.
 
 #definition-box(title: "Current Density Vector (J)")[
-  Current density $vec(J)$ is a microscopic *vector quantity* defined as the electric current per unit cross-sectional area perpendicular to the direction of current flow:
-  $ vec(J) = (d I) / (d A_bot) hat(n) quad ==> quad I = integral vec(J) dot d vec(A) quad ["SI unit: A/m"^2] $
-  The direction of $vec(J)$ aligns with the direction of motion of positive charge carriers (or opposite to the drift of electrons).
+  Current density $arrow(J)$ is a microscopic *vector quantity* defined as the electric current per unit cross-sectional area perpendicular to the direction of current flow:
+  $ arrow(J) = (d I) / (d A_bot) hat(n) quad ==> quad I = integral arrow(J) dot d arrow(A) quad ["SI unit: A/m"^2] $
+  The direction of $arrow(J)$ aligns with the direction of motion of positive charge carriers (or opposite to the drift of electrons).
 ]
 
 == Microscopic Mechanism of Conduction: Drift Velocity & Mobility
 
 Inside a metallic conductor at room temperature ($T approx 300" K"$):
 - Free conduction electrons undergo random thermal motion with speeds $v_("th") approx 10^5" to "10^6" m/s"$. Because these thermal velocities are isotropic, the average velocity in any arbitrary direction is strictly zero:
-  $ vec(u)_"avg" = 1/N sum_(i=1)^N vec(u)_i = vec(0) $
+  $ arrow(u)_"avg" = 1/N sum_(i=1)^N arrow(u)_i = arrow(0) $
   Consequently, random thermal agitation generates zero net electric current across any cross-section.
 - *Relaxation Time ($tau$):* The average time interval between two successive collisions of a conduction electron with vibrating metallic lattice ions. For metals at room temperature, $tau approx 10^(-14)" s"$.
-- *Action of an Applied Electric Field:* When an external potential difference establishes an electric field $vec(E)$ within the conductor, each electron experiences an electrostatic force $vec(F) = -e vec(E)$, acquiring an acceleration:
-  $ vec(a) = - (e vec(E)) / m $
-- *Drift Velocity ($vec(v)_d$):* The average velocity with which conduction electrons drift opposite to the applied electric field under constant acceleration interrupted by collisions:
-  $ vec(v)_d = vec(u)_"avg" + vec(a) tau = - (e vec(E) tau) / m $
+- *Action of an Applied Electric Field:* When an external potential difference establishes an electric field $arrow(E)$ within the conductor, each electron experiences an electrostatic force $arrow(F) = -e arrow(E)$, acquiring an acceleration:
+  $ arrow(a) = - (e arrow(E)) / m $
+- *Drift Velocity ($arrow(v)_d$):* The average velocity with which conduction electrons drift opposite to the applied electric field under constant acceleration interrupted by collisions:
+  $ arrow(v)_d = arrow(u)_"avg" + arrow(a) tau = - (e arrow(E) tau) / m $
   The magnitude of the drift velocity is:
   $ v_d = (e E tau) / m quad ["typical magnitude:" approx 10^(-4)" m/s" = 0.1" mm/s"] $
 
@@ -107,8 +105,14 @@ Consider a conductor of uniform cross-sectional area $A$ containing $n$ free con
 ]
 
 #figure(
-  image("assets/physics_current_microscopic_conduction.png", width: 78%),
+  placement: auto,
+  image("assets/physics_current_microscopic_conduction.pdf", width: 100%),
   caption: [Microscopic Conduction Dynamics: Random thermal agitation, electric field induced drift velocity ($v_d = e E tau / m$), and current density relations.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_current_microscopic_conduction_2.pdf", width: 100%),
+  caption: [Microscopic Conduction Dynamics: Random thermal agitation, electric field induced drift velocity ($v_d = e E tau / m$), and current density relations (continued).],
 )
 
 #worked-example("Worked Example 1: Drift Velocity Calculation")[
@@ -139,7 +143,7 @@ $ J = n e ((e E tau) / m) = ((n e^2 tau) / m) E $
 Defining electrical conductivity $sigma$ and electrical resistivity $rho$:
 $ sigma = (n e^2 tau) / m quad "and" quad rho = 1 / sigma = m / (n e^2 tau) $
 This yields the *microscopic (vector) form of Ohm's Law*:
-$ vec(J) = sigma vec(E) quad "or" quad vec(E) = rho vec(J) $
+$ arrow(J) = sigma arrow(E) quad "or" quad arrow(E) = rho arrow(J) $
 
 == Resistance of a Conductor & Dependence on Geometry
 
@@ -339,7 +343,7 @@ $ sum_(k=1)^N I_k = 0 quad ==> quad sum I_("inflow") = sum I_("outflow") $
 
 Around any closed conducting loop in an electrical network, the algebraic sum of changes in potential is identically zero:
 $ sum Delta V = 0 quad ==> quad sum E = sum I R $
-- *Physical Foundation:* Kirchhoff's Loop Rule is a direct consequence of the *Law of Conservation of Energy* in a conservative electrostatic field. When a unit positive charge travels in a complete closed trajectory back to its starting point, the net work done by conservative electrostatic and source forces is identically zero ($integral.cont vec(E) dot d vec(l) = 0$).
+- *Physical Foundation:* Kirchhoff's Loop Rule is a direct consequence of the *Law of Conservation of Energy* in a conservative electrostatic field. When a unit positive charge travels in a complete closed trajectory back to its starting point, the net work done by conservative electrostatic and source forces is identically zero ($integral.cont arrow(E) dot d arrow(l) = 0$).
 
 #formula-box(title: "Rigorous Sign Conventions for Loop Traversal")[
   When traversing a closed loop in a chosen clockwise or counter-clockwise sense:
@@ -352,8 +356,14 @@ $ sum Delta V = 0 quad ==> quad sum E = sum I R $
 ]
 
 #figure(
-  image("assets/physics_current_circuits_kirchhoff.png", width: 78%),
+  placement: auto,
+  image("assets/physics_current_circuits_kirchhoff.pdf", width: 100%),
   caption: [Circuit Analysis Architecture: Kirchhoff's junction & loop laws, sign traversal rules, and Wheatstone bridge null deflection topology.],
+)
+#figure(
+  placement: auto,
+  image("assets/physics_current_circuits_kirchhoff_2.pdf", width: 100%),
+  caption: [Circuit Analysis Architecture: Kirchhoff's junction & loop laws, sign traversal rules, and Wheatstone bridge null deflection topology (continued).],
 )
 
 #worked-example("Worked Example 5: Two-Loop Kirchhoff Network")[
@@ -410,29 +420,21 @@ The meter bridge operates on the principle of the balanced Wheatstone bridge. It
   - *Optimal Balance Point:* Sensitivity is maximized and relative measurement error is minimized ($d X / X -> "minimum"$) when the null point falls near the exact center of the wire ($l approx 50" cm"$).
 ]
 
-#pagebreak()
 
 = Concept Module 6: Conceptual Synthesis & Mindmap
 
-#v(1fr)
 #align(center)[
   #figure(
-    image("assets/physics_current_electricity_mindmap.png", width: 70%),
-    caption: [Master Synthesis Mindmap: Microscopic conduction, Ohm's law, Joule heating, cell grouping, and bridge analysis.],
-  )
+  placement: auto,
+  image("assets/physics_current_electricity_mindmap.pdf", width: 100%),
+  caption: [Master Synthesis Mindmap: Microscopic conduction, Ohm's law, Joule heating, cell grouping, and bridge analysis.],
+)
 ]
-#v(1fr)
-
-
-#pagebreak()
-
-#set text(size: 7.5pt)
-#set par(leading: 0.36em, spacing: 0.38em)
 
 = High-Yield Formula Cheatsheet & Key Traps
 
 #cheatsheet-box(title: "Master Current Electricity Revision Formula Cheatsheet")[
-  - *Current & Drift Velocity:* $I = n e A v_d$ | $v_d = (e E tau)/m$ | $vec(J) = n e vec(v)_d = sigma vec(E)$ | $mu = v_d / E = (e tau)/m$
+  - *Current & Drift Velocity:* $I = n e A v_d$ | $v_d = (e E tau)/m$ | $arrow(J) = n e arrow(v)_d = sigma arrow(E)$ | $mu = v_d / E = (e tau)/m$
   - *Resistance & Resistivity:* $R = rho L / A$ | $rho = m / (n e^2 tau)$ | Stretched $k$ times: $R' = k^2 R$ | $Delta R / R approx 2 (Delta L / L)$
   - *Temperature Dependence:* $R(T) = R_0 (1 + alpha Delta T)$ | Metals $alpha > 0$, Semiconductors $alpha < 0$
   - *Heating & Power:* $P = V I = I^2 R = V^2 / R$ | Bulbs in series: $P_("glow") prop R$; Bulbs in parallel: $P_("glow") prop 1/R$
@@ -452,13 +454,8 @@ The meter bridge operates on the principle of the balanced Wheatstone bridge. It
   4. *Bulbs in Series vs Parallel:* In series, current is identical, so power consumed is $P = I^2 R prop R$ (higher resistance / lower rated bulb glows brighter). In parallel, voltage is identical, so $P = V^2 / R prop 1/R$ (higher wattage bulb glows brighter).
   5. *Internal Resistance of Ideal Sources:* Ideal voltmeter has $R -> oo$ (infinite resistance); ideal ammeter has $R -> 0$ (zero resistance); ideal battery has $r = 0$.
   6. *Meter Bridge Balance Point Sensitivity:* Error is minimized and sensitivity maximized when the balance point occurs near the exact center ($l approx 50" cm"$).
-  7. *Current Density vs Current:* Electric current $I$ is a *scalar* quantity; current density $vec(J)$ is a *vector* quantity pointing in the direction of electric field $vec(E)$.
+  7. *Current Density vs Current:* Electric current $I$ is a *scalar* quantity; current density $arrow(J)$ is a *vector* quantity pointing in the direction of electric field $arrow(E)$.
 ]
-
-
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 1 (Q1 to Q5)
 
@@ -552,9 +549,6 @@ The meter bridge operates on the principle of the balanced Wheatstone bridge. It
   answer: [C],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 2 (Q6 to Q10)
 
@@ -648,9 +642,6 @@ The meter bridge operates on the principle of the balanced Wheatstone bridge. It
   answer: [D],
 )
 
-#pagebreak()
-#set text(size: 8.5pt)
-#set par(leading: 0.40em, spacing: 0.42em)
 
 = Practice Questions — Part 3 (Q11 to Q15)
 
